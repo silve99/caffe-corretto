@@ -29,6 +29,7 @@ import calendar
 import hashlib
 import html
 import json
+import re
 import os
 import sys
 import urllib.error
@@ -386,6 +387,9 @@ def main() -> int:
     oggi = adesso.date()
     cf = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
     bot = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    # Se nel secret è finito altro testo (es. il messaggio intero di BotFather), prende solo il codice.
+    trovato = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", bot)
+    bot = trovato.group(0) if trovato else bot
     if not cf:
         print("Manca CLOUDFLARE_API_TOKEN: niente riepilogo (nessun errore).")
         return 0
