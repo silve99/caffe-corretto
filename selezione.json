@@ -1,97 +1,60 @@
 {
- "aggiornato": "2026-11-28T11:36:56.231662+00:00",
+ "aggiornato": "2026-11-28T19:07:18.521148+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 105,
+ "notizie_considerate": 46,
  "gruppi": [
   {
-   "id": "ff68d4fc3008ce51",
-   "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-   "punteggio": 12.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 6,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.newyorktelegraph.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "newyorktelegraph.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.batonrougepost.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "batonrougepost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.sierraleonetimes.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "sierraleonetimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.jamaicantimes.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "jamaicantimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.russiaherald.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "russiaherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nomura raises RBI rate hike call to 50 bps, sees inflation above 6% for two quarters",
-     "url": "http://www.kenyastar.com/news/279465905/nomura-raises-rbi-rate-hike-call-to-50-bps-sees-inflation-above-6-for-two-quarters",
-     "fonte": "kenyastar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "cafb580033841375",
-   "titolo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "punteggio": 9.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-11-27T14:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3951ee9fd56d1130",
-   "titolo": "Bce, accordo su Pablo Hernández de Cos: succederà a Lagarde",
-   "punteggio": 6.0,
+   "id": "dcf45dd5866a39b4",
+   "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
+   "ultima_ora": "2026-11-28T19:15:00+00:00",
    "link": [
     {
-     "titolo": "Bce, accordo su Pablo Hernández de Cos: succederà a Lagarde",
-     "url": "https://www.businesspeople.it/business/finanza/bce-accordo-su-pablo-hernandez-de-cos-succedera-a-lagarde/",
-     "fonte": "businesspeople.it",
+     "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+     "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bdadb55099be1fdc",
+   "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+     "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d52608d62b0c1521",
+   "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-28T19:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
+     "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/",
+     "fonte": "247wallst.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -100,7 +63,7 @@
   {
    "id": "187457c925c6dda0",
    "titolo": "Boris Vujčić: Interview with Kurier",
-   "punteggio": 5.3,
+   "punteggio": 3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -121,7 +84,7 @@
   {
    "id": "55baca3ade5a0415",
    "titolo": "Canada's GDP, Jobs Data to Test Case for December Rate Hike",
-   "punteggio": 5.3,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -140,7 +103,7 @@
   {
    "id": "31c5a2e066a4bb1e",
    "titolo": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-   "punteggio": 5.3,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -157,28 +120,9 @@
    ]
   },
   {
-   "id": "e9c5a1a483a91f0d",
-   "titolo": "Bce: attese inflazione a 12 mesi salite al 3,5% a ottobre (da 3,1%)",
-   "punteggio": 5.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bce: attese inflazione a 12 mesi salite al 3,5% a ottobre (da 3,1%)",
-     "url": "https://www.ilsole24ore.com/art/bce-attese-inflazione-12-mesi-salite-35percento-ottobre-da-31percento-AJDLTYUC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "3cd0c3bd9edd00fe",
    "titolo": "Corporate Earnings Rise to 13.37% of U.S. GDP as Profit Outlook Faces Scrutiny",
-   "punteggio": 4.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -195,28 +139,37 @@
    ]
   },
   {
-   "id": "6a4c8154bed2c4b4",
-   "titolo": "Los líderes europeos respaldan a Hernández de Cos para suceder a Lagarde al frente del BCE",
-   "punteggio": 4.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "0d03011a62335520",
+   "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
+   "punteggio": 2.5,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-28T16:35:00+00:00",
    "link": [
     {
-     "titolo": "Los líderes europeos respaldan a Hernández de Cos para suceder a Lagarde al frente del BCE",
-     "url": "https://es.euronews.com/2026/11/27/lideres-europeos-respaldan-a-hernandez-de-cos-para-suceder-a-lagarde-al-frente-del-bce",
-     "fonte": "euronews.com",
+     "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
+     "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952039.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    },
+    {
+     "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
+     "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "a8b3b5c531fc7476",
    "titolo": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -242,7 +195,7 @@
   {
    "id": "86240ec443841a41",
    "titolo": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-   "punteggio": 3.2,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -266,115 +219,20 @@
    ]
   },
   {
-   "id": "b0f02450bfeeca08",
-   "titolo": "Spanish inflation comes off the boil in November, offering some respite for the ECB",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Spanish inflation comes off the boil in November, offering some respite for the ECB",
-     "url": "https://investinglive.com/news/spanish-inflation-comes-off-the-boil-in-november-offering-some-respite-for-the-ecb/",
-     "fonte": "investinglive.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e06afe982be71f9e",
-   "titolo": "Wall Street, il rally è dietro l'angolo: l'S&P 500 pronto a correre del 25% secondo Deutsche Bank",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street, il rally è dietro l'angolo: l'S&P 500 pronto a correre del 25% secondo Deutsche Bank",
-     "url": "https://www.milanofinanza.it/news/wall-street-il-rally-e-dietro-l-angolo-l-s-p-500-pronto-a-correre-del-25-secondo-deutsche-bank-202611270928197491",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3d87e70451cc2120",
-   "titolo": "Borse oggi in diretta | Ftse Mib il migliore in Ue con Stm +4,2% e Technoprobe +4,3%, lo spread scende a 104",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borse oggi in diretta | Ftse Mib il migliore in Ue con Stm +4,2% e Technoprobe +4,3%, lo spread scende a 104",
-     "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-27-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611270737073527",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "98284a54d86405f7",
-   "titolo": "Dazi Usa, ecco le 7 azioni di Piazza Affari che rischiano di più con la nuova stretta al 15% sull'Europa",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dazi Usa, ecco le 7 azioni di Piazza Affari che rischiano di più con la nuova stretta al 15% sull'Europa",
-     "url": "https://www.milanofinanza.it/news/dazi-usa-ecco-le-7-azioni-di-piazza-affari-che-rischiano-di-piu-con-la-nuova-stretta-al-15-sull-202611271102016856",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2ce91c51a9de5804",
-   "titolo": "U.S. Treasury, European Bond Yields Rise as Investors Anticipate Fed, ECB Rate Hikes in December — Update",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. Treasury, European Bond Yields Rise as Investors Anticipate Fed, ECB Rate Hikes in December — Update",
-     "url": "https://www.morningstar.com/news/dow-jones/202611271788/us-treasury-european-bond-yields-rise-as-investors-anticipate-fed-ecb-rate-hikes-in-december-update",
-     "fonte": "morningstar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7250baf73b9fa63d",
-   "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-   "punteggio": 2.2,
+   "id": "ae65551c7dd2c171",
+   "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-11-28T07:27:00+00:00",
+   "ultima_ora": "2026-11-28T18:58:00+00:00",
    "link": [
     {
-     "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-     "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html",
+     "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
+     "url": "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -382,85 +240,37 @@
    ]
   },
   {
-   "id": "0c17d72f127a46f1",
-   "titolo": "RBI may surprise markets with 50-bps rate hike in December as inflation risks mount: Nomura",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "0c6b827f683f0425",
+   "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:15:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-28T16:07:00+00:00",
    "link": [
     {
-     "titolo": "RBI may surprise markets with 50-bps rate hike in December as inflation risks mount: Nomura",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-may-surprise-markets-with-50-bps-rate-hike-in-december-as-inflation-risks-mount-nomura/articleshow/136217780.cms",
-     "fonte": "indiatimes.com",
+     "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
+     "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "33a88f5652890651",
-   "titolo": "Petrolio, attacchi in Medio Oriente e rischio 100 dollari: cosa deciderà l'Opec+ il 29 novembre",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
+     "via": null
+    },
     {
-     "titolo": "Petrolio, attacchi in Medio Oriente e rischio 100 dollari: cosa deciderà l'Opec+ il 29 novembre",
-     "url": "https://www.milanofinanza.it/news/petrolio-attacchi-in-medio-oriente-e-rischio-100-dollari-cosa-decidera-l-opec-il-29-novembre-202611270841399437",
-     "fonte": "Milano Finanza",
+     "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
+     "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "88c2d457c1826b64",
-   "titolo": "Petrolio, Trump all'attacco dell'Opec: pressioni su Venezuela e Iraq per spingerli fuori dal cartello",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Petrolio, Trump all'attacco dell'Opec: pressioni su Venezuela e Iraq per spingerli fuori dal cartello",
-     "url": "https://www.milanofinanza.it/news/usa-contro-l-opec-volevano-che-venezuela-e-iraq-uscissero-dall-organizzazione-202611270947302894",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "30c816fe0cdb6d68",
-   "titolo": "Chi è Pablo Hernández de Cos, futuro presidente della Bce",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Chi è Pablo Hernández de Cos, futuro presidente della Bce",
-     "url": "https://www.businesspeople.it/people/protagonisti/chi-e-pablo-hernandez-de-cos-futuro-presidente-della-bce/",
-     "fonte": "businesspeople.it",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "b88a9d083cd0d2a2",
    "titolo": "Coesione, un quinto delle regioni Ue sotto il Pil del 2008",
-   "punteggio": 1.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -479,7 +289,7 @@
   {
    "id": "b064d75f84323d0a",
    "titolo": "Francia in recessione tecnica per un soffio",
-   "punteggio": 1.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -496,104 +306,37 @@
    ]
   },
   {
-   "id": "501fb8879b968d7b",
-   "titolo": "Gold Price Prediction: अपने रिकॉर्ड हाई से 58,500 रुपये सस्ता मिल रहा है सोना, अब ये 2 तारीखें तय करेंगी कीमतों का भविष्य | Gold Price Crash From Record High Know Reasons And Mcx Gold Price Target",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "f108891f5a553992",
+   "titolo": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-28T13:15:00+00:00",
    "link": [
     {
-     "titolo": "Gold Price Prediction: अपने रिकॉर्ड हाई से 58,500 रुपये सस्ता मिल रहा है सोना, अब ये 2 तारीखें तय करेंगी कीमतों का भविष्य | Gold Price Crash From Record High Know Reasons And Mcx Gold Price Target",
-     "url": "https://www.patrika.com/business-news/gold-price-crash-from-record-high-know-reasons-and-mcx-gold-price-target-21090843",
-     "fonte": "patrika.com",
+     "titolo": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
+     "url": "https://www.prnewswire.com/news-releases/94-of-men-feel-pressure-to-financially-support-themselves-and-their-dependents-302951855.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ebabaf9fa5371aed",
-   "titolo": "AI sell-off and Fed hikes: Where investors can look next",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
+     "via": null
+    },
     {
-     "titolo": "AI sell-off and Fed hikes: Where investors can look next",
-     "url": "https://www.businesstimes.com.sg/podcasts/ai-sell-and-fed-hikes-where-investors-can-look-next",
-     "fonte": "businesstimes.com.sg",
+     "titolo": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
+     "url": "https://www.prnewswire.com/news-releases/94-of-men-feel-pressure-to-financially-support-themselves-and-their-dependents-302949089.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "00eb0c5c2ecae698",
-   "titolo": "Christine Lagarde ha detto che lascerà il suo incarico con otto mesi d'anticipo",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Christine Lagarde ha detto che lascerà il suo incarico con otto mesi d'anticipo",
-     "url": "https://www.ilpost.it/2026/10/29/christine-lagarde-bce-fine-incarico-febbraio-2027/?homepagePosition=20.1&referrerPost=3736012",
-     "fonte": "ilpost.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8e7cedf529ef4565",
-   "titolo": "Le Borse di oggi, 27 novembre. Il petrolio torna a salire. Bene Milano, attesa per Wall Street",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Le Borse di oggi, 27 novembre. Il petrolio torna a salire. Bene Milano, attesa per Wall Street",
-     "url": "https://www.repubblica.it/economia/2026/11/27/diretta/borse_mercati_diretta_petrolio_sale_intelligenza_artificiale_milano_wall_street-425754070/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f4ad212e88ca8271",
-   "titolo": "L'économie française en récession \"technique\" depuis le deuxième trimestre, l'inflation ralentit en novembre",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "L'économie française en récession \"technique\" depuis le deuxième trimestre, l'inflation ralentit en novembre",
-     "url": "https://www.tf1info.fr/economie/l-economie-francaise-en-recession-technique-depuis-le-deuxieme-trimestre-l-inflation-ralentit-en-novembre-2478484.html",
-     "fonte": "tf1info.fr",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "f4f712681c33dd76",
    "titolo": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "punteggio": 0.9,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -612,7 +355,7 @@
   {
    "id": "b7f8c19e78ec7e68",
    "titolo": "Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-   "punteggio": 0.9,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -631,7 +374,7 @@
   {
    "id": "b9443151afebf14f",
    "titolo": "Cybersicurezza finanziaria, siglata intesa tra Gdf e autorità di vigilanza per contrastare le minacce digitali",
-   "punteggio": 0.8,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -650,7 +393,7 @@
   {
    "id": "27e7cea2b746c8e0",
    "titolo": "Roundhill Investments Announces ETF Lineup Update",
-   "punteggio": 0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -671,7 +414,7 @@
   {
    "id": "f187d137cfec69fb",
    "titolo": "KuCoin Advances Australian Engagement at CryptoCon Sydney, Spotlighting Global Infrastructure and Local Accountability",
-   "punteggio": 0.3,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -692,7 +435,7 @@
   {
    "id": "54ddcf19284eb8ee",
    "titolo": "Consolidato mondiale per la coop con partecipazioni all'estero",
-   "punteggio": 0.2,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -711,7 +454,7 @@
   {
    "id": "1d87f2b8b5def5ee",
    "titolo": "Lagioia: \"Non mi scandalizzo, i miei romanzi sono già schedati ma temo chi controlla i sistemi\"",
-   "punteggio": 0.1,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -730,7 +473,7 @@
   {
    "id": "76aa7efbcb8cc657",
    "titolo": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. REPORTS SECOND QUARTER EARNINGS",
-   "punteggio": 0.1,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -749,142 +492,9 @@
    ]
   },
   {
-   "id": "08830de3e750c5f2",
-   "titolo": "Ftse Mib future: spunti operativi per venerdì 27 novembre",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Ftse Mib future: spunti operativi per venerdì 27 novembre",
-     "url": "https://www.milanofinanza.it/investimenti-trading/ftse-mib-future-spunti-operativi-per-venerdi-27-novembre-202611261825254681",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9ae4ef98960fab71",
-   "titolo": "In Francia (+2,9%) e in Spagna (+4,1%) rallenta inflazione su base annua a novembre",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "In Francia (+2,9%) e in Spagna (+4,1%) rallenta inflazione su base annua a novembre",
-     "url": "https://www.ilsole24ore.com/art/in-francia-29percento-e-spagna-41percento-rallenta-inflazione-base-annua-novembre-AJjinWUC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "eeea925a0d26bb6c",
-   "titolo": "Español Hernández de Cos presidirá el BCE",
-   "punteggio": 0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Español Hernández de Cos presidirá el BCE",
-     "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/espanol-hernandez-de-cos-presidira-el-bce/",
-     "fonte": "dca.gob.gt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9bdbd142ad94b2da",
-   "titolo": "Pablo Hernández de Cos presidirá el BCE desde el 7 de febrero de 2027 como primer español en el cargo",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Pablo Hernández de Cos presidirá el BCE desde el 7 de febrero de 2027 como primer español en el cargo",
-     "url": "https://www.economiafinanzas.com/pablo-hernandez-de-cos-presidira-el-bce-desde-el-7-de-febrero-de-2027-como-primer-espanol-en-el-cargo/",
-     "fonte": "economiafinanzas.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dbf865a74c2e3ad3",
-   "titolo": "España llega por fin a la Presidencia del BCE",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "España llega por fin a la Presidencia del BCE",
-     "url": "https://www.expansion.com/opinion/2026/11/27/espana-llega-presidencia-bce.html",
-     "fonte": "expansion.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c18674713d86a6fb",
-   "titolo": "V ECB už tuší jméno nového šéfa, evropští lídři podpoří Španěla de Cose",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "V ECB už tuší jméno nového šéfa, evropští lídři podpoří Španěla de Cose",
-     "url": "https://www.idnes.cz/ekonomika/zahranicni/lidri-eu-do-cela-evropske-centralni-banky-podpori-spanela-de-cose.A261127_091522_eko-zahranicni_ven",
-     "fonte": "idnes.cz",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3966bbf067d9a976",
-   "titolo": "Ebury: \"Escolha de Pablo Hernández de Cos para o BCE reflete orientação ligeiramente mais dovish\"",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Ebury: \"Escolha de Pablo Hernández de Cos para o BCE reflete orientação ligeiramente mais dovish\"",
-     "url": "https://jornaleconomico.sapo.pt/noticias/ebury-escolha-de-pablo-hernandez-de-cos-para-o-bce-reflete-orientacao-ligeiramente-mais-dovish/",
-     "fonte": "jornaleconomico.sapo.pt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "df39efc322596a00",
    "titolo": "DWP cyber incident 'probably an attack', says former UK chief technology officer | Cybercrime",
-   "punteggio": -0.1,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -903,7 +513,7 @@
   {
    "id": "c6c80cd5b60edf46",
    "titolo": "Copper Is Flashing an AI Warning Sign - Business Insider",
-   "punteggio": -0.1,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -920,260 +530,9 @@
    ]
   },
   {
-   "id": "ed446a6a5a6ec4ae",
-   "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-   "punteggio": -0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-28T05:42:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-     "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "241695e86ffb5994",
-   "titolo": "Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/montauk-renewables-inc-nasdaq-mntk-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302950719.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e52095564cd96dba",
-   "titolo": "Apple Says No, Amazon Doesn't Care: AirPods Max 2 Hit Their Lowest Price on Black Friday Itself",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple Says No, Amazon Doesn't Care: AirPods Max 2 Hit Their Lowest Price on Black Friday Itself",
-     "url": "https://gizmodo.com/apple-says-no-amazon-doesnt-care-airpods-max-2-hit-their-lowest-price-on-black-friday-itself-2000846108",
-     "fonte": "gizmodo.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e73b910fc7deceb5",
-   "titolo": "Tout le monde en parle mais personne ne vous le dira : Amazon assomme la concurrence avec son offre sur l'iPhone 17 Pro Max 1 To d'Apple",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Tout le monde en parle mais personne ne vous le dira : Amazon assomme la concurrence avec son offre sur l'iPhone 17 Pro Max 1 To d'Apple",
-     "url": "https://www.bfmtv.com/tech/bons-plans/tout-le-monde-en-parle-mais-personne-ne-vous-le-dira-amazon-assomme-la-concurrence-avec-son-offre-sur-l-i-phone-17-pro-max-1-to-d-apple_AB-202611270015.html",
-     "fonte": "bfmtv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "46492c8fe8eb916d",
-   "titolo": "Cina, famiglie in fuga dai debiti (e dagli acquisti): rimborsi record per 1.600 miliardi. Borse in corsa",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Cina, famiglie in fuga dai debiti (e dagli acquisti): rimborsi record per 1.600 miliardi. Borse in corsa",
-     "url": "https://www.milanofinanza.it/news/cina-famiglie-in-fuga-dai-debiti-e-dagli-acquisti-rimborsi-record-per-1-600-miliardi-borse-in-corsa-202611270742162001",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "21f1ebdccb7c5d76",
-   "titolo": "Stellantis vuole ricomprare una parte di Marelli: sul tavolo tre fabbriche italiane",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Stellantis vuole ricomprare una parte di Marelli: sul tavolo tre fabbriche italiane",
-     "url": "https://www.milanofinanza.it/news/stellantis-vuole-ricomprare-una-parte-di-marelli-sul-tavolo-tre-fabbriche-italiane-202611270908224741",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bde751ae196f95b4",
-   "titolo": "Ecco gli Etf che possono aiutare i genitori a raggiungere gli obiettivi",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Ecco gli Etf che possono aiutare i genitori a raggiungere gli obiettivi",
-     "url": "https://www.ilsole24ore.com/art/ecco-etf-che-possono-aiutare-genitori-raggiungere-obiettivi-AJ1a4ENC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bb94cbee0e030b63",
-   "titolo": "Pablo Hernández de Cos a fost ales președinte al Băncii Centrale Europene. Fostul guvernator al Băncii Spaniei o va înlocui pe Christine Lagarde, având sprijinul Franței și Germaniei",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Pablo Hernández de Cos a fost ales președinte al Băncii Centrale Europene. Fostul guvernator al Băncii Spaniei o va înlocui pe Christine Lagarde, având sprijinul Franței și Germaniei",
-     "url": "https://www.romaniatv.net/pablo-hernandez-de-cos-a-fost-ales-presedinte-al-bancii-centrale-europene-fostul-guvernator-al-bancii-spaniei-o-va-inlocui-pe-christine-lagarde-cu-sprijinul-frantei-si-germaniei_9945022.html",
-     "fonte": "romaniatv.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4c843c5300879dd6",
-   "titolo": "Apple Black Friday gift card vs. Amazon's M5 MacBook Air deal",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple Black Friday gift card vs. Amazon's M5 MacBook Air deal",
-     "url": "https://www.imore.com/mac/apple-offers-a-usd200-gift-card-with-the-m5-macbook-air-amazons-deal-takes-usd300-off-upfront",
-     "fonte": "imore.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a09d07396ec69999",
-   "titolo": "Nasdaq futures surge nearly 3%, S&P 500 futures jump 2% as AI stocks set for rebound after Thanksgiving holiday",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nasdaq futures surge nearly 3%, S&P 500 futures jump 2% as AI stocks set for rebound after Thanksgiving holiday",
-     "url": "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-surge-nearly-3-s-p-500-futures-jump-2-as-ai-stocks-set-for-rebound-after-thanksgiving-holiday-14090341.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "77ca043d82b8f697",
-   "titolo": "Singulus sieht „Blut und Wasser!\" Jetzt 4 Hot-Stocks mit Tesla als Kunden und Nvidia-Glas-Fantasie",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Singulus sieht „Blut und Wasser!\" Jetzt 4 Hot-Stocks mit Tesla als Kunden und Nvidia-Glas-Fantasie",
-     "url": "https://www.deraktionaer.de/artikel/aktien/singulus-sieht-blut-und-wasser-jetzt-4-hot-stocks-mit-tesla-als-kunden-und-nvidia-glas-fantasie-20454101.html",
-     "fonte": "deraktionaer.de",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6347f27fd98af0b8",
-   "titolo": "EZB: Hernández de Cos soll Lagarde ablösen – was das für Zinsen bedeutet",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "EZB: Hernández de Cos soll Lagarde ablösen – was das für Zinsen bedeutet",
-     "url": "https://de.euronews.com/2026/11/27/ezb-hernandez-de-cos-soll-lagarde-ablosen-was-das-fur-zinsen-bedeutet",
-     "fonte": "euronews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "769d3771a0b9c056",
-   "titolo": "Inwit debole con negoziati su affitti torri, mercato diviso su tempi intesa",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Inwit debole con negoziati su affitti torri, mercato diviso su tempi intesa",
-     "url": "https://www.ilsole24ore.com/art/inwit-debole-negoziati-affitti-torri-mercato-diviso-tempi-intesa-AJm0HbUC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1edf20a804fd5b65",
    "titolo": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
-   "punteggio": -1.2,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1194,7 +553,7 @@
   {
    "id": "279876212a3fc340",
    "titolo": "Tlc, in Italia il ritorno degli investimenti non regge il costo del capitale",
-   "punteggio": -1.2,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1207,6 +566,88 @@
      "fonte": "Il Sole 24 Ore",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a957a2b88c3b9423",
+   "titolo": "Transizione 5.0, in cinque mesi  investimenti per 1,3 miliardi in Veneto",
+   "punteggio": -2.7,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-27T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Transizione 5.0, in cinque mesi  investimenti per 1,3 miliardi in Veneto",
+     "url": "https://www.ilsole24ore.com/art/transizione-50-cinque-mesi-investimenti-13-miliardi-veneto-AJL7PFVC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "16e6d80ebab8e22e",
+   "titolo": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
+   "punteggio": -3.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-27T22:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
+     "url": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "aa61efc6f142597c",
+   "titolo": "Quantum Space to Hold Financial Update Call",
+   "punteggio": -3.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-27T20:59:00+00:00",
+   "link": [
+    {
+     "titolo": "Quantum Space to Hold Financial Update Call",
+     "url": "https://www.prnewswire.com/news-releases/quantum-space-to-hold-financial-update-call-302951919.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "de1c4568673407df",
+   "titolo": "Estate Planning Attorney Jennifer McKenna Addresses Whether You Need a Trust or if a Will Is Enough",
+   "punteggio": -4.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-27T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Estate Planning Attorney Jennifer McKenna Addresses Whether You Need a Trust or if a Will Is Enough",
+     "url": "https://www.prnewswire.com/news-releases/estate-planning-attorney-jennifer-mckenna-addresses-whether-you-need-a-trust-or-if-a-will-is-enough-302950803.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   }
