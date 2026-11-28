@@ -109,3 +109,5 @@ Basta il prezzo di una quota, spesso tra 10 e 100 euro, più le commissioni dell
 Dipende da te. L'accumulazione reinveste tutto e rinvia le tasse sui dividendi. La distribuzione ti dà un piccolo reddito periodico. Non esiste una scelta giusta per tutti.
 
 Per seguire ogni giorno come si muovono i mercati che gli ETF copiano, c'è [il caffè delle 06:30](/articoli/).
+
+Per chi cerca un ETF che oscilla pochissimo e segue i tassi della BCE, c'è la guida agli [ETF monetari](/guide/etf-monetari-cosa-sono/).

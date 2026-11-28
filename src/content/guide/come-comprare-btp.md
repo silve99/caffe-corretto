@@ -101,3 +101,5 @@ Sono strumenti diversi. Il conto deposito vincolato ha un tasso fisso e niente o
 Vendi al prezzo di mercato del giorno: puoi guadagnare o perdere rispetto all'acquisto. Le cedole già incassate restano tue.
 
 Per sapere ogni mattina come si muovono tassi e [spread](/glossario/spread/), c'è [il caffè delle 06:30](/articoli/).
+
+Anche i [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/) hanno le tasse al 12,5% e sono garantiti dallo Stato, ma funzionano in modo diverso. E se ti manca la base, ecco la [differenza tra azioni e obbligazioni](/guide/differenza-azioni-obbligazioni/).

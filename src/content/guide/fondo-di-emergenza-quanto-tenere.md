@@ -91,3 +91,5 @@ Di norma prima il fondo d'emergenza, perché protegge gli investimenti dal risch
 Sì, perché le assicurazioni coprono solo alcuni eventi, spesso con franchigie e tempi di rimborso. Il fondo copre tutto il resto, subito.
 
 Quando il fondo è al sicuro, il passo successivo può essere capire come far crescere i risparmi nel tempo: comincia dall'[interesse composto](/guide/interesse-composto-spiegato-semplice/).
+
+Se ti stai chiedendo dove tenere il fondo, abbiamo spiegato come funzionano il [libretto postale](/guide/libretto-postale-come-funziona/) e gli [ETF monetari](/guide/etf-monetari-cosa-sono/). E se il fondo c'è già, ecco le strade per [investire 10.000 euro](/guide/come-investire-10000-euro/).
