@@ -236,10 +236,16 @@ def telegram(token: str, metodo: str, parametri: dict) -> dict:
 
 
 def trova_chat(token: str) -> str | None:
-    risposta = telegram(token, "getUpdates", {"allowed_updates": ["message"]})
-    for agg in reversed(risposta.get("result") or []):
-        m = agg.get("message") or {}
-        if m.get("chat", {}).get("type") == "private" and PAROLA_CHIAVE in (m.get("text") or "").lower():
+    risposta = telegram(token, "getUpdates", {})
+    if not risposta.get("ok"):
+        print(f"Telegram getUpdates non riuscito: {risposta.get('description')}")
+    aggiornamenti = risposta.get("result") or []
+    privati = [m for m in ((a.get("message") or a.get("edited_message") or {}) for a in aggiornamenti)
+               if m.get("chat", {}).get("type") == "private"]
+    print(f"Messaggi ricevuti dal bot: {len(aggiornamenti)}, in privato: {len(privati)}.")
+    for m in reversed(privati):
+        testo = (m.get("text") or "").lower()
+        if PAROLA_CHIAVE in testo or testo.startswith("/start"):
             return str(m["chat"]["id"])
     return None
 
