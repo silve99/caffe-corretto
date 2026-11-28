@@ -321,7 +321,13 @@ def messaggio_settimana(token: str, account: str, bot: str | None, oggi: date) -
 
     # Il mese di domenica (quello a cui appartiene la settimana appena finita), fino a ieri compreso.
     primo = domenica.replace(day=1)
-    mese = interroga(token, account, mezzanotte(primo), mezzanotte(fine))
+    # A blocchi di 7 giorni: su periodi lunghi Cloudflare può restituire numeri stimati.
+    mese = {"viste": 0}
+    g = primo
+    while g < fine:
+        fino = min(g + timedelta(days=7), fine)
+        mese["viste"] += interroga(token, account, mezzanotte(g), mezzanotte(fino), solo_totale=True)["viste"]
+        g = fino
     giorni_mese = calendar.monthrange(primo.year, primo.month)[1]
     passati = (fine - primo).days
     stima = mese["viste"] / passati * giorni_mese if passati else 0
