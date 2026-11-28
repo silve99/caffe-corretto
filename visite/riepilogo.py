@@ -237,6 +237,8 @@ def telegram(token: str, metodo: str, parametri: dict) -> dict:
 
 
 def trova_chat(token: str) -> str | None:
+    io = telegram(token, "getMe", {})
+    print(f"Il codice appartiene al bot: @{(io.get('result') or {}).get('username', '?')}")
     risposta = telegram(token, "getUpdates", {})
     if not risposta.get("ok"):
         print(f"Telegram getUpdates non riuscito: {risposta.get('description')}")
