@@ -399,6 +399,51 @@
       "id": "regolamento",
       "termine": "Regolamento (Borsa)",
       "spiegazione": "Passaggio effettivo di denaro e titoli tra compratore e venditore, che avviene alcuni giorni lavorativi dopo lo scambio."
+    },
+    {
+      "id": "orizzonte-temporale",
+      "termine": "Orizzonte temporale",
+      "spiegazione": "Il tempo per cui si pensa di lasciare investiti i soldi prima di averne bisogno. Più è lungo, più si possono sopportare le oscillazioni."
+    },
+    {
+      "id": "diversificazione",
+      "termine": "Diversificazione",
+      "spiegazione": "Dividere i risparmi tra strumenti, settori e paesi diversi, così che la perdita di uno pesi meno sul totale."
+    },
+    {
+      "id": "estr",
+      "termine": "€STR",
+      "spiegazione": "Euro short-term rate: il tasso a cui le grandi banche dell'euro si prestano soldi per un giorno. Lo pubblica ogni giorno la BCE."
+    },
+    {
+      "id": "rischio-controparte",
+      "termine": "Rischio di controparte",
+      "spiegazione": "Il rischio che chi ha firmato un contratto con te, per esempio una banca in uno swap, non rispetti i suoi impegni."
+    },
+    {
+      "id": "cdp",
+      "termine": "Cassa Depositi e Prestiti",
+      "spiegazione": "Società controllata dal Ministero dell'Economia che emette buoni fruttiferi e libretti postali, venduti da Poste Italiane."
+    },
+    {
+      "id": "isee",
+      "termine": "ISEE",
+      "spiegazione": "Indicatore della situazione economica di una famiglia, calcolato su redditi e patrimonio: serve per bonus, agevolazioni e tariffe."
+    },
+    {
+      "id": "buono-fruttifero-postale",
+      "termine": "Buono fruttifero postale",
+      "spiegazione": "Titolo di risparmio emesso da Cassa Depositi e Prestiti e garantito dallo Stato: gli interessi maturano col tempo e si incassano al rimborso."
+    },
+    {
+      "id": "firma-disgiunta",
+      "termine": "Firma disgiunta",
+      "spiegazione": "Su un conto cointestato, la possibilità per ciascun intestatario di fare operazioni da solo, senza la firma degli altri."
+    },
+    {
+      "id": "dichiarazione-di-successione",
+      "termine": "Dichiarazione di successione",
+      "spiegazione": "Documento che gli eredi presentano all'Agenzia delle Entrate entro 12 mesi dalla morte, con l'elenco dei beni ereditati."
     }
   ]
 }

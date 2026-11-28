@@ -84,3 +84,5 @@ Ogni cointestatario ha il proprio limite di 100.000 euro. Su un conto cointestat
 No, ma non ne hanno bisogno: i buoni fruttiferi e i libretti postali sono garantiti dallo Stato italiano, una protezione di tipo diverso.
 
 Per costruire una riserva sicura per gli imprevisti, leggi la guida sul [fondo d'emergenza](/guide/fondo-di-emergenza-quanto-tenere/).
+
+Come funzionano nel dettaglio? Leggi le guide al [libretto postale](/guide/libretto-postale-come-funziona/) e ai [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/). E per i conti con due intestatari, ecco [cosa succede al conto cointestato](/guide/conto-cointestato-morte-cosa-succede/) se uno dei due muore.

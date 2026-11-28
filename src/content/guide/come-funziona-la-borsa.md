@@ -112,3 +112,5 @@ No. Piazza Affari è aperta dal lunedì al venerdì, esclusi alcuni giorni festi
 Con un'azione diventi socio dell'azienda e partecipi ai suoi risultati, belli o brutti. Con un'[obbligazione](/glossario/obbligazione/) le presti dei soldi in cambio di interessi e della restituzione alla scadenza: il rischio e il possibile guadagno sono di tipo diverso.
 
 Ogni mattina, nel [caffè delle 06:30](/articoli/), ti raccontiamo come hanno chiuso Piazza Affari e Wall Street e perché.
+
+Se non hai ancora chiara la [differenza tra azioni e obbligazioni](/guide/differenza-azioni-obbligazioni/), comincia da lì.

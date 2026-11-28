@@ -98,3 +98,5 @@ In sintesi: il conto deposito ti lega i soldi ma non ti fa mai vedere un segno m
 Se lo tieni fino alla scadenza ricevi il valore nominale, salvo il caso estremo di insolvenza dello Stato. Se lo vendi prima, il prezzo può essere più basso di quello d'acquisto e quindi puoi perdere una parte del capitale.
 
 Per capire perché i tassi offerti da banche e Stato cambiano nel tempo, c'è [il caffè delle 06:30](/articoli/), dove seguiamo ogni mattina tassi e [spread](/glossario/spread/).
+
+C'è anche una terza strada di cui si parla sempre di più: gli [ETF monetari](/guide/etf-monetari-cosa-sono/), che seguono i tassi della BCE senza vincoli.
