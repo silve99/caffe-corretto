@@ -258,6 +258,9 @@ def main() -> int:
     nome_guide = (dati_sito.get("guide") or {}).get("nome", "Guide")
     sito = os.environ.get("SITE_URL") or SITO_PREDEFINITO
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    # Se nel secret è finito altro testo (es. il messaggio intero di BotFather), prende solo il codice.
+    trovato = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", token)
+    token = trovato.group(0) if trovato else token
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip() or canale_da_sito(dati_sito)
     if not a.prova and (not token or not chat):
         manca = "il secret TELEGRAM_BOT_TOKEN" if not token else "l'indirizzo del canale (sito.json → social.telegram)"
