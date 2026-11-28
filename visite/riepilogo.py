@@ -14,7 +14,7 @@ lo trova tra i messaggi ricevuti dal bot e ricorda la chat, cifrata, in `visite/
 
 Variabili d'ambiente:
   CLOUDFLARE_API_TOKEN   chiave Cloudflare di sola lettura (permesso Account Analytics: Read)
-  CLOUDFLARE_ACCOUNT_ID  facoltativa: se manca si usa l'unico account che la chiave vede
+  CLOUDFLARE_ACCOUNT_ID  facoltativa: se manca si usa l'account del blog (ACCOUNT_BLOG)
   TELEGRAM_BOT_TOKEN     il bot del canale (lo stesso del workflow Telegram)
 
 Uso:
@@ -40,6 +40,7 @@ from zoneinfo import ZoneInfo
 RADICE = Path(__file__).resolve().parent.parent
 ROMA = ZoneInfo("Europe/Rome")
 DOMINIO = "caffecorrettofinanza.com"
+ACCOUNT_BLOG = "97bd6b779ad59d81e795f379d620a8b8"  # l'account Cloudflare del blog (non è un segreto)
 ORA_INVIO = 8  # ore 08:00 di Roma
 PAROLA_CHIAVE = "visite"
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
@@ -150,14 +151,12 @@ def chiama(url: str, token: str, corpo: dict | None = None) -> dict:
 def trova_account(token: str) -> str:
     risposta = chiama("https://api.cloudflare.com/client/v4/accounts?per_page=50", token)
     account = risposta.get("result") or []
-    if not account:
-        raise SystemExit("La chiave Cloudflare non vede nessun account: serve CLOUDFLARE_ACCOUNT_ID.")
-    return account[0]["id"]
+    # Una chiave con il solo permesso Analytics non può elencare gli account: si usa quello del blog.
+    return account[0]["id"] if account else ACCOUNT_BLOG
 
 
 GRUPPI = {
     "totale": "",
-    "giorni": "datetimeHour",
     "pagine": "requestPath",
     "fonti": "refererHost",
     "paesi": "countryName",
@@ -165,13 +164,14 @@ GRUPPI = {
 }
 
 
-def interroga(token: str, account: str, inizio: datetime, fine: datetime) -> dict:
+def interroga(token: str, account: str, inizio: datetime, fine: datetime, solo_totale: bool = False) -> dict:
     """Pagine viste e visite tra inizio e fine (fine esclusa), divise in vari modi."""
+    gruppi = {"totale": ""} if solo_totale else GRUPPI
     pezzi = []
-    for alias, dimensione in GRUPPI.items():
+    for alias, dimensione in gruppi.items():
         dim = f" dimensions {{ {dimensione} }}" if dimensione else ""
-        ordine = "orderBy: [count_DESC], " if dimensione and dimensione != "datetimeHour" else ""
-        limite = 1 if not dimensione else (1000 if dimensione == "datetimeHour" else 40)
+        ordine = "orderBy: [count_DESC], " if dimensione else ""
+        limite = 1 if not dimensione else 40
         pezzi.append(f"{alias}: rumPageloadEventsAdaptiveGroups(limit: {limite}, {ordine}filter: $f) "
                      f"{{ count sum {{ visits }}{dim} }}")
     query = ("query ($acc: String!, $f: AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject) "
@@ -188,21 +188,24 @@ def interroga(token: str, account: str, inizio: datetime, fine: datetime) -> dic
         raise SystemExit("Account Cloudflare non trovato o non leggibile con questa chiave.")
     grezzo = conti[0]
     risultato = {}
-    for alias, dimensione in GRUPPI.items():
+    for alias, dimensione in gruppi.items():
         righe = [{"chiave": (r.get("dimensions") or {}).get(dimensione, ""),
                   "viste": r["count"], "visite": r["sum"]["visits"]} for r in grezzo[alias]]
         risultato[alias] = righe
-    # Le ore (in UTC) diventano giorni di calendario italiani.
-    giorni: dict[str, dict] = {}
-    for r in risultato["giorni"]:
-        g = datetime.fromisoformat(r["chiave"].replace("Z", "+00:00")).astimezone(ROMA).date().isoformat()
-        s = giorni.setdefault(g, {"chiave": g, "viste": 0, "visite": 0})
-        s["viste"] += r["viste"]
-        s["visite"] += r["visite"]
-    risultato["giorni"] = list(giorni.values())
     tot = risultato["totale"][0] if risultato["totale"] else {"viste": 0, "visite": 0}
     risultato["viste"], risultato["visite"] = tot["viste"], tot["visite"]
     return risultato
+
+
+def giorno(token: str, account: str, g: date) -> dict:
+    return interroga(token, account, mezzanotte(g), mezzanotte(g + timedelta(days=1)), solo_totale=True)
+
+
+def bandiera(codice: str) -> str:
+    codice = (codice or "").upper()
+    if len(codice) != 2 or not codice.isalpha():
+        return codice or "?"
+    return "".join(chr(0x1F1E6 + ord(c) - 65) for c in codice)
 
 
 def raggruppa(righe: list[dict], nome) -> list[tuple[str, int, int]]:
@@ -275,13 +278,11 @@ def elenco(righe, quante=5, con_visite=False) -> list[str]:
 
 
 def messaggio_giorno(token: str, account: str, ieri: date) -> str:
-    dati = interroga(token, account, mezzanotte(ieri - timedelta(days=7)), mezzanotte(ieri + timedelta(days=1)))
-    per_giorno = {r["chiave"]: r for r in dati["giorni"]}
-    oggi = per_giorno.get(ieri.isoformat(), {"viste": 0, "visite": 0})
-    prima = per_giorno.get((ieri - timedelta(days=1)).isoformat(), {"viste": 0, "visite": 0})
-    settimana = [per_giorno.get((ieri - timedelta(days=i)).isoformat(), {"viste": 0})["viste"] for i in range(1, 8)]
-    media = sum(settimana) / 7
     solo_ieri = interroga(token, account, mezzanotte(ieri), mezzanotte(ieri + timedelta(days=1)))
+    oggi = {"viste": solo_ieri["viste"], "visite": solo_ieri["visite"]}
+    prima = giorno(token, account, ieri - timedelta(days=1))
+    sette = interroga(token, account, mezzanotte(ieri - timedelta(days=7)), mezzanotte(ieri), solo_totale=True)
+    media = sette["viste"] / 7
 
     righe = [f"☕ <b>Visite di ieri, {GIORNI[ieri.weekday()]} {ieri.day} {MESI[ieri.month - 1]}</b>", "",
              f"👀 Pagine lette: <b>{n(oggi['viste'])}</b>{variazione(oggi['viste'], prima['viste'])}",
@@ -295,22 +296,23 @@ def messaggio_giorno(token: str, account: str, ieri: date) -> str:
     paesi = raggruppa(solo_ieri["paesi"], lambda x: x or "sconosciuto")[:3]
     disp = raggruppa(solo_ieri["dispositivi"], nome_dispositivo)
     tot = sum(d[1] for d in disp) or 1
-    righe += ["", "🌍 " + ", ".join(f"{html.escape(p)} {n(v)}" for p, v, _ in paesi),
+    righe += ["", "🌍 " + ", ".join(f"{bandiera(p)} {n(v)}" for p, v, _ in paesi),
               "📱 " + ", ".join(f"{d} {round(v / tot * 100)}%" for d, v, _ in disp[:3])]
     return "\n".join(righe)
 
 
-def messaggio_settimana(token: str, account: str, bot: str | None, lunedi: date) -> str:
-    inizio, fine = lunedi - timedelta(days=7), lunedi  # la settimana appena finita, lunedì-domenica
+def messaggio_settimana(token: str, account: str, bot: str | None, oggi: date) -> str:
+    inizio, fine = oggi - timedelta(days=7), oggi  # i 7 giorni fino a ieri (il lunedì: la settimana lun-dom)
     sett = interroga(token, account, mezzanotte(inizio), mezzanotte(fine))
-    prec = interroga(token, account, mezzanotte(inizio - timedelta(days=7)), mezzanotte(inizio))
+    prec = interroga(token, account, mezzanotte(inizio - timedelta(days=7)), mezzanotte(inizio), solo_totale=True)
     domenica = fine - timedelta(days=1)
 
     righe = [f"🗓 <b>La settimana dal {inizio.day} {MESI[inizio.month - 1]} al {domenica.day} {MESI[domenica.month - 1]}</b>", "",
              f"👀 Pagine lette: <b>{n(sett['viste'])}</b>{variazione(sett['viste'], prec['viste'])}",
              f"🚪 Visite: <b>{n(sett['visite'])}</b>{variazione(sett['visite'], prec['visite'])}"]
-    giorni = {r["chiave"]: r["viste"] for r in sett["giorni"]}
-    if giorni:
+    giorni = {(inizio + timedelta(days=i)).isoformat(): giorno(token, account, inizio + timedelta(days=i))["viste"]
+              for i in range(7)}
+    if any(giorni.values()):
         migliore = max(giorni, key=giorni.get)
         g = date.fromisoformat(migliore)
         righe.append(f"🏆 Giorno migliore: {GIORNI[g.weekday()]} {g.day} ({n(giorni[migliore])} pagine)")
@@ -410,7 +412,7 @@ def main() -> int:
     account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip() or trova_account(cf)
     for tipo in tipi:
         testo = (messaggio_giorno(cf, account, oggi - timedelta(days=1)) if tipo == "giorno"
-                 else messaggio_settimana(cf, account, bot, lunedi))
+                 else messaggio_settimana(cf, account, bot, oggi))
         if a.prova:
             print(f"----- {tipo} -----\n{testo}\n")
             continue
