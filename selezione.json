@@ -1,12 +1,78 @@
 {
- "aggiornato": "2026-11-28T19:07:18.521148+00:00",
+ "aggiornato": "2026-11-29T00:47:45.414549+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 46,
+ "notizie_considerate": 38,
  "gruppi": [
+  {
+   "id": "777c568a27f1bd44",
+   "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+   "punteggio": 12.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T00:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+     "url": "http://www.singaporestar.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
+     "fonte": "singaporestar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+     "url": "http://www.jamaicantimes.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
+     "fonte": "jamaicantimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+     "url": "http://www.chinanationalnews.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
+     "fonte": "chinanationalnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+     "url": "http://www.orlandoecho.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
+     "fonte": "orlandoecho.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
+     "url": "http://www.floridastatesman.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
+     "fonte": "floridastatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "36ba6f5a31c3e7d9",
+   "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T00:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
+     "url": "http://www.bignewsnetwork.com/news/279461087/spain-s-de-cos-set-to-succeed-lagarde-as-ecb-president",
+     "fonte": "bignewsnetwork.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "dcf45dd5866a39b4",
    "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "punteggio": 5.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +91,7 @@
   {
    "id": "bdadb55099be1fdc",
    "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-   "punteggio": 4.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +110,7 @@
   {
    "id": "d52608d62b0c1521",
    "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +129,7 @@
   {
    "id": "187457c925c6dda0",
    "titolo": "Boris Vujčić: Interview with Kurier",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -84,7 +150,7 @@
   {
    "id": "55baca3ade5a0415",
    "titolo": "Canada's GDP, Jobs Data to Test Case for December Rate Hike",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -103,7 +169,7 @@
   {
    "id": "31c5a2e066a4bb1e",
    "titolo": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -122,7 +188,7 @@
   {
    "id": "3cd0c3bd9edd00fe",
    "titolo": "Corporate Earnings Rise to 13.37% of U.S. GDP as Profit Outlook Faces Scrutiny",
-   "punteggio": 3.4,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -141,7 +207,7 @@
   {
    "id": "0d03011a62335520",
    "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-   "punteggio": 2.5,
+   "punteggio": 1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -167,35 +233,9 @@
    ]
   },
   {
-   "id": "a8b3b5c531fc7476",
-   "titolo": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns",
-   "punteggio": 2.4,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T20:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns",
-     "url": "https://www.wdio.com/ap-top-news/ap-top-news-us-headlines-ap-top-news/weeks-of-hot-deals-are-encouraging-record-black-friday-spending-despite-inflation-concerns/",
-     "fonte": "wdio.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Black Friday deals are encouraging record spending despite inflation concerns",
-     "url": "https://www.presstelegram.com/2026/11/27/black-friday-new-playbook/",
-     "fonte": "presstelegram.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "86240ec443841a41",
    "titolo": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-   "punteggio": 1.7,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -221,7 +261,7 @@
   {
    "id": "ae65551c7dd2c171",
    "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
-   "punteggio": 1.0,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -242,7 +282,7 @@
   {
    "id": "0c6b827f683f0425",
    "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-   "punteggio": 0.4,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -268,47 +308,9 @@
    ]
   },
   {
-   "id": "b88a9d083cd0d2a2",
-   "titolo": "Coesione, un quinto delle regioni Ue sotto il Pil del 2008",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Coesione, un quinto delle regioni Ue sotto il Pil del 2008",
-     "url": "https://www.ilsole24ore.com/art/coesione-quinto-regioni-ue-sotto-pil-2008-AJjb37UC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b064d75f84323d0a",
-   "titolo": "Francia in recessione tecnica per un soffio",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Francia in recessione tecnica per un soffio",
-     "url": "https://www.ilsole24ore.com/art/francia-recessione-tecnica-un-soffio-AJeVvEVC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f108891f5a553992",
    "titolo": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
-   "punteggio": -0.2,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -334,87 +336,9 @@
    ]
   },
   {
-   "id": "f4f712681c33dd76",
-   "titolo": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T20:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-     "url": "https://www.livemint.com/market/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks-11795807102935.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b7f8c19e78ec7e68",
-   "titolo": "Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T20:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-     "url": "https://www.livemint.com/market/canadian-dollar-holds-on-to-weekly-gain-as-investors-bet-on-december-rate-hike-11795807102867.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b9443151afebf14f",
-   "titolo": "Cybersicurezza finanziaria, siglata intesa tra Gdf e autorità di vigilanza per contrastare le minacce digitali",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cybersicurezza finanziaria, siglata intesa tra Gdf e autorità di vigilanza per contrastare le minacce digitali",
-     "url": "https://www.ilsole24ore.com/art/cybersicurezza-finanziaria-siglata-intesa-gdf-e-autorita-vigilanza-contrastare-minacce-digitali-AJD6E9UC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "27e7cea2b746c8e0",
-   "titolo": "Roundhill Investments Announces ETF Lineup Update",
-   "punteggio": -1.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T22:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Roundhill Investments Announces ETF Lineup Update",
-     "url": "https://www.prnewswire.com/news-releases/roundhill-investments-announces-etf-lineup-update-302951912.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "f187d137cfec69fb",
    "titolo": "KuCoin Advances Australian Engagement at CryptoCon Sydney, Spotlighting Global Infrastructure and Local Accountability",
-   "punteggio": -1.2,
+   "punteggio": -2.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -435,7 +359,7 @@
   {
    "id": "54ddcf19284eb8ee",
    "titolo": "Consolidato mondiale per la coop con partecipazioni all'estero",
-   "punteggio": -1.3,
+   "punteggio": -2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,7 +378,7 @@
   {
    "id": "1d87f2b8b5def5ee",
    "titolo": "Lagioia: \"Non mi scandalizzo, i miei romanzi sono già schedati ma temo chi controlla i sistemi\"",
-   "punteggio": -1.4,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -471,30 +395,9 @@
    ]
   },
   {
-   "id": "76aa7efbcb8cc657",
-   "titolo": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. REPORTS SECOND QUARTER EARNINGS",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T21:06:00+00:00",
-   "link": [
-    {
-     "titolo": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. REPORTS SECOND QUARTER EARNINGS",
-     "url": "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-reports-second-quarter-earnings-302951846.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "df39efc322596a00",
    "titolo": "DWP cyber incident 'probably an attack', says former UK chief technology officer | Cybercrime",
-   "punteggio": -1.6,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -513,7 +416,7 @@
   {
    "id": "c6c80cd5b60edf46",
    "titolo": "Copper Is Flashing an AI Warning Sign - Business Insider",
-   "punteggio": -1.6,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -532,7 +435,7 @@
   {
    "id": "1edf20a804fd5b65",
    "titolo": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
-   "punteggio": -2.7,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -544,107 +447,6 @@
     {
      "titolo": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
      "url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "279876212a3fc340",
-   "titolo": "Tlc, in Italia il ritorno degli investimenti non regge il costo del capitale",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Tlc, in Italia il ritorno degli investimenti non regge il costo del capitale",
-     "url": "https://www.ilsole24ore.com/art/tlc-italia-ritorno-investimenti-non-regge-costo-capitale-AJikp4TC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a957a2b88c3b9423",
-   "titolo": "Transizione 5.0, in cinque mesi  investimenti per 1,3 miliardi in Veneto",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-27T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Transizione 5.0, in cinque mesi  investimenti per 1,3 miliardi in Veneto",
-     "url": "https://www.ilsole24ore.com/art/transizione-50-cinque-mesi-investimenti-13-miliardi-veneto-AJL7PFVC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "16e6d80ebab8e22e",
-   "titolo": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
-   "punteggio": -3.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T22:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
-     "url": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aa61efc6f142597c",
-   "titolo": "Quantum Space to Hold Financial Update Call",
-   "punteggio": -3.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T20:59:00+00:00",
-   "link": [
-    {
-     "titolo": "Quantum Space to Hold Financial Update Call",
-     "url": "https://www.prnewswire.com/news-releases/quantum-space-to-hold-financial-update-call-302951919.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "de1c4568673407df",
-   "titolo": "Estate Planning Attorney Jennifer McKenna Addresses Whether You Need a Trust or if a Will Is Enough",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-27T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Estate Planning Attorney Jennifer McKenna Addresses Whether You Need a Trust or if a Will Is Enough",
-     "url": "https://www.prnewswire.com/news-releases/estate-planning-attorney-jennifer-mckenna-addresses-whether-you-need-a-trust-or-if-a-will-is-enough-302950803.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
