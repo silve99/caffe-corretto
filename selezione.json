@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-11-29T00:47:45.414549+00:00",
+ "aggiornato": "2026-11-29T08:37:57.624558+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 38,
+ "notizie_considerate": 35,
  "gruppi": [
   {
    "id": "777c568a27f1bd44",
    "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-   "punteggio": 12.9,
+   "punteggio": 11.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -53,7 +53,7 @@
   {
    "id": "36ba6f5a31c3e7d9",
    "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
-   "punteggio": 8.9,
+   "punteggio": 7.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -70,9 +70,47 @@
    ]
   },
   {
+   "id": "e5812f4c30da1d38",
+   "titolo": "OPEC+ to review global oil market and production strategy for 2027",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "OPEC+ to review global oil market and production strategy for 2027",
+     "url": "https://www.azernews.az/oil_and_gas/268313.html",
+     "fonte": "azernews.az",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c84ed0ab187a9eea",
+   "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
+     "url": "https://www.businesstoday.in/latest/economy/story/repo-rate-at-6-could-mark-the-end-of-rate-hike-cycle-sbi-sees-extended-pause-in-fy28-570122-2026-11-29",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "dcf45dd5866a39b4",
    "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "punteggio": 3.9,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -91,7 +129,7 @@
   {
    "id": "bdadb55099be1fdc",
    "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -110,7 +148,7 @@
   {
    "id": "d52608d62b0c1521",
    "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-   "punteggio": 2.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -129,7 +167,7 @@
   {
    "id": "187457c925c6dda0",
    "titolo": "Boris Vujčić: Interview with Kurier",
-   "punteggio": 2.6,
+   "punteggio": 1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -148,47 +186,9 @@
    ]
   },
   {
-   "id": "55baca3ade5a0415",
-   "titolo": "Canada's GDP, Jobs Data to Test Case for December Rate Hike",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Canada's GDP, Jobs Data to Test Case for December Rate Hike",
-     "url": "https://www.actionforex.com/contributors/fundamental-analysis/662349-canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/",
-     "fonte": "actionforex.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "31c5a2e066a4bb1e",
-   "titolo": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The Federal Reserve sends a troubling signal to S&P 500 investors",
-     "url": "https://www.aol.com/articles/federal-sends-troubling-signal-p-233700000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "3cd0c3bd9edd00fe",
    "titolo": "Corporate Earnings Rise to 13.37% of U.S. GDP as Profit Outlook Faces Scrutiny",
-   "punteggio": 2.3,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -205,9 +205,37 @@
    ]
   },
   {
+   "id": "2be6dc823acaf8bf",
+   "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-29T06:19:00+00:00",
+   "link": [
+    {
+     "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+     "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952081.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+     "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0d03011a62335520",
    "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-   "punteggio": 1.4,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -233,35 +261,9 @@
    ]
   },
   {
-   "id": "86240ec443841a41",
-   "titolo": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-   "punteggio": 0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-     "url": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-     "url": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ae65551c7dd2c171",
    "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
-   "punteggio": -0.2,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -282,7 +284,7 @@
   {
    "id": "0c6b827f683f0425",
    "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-   "punteggio": -0.7,
+   "punteggio": -2.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -297,20 +299,13 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    },
-    {
-     "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-     "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   },
   {
    "id": "f108891f5a553992",
    "titolo": "94% of Men Feel Pressure to Financially Support Themselves and Their Dependents",
-   "punteggio": -1.3,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -338,7 +333,7 @@
   {
    "id": "f187d137cfec69fb",
    "titolo": "KuCoin Advances Australian Engagement at CryptoCon Sydney, Spotlighting Global Infrastructure and Local Accountability",
-   "punteggio": -2.3,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -357,47 +352,9 @@
    ]
   },
   {
-   "id": "54ddcf19284eb8ee",
-   "titolo": "Consolidato mondiale per la coop con partecipazioni all'estero",
-   "punteggio": -2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Consolidato mondiale per la coop con partecipazioni all'estero",
-     "url": "https://ntplusfisco.ilsole24ore.com/art/consolidato-mondiale-la-coop-partecipazioni-all-estero-AJ5tOxUC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1d87f2b8b5def5ee",
-   "titolo": "Lagioia: \"Non mi scandalizzo, i miei romanzi sono già schedati ma temo chi controlla i sistemi\"",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Lagioia: \"Non mi scandalizzo, i miei romanzi sono già schedati ma temo chi controlla i sistemi\"",
-     "url": "https://www.repubblica.it/cronaca/2026/11/28/news/libri_addestrano_intelligenza_artificiale_bruciati_intervista_nicola_lagioia-425755728/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "df39efc322596a00",
    "titolo": "DWP cyber incident 'probably an attack', says former UK chief technology officer | Cybercrime",
-   "punteggio": -2.7,
+   "punteggio": -4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -416,7 +373,7 @@
   {
    "id": "c6c80cd5b60edf46",
    "titolo": "Copper Is Flashing an AI Warning Sign - Business Insider",
-   "punteggio": -2.7,
+   "punteggio": -4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -429,27 +386,6 @@
      "fonte": "Business Insider",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1edf20a804fd5b65",
-   "titolo": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-28T00:40:00+00:00",
-   "link": [
-    {
-     "titolo": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
-     "url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
