@@ -85,7 +85,7 @@ Nel nostro esempio, se i tassi passano dal 3% al 4%, il titolo a 4 anni scende d
 
 ## Lordo e netto: le tasse, in breve
 
-I rendimenti nelle schede sono quasi sempre **lordi**. In Italia, nel 2026, su cedole e guadagni si paga:
+Il rendimento più in vista nelle schede è quasi sempre quello **lordo**, prima delle tasse. In Italia, nel 2026, su cedole e guadagni si paga:
 
 - **12,5%** sui titoli di Stato italiani, su quelli dei Paesi della lista bianca e su alcuni enti sovranazionali;
 - **26%** sulle obbligazioni di banche e aziende.
