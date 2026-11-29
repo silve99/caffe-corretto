@@ -444,6 +444,31 @@
       "id": "dichiarazione-di-successione",
       "termine": "Dichiarazione di successione",
       "spiegazione": "Documento che gli eredi presentano all'Agenzia delle Entrate entro 12 mesi dalla morte, con l'elenco dei beni ereditati."
+    },
+    {
+      "id": "emittente",
+      "termine": "Emittente",
+      "spiegazione": "Chi emette un'obbligazione e si impegna a ripagarla: uno Stato, un ente pubblico, una banca o un'azienda."
+    },
+    {
+      "id": "alla-pari",
+      "termine": "Alla pari",
+      "spiegazione": "Un'obbligazione quota alla pari quando il suo prezzo è 100, cioè uguale al valore che verrà rimborsato alla scadenza."
+    },
+    {
+      "id": "duration",
+      "termine": "Duration",
+      "spiegazione": "Misura, in anni, quanto è sensibile il prezzo di un'obbligazione ai tassi: con duration 5, se i tassi salgono dell'1% il prezzo scende circa del 5%."
+    },
+    {
+      "id": "rating",
+      "termine": "Rating",
+      "spiegazione": "Il voto che un'agenzia indipendente dà alla capacità di uno Stato o di un'azienda di ripagare i debiti, da AAA (massima solidità) in giù."
+    },
+    {
+      "id": "zero-coupon",
+      "termine": "Zero coupon",
+      "spiegazione": "Obbligazione che non paga cedole: si compra sotto 100 e alla scadenza si incassa 100. Il guadagno è tutto nella differenza, come per i BOT."
     }
   ]
 }
