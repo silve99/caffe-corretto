@@ -6,8 +6,9 @@ name: Visite
 # TELEGRAM_BOT_TOKEN (già presente). Destinatario: chi scrive al bot la parola "visite".
 on:
   schedule:
-    - cron: "7 6,7 * * *"  # 08:07 italiane con l'ora legale (06 UTC) e con l'ora solare (07 UTC)
-    - cron: "37 9 * * *"   # rete di sicurezza se GitHub salta il primo giro
+    # GitHub fa partire i lavori pianificati anche con ore di ritardo, o li salta: si prova più volte
+    # la mattina. Il programma invia solo dopo le 08:00 di Roma e una volta sola al giorno.
+    - cron: "7,27,47 6-10 * * *"
   workflow_dispatch:
     inputs:
       tipo:
