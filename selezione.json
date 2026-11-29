@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-11-29T17:40:42.952205+00:00",
+ "aggiornato": "2026-11-29T23:58:49.314227+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 33,
+ "notizie_considerate": 37,
  "gruppi": [
   {
    "id": "777c568a27f1bd44",
    "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-   "punteggio": 9.5,
+   "punteggio": 8.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,9 +51,47 @@
    ]
   },
   {
+   "id": "6a40337ad0dc6a09",
+   "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
+     "url": "https://www.foreignpolicyjournal.com/2026/11/29/apple-nasdaq-aapl-hits-its-30th-record-close-of-2026-but-a-retirees-1-million-stake-comes-with-a-183000-tax-trap/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fe1079eb48f5f717",
+   "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T23:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
+     "url": "https://dailycaller.com/2026/11/29/kevin-hassett-cbs-news-face-nation-nancy-cordes-inflation-tariffs-gross-domestic-product-economy/",
+     "fonte": "dailycaller.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "632abe38efdc0088",
    "titolo": "Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione - Ultima ora",
-   "punteggio": 6.9,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -79,9 +117,66 @@
    ]
   },
   {
+   "id": "f7445da239169a65",
+   "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
+     "url": "https://www.foreignpolicyjournal.com/2026/11/29/strategy-nasdaq-mstr-preferred-stock-buybacks-consume-capital-as-bitcoin-rout-exposes-funding-models-limits/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "45df7c2a2e2daecb",
+   "titolo": "Media distortions about inflation surge to a new record high",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Media distortions about inflation surge to a new record high",
+     "url": "http://www.australianherald.com/news/279473770/media-distortions-about-inflation-surge-to-a-new-record-high",
+     "fonte": "australianherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "43b3689689728388",
+   "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T23:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
+     "url": "https://www.businesstimes.com.sg/companies-markets/nasdaq-100-slides-correction-ai-doubts-and-inflation-collide",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3e68ed840f341a06",
    "titolo": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "punteggio": 6.0,
+   "punteggio": 4.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -107,7 +202,7 @@
   {
    "id": "36ba6f5a31c3e7d9",
    "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
-   "punteggio": 5.5,
+   "punteggio": 4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -124,9 +219,66 @@
    ]
   },
   {
+   "id": "dfc0b67ca760d48b",
+   "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
+     "url": "https://www.foreignpolicyjournal.com/2026/11/29/nvidias-nasdaq-nvda-ai-supply-chain-surges-as-five-linked-stocks-post-double-digit-gains-on-a-single-trading-day/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e53a63c107ce2247",
+   "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
+     "url": "https://www.foreignpolicyjournal.com/2026/11/29/dells-nyse-dell-record-132-billion-ai-backlog-cushions-blow-from-nvidia-export-compliance-pause/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b7a909d47cbd76f9",
+   "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
+     "url": "https://www.foreignpolicyjournal.com/2026/11/29/nvidia-nasdaq-nvda-could-return-177-by-end-of-2027-while-palantir-nasdaq-pltr-faces-a-steep-valuation-cliff/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8295826d6d65352e",
    "titolo": "Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -145,7 +297,7 @@
   {
    "id": "236e0bff59b66fb7",
    "titolo": "Nigeria eyes higher OPEC oil production quota in June 2027",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -164,7 +316,7 @@
   {
    "id": "7dff4faaf6a469f6",
    "titolo": "Bank of Canada rate hike December 2026: Mortgage impact",
-   "punteggio": 4.0,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -183,7 +335,7 @@
   {
    "id": "e5812f4c30da1d38",
    "titolo": "OPEC+ to review global oil market and production strategy for 2027",
-   "punteggio": 2.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -202,7 +354,7 @@
   {
    "id": "c84ed0ab187a9eea",
    "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
-   "punteggio": 2.1,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -219,19 +371,38 @@
    ]
   },
   {
-   "id": "dcf45dd5866a39b4",
-   "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "punteggio": 0.5,
+   "id": "edfad8b6b2396aec",
+   "titolo": "Stock market today: Live updates",
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-11-28T19:15:00+00:00",
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
    "link": [
     {
-     "titolo": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-     "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?source=iedfolrf0000001",
-     "fonte": "fool.com",
+     "titolo": "Stock market today: Live updates",
+     "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "dc23d76921e15752",
+   "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-29T23:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
+     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -240,7 +411,7 @@
   {
    "id": "f94cb6d589b5c23f",
    "titolo": "Wyoming's average is 8 times West Virginia's: How all 50 states rank on investment income",
-   "punteggio": -0.1,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -259,7 +430,7 @@
   {
    "id": "ec663870a7d5b9c4",
    "titolo": "From SpaceX to Jersey Mike's, companies are finally taking retail investors seriously",
-   "punteggio": -0.1,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -278,7 +449,7 @@
   {
    "id": "da7bfa26a268ee28",
    "titolo": "Kenya: Siyaasigan da'da yar ee lala barbardhigay 'Obama' ma isu beddeli kartaa taageerada uu haysto fursad uu ugu tartamo xilka madaxweynaha Kenya?",
-   "punteggio": -0.1,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -295,47 +466,9 @@
    ]
   },
   {
-   "id": "bdadb55099be1fdc",
-   "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T19:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-     "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d52608d62b0c1521",
-   "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-28T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-     "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/",
-     "fonte": "247wallst.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "2be6dc823acaf8bf",
    "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
-   "punteggio": -1.3,
+   "punteggio": -2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -354,69 +487,6 @@
     {
      "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
      "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0d03011a62335520",
-   "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-   "punteggio": -2.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-28T16:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-     "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952039.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ae65551c7dd2c171",
-   "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
-   "punteggio": -3.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-28T18:58:00+00:00",
-   "link": [
-    {
-     "titolo": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
-     "url": "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0c6b827f683f0425",
-   "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-28T16:07:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-     "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
