@@ -1,12 +1,280 @@
 {
- "aggiornato": "2026-11-30T07:57:33.151532+00:00",
+ "aggiornato": "2026-11-30T21:14:44.004871+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 44,
+ "notizie_considerate": 114,
  "gruppi": [
+  {
+   "id": "683ee3e2a05c2579",
+   "titolo": "Credit card and auto loan delinquency rates are close to their Great Recession peak. Is the Fed fighting the *wrong kind* of inflation?",
+   "punteggio": 12.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Credit card and auto loan delinquency rates are close to their Great Recession peak. Is the Fed fighting the *wrong kind* of inflation?",
+     "url": "https://www.investmentwatchblog.com/is-the-fed-fighting-the-wrong-kind-of-inflation/",
+     "fonte": "investmentwatchblog.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "35e83c3831ea1149",
+   "titolo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "punteggio": 8.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-11-30T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "16d6cfe06eb9491e",
+   "titolo": "Euro-area households report higher perceived inflation in ECB survey",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T20:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Euro-area households report higher perceived inflation in ECB survey",
+     "url": "https://www.newdelhitimes.com/ecb-consumer-expectations-october-2026/",
+     "fonte": "newdelhitimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "43fe13768861dd0e",
+   "titolo": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall.  Stock price below MA target.",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall.  Stock price below MA target.",
+     "url": "https://investinglive.com/stocks/nvidia-board-reportedly-puts-major-changes-on-hold-as-gpu-rental-rates-fall-stock-price-below-ma-target/",
+     "fonte": "investinglive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "219ffce60b96bc31",
+   "titolo": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
+   "punteggio": 4.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T19:53:00+00:00",
+   "link": [
+    {
+     "titolo": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
+     "url": "https://www.prnewswire.com/news-releases/buybacks-are-booming-advisorshares-sure-etf-outpaced-the-sp-500-by-10-percentage-points-through-october-302952977.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2ec22c7a27ed2f8d",
+   "titolo": "Wall Street climbs; Alphabet and other AI stocks rebound",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street climbs; Alphabet and other AI stocks rebound",
+     "url": "http://www.kitco.com/news/off-the-wire/2026-11-30/wall-street-climbs-alphabet-and-other-ai-stocks-rebound",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3ceeb411f0c98c63",
+   "titolo": "Tesla-SpaceX merger talks: What investors should know",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla-SpaceX merger talks: What investors should know",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1841e8b493f1d011",
+   "titolo": "Piero Cipollone: Interview with The Asian Banker",
+   "punteggio": 3.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-11-30T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Piero Cipollone: Interview with The Asian Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b467ec7922663953",
+   "titolo": "Law firm that beat Trump's 'liberation day' tariffs weighs new suit",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Law firm that beat Trump's 'liberation day' tariffs weighs new suit",
+     "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5de9a7f01b542fdc",
+   "titolo": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
+     "url": "https://www.prnewswire.com/news-releases/brixmor-property-group-announces-fourth-quarter-2026-earnings-release-and-teleconference-dates-302953000.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "38337054aa906eaa",
+   "titolo": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
+     "url": "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6ac22187603a7879",
+   "titolo": "REI Nation Names The Uptown Agency as Agency of Record",
+   "punteggio": 2.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T20:56:00+00:00",
+   "link": [
+    {
+     "titolo": "REI Nation Names The Uptown Agency as Agency of Record",
+     "url": "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Move Concierge Names The Uptown Agency Its Agency of Record",
+     "url": "https://www.prnewswire.com/news-releases/move-concierge-names-the-uptown-agency-its-agency-of-record-302952983.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e14f1a4b4f50cfb3",
+   "titolo": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "punteggio": 2.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
+     "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302951938.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
   {
    "id": "6a40337ad0dc6a09",
    "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
-   "punteggio": 4.4,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +293,7 @@
   {
    "id": "fe1079eb48f5f717",
    "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
-   "punteggio": 4.4,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,37 +310,135 @@
    ]
   },
   {
-   "id": "632abe38efdc0088",
-   "titolo": "Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione - Ultima ora",
-   "punteggio": 4.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "988eccfc0a0a1a5c",
+   "titolo": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
-    "macro"
+    "azioni"
    ],
-   "ultima_ora": "2026-11-29T17:23:27+00:00",
+   "ultima_ora": "2026-11-30T21:10:00+00:00",
    "link": [
     {
-     "titolo": "Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/11/29/petrolio-opec-proseguono-consultazioni-per-definire-livelli-di-produzione_2584fc8c-89ca-4ed8-9d66-bff62f7fcb89.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
-    },
-    {
-     "titolo": "Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione - Ultima ora",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/petrolio-opec-proseguono-consultazioni-per-definire-livelli-di-produzione_0a08d28a-a4fa-4f6b-8c0a-22088a780156.html",
-     "fonte": "ANSA",
+     "titolo": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
+     "url": "https://www.prnewswire.com/news-releases/john-hancock-premium-dividend-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302952796.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8dcfbfb61648d393",
+   "titolo": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T21:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
+     "url": "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4a2aa02da3092cd5",
+   "titolo": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T20:48:00+00:00",
+   "link": [
+    {
+     "titolo": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
+     "url": "https://www.prnewswire.com/news-releases/homeowners-insurance-claim-article-in-hellonation-explains-insurance-deductibles-featuring-insurance-expert-sam-kessler-302917717.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "21ee2078099fcc56",
+   "titolo": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T20:46:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
+     "url": "https://www.prnewswire.com/news-releases/us-news--world-report-expands-personal-finance-coverage-with-launch-of-best-wealth-management-and-financial-advisory-firms-ratings-in-2027-302953022.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ed9aee1f837a3d22",
+   "titolo": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T20:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
+     "url": "https://www.prnewswire.com/news-releases/merchants-bancorp-responds-to-united-fidelity-bank-regulatory-action-302953007.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c940c93d26015367",
+   "titolo": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T20:14:00+00:00",
+   "link": [
+    {
+     "titolo": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
+     "url": "https://www.prnewswire.com/news-releases/hellonation-explains-reynolds-lake-oconee-living-options-with-insights-from-real-estate-expert-brian-quinn-302912637.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "f7445da239169a65",
    "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
-   "punteggio": 3.4,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -91,7 +457,7 @@
   {
    "id": "45df7c2a2e2daecb",
    "titolo": "Media distortions about inflation surge to a new record high",
-   "punteggio": 3.4,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,9 +474,30 @@
    ]
   },
   {
+   "id": "f764b0115ced58bd",
+   "titolo": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T19:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
+     "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032--5-875-first-priority-senior-se-302952978.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "43b3689689728388",
    "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
-   "punteggio": 3.4,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,26 +514,166 @@
    ]
   },
   {
-   "id": "3e68ed840f341a06",
-   "titolo": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "punteggio": 3.1,
+   "id": "e9347e399cf25bf8",
+   "titolo": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
+   "punteggio": 0.6,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:30:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T19:12:00+00:00",
    "link": [
     {
-     "titolo": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-     "url": "https://www.al-monitor.com/originals/2026/11/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist",
-     "fonte": "al-monitor.com",
+     "titolo": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
+     "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    },
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f917e49571199b33",
+   "titolo": "ANDD Leads for a Third Straight Day: Leverage Shares by Themes Anthropic (ANT) ETFs Trade Over $200 Million on Day Three",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T18:45:00+00:00",
+   "link": [
     {
-     "titolo": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-     "url": "https://www.aol.com/articles/opec-set-keep-oil-output-082814000.html",
-     "fonte": "aol.com",
+     "titolo": "ANDD Leads for a Third Straight Day: Leverage Shares by Themes Anthropic (ANT) ETFs Trade Over $200 Million on Day Three",
+     "url": "https://www.prnewswire.com/news-releases/andd-leads-for-a-third-straight-day-leverage-shares-by-themes-anthropic-ant-etfs-trade-over-200-million-on-day-three-302952935.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c1be64fcb3f38567",
+   "titolo": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T18:25:00+00:00",
+   "link": [
+    {
+     "titolo": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
+     "url": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5882ed49257304dd",
+   "titolo": "BGL Welcomes Vincent Van Gerven as a Managing Director in Industrials",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T18:03:00+00:00",
+   "link": [
+    {
+     "titolo": "BGL Welcomes Vincent Van Gerven as a Managing Director in Industrials",
+     "url": "https://www.prnewswire.com/news-releases/bgl-welcomes-vincent-van-gerven-as-a-managing-director-in-industrials-302952906.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f74637597036e63b",
+   "titolo": "Egan-Jones Examines Why Foreign Conflicts Remain a Risk After the Midterms",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Egan-Jones Examines Why Foreign Conflicts Remain a Risk After the Midterms",
+     "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-why-foreign-conflicts-remain-a-risk-after-the-midterms-302950850.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ce2bf669078e013a",
+   "titolo": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T17:06:00+00:00",
+   "link": [
+    {
+     "titolo": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
+     "url": "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "01c959f86bd3f1e1",
+   "titolo": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "807475602e0a25ce",
+   "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
+     "url": "https://www.cnbc.com/2026/11/30/the-stock-market-has-made-a-powerful-bounce-out-of-a-correction-chart-analysts-dont-trust-it.html",
+     "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -155,7 +682,7 @@
   {
    "id": "dfc0b67ca760d48b",
    "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
-   "punteggio": 2.4,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -174,7 +701,7 @@
   {
    "id": "e53a63c107ce2247",
    "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
-   "punteggio": 2.4,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -193,7 +720,7 @@
   {
    "id": "b7a909d47cbd76f9",
    "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
-   "punteggio": 2.4,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -210,66 +737,9 @@
    ]
   },
   {
-   "id": "8295826d6d65352e",
-   "titolo": "Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices?",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices?",
-     "url": "https://www.livemint.com/news/world/why-is-opec-keeping-oil-production-unchanged-despite-the-iran-war-and-what-does-it-mean-for-global-crude-prices-11795967654766.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "236e0bff59b66fb7",
-   "titolo": "Nigeria eyes higher OPEC oil production quota in June 2027",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nigeria eyes higher OPEC oil production quota in June 2027",
-     "url": "https://punchng.com/nigeria-eyes-higher-opec-oil-production-quota-in-june-2027/",
-     "fonte": "punchng.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7dff4faaf6a469f6",
-   "titolo": "Bank of Canada rate hike December 2026: Mortgage impact",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bank of Canada rate hike December 2026: Mortgage impact",
-     "url": "https://www.insideottawavalley.com/news/bank-canada-rate-hike-ontario/article_00bec0d4-2b0f-534b-a4ad-19974fa5dbc2.html",
-     "fonte": "insideottawavalley.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ed7274a9908debea",
    "titolo": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
-   "punteggio": 0.8,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -290,7 +760,7 @@
   {
    "id": "c4058fdb7b62b936",
    "titolo": "Tetragon Financial Group Limited October 2026 Monthly Factsheet",
-   "punteggio": 0.8,
+   "punteggio": -1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -311,7 +781,7 @@
   {
    "id": "45c1f86ce31c8515",
    "titolo": "Shanxi Securities on What APEC Means for China's Capital Markets",
-   "punteggio": 0.8,
+   "punteggio": -1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -332,7 +802,7 @@
   {
    "id": "2c70c65151883402",
    "titolo": "Abbisko Launches Phase II Expansion of Chemotherapy-Free, All-Oral PD-L1/KRAS G12C Combination in First-Line NSCLC",
-   "punteggio": 0.3,
+   "punteggio": -2.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -353,7 +823,7 @@
   {
    "id": "37a4b27d21bfe1fe",
    "titolo": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
-   "punteggio": -0.6,
+   "punteggio": -3.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -372,47 +842,9 @@
    ]
   },
   {
-   "id": "e5812f4c30da1d38",
-   "titolo": "OPEC+ to review global oil market and production strategy for 2027",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "OPEC+ to review global oil market and production strategy for 2027",
-     "url": "https://www.azernews.az/oil_and_gas/268313.html",
-     "fonte": "azernews.az",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c84ed0ab187a9eea",
-   "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
-     "url": "https://www.businesstoday.in/latest/economy/story/repo-rate-at-6-could-mark-the-end-of-rate-hike-cycle-sbi-sees-extended-pause-in-fy28-570122-2026-11-29",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "edfad8b6b2396aec",
    "titolo": "Stock market today: Live updates",
-   "punteggio": -1.6,
+   "punteggio": -4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,7 +863,7 @@
   {
    "id": "dc23d76921e15752",
    "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
-   "punteggio": -1.7,
+   "punteggio": -4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -444,91 +876,6 @@
      "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f94cb6d589b5c23f",
-   "titolo": "Wyoming's average is 8 times West Virginia's: How all 50 states rank on investment income",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wyoming's average is 8 times West Virginia's: How all 50 states rank on investment income",
-     "url": "https://fortune.com/2026/11/29/investment-income-by-state-ranking/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ec663870a7d5b9c4",
-   "titolo": "From SpaceX to Jersey Mike's, companies are finally taking retail investors seriously",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:15:00+00:00",
-   "link": [
-    {
-     "titolo": "From SpaceX to Jersey Mike's, companies are finally taking retail investors seriously",
-     "url": "https://fortune.com/2026/11/29/rise-of-retail-investors-ipo-market-spacex-robinhood-wall-street-investment-banks/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "da7bfa26a268ee28",
-   "titolo": "Kenya: Siyaasigan da'da yar ee lala barbardhigay 'Obama' ma isu beddeli kartaa taageerada uu haysto fursad uu ugu tartamo xilka madaxweynaha Kenya?",
-   "punteggio": -3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Kenya: Siyaasigan da'da yar ee lala barbardhigay 'Obama' ma isu beddeli kartaa taageerada uu haysto fursad uu ugu tartamo xilka madaxweynaha Kenya?",
-     "url": "https://www.bbc.com/somali/articles/c5zjrvl17nmjo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2be6dc823acaf8bf",
-   "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-29T06:19:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
-     "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952081.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
-     "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
