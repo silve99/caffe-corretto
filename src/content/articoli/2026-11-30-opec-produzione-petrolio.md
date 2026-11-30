@@ -32,4 +32,4 @@ Il rubinetto del mondo resta, con ogni probabilità, dov'è. Domenica i grandi p
 
 Domenica sera l'ANSA scriveva che le consultazioni per definire i livelli di produzione proseguivano. Quando abbiamo chiuso la raccolta dei dati, un comunicato ufficiale del gruppo non era ancora uscito. Non sappiamo quindi se ci saranno eccezioni per singoli Paesi, né come reagirà il prezzo del greggio all'apertura di oggi.
 
-**Cosa significa per te:** se i produttori non aumentano l'offerta, il petrolio difficilmente scende di molto. È il prezzo che ritrovi nel pieno di benzina e, con qualche mese di ritardo, nelle bollette e nell'[inflazione](/guide/inflazione-cos-e-come-funziona/). Una produzione ferma non è una cattiva notizia in sé, ma toglie un possibile sconto.
+**Cosa significa per te:** se i produttori non aumentano l'offerta, viene meno una spinta al ribasso sul prezzo del petrolio. È il prezzo che ritrovi nel pieno di benzina e, con qualche mese di ritardo, nelle bollette e nell'[inflazione](/guide/inflazione-cos-e-come-funziona/). Una produzione ferma non è una cattiva notizia in sé, ma toglie un possibile sconto.

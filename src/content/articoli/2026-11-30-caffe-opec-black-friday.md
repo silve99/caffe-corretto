@@ -94,9 +94,9 @@ L'ANSA, però, ancora domenica sera scriveva che le consultazioni proseguivano. 
 
 Da Francoforte, invece, arriva una conferma. Dopo l'accordo tra i Paesi dell'euro di giovedì, anche i leader europei sostengono Pablo Hernández de Cos come prossimo presidente della [BCE](/glossario/bce/), al posto di Christine Lagarde. Lo riportano Euronews, il quotidiano ceco iDnes e la rete Big News Network.
 
-L'euro, infine, chiude la settimana in leggero calo: 1,0957 dollari (−0,16%) e −0,30% sulla sterlina, secondo i cambi BCE di venerdì.
+L'euro, infine, venerdì ha ceduto un po' di terreno: 1,0957 dollari (−0,16% sul giorno prima) e −0,30% sulla sterlina, secondo i cambi di riferimento BCE.
 
-**Cosa significa per te:** una produzione di petrolio ferma significa nessun barile in più sul mercato. Se il greggio resta caro, lo vedi alla pompa e, col tempo, nelle bollette. Il nuovo presidente della BCE, invece, peserà sulle decisioni sui tassi che arrivano a mutui e conti deposito: ne parliamo nella guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/).
+**Cosa significa per te:** una produzione di petrolio ferma significa nessun barile in più sul mercato. Se il greggio non scende, lo vedi alla pompa e, col tempo, nelle bollette. Il nuovo presidente della BCE, invece, peserà sulle decisioni sui tassi che arrivano a mutui e conti deposito: ne parliamo nella guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/).
 
 ## Domande frequenti
 
