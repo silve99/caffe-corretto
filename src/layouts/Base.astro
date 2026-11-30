@@ -12,8 +12,10 @@ interface Props {
   noindex?: boolean;
   pubblicato?: Date;
   modificato?: Date;
+  // Copertina propria della pagina (es. /immagini/articoli/<id>.png, 1200×675). Senza, quella generica.
+  copertina?: string;
 }
-const { titolo, descrizione = SITO.descrizione, tipoOg = 'website', jsonLd, noindex = false, pubblicato, modificato } = Astro.props;
+const { titolo, descrizione = SITO.descrizione, tipoOg = 'website', jsonLd, noindex = false, pubblicato, modificato, copertina } = Astro.props;
 // Google mostra circa 60-65 caratteri: aggiungiamo il nome del sito solo se ci sta,
 // così il titolo dell'articolo non viene tagliato nei risultati di ricerca.
 const conMarchio = titolo ? `${titolo} | ${SITO.nome}` : '';
@@ -22,7 +24,9 @@ const titoloCompleto = titolo
   : `${SITO.nome}: ${SITO.sottotitolo.toLowerCase()}`;
 const canonico = new URL(Astro.url.pathname, Astro.site);
 // Immagine mostrata quando un link viene condiviso (WhatsApp, Telegram, Facebook, X, LinkedIn).
-const immagine = new URL(SITO.immagineCondivisione, Astro.site);
+const immagine = new URL(copertina ?? SITO.immagineCondivisione, Astro.site);
+const [larghezza, altezza] = copertina ? [1200, 675] : [1200, 630];
+const altImmagine = copertina && titolo ? titolo : `${SITO.nome}: ${SITO.sottotitolo.toLowerCase()}`;
 const anno = new Date().getFullYear();
 ---
 <!doctype html>
@@ -33,7 +37,9 @@ const anno = new Date().getFullYear();
     <title>{titoloCompleto}</title>
     <meta name="description" content={descrizione} />
     <link rel="canonical" href={canonico} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {noindex
+      ? <meta name="robots" content="noindex" />
+      : <meta name="robots" content="max-image-preview:large, max-snippet:-1" />}
     <meta property="og:site_name" content={SITO.nome} />
     <meta property="og:locale" content="it_IT" />
     <meta property="og:type" content={tipoOg} />
@@ -41,9 +47,9 @@ const anno = new Date().getFullYear();
     <meta property="og:description" content={descrizione} />
     <meta property="og:url" content={canonico} />
     <meta property="og:image" content={immagine} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${SITO.nome}: ${SITO.sottotitolo.toLowerCase()}`} />
+    <meta property="og:image:width" content={larghezza} />
+    <meta property="og:image:height" content={altezza} />
+    <meta property="og:image:alt" content={altImmagine} />
     {pubblicato && <meta property="article:published_time" content={pubblicato.toISOString()} />}
     {modificato && <meta property="article:modified_time" content={modificato.toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />

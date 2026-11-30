@@ -18,7 +18,27 @@ const { titolo, descrizione, data, tipo, fonti, categorie } = articolo.data;
 // Link interni automatici: altre notizie (prima quelle sugli stessi temi) e le guide collegate.
 const altri = tutti.filter((a) => a.id !== articolo.id);
 const stessoTema = (a: Articolo) => a.data.categorie.some((c) => categorie.includes(c));
-const correlati = [...altri.filter(stessoTema), ...altri.filter((a) => !stessoTema(a))].slice(0, 3);
+// "Ne avevamo parlato qui": le notizie passate più vicine a questa (parole in comune nel titolo
+// e nella descrizione, poi stessi temi). Così ogni notizia vecchia continua a ricevere link
+// dagli articoli nuovi e Google la ritrova anche quando esce dalla prima pagina.
+const COMUNI = new Set(['oggi', 'cosa', 'come', 'cambia', 'sapere', 'sappiamo', 'della', 'delle', 'degli', 'dalla', 'nella', 'nelle', 'sulla', 'sulle', 'anche', 'dopo', 'prima', 'ancora', 'mercati', 'mercato', 'secondo', 'perche', 'quanto', 'questo', 'questa', 'sono', 'tutto', 'tutti', 'novembre', 'dicembre', 'caffe', 'corretto', 'settimana', 'giorno', 'ieri', 'domani', 'testate', 'internazionali']);
+const parole = (t: string) =>
+  new Set(t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9+]+/).filter((p) => p.length > 3 && !COMUNI.has(p)));
+const mie = parole(`${titolo} ${descrizione}`);
+const vicinanza = (a: Articolo) =>
+  [...parole(`${a.data.titolo} ${a.data.descrizione}`)].filter((p) => mie.has(p)).length * 2 +
+  a.data.categorie.filter((c) => categorie.includes(c)).length;
+const precedenti = altri
+  .filter((a) => a.data.data < data)
+  .map((a) => ({ a, punti: vicinanza(a) }))
+  .filter(({ punti }) => punti >= 2)
+  .sort((x, y) => y.punti - x.punti || y.a.data.data.getTime() - x.a.data.data.getTime())
+  .slice(0, 3)
+  .map(({ a }) => a);
+const giaMostrati = new Set(precedenti.map((a) => a.id));
+const restanti = altri.filter((a) => !giaMostrati.has(a.id));
+const correlati = [...restanti.filter(stessoTema), ...restanti.filter((a) => !stessoTema(a))].slice(0, 3);
+const copertina = `/immagini/articoli/${articolo.id}.png`;
 const TEMI_PER_CATEGORIA: Record<string, string[]> = {
   cripto: ['cripto'],
   azioni: ['azioni', 'etf-fondi'],
@@ -42,7 +62,7 @@ const jsonLd = {
   dateModified: data.toISOString(),
   inLanguage: SITO.lingua,
   mainEntityOfPage: url,
-  image: [new URL(SITO.immagineCondivisione, Astro.site).toString()],
+  image: [new URL(copertina, Astro.site).toString(), new URL(SITO.immagineCondivisione, Astro.site).toString()],
   ...(categorie.length ? { keywords: categorie.join(', ') } : {}),
   author: { '@type': 'Organization', name: 'Redazione ' + SITO.nome, url: new URL('/chi-siamo/', Astro.site).toString() },
   publisher: editore(Astro.site),
@@ -57,7 +77,7 @@ const briciole = {
   ],
 };
 ---
-<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={{ '@context': 'https://schema.org', '@graph': [jsonLd, briciole] }} pubblicato={data} modificato={data}>
+<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={{ '@context': 'https://schema.org', '@graph': [jsonLd, briciole] }} pubblicato={data} modificato={data} copertina={copertina}>
   <article class="testo">
     <p class="briciole"><a href="/articoli/">Notizie</a> › {etichettaTipo[tipo] ?? tipo}</p>
     <h1>{titolo}</h1>
@@ -82,6 +102,12 @@ const briciole = {
       <h2>Per capire meglio</h2>
       <p class="meta">Le guide di {SEZIONE_GUIDE.nome}, spiegate con calma.</p>
       <ul class="lista">{guideCorrelate.map((g) => <SchedaGuida guida={g} />)}</ul>
+    </section>
+  )}
+  {precedenti.length > 0 && (
+    <section>
+      <h2>Ne avevamo parlato qui</h2>
+      <ul class="lista">{precedenti.map((a) => <SchedaArticolo articolo={a} />)}</ul>
     </section>
   )}
   {correlati.length > 0 && (
