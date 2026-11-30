@@ -1,59 +1,12 @@
 {
- "aggiornato": "2026-11-29T23:58:49.314227+00:00",
+ "aggiornato": "2026-11-30T07:57:33.151532+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 37,
+ "notizie_considerate": 44,
  "gruppi": [
-  {
-   "id": "777c568a27f1bd44",
-   "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-   "punteggio": 8.3,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 5,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T00:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-     "url": "http://www.singaporestar.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-     "fonte": "singaporestar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-     "url": "http://www.jamaicantimes.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-     "fonte": "jamaicantimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-     "url": "http://www.chinanationalnews.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-     "fonte": "chinanationalnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-     "url": "http://www.orlandoecho.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-     "fonte": "orlandoecho.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Eurozone leaders back Hernández de Cos as next ECB chief, reports say",
-     "url": "http://www.floridastatesman.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-     "fonte": "floridastatesman.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
   {
    "id": "6a40337ad0dc6a09",
    "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
-   "punteggio": 6.0,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -72,7 +25,7 @@
   {
    "id": "fe1079eb48f5f717",
    "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
-   "punteggio": 6.0,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -91,7 +44,7 @@
   {
    "id": "632abe38efdc0088",
    "titolo": "Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione - Ultima ora",
-   "punteggio": 5.7,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -119,7 +72,7 @@
   {
    "id": "f7445da239169a65",
    "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
-   "punteggio": 5.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -138,7 +91,7 @@
   {
    "id": "45df7c2a2e2daecb",
    "titolo": "Media distortions about inflation surge to a new record high",
-   "punteggio": 5.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -157,7 +110,7 @@
   {
    "id": "43b3689689728388",
    "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
-   "punteggio": 5.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -176,7 +129,7 @@
   {
    "id": "3e68ed840f341a06",
    "titolo": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "punteggio": 4.7,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -200,28 +153,9 @@
    ]
   },
   {
-   "id": "36ba6f5a31c3e7d9",
-   "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
-   "punteggio": 4.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T00:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Spain's de Cos set to succeed Lagarde as ECB president",
-     "url": "http://www.bignewsnetwork.com/news/279461087/spain-s-de-cos-set-to-succeed-lagarde-as-ecb-president",
-     "fonte": "bignewsnetwork.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "dfc0b67ca760d48b",
    "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
-   "punteggio": 4.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -240,7 +174,7 @@
   {
    "id": "e53a63c107ce2247",
    "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
-   "punteggio": 4.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -259,7 +193,7 @@
   {
    "id": "b7a909d47cbd76f9",
    "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
-   "punteggio": 4.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -278,7 +212,7 @@
   {
    "id": "8295826d6d65352e",
    "titolo": "Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices?",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -297,7 +231,7 @@
   {
    "id": "236e0bff59b66fb7",
    "titolo": "Nigeria eyes higher OPEC oil production quota in June 2027",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -316,7 +250,7 @@
   {
    "id": "7dff4faaf6a469f6",
    "titolo": "Bank of Canada rate hike December 2026: Mortgage impact",
-   "punteggio": 2.7,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -333,9 +267,114 @@
    ]
   },
   {
+   "id": "ed7274a9908debea",
+   "titolo": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T07:00:00+00:00",
+   "link": [
+    {
+     "titolo": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
+     "url": "https://www.prnewswire.com/news-releases/cme-group-announces-plan-to-launch-two-new-carbon-offset-futures-in-january-302952255.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c4058fdb7b62b936",
+   "titolo": "Tetragon Financial Group Limited October 2026 Monthly Factsheet",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T06:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Tetragon Financial Group Limited October 2026 Monthly Factsheet",
+     "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-october-2026-monthly-factsheet-302951738.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "45c1f86ce31c8515",
+   "titolo": "Shanxi Securities on What APEC Means for China's Capital Markets",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T06:46:00+00:00",
+   "link": [
+    {
+     "titolo": "Shanxi Securities on What APEC Means for China's Capital Markets",
+     "url": "https://www.prnewswire.com/news-releases/shanxi-securities-on-what-apec-means-for-chinas-capital-markets-302952358.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2c70c65151883402",
+   "titolo": "Abbisko Launches Phase II Expansion of Chemotherapy-Free, All-Oral PD-L1/KRAS G12C Combination in First-Line NSCLC",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Abbisko Launches Phase II Expansion of Chemotherapy-Free, All-Oral PD-L1/KRAS G12C Combination in First-Line NSCLC",
+     "url": "https://www.prnewswire.com/news-releases/abbisko-launches-phase-ii-expansion-of-chemotherapy-free-all-oral-pd-l1kras-g12c-combination-in-first-line-nsclc-302952276.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "37a4b27d21bfe1fe",
+   "titolo": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
+   "punteggio": -0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
+     "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e5812f4c30da1d38",
    "titolo": "OPEC+ to review global oil market and production strategy for 2027",
-   "punteggio": 1.0,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -354,7 +393,7 @@
   {
    "id": "c84ed0ab187a9eea",
    "titolo": "Repo rate at 6% could mark the end of rate hike cycle; SBI sees extended pause in FY28",
-   "punteggio": 0.9,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -373,7 +412,7 @@
   {
    "id": "edfad8b6b2396aec",
    "titolo": "Stock market today: Live updates",
-   "punteggio": 0.0,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -392,7 +431,7 @@
   {
    "id": "dc23d76921e15752",
    "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
-   "punteggio": -0.1,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -411,7 +450,7 @@
   {
    "id": "f94cb6d589b5c23f",
    "titolo": "Wyoming's average is 8 times West Virginia's: How all 50 states rank on investment income",
-   "punteggio": -1.3,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -430,7 +469,7 @@
   {
    "id": "ec663870a7d5b9c4",
    "titolo": "From SpaceX to Jersey Mike's, companies are finally taking retail investors seriously",
-   "punteggio": -1.3,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -449,7 +488,7 @@
   {
    "id": "da7bfa26a268ee28",
    "titolo": "Kenya: Siyaasigan da'da yar ee lala barbardhigay 'Obama' ma isu beddeli kartaa taageerada uu haysto fursad uu ugu tartamo xilka madaxweynaha Kenya?",
-   "punteggio": -1.4,
+   "punteggio": -3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -468,7 +507,7 @@
   {
    "id": "2be6dc823acaf8bf",
    "titolo": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
-   "punteggio": -2.5,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
