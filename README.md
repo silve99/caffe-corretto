@@ -33,7 +33,9 @@ Le spiegazioni stanno in `src/data/glossario.json`, modificabili dal pannello; l
 - Comando di build: `npm run build`
 - Cartella di output: `dist`
 - Dominio: `https://caffecorrettofinanza.com` (impostato in `astro.config.mjs`; la variabile `SITE_URL` lo sostituisce se serve)
-- `www.caffecorrettofinanza.com` e `caffe-corretto.pages.dev` rimandano al dominio principale (regole di reindirizzamento in Cloudflare)
+- `www.caffecorrettofinanza.com` rimanda al dominio principale (regola di reindirizzamento in Cloudflare)
+- `caffe-corretto.pages.dev` rimanda al dominio principale con `functions/_middleware.js` (301, stessa pagina). `public/_routes.json` esclude file statici e immagini, così la funzione gira solo per le pagine e resta nei limiti gratuiti
+- Ogni notizia e guida ha una copertina propria 1200×675 (`/immagini/articoli/<id>.png`, `/immagini/guide/<id>.png`), creata durante la build da `src/lib/immagine.ts` (satori + resvg, caratteri Lora e Inter da @fontsource)
 
 ## Raccolta notizie
 

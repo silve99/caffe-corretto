@@ -16,6 +16,7 @@ const { titolo, descrizione, data, aggiornato, tema, fonti } = guida.data;
 const { Content } = await render(guida);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const ultimaModifica = aggiornato ?? data;
+const copertina = `/immagini/guide/${guida.id}.png`;
 // "Leggi anche": prima le guide dello stesso tema, poi le più recenti.
 const altre = tutte.filter((g) => g.id !== guida.id);
 const correlate = [...altre.filter((g) => g.data.tema === tema), ...altre.filter((g) => g.data.tema !== tema)].slice(0, 3);
@@ -30,7 +31,7 @@ const jsonLd = {
       dateModified: ultimaModifica.toISOString(),
       inLanguage: SITO.lingua,
       mainEntityOfPage: url,
-      image: [new URL(SITO.immagineCondivisione, Astro.site).toString()],
+      image: [new URL(copertina, Astro.site).toString(), new URL(SITO.immagineCondivisione, Astro.site).toString()],
       author: { '@type': 'Organization', name: 'Redazione ' + SITO.nome, url: new URL('/chi-siamo/', Astro.site).toString() },
       publisher: editore(Astro.site),
     },
@@ -45,7 +46,7 @@ const jsonLd = {
   ],
 };
 ---
-<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={jsonLd} pubblicato={data} modificato={ultimaModifica}>
+<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={jsonLd} pubblicato={data} modificato={ultimaModifica} copertina={copertina}>
   <article class="testo">
     <p class="briciole"><a href="/guide/">{SEZIONE_GUIDE.nome}</a> › {etichettaTema[tema] ?? tema}</p>
     <h1>{titolo}</h1>
