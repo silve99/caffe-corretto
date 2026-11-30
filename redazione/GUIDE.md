@@ -84,11 +84,8 @@ Dividendi · FTSE MIB · Stablecoin · Conto titoli · Truffe finanziarie online
 Come funziona la Borsa · Come investire 10.000 euro · ETF monetari · Differenza tra azioni e
 obbligazioni · Libretto postale · Buoni fruttiferi postali · Conto cointestato alla morte di un
 intestatario (lotto "domande più cercate", 28/11/2026) · Cos'è un'obbligazione e come si legge il
-rendimento (29/11/2026).
-
-**Già scritte, in bozza** (NON riscriverle e non scegliere argomenti uguali o quasi uguali).
-In uscita il 28 e 30/11/2026 (richiesta di Daniele del 25/11): Tasse sugli ETF con esempi · BTP o conto
-deposito con 1.000 euro · Come si dichiarano le criptovalute · Mutuo e tassi BCE.
+rendimento (29/11/2026) · Tasse sugli ETF con esempi · BTP o conto deposito con 1.000 euro ·
+Come si dichiarano le criptovalute · Mutuo e tassi BCE (richiesta di Daniele del 25/11).
 
 Prossime guide automatiche, in ordine. Dalla 16 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:

@@ -469,6 +469,11 @@
       "id": "zero-coupon",
       "termine": "Zero coupon",
       "spiegazione": "Obbligazione che non paga cedole: si compra sotto 100 e alla scadenza si incassa 100. Il guadagno è tutto nella differenza, come per i BOT."
+    },
+    {
+      "id": "opec",
+      "termine": "OPEC (OPEC+)",
+      "spiegazione": "Organizzazione dei principali paesi esportatori di petrolio. Con alleati come la Russia (OPEC+) decide quanto greggio produrre, influenzando il prezzo."
     }
   ]
 }

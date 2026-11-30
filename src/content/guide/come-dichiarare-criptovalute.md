@@ -11,7 +11,7 @@ fonti:
     url: "https://www.gazzettaufficiale.it/"
   - nome: "Legge 30 dicembre 2024, n. 207 (Bilancio 2025) – Gazzetta Ufficiale"
     url: "https://www.gazzettaufficiale.it/"
-bozza: true
+bozza: false
 ---
 
 Hai comprato un po' di Bitcoin due anni fa, li tieni su un'app e non li hai mai venduti. Pensi di non dover dichiarare nulla, giusto? Sbagliato, ed è l'errore più comune. In Italia le cripto vanno indicate nella dichiarazione dei redditi **anche se non le hai vendute**, e dimenticarlo può costare caro. Ecco come funziona, passo per passo.

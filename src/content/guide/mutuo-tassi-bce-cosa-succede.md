@@ -11,7 +11,7 @@ fonti:
     url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.it.html"
   - nome: "Arbitro Bancario Finanziario"
     url: "https://www.arbitrobancariofinanziario.it/"
-bozza: true
+bozza: false
 ---
 
 Tra l'estate del 2022 e l'autunno del 2023, molte famiglie con un mutuo variabile hanno visto la rata salire mese dopo mese, a volte di qualche centinaio di euro. Poi, dal 2024, la discesa. In mezzo c'era sempre lo stesso protagonista: la Banca Centrale Europea. Ecco come una decisione presa a Francoforte arriva fino al tuo estratto conto, e cosa puoi fare.
