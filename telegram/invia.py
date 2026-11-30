@@ -96,6 +96,10 @@ def contenuti() -> list[dict]:
                 "titolo": campi.get("titolo", file.stem),
                 "descrizione": campi.get("descrizione", ""),
                 "telegram": campi.get("telegram", ""),
+                "tema": campi.get("tema", "basi"),
+                "reddit_titolo": campi.get("reddit_titolo", ""),
+                "reddit": campi.get("reddit", ""),
+                "facebook": campi.get("facebook", ""),
                 "data": quando,
                 "corpo": corpo,
             })
@@ -251,6 +255,7 @@ def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--stato", required=True, help="file JSON con i contenuti già inviati")
     p.add_argument("--prova", action="store_true", help="mostra i messaggi senza inviarli")
+    p.add_argument("--stato-visite", help="visite/stato.json del branch dati: la chat privata per i testi da condividere")
     p.add_argument("--adesso", help="finge che sia quest'ora (ISO), per le prove")
     a = p.parse_args()
 
@@ -327,6 +332,28 @@ def main() -> int:
             inviati[c["chiave"]] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         print(f"Inviato: {url}")
         time.sleep(3)
+
+    # Per ogni guida appena uscita sul canale: in privato a Daniele i testi pronti per Reddit e Facebook.
+    guide_uscite = [c for c in pronti if c["tipo"] == "guida" and c["chiave"] in inviati
+                    and "testi/" + c["chiave"] not in inviati]
+    if guide_uscite and not a.prova:
+        import condivisione
+        privata = condivisione.chat_privata(Path(a.stato_visite) if a.stato_visite else None, token)
+        if not privata:
+            print('::notice::Testi da condividere: nessuna chat privata (scrivi "visite" al bot).')
+        for g in guide_uscite[:5] if privata else []:
+            try:
+                condivisione.manda(token, privata, condivisione.messaggio(condivisione.testi(g, sito)))
+            except Exception as e:  # noqa: BLE001
+                print(f"::warning::Testi da condividere non inviati per {g['chiave']}: {e}")
+                continue
+            inviati["testi/" + g["chiave"]] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            print(f"Testi da condividere inviati in privato: {g['chiave']}")
+            time.sleep(2)
+    elif a.prova:
+        import condivisione
+        for g in [c for c in pronti if c["tipo"] == "guida"][:2]:
+            print(f"----- testi in privato per {g['chiave']}\n{condivisione.messaggio(condivisione.testi(g, sito))}\n")
 
     if not a.prova:
         # Tiene solo gli ultimi 60 giorni.

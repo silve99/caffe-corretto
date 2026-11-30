@@ -16,6 +16,10 @@ on:
         description: "Solo anteprima, senza inviare"
         type: boolean
         default: false
+      testi_guide:
+        description: "Testi da condividere in privato: ultime:3 oppure nomi delle guide (vuoto = niente)"
+        type: string
+        default: ""
   pull_request:
     paths: ["telegram/**", ".github/workflows/telegram.yml"]
 
@@ -43,14 +47,23 @@ jobs:
 
       - name: Anteprima dei messaggi
         if: github.event_name == 'pull_request' || inputs.prova
-        run: python telegram/invia.py --stato dati/telegram/inviati.json --prova --adesso "$(date -u +%Y-%m-%dT%H:%M:%S+00:00)"
+        run: |
+          python telegram/invia.py --stato dati/telegram/inviati.json --prova --adesso "$(date -u +%Y-%m-%dT%H:%M:%S+00:00)"
+          python telegram/condivisione.py --prova --guide "${{ inputs.testi_guide || 'ultime:1' }}"
+
+      - name: Testi da condividere, su richiesta (in privato)
+        if: github.event_name == 'workflow_dispatch' && !inputs.prova && inputs.testi_guide != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GUIDE: ${{ inputs.testi_guide }}
+        run: python telegram/condivisione.py --stato-visite dati/visite/stato.json --guide "$GUIDE"
 
       - name: Invia su Telegram
         if: github.event_name != 'pull_request' && !inputs.prova
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
-        run: python telegram/invia.py --stato dati/telegram/inviati.json
+        run: python telegram/invia.py --stato dati/telegram/inviati.json --stato-visite dati/visite/stato.json
 
       - name: Ricorda cosa è stato inviato
         if: always() && github.event_name != 'pull_request' && !inputs.prova

@@ -70,6 +70,13 @@ bozza: false
 ---
 ```
 
+Quando la guida esce, il bot manda in privato a Daniele i **testi pronti da incollare** su Reddit
+e nei gruppi Facebook, scritti da soli con titolo, attacco e punti "In 30 secondi" (per questo i
+punti devono stare in piedi da soli, senza il resto della guida). Se vuoi testi migliori, aggiungi
+nel frontmatter `reddit_titolo: "..."` (una domanda o un titolo utile, mai acchiappaclic),
+`reddit: "..."` e `facebook: "..."` (su una riga, a capo con `\n`). Su Reddit il testo deve essere
+utile anche senza aprire il link e dire che il blog è nostro.
+
 Se aggiorni una guida esistente (es. cambia un'aliquota), correggi il testo e aggiungi
 `aggiornato: <data>`: Google apprezza le guide tenute aggiornate.
 

@@ -35,6 +35,10 @@ const guide = defineCollection({
       .array(z.object({ nome: z.string(), url: z.string().url() }))
       .default([]),
     telegram: z.string().max(600).optional(), // testo facoltativo per il messaggio sul canale Telegram
+    // testi facoltativi che il bot manda in privato a Daniele da incollare su Reddit e Facebook
+    reddit_titolo: z.string().max(300).optional(),
+    reddit: z.string().optional(),
+    facebook: z.string().optional(),
     bozza: z.boolean().default(false),
   }),
 });
