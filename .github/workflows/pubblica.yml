@@ -1,0 +1,75 @@
+name: Pubblica
+
+# Pubblica da solo il caffè del mattino e le guide (decisione di Daniele del 23/11 e 01/12/2026).
+# La redazione automatica apre la pull request già revisionata: se non è una bozza, il branch è
+# caffe-AAAA-MM-GG o guida-AAAA-MM-GG, tocca solo i file consentiti e la build passa,
+# questo workflow la unisce (squash). Cloudflare Pages pubblica in 1-2 minuti.
+# Per fermare una pubblicazione: aprire la pull request come bozza.
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: pubblica-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    if: >-
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      (startsWith(github.event.pull_request.head.ref, 'caffe-') || startsWith(github.event.pull_request.head.ref, 'guida-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Controlla nome del branch e file toccati
+        run: |
+          set -euo pipefail
+          if [[ "$BRANCH" =~ ^caffe-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            consentiti='^src/content/articoli/[^/]+\.md$'
+          elif [[ "$BRANCH" =~ ^guida-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            consentiti='^(src/content/guide/[^/]+\.md|src/data/glossario\.json|redazione/GUIDE\.md)$'
+          else
+            echo "Branch $BRANCH non riconosciuto: non pubblico."; exit 1
+          fi
+          gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" --jq '.[] | .status + " " + .filename' > file.txt
+          cat file.txt
+          [ -s file.txt ] || { echo "Nessun file nella pull request."; exit 1; }
+          if grep -Ev '^(added|modified) ' file.txt; then echo "Ci sono file cancellati o rinominati: non pubblico."; exit 1; fi
+          if cut -d' ' -f2- file.txt | grep -Ev "$consentiti"; then echo "Ci sono file fuori dalle cartelle consentite: non pubblico."; exit 1; fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - name: Build di controllo
+        run: |
+          npm ci
+          npm run build
+
+      - name: Unisci (squash)
+        run: |
+          set -euo pipefail
+          gh api -X PUT "repos/${{ github.repository }}/pulls/$PR/merge" \
+            -f merge_method=squash -f sha="$HEAD_SHA" --jq '.message'
+
+      - name: Avvisa il canale Telegram subito
+        continue-on-error: true
+        run: gh workflow run telegram.yml --repo "${{ github.repository }}" --ref main
