@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-11-30T21:14:44.004871+00:00",
+ "aggiornato": "2026-12-01T10:09:03.701660+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 114,
+ "notizie_considerate": 152,
  "gruppi": [
   {
    "id": "683ee3e2a05c2579",
    "titolo": "Credit card and auto loan delinquency rates are close to their Great Recession peak. Is the Fed fighting the *wrong kind* of inflation?",
-   "punteggio": 12.0,
+   "punteggio": 9.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +23,47 @@
    ]
   },
   {
+   "id": "8dc23ec50a793537",
+   "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
+     "url": "https://www.irishtimes.com/business/2026/12/01/ecbs-lagarde-set-to-be-appointed-chair-of-world-economic-forum/",
+     "fonte": "irishtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b749eea11c91cc46",
+   "titolo": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
+     "url": "https://www.business-standard.com/finance/news/top-economists-expect-bigger-rate-hike-by-rbi-in-dec-on-growth-inflation-126120100440_1.html",
+     "fonte": "business-standard.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "35e83c3831ea1149",
    "titolo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "punteggio": 8.7,
+   "punteggio": 6.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -44,9 +82,101 @@
    ]
   },
   {
+   "id": "567747fb0ac750ea",
+   "titolo": "Crisil lifts India's FY27 GDP growth forecast to 7.3%; warns of inflation, weather headwinds",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Crisil lifts India's FY27 GDP growth forecast to 7.3%; warns of inflation, weather headwinds",
+     "url": "https://economictimes.indiatimes.com/news/economy/indicators/crisil-lifts-indias-fy27-gdp-growth-forecast-to-7-3-warns-of-inflation-weather-headwinds/articleshow/136323047.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a98b4678df73bead",
+   "titolo": "Bitcoin loses $350 billion in a month: Five factors behind its worst sell off in four years",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin loses $350 billion in a month: Five factors behind its worst sell off in four years",
+     "url": "https://www.businesstoday.in/personal-finance/investment/story/bitcoin-loses-350-billion-in-a-month-five-factors-behind-its-worst-sell-off-in-four-years-570504-2026-12-01",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0dfe11361d2ee9d6",
+   "titolo": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
+     "url": "https://www.aol.com/articles/wall-street-bank-just-declared-075002000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
+     "url": "https://www.fool.com/investing/2026/12/01/this-wall-street-bank-just-declared-an-end-to-the-stock-market-correction-and-it-expects-a-new-record-before-the-end-of-the-year/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "12cbbc0f6272fc2c",
+   "titolo": "Piero Cipollone: Interview with The Banker",
+   "punteggio": 5.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-01T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Piero Cipollone: Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Piero Cipollone: Interview with The Asian Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "16d6cfe06eb9491e",
    "titolo": "Euro-area households report higher perceived inflation in ECB survey",
-   "punteggio": 7.9,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,9 +193,184 @@
    ]
   },
   {
+   "id": "7f1b1c22075b6091",
+   "titolo": "U.S. Bitcoin Products Record $6.2 Billion in Outflows as NEAR Draws $7.7 Million",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Bitcoin Products Record $6.2 Billion in Outflows as NEAR Draws $7.7 Million",
+     "url": "https://econotimes.com/U-S-Bitcoin-Products-Record-6-2-Billion-in-Outflows-as-NEAR-Draws-7-7-Million-1782078",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0d38075a58b50096",
+   "titolo": "Eurozone growth outlook improves on AI investment, manufacturing demand: Lagarde",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Eurozone growth outlook improves on AI investment, manufacturing demand: Lagarde",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/eurozone-growth-outlook-improves-on-ai-investment-manufacturing-demand-lagarde/articleshow/136323517.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "eee878f4d936d31d",
+   "titolo": "Gujarat Alkalies shares rally 13% after company announces 26% stake acquisition in Clean Max Gangotri",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gujarat Alkalies shares rally 13% after company announces 26% stake acquisition in Clean Max Gangotri",
+     "url": "https://www.moneycontrol.com/news/business/markets/gujarat-alkalies-shares-rally-13-after-company-announces-26-stake-acquisition-in-clean-max-gangotri-14092828.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "27aabd0e0de69e22",
+   "titolo": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk's influence",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk's influence",
+     "url": "https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4ccf1fedb233baab",
+   "titolo": "Petrol Price falls to Rs310, Diesel at Rs341 after first Rate Cut of this week",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Petrol Price falls to Rs310, Diesel at Rs341 after first Rate Cut of this week",
+     "url": "https://en.dailypakistan.com.pk/01-Dec-2026/petrol-price-falls-to-rs310-diesel-at-rs341-after-first-price-cut-of-this-week",
+     "fonte": "dailypakistan.com.pk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b3ba490a7b167f74",
+   "titolo": "Home equity loan and HELOC rates: Dec. 1, 2026",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Home equity loan and HELOC rates: Dec. 1, 2026",
+     "url": "https://fortune.com/article/home-equity-rates-12-01-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3fafff78b8d8038f",
+   "titolo": "Current refi mortgage rates report for Dec. 1, 2026",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Current refi mortgage rates report for Dec. 1, 2026",
+     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-01-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Mortgage rates today, Dec. 1, 2026",
+     "url": "https://fortune.com/article/current-mortgage-rates-12-01-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Current ARM mortgage rates report for Dec. 1, 2026",
+     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-01-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3c8ca91631027aeb",
+   "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
+   "punteggio": 2.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T08:33:00+00:00",
+   "link": [
+    {
+     "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
+     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953703.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
+     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "43fe13768861dd0e",
    "titolo": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall.  Stock price below MA target.",
-   "punteggio": 5.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -84,7 +389,7 @@
   {
    "id": "219ffce60b96bc31",
    "titolo": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
-   "punteggio": 4.7,
+   "punteggio": 2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -103,9 +408,28 @@
    ]
   },
   {
+   "id": "f7c49a619e122c64",
+   "titolo": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of Congress",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of Congress",
+     "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2ec22c7a27ed2f8d",
    "titolo": "Wall Street climbs; Alphabet and other AI stocks rebound",
-   "punteggio": 4.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -124,7 +448,7 @@
   {
    "id": "3ceeb411f0c98c63",
    "titolo": "Tesla-SpaceX merger talks: What investors should know",
-   "punteggio": 4.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -141,21 +465,154 @@
    ]
   },
   {
-   "id": "1841e8b493f1d011",
-   "titolo": "Piero Cipollone: Interview with The Asian Banker",
-   "punteggio": 3.8,
+   "id": "007cb75264b3ef93",
+   "titolo": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
-    "macro"
+    "azioni"
    ],
-   "ultima_ora": "2026-11-30T10:00:00+00:00",
+   "ultima_ora": "2026-12-01T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Piero Cipollone: Interview with The Asian Banker",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-     "fonte": "Banca Centrale Europea",
+     "titolo": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
+     "url": "https://www.prnewswire.com/news-releases/ifg-brings-on-220-million-in-client-assets-with-firms-from-lpl-and-cambridge-302950913.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "076df92fdc212712",
+   "titolo": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
+     "url": "https://www.prnewswire.com/news-releases/kucoin-marks-one-year-of-security-guard-with-us2-07-billion-in-user-funds-protected-302953465.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "a97591331220807c",
+   "titolo": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
+     "url": "https://www.prnewswire.com/news-releases/ilikos-launches-advanced-investment-intelligence-advisory-solutions-302932737.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "54046b2553f793a5",
+   "titolo": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T09:59:00+00:00",
+   "link": [
+    {
+     "titolo": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
+     "url": "https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "61726cbfc24610b9",
+   "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T09:03:00+00:00",
+   "link": [
+    {
+     "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
+     "url": "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953730.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
+     "url": "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953712.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4798db7cd1c8a181",
+   "titolo": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
+     "url": "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "100dcb3c4799bdec",
+   "titolo": "The North Carolina Railroad Company Invests $150,000 in Rail Infrastructure to Support JBB Packaging's Expansion in Halifax County",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The North Carolina Railroad Company Invests $150,000 in Rail Infrastructure to Support JBB Packaging's Expansion in Halifax County",
+     "url": "https://www.prnewswire.com/news-releases/the-north-carolina-railroad-company-invests-150-000-in-rail-infrastructure-to-support-jbb-packagings-expansion-in-halifax-county-302953143.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
     }
@@ -164,7 +621,7 @@
   {
    "id": "b467ec7922663953",
    "titolo": "Law firm that beat Trump's 'liberation day' tariffs weighs new suit",
-   "punteggio": 3.0,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -183,7 +640,7 @@
   {
    "id": "5de9a7f01b542fdc",
    "titolo": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
-   "punteggio": 3.0,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -204,7 +661,7 @@
   {
    "id": "38337054aa906eaa",
    "titolo": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-   "punteggio": 3.0,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -225,7 +682,7 @@
   {
    "id": "6ac22187603a7879",
    "titolo": "REI Nation Names The Uptown Agency as Agency of Record",
-   "punteggio": 2.9,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -251,9 +708,159 @@
    ]
   },
   {
+   "id": "105c06db863fa713",
+   "titolo": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T05:57:00+00:00",
+   "link": [
+    {
+     "titolo": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
+     "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "39cfc22ba9915919",
+   "titolo": "Victory Square Technologies Reports $90.2 Million in Revenue Through Nine Months of 2026, Including $37.2 Million in Q3",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T05:36:00+00:00",
+   "link": [
+    {
+     "titolo": "Victory Square Technologies Reports $90.2 Million in Revenue Through Nine Months of 2026, Including $37.2 Million in Q3",
+     "url": "https://www.prnewswire.com/news-releases/victory-square-technologies-reports-90-2-million-in-revenue-through-nine-months-of-2026--including-37-2-million-in-q3--302953477.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8dfc312cd5afbf8b",
+   "titolo": "School trips should be exempt from tourist tax, say charities",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "School trips should be exempt from tourist tax, say charities",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrn3ykgdwo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "03889755ff37d84b",
+   "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T05:24:00+00:00",
+   "link": [
+    {
+     "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
+     "url": "https://www.prnewswire.com/news-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abuse-302953467.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
+     "url": "https://www.prnewswire.com/news-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abuse-302953431.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "06c4458071469a77",
+   "titolo": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
+   "punteggio": -0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T05:01:00+00:00",
+   "link": [
+    {
+     "titolo": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
+     "url": "https://www.prnewswire.com/news-releases/spire-inc-announces-pricing-of-450-million-of-convertible-senior-notes-offering-302953429.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "02ad2516b53da8b8",
+   "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-01T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
+     "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d57a60fb89732578",
+   "titolo": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets",
+   "punteggio": -0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T03:49:00+00:00",
+   "link": [
+    {
+     "titolo": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets",
+     "url": "https://www.prnewswire.com/news-releases/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australias-crypto-and-financial-services-markets-302953353.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e14f1a4b4f50cfb3",
    "titolo": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": 2.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -272,47 +879,93 @@
    ]
   },
   {
-   "id": "6a40337ad0dc6a09",
-   "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "b1c2465a353c5c05",
+   "titolo": "CA Trust Litigator Michael Hackard Interviewed by The New Yorker; Article Cites The Hackard Pattern Atlas",
+   "punteggio": -0.8,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T00:57:00+00:00",
    "link": [
     {
-     "titolo": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
-     "url": "https://www.foreignpolicyjournal.com/2026/11/29/apple-nasdaq-aapl-hits-its-30th-record-close-of-2026-but-a-retirees-1-million-stake-comes-with-a-183000-tax-trap/",
-     "fonte": "foreignpolicyjournal.com",
+     "titolo": "CA Trust Litigator Michael Hackard Interviewed by The New Yorker; Article Cites The Hackard Pattern Atlas",
+     "url": "https://www.prnewswire.com/news-releases/ca-trust-litigator-michael-hackard-interviewed-by-the-new-yorker-article-cites-the-hackard-pattern-atlas-302953211.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
-   "id": "fe1079eb48f5f717",
-   "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "44da07cb4c0c9d71",
+   "titolo": "Tempus Realty Partners Names Clay Ramey Chief Operating Officer",
+   "punteggio": -1.1,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T23:45:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T23:28:00+00:00",
    "link": [
     {
-     "titolo": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
-     "url": "https://dailycaller.com/2026/11/29/kevin-hassett-cbs-news-face-nation-nancy-cordes-inflation-tariffs-gross-domestic-product-economy/",
-     "fonte": "dailycaller.com",
+     "titolo": "Tempus Realty Partners Names Clay Ramey Chief Operating Officer",
+     "url": "https://www.prnewswire.com/news-releases/tempus-realty-partners-names-clay-ramey-chief-operating-officer-302953137.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "09d850b3c9439827",
+   "titolo": "Guardian Releases Free NIST SP 800-88 Revision 2 Reference Guide for Media Sanitization",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T23:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Guardian Releases Free NIST SP 800-88 Revision 2 Reference Guide for Media Sanitization",
+     "url": "https://www.prnewswire.com/news-releases/guardian-releases-free-nist-sp-800-88-revision-2-reference-guide-for-media-sanitization-302953106.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3f67ef9c72c62801",
+   "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES INCREASE IN DISTRIBUTION RATE AND DECLARATION OF NEXT MONTHLY DISTRIBUTION",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-11-30T23:18:00+00:00",
+   "link": [
+    {
+     "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES INCREASE IN DISTRIBUTION RATE AND DECLARATION OF NEXT MONTHLY DISTRIBUTION",
+     "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-announces-increase-in-distribution-rate-and-declaration-of-next-monthly-distribution-302953128.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "988eccfc0a0a1a5c",
    "titolo": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-   "punteggio": 1.0,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -333,7 +986,7 @@
   {
    "id": "8dcfbfb61648d393",
    "titolo": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
-   "punteggio": 1.0,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -354,7 +1007,7 @@
   {
    "id": "4a2aa02da3092cd5",
    "titolo": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
-   "punteggio": 0.9,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -375,7 +1028,7 @@
   {
    "id": "21ee2078099fcc56",
    "titolo": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
-   "punteggio": 0.9,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -396,7 +1049,7 @@
   {
    "id": "ed9aee1f837a3d22",
    "titolo": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
-   "punteggio": 0.9,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -417,7 +1070,7 @@
   {
    "id": "c940c93d26015367",
    "titolo": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
-   "punteggio": 0.8,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -436,47 +1089,9 @@
    ]
   },
   {
-   "id": "f7445da239169a65",
-   "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limits",
-     "url": "https://www.foreignpolicyjournal.com/2026/11/29/strategy-nasdaq-mstr-preferred-stock-buybacks-consume-capital-as-bitcoin-rout-exposes-funding-models-limits/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "45df7c2a2e2daecb",
-   "titolo": "Media distortions about inflation surge to a new record high",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Media distortions about inflation surge to a new record high",
-     "url": "http://www.australianherald.com/news/279473770/media-distortions-about-inflation-surge-to-a-new-record-high",
-     "fonte": "australianherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f764b0115ced58bd",
    "titolo": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
-   "punteggio": 0.7,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -495,28 +1110,9 @@
    ]
   },
   {
-   "id": "43b3689689728388",
-   "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
-   "punteggio": 0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T23:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nasdaq-100 slides into correction as AI doubts and inflation collide",
-     "url": "https://www.businesstimes.com.sg/companies-markets/nasdaq-100-slides-correction-ai-doubts-and-inflation-collide",
-     "fonte": "businesstimes.com.sg",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "e9347e399cf25bf8",
    "titolo": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
-   "punteggio": 0.6,
+   "punteggio": -2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -537,7 +1133,7 @@
   {
    "id": "f917e49571199b33",
    "titolo": "ANDD Leads for a Third Straight Day: Leverage Shares by Themes Anthropic (ANT) ETFs Trade Over $200 Million on Day Three",
-   "punteggio": 0.5,
+   "punteggio": -2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -558,7 +1154,7 @@
   {
    "id": "c1be64fcb3f38567",
    "titolo": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
-   "punteggio": 0.4,
+   "punteggio": -2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -579,7 +1175,7 @@
   {
    "id": "5882ed49257304dd",
    "titolo": "BGL Welcomes Vincent Van Gerven as a Managing Director in Industrials",
-   "punteggio": 0.4,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -600,7 +1196,7 @@
   {
    "id": "f74637597036e63b",
    "titolo": "Egan-Jones Examines Why Foreign Conflicts Remain a Risk After the Midterms",
-   "punteggio": 0.4,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -621,7 +1217,7 @@
   {
    "id": "ce2bf669078e013a",
    "titolo": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
-   "punteggio": 0.2,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -642,7 +1238,7 @@
   {
    "id": "01c959f86bd3f1e1",
    "titolo": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
-   "punteggio": 0.2,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -663,7 +1259,7 @@
   {
    "id": "807475602e0a25ce",
    "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
-   "punteggio": 0.0,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -674,206 +1270,6 @@
      "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
      "url": "https://www.cnbc.com/2026/11/30/the-stock-market-has-made-a-powerful-bounce-out-of-a-correction-chart-analysts-dont-trust-it.html",
      "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dfc0b67ca760d48b",
-   "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
-     "url": "https://www.foreignpolicyjournal.com/2026/11/29/nvidias-nasdaq-nvda-ai-supply-chain-surges-as-five-linked-stocks-post-double-digit-gains-on-a-single-trading-day/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e53a63c107ce2247",
-   "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dell's (NYSE: DELL) Record $132 Billion AI Backlog Cushions Blow From Nvidia Export Compliance Pause",
-     "url": "https://www.foreignpolicyjournal.com/2026/11/29/dells-nyse-dell-record-132-billion-ai-backlog-cushions-blow-from-nvidia-export-compliance-pause/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b7a909d47cbd76f9",
-   "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
-     "url": "https://www.foreignpolicyjournal.com/2026/11/29/nvidia-nasdaq-nvda-could-return-177-by-end-of-2027-while-palantir-nasdaq-pltr-faces-a-steep-valuation-cliff/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ed7274a9908debea",
-   "titolo": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T07:00:00+00:00",
-   "link": [
-    {
-     "titolo": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
-     "url": "https://www.prnewswire.com/news-releases/cme-group-announces-plan-to-launch-two-new-carbon-offset-futures-in-january-302952255.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c4058fdb7b62b936",
-   "titolo": "Tetragon Financial Group Limited October 2026 Monthly Factsheet",
-   "punteggio": -1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T06:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Tetragon Financial Group Limited October 2026 Monthly Factsheet",
-     "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-october-2026-monthly-factsheet-302951738.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "45c1f86ce31c8515",
-   "titolo": "Shanxi Securities on What APEC Means for China's Capital Markets",
-   "punteggio": -1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T06:46:00+00:00",
-   "link": [
-    {
-     "titolo": "Shanxi Securities on What APEC Means for China's Capital Markets",
-     "url": "https://www.prnewswire.com/news-releases/shanxi-securities-on-what-apec-means-for-chinas-capital-markets-302952358.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2c70c65151883402",
-   "titolo": "Abbisko Launches Phase II Expansion of Chemotherapy-Free, All-Oral PD-L1/KRAS G12C Combination in First-Line NSCLC",
-   "punteggio": -2.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Abbisko Launches Phase II Expansion of Chemotherapy-Free, All-Oral PD-L1/KRAS G12C Combination in First-Line NSCLC",
-     "url": "https://www.prnewswire.com/news-releases/abbisko-launches-phase-ii-expansion-of-chemotherapy-free-all-oral-pd-l1kras-g12c-combination-in-first-line-nsclc-302952276.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "37a4b27d21bfe1fe",
-   "titolo": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
-   "punteggio": -3.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
-     "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "edfad8b6b2396aec",
-   "titolo": "Stock market today: Live updates",
-   "punteggio": -4.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Stock market today: Live updates",
-     "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dc23d76921e15752",
-   "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
-   "punteggio": -4.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-29T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Social media algorithms turn insecurities into profit. Young people deserve agency over what's on their screens | Chanel Contos",
-     "url": "https://www.theguardian.com/commentisfree/2026/nov/30/social-media-algorithms-turn-insecurities-into-profit-young-people-deserve-agency-over-whats-on-their-screens",
-     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
