@@ -101,15 +101,17 @@ Aiuta i lettori che partono da zero e fa salire le guide su Google.
 ## 6. Revisione e pubblicazione (automatica)
 
 Daniele ha deciso (23/11/2026) che Claude revisiona e pubblica da solo: alle 05:20 lui non può approvare.
+Dal 01/12/2026 l'unione la fa il workflow GitHub **Pubblica** (`.github/workflows/pubblica.yml`): tu non unisci la pull request.
 
-1. Crea il branch `caffe-AAAA-MM-GG`, fai commit degli articoli e apri una pull request "Il caffè del GG/MM".
-2. **Revisione**: rileggi ogni articolo da capo come un caporedattore severo, con i dati sotto mano:
+1. Crea il branch `caffe-AAAA-MM-GG` e fai commit degli articoli. **Non aprire ancora la pull request.**
+2. **Revisione**, prima di aprire la pull request: rileggi ogni articolo da capo come un caporedattore severo, con i dati sotto mano:
    - ogni numero confrontato uno per uno con `mercati/ultimo.json` o con il titolo della fonte citata;
    - ogni fatto presente in una fonte verificata dell'elenco `fonti`;
    - nessuna parola vietata, nessun consiglio di investimento, disclaimer intatto;
    - titolo e descrizione nelle lunghezze, stile accattivante come da sezione 2;
    - `npm run build` senza errori.
-   Correggi quello che non va e annota le correzioni nella descrizione della pull request.
-3. **Se tutto è a posto**, unisci la pull request (squash) entro le 06:15: Cloudflare pubblica in 1–2 minuti.
-4. **Se resta un dubbio serio** (un numero che non torna, un fatto con una sola fonte non ufficiale), togli quel pezzo e pubblica il resto. Se non resta nulla di pubblicabile, non unire: lascia la pull request aperta con il motivo, Daniele la vedrà.
-5. Dopo l'unione controlla che `https://caffecorrettofinanza.com/` mostri il nuovo caffè (se il sito è raggiungibile).
+   Correggi quello che non va. **Se resta un dubbio serio** (un numero che non torna, un fatto con una sola fonte non ufficiale), togli quel pezzo e tieni il resto.
+3. Fai push e apri la pull request "Il caffè del GG/MM" entro le 06:10, con l'elenco degli articoli, le fonti e le correzioni fatte in revisione.
+   - **Se c'è qualcosa di pubblicabile**, aprila normale (non bozza): il workflow Pubblica rifà la build e la unisce da solo in 2-3 minuti. Cloudflare pubblica 1-2 minuti dopo.
+   - **Se non resta nulla di pubblicabile**, aprila come bozza (`-F draft=true`) con il motivo: non viene pubblicata e Daniele la vedrà.
+4. Dopo circa 5 minuti controlla che la pull request risulti unita (`merged`) e che `https://caffecorrettofinanza.com/` mostri il nuovo caffè (se il sito è raggiungibile). Non unire tu e non cercare altre strade: se non è unita, dillo nel riepilogo.

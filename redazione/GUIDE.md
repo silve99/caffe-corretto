@@ -7,7 +7,7 @@ delle guide non scriverlo mai, scrivi "le nostre guide" se serve.
 Le guide sono **sempreverdi**: devono restare vere e utili per anni e portare lettori da Google
 nel tempo. Le modifica solo Daniele, o Claude su sua richiesta.
 
-Le guide escono in automatico il **martedì, venerdì e domenica** verso le 10:00 (decisione di Daniele, 24/11/2026).
+Le guide escono in automatico **ogni giorno** verso le 10:00 (decisione di Daniele: 24/11/2026 martedì, venerdì e domenica; dal 01/12/2026 tutti i giorni).
 
 ## 1. Scegliere il tema
 
@@ -119,10 +119,17 @@ straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
 
 ## 7. Revisione e pubblicazione
 
-Come per le notizie: branch `guida-AAAA-MM-GG`, pull request "Guida: <titolo>", rilettura severa
-(fatti sulle fonti ufficiali, nessun consiglio, lunghezze di titolo e descrizione, link interni funzionanti),
-`npm run build` senza errori, poi unione (squash). Se resta un dubbio serio su un fatto, toglilo;
-se la guida non regge, non unire e lascia la pull request aperta con il motivo.
+Dal 01/12/2026 esce **una guida al giorno** alle 10:00 (decisione di Daniele). Branch `guida-AAAA-MM-GG`.
+Prima di aprire la pull request fai la rilettura severa (fatti sulle fonti ufficiali, nessun consiglio,
+lunghezze di titolo e descrizione, link interni funzionanti, nessun doppione di una guida esistente) e
+`npm run build` senza errori. Se resta un dubbio serio su un fatto, toglilo.
+Poi apri la pull request "Guida: <titolo>" **normale (non bozza)**: il workflow GitHub **Pubblica**
+rifà la build e la unisce da solo (squash). Tu non la unisci. Se la guida non regge, aprila come
+**bozza** con il motivo: non viene pubblicata. Il workflow rifiuta file diversi dalla guida,
+`src/data/glossario.json` e `redazione/GUIDE.md`.
+
+Quando nel piano editoriale (sezione 6) restano meno di 7 argomenti, aggiungine altri 7 in fondo
+(domande molto cercate in Italia), controllando che nessuno ripeta una guida già pubblicata.
 
 ## 8. Termini mancanti nel glossario
 
