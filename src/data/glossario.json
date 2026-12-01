@@ -474,6 +474,36 @@
       "id": "opec",
       "termine": "OPEC (OPEC+)",
       "spiegazione": "Organizzazione dei principali paesi esportatori di petrolio. Con alleati come la Russia (OPEC+) decide quanto greggio produrre, influenzando il prezzo."
+    },
+    {
+      "id": "smart-contract",
+      "termine": "Smart contract",
+      "spiegazione": "Programma registrato su una blockchain che si esegue da solo quando si verificano le condizioni previste, senza un intermediario."
+    },
+    {
+      "id": "gas",
+      "termine": "Gas",
+      "spiegazione": "Commissione pagata in ether per eseguire un'operazione sulla rete Ethereum: sale quando la rete è affollata."
+    },
+    {
+      "id": "proof-of-stake",
+      "termine": "Proof of stake",
+      "spiegazione": "Metodo con cui una blockchain sceglie chi aggiunge i nuovi blocchi: i validatori bloccano monete come garanzia e le perdono in parte se imbrogliano."
+    },
+    {
+      "id": "staking",
+      "termine": "Staking",
+      "spiegazione": "Bloccare criptovalute per aiutare a far funzionare una blockchain proof of stake, in cambio di un premio non garantito."
+    },
+    {
+      "id": "defi",
+      "termine": "DeFi",
+      "spiegazione": "Finanza decentralizzata: prestiti, scambi e depositi gestiti da smart contract su una blockchain invece che da banche o intermediari."
+    },
+    {
+      "id": "nft",
+      "termine": "NFT",
+      "spiegazione": "Token non fungibile: un certificato digitale unico registrato su una blockchain, legato per esempio a un'opera d'arte o a un biglietto."
     }
   ]
 }
