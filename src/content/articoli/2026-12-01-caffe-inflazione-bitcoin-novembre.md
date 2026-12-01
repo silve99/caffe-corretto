@@ -106,13 +106,13 @@ C'è anche un fattore tecnico da seguire. Strategy, la società americana che ac
 
 ## Prezzi fermi in Italia, Lagarde saluta gli eurodeputati
 
-Il dato che tocca tutti arriva dall'Istat. Secondo l'ANSA, l'[inflazione](/glossario/inflazione/) italiana di novembre è stabile al 5,5%, spinta dall'energia. In Germania, invece, scende al 2,6%. La distanza tra i due Paesi resta ampia.
+Il dato che tocca tutti arriva dall'Istat. Secondo l'ANSA, l'[inflazione](/glossario/inflazione/) italiana di novembre è stabile al 5,5%, spinta dall'energia. In Germania, invece, scende al 2,6%. La distanza tra i due Paesi è ampia.
 
-Lunedì Christine Lagarde è stata ascoltata dalla commissione Affari economici del Parlamento europeo: lo conferma il sito della [BCE](/glossario/bce/). L'ANSA la racconta come un saluto agli eurodeputati. Il messaggio: la crescita va meglio delle stime, ma un rialzo dei [tassi](/glossario/tassi/) resta un'incognita.
+Lunedì Christine Lagarde è stata ascoltata dalla commissione Affari economici e monetari del Parlamento europeo: lo conferma il sito della [BCE](/glossario/bce/). L'ANSA la racconta come un saluto agli eurodeputati. Il messaggio: la crescita va meglio delle stime, ma un rialzo dei [tassi](/glossario/tassi/) resta un'incognita.
 
-In serata la BCE ha puntato il dito anche sulla manovra italiana. Secondo l'ANSA, avverte che la stretta sulle banche porta rischi per l'economia. E la norma sul Superbonus aumenta l'incertezza giuridica.
+Nella stessa giornata la BCE ha puntato il dito anche sulla manovra italiana. Secondo l'ANSA, avverte che la stretta sulle banche porta rischi per l'economia. E la norma sul Superbonus aumenta l'incertezza giuridica.
 
-L'euro, intanto, ha ceduto terreno: 1,0894 dollari, −0,57% sul giorno prima, secondo i cambi BCE.
+L'euro, intanto, ha ceduto terreno: 1,0894 dollari, −0,57% rispetto alla rilevazione precedente, secondo i cambi BCE.
 
 **Cosa significa per te:** con l'inflazione al 5,5%, un conto che rende meno di così ti fa perdere potere d'acquisto. Una novità utile: da oggi, scrive l'ANSA, per cambiare fornitore della luce c'è una procedura accelerata in 6 giorni. Per capire l'effetto dei tassi sul mutuo c'è la guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/).
 
@@ -125,4 +125,4 @@ Secondo i dati Istat riportati dall'ANSA, a novembre l'inflazione è stabile al 
 Secondo l'ANSA, nell'audizione del 30 novembre Lagarde ha indicato una crescita sopra le stime e ha lasciato aperta la questione di un rialzo dei tassi.
 
 **Quanto vale un Bitcoin oggi in euro?**
-Secondo CoinGecko, alle 22:14 del 30 novembre un Bitcoin vale 54.006 €, in calo dell'1,47% rispetto a 24 ore prima.
+Secondo CoinGecko, alle 22:14 del 30 novembre un Bitcoin valeva 54.006 €, in calo dell'1,47% rispetto a 24 ore prima.

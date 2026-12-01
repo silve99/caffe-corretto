@@ -22,7 +22,7 @@ Da Francoforte è arrivato un messaggio poco affettuoso per Roma. Nella stessa g
 
 ## Le critiche alla manovra
 
-Secondo l'ANSA, la [BCE](/glossario/bce/) avverte che la stretta sulle banche prevista dalla legge di bilancio comporta rischi per l'economia. Il ragionamento di fondo è semplice: se le banche vengono colpite, possono diventare più prudenti nel prestare denaro a famiglie e imprese.
+Secondo l'ANSA, la [BCE](/glossario/bce/) avverte che la stretta sulle banche prevista dalla legge di bilancio comporta rischi per l'economia. Perché conta anche per te? Banche più colpite possono diventare più prudenti nel prestare denaro a famiglie e imprese.
 
 Il secondo punto riguarda il Superbonus. Sempre secondo l'ANSA, per la BCE la nuova norma aumenta l'incertezza giuridica e porta con sé il rischio di contenziosi.
 
