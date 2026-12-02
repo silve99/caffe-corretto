@@ -39,7 +39,7 @@ Le spiegazioni stanno in `src/data/glossario.json`, modificabili dal pannello; l
 
 ## Raccolta notizie
 
-`raccolta/raccogli.py` gira con GitHub Actions (ogni 30 minuti se GitHub ci riesce, e ogni mattina lanciato dalla redazione prima di scrivere) (`.github/workflows/raccolta.yml`).
+`raccolta/raccogli.py` gira con GitHub Actions (ogni 30 minuti se GitHub ci riesce, e ogni mattina quando la redazione pubblica il suo branch `caffe-AAAA-MM-GG`, prima di scrivere) (`.github/workflows/raccolta.yml`).
 Prende titoli e link da fonti gratuite (RSS e file GKG di GDELT, filtrati per testate e temi economici) (`raccolta/fonti.json`), toglie i doppioni, raggruppa le notizie
 uguali, assegna un punteggio e salva tutto nel branch **`dati`**:
 
