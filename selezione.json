@@ -1,8 +1,62 @@
 {
- "aggiornato": "2026-12-02T08:06:10.453901+00:00",
+ "aggiornato": "2026-12-02T08:08:20.099328+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 150,
+ "notizie_considerate": 169,
  "gruppi": [
+  {
+   "id": "490b20421898a602",
+   "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+   "punteggio": 14.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 6,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.nigeriasun.com/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "nigeriasun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.chinanationalnews.com/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "chinanationalnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.afghanistannews.net/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "afghanistannews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.arabherald.com/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "arabherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.iranherald.com/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "iranherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike",
+     "url": "http://www.newyorkstatesman.com/news/279478733/rbi-mpc-begins-three-day-review-amid-divided-calls-for-25-50-bps-rate-hike",
+     "fonte": "newyorkstatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "2e31e5c2fb225c57",
    "titolo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -25,6 +79,82 @@
    ]
   },
   {
+   "id": "2629a5dfe82972b8",
+   "titolo": "MCX Gold rates crash from  ₹1.8 lakh in Jan to  ₹1.25 lakh/10 gms. Can it fall below  ₹1 lakh? What 50 yrs of history say?",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "MCX Gold rates crash from  ₹1.8 lakh in Jan to  ₹1.25 lakh/10 gms. Can it fall below  ₹1 lakh? What 50 yrs of history say?",
+     "url": "https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a00cd45914d4c76f",
+   "titolo": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+     "url": "https://www.933thedrive.com/2026/12/01/analysis-bank-of-japan-faces-pressure-on-messaging-rate-hike-plans-from-hawkish-fed-and-strong-dollar/",
+     "fonte": "933thedrive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e981a29f4d654ae7",
+   "titolo": "Gold, silver prices: Strong dollar, US rate hike bets trigger selling; expert shares key levels",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices: Strong dollar, US rate hike bets trigger selling; expert shares key levels",
+     "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-strong-dollar-us-rate-hike-bets-trigger-selling-expert-shares-key-levels-570658-2026-12-02",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1adadf3daee42734",
+   "titolo": "President Donald Trump claims tariffs are bringing record historic investment into the United States",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "President Donald Trump claims tariffs are bringing record historic investment into the United States",
+     "url": "https://dailytimes.com.pk/1590148/president-donald-trump-claims-tariffs-are-bringing-record-historic-investment-into-the-united-states/",
+     "fonte": "dailytimes.com.pk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8dc23ec50a793537",
    "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
    "punteggio": 4.6,
@@ -38,6 +168,82 @@
      "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
      "url": "https://www.irishtimes.com/business/2026/12/01/ecbs-lagarde-set-to-be-appointed-chair-of-world-economic-forum/",
      "fonte": "irishtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "45559b569d938cb0",
+   "titolo": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+     "url": "https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3a3c5c3360bd9f5e",
+   "titolo": "Why Warren Buffett never invested in gold and Bitcoin, called the cryptocurrency 'rat poison squared'",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Why Warren Buffett never invested in gold and Bitcoin, called the cryptocurrency 'rat poison squared'",
+     "url": "https://www.moneycontrol.com/news/business/markets/why-warren-buffett-never-invested-in-gold-and-bitcoin-called-the-cryptocurrency-rat-poison-squared-14093698.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "44a6bfc8672972e6",
+   "titolo": "Treasury Secretary wants to stop a big rate hike on December 9th.",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Treasury Secretary wants to stop a big rate hike on December 9th.",
+     "url": "https://www.investmentwatchblog.com/treasury-secretary-wants-to-stop-a-big-rate-hike-on-december-9th/",
+     "fonte": "investmentwatchblog.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "35716c6094019149",
+   "titolo": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+     "url": "https://www.texarkanagazette.com/news/2026/dec/01/nvidia-and-other-ai-stocks-recover-more-of-their/",
+     "fonte": "texarkanagazette.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -169,6 +375,25 @@
    ]
   },
   {
+   "id": "1c369c9c96efbf81",
+   "titolo": "Need To Know Hampshire, Dorset and the IoW - The 'oil trick' costing private car sellers thousands",
+   "punteggio": 1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Need To Know Hampshire, Dorset and the IoW - The 'oil trick' costing private car sellers thousands",
+     "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pqs4xc",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7dd011eb8c8123e5",
    "titolo": "GreenPointe Holdings completes acquisition of Treasure Cay",
    "punteggio": 1.0,
@@ -207,6 +432,25 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "af932f8a036f16d7",
+   "titolo": "Senate Democrats move to curb Iran war funds as oil slips past blockade",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Senate Democrats move to curb Iran war funds as oil slips past blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
@@ -342,6 +586,44 @@
    ]
   },
   {
+   "id": "1ff067fda72b01eb",
+   "titolo": "Women behind the lens: 'It shows what it means to be young in Nigeria, striving despite the odds' | Global development",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Women behind the lens: 'It shows what it means to be young in Nigeria, striving despite the odds' | Global development",
+     "url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3f561306592c1e38",
+   "titolo": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "97aa967e8bc1e988",
    "titolo": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
    "punteggio": 0.0,
@@ -359,6 +641,25 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "92afbf1549d6b66f",
+   "titolo": "EVs outsell petrol cars in EU over a full year for the first time",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "EVs outsell petrol cars in EU over a full year for the first time",
+     "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
