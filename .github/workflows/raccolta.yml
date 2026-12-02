@@ -2,7 +2,13 @@ name: Raccolta notizie
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # ogni 30 minuti (minuti sfalsati per evitare le code delle ore piene)
+    # In pratica GitHub fa partire questi orari solo 2-3 volte al giorno. Per avere dati freschi
+    # alle 06:30 la redazione del mattino fa partire la raccolta da sola prima di scrivere,
+    # pubblicando il suo branch caffe-AAAA-MM-GG (vedi "push" qui sotto e redazione/ISTRUZIONI.md, sezione 1).
+    - cron: "7,37 * * * *"   # ogni 30 minuti, se GitHub ci riesce
+    - cron: "23,41 2,3 * * *" # rete di sicurezza in più prima del caffè (circa 03:20-04:40 di Roma)
+  push:
+    branches: ["caffe-*"]   # la redazione del mattino pubblica il suo branch: raccolta subito
   workflow_dispatch:
   pull_request:
     paths: ["raccolta/**", ".github/workflows/raccolta.yml"]

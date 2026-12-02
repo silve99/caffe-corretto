@@ -5,7 +5,19 @@ Le modifica solo Daniele, o Claude su sua richiesta.
 
 ## 1. Da dove prendere le notizie
 
-Tutto è nel branch `dati` del repository (aggiornato ogni 30 minuti):
+Tutto è nel branch `dati` del repository. La raccolta automatica di GitHub dovrebbe girare ogni 30 minuti, ma in pratica GitHub la fa partire solo 2-3 volte al giorno: per questo **la raccolta la lanci tu, ogni mattina, prima di leggere i dati** (decisione di Daniele del 02/12/2026, dopo un caffè uscito con notizie vecchie di 18 ore).
+
+**Prima di scaricare il branch `dati`**, fai così:
+
+1. Crea subito il branch `caffe-AAAA-MM-GG` (data di oggi) da `main`, senza modifiche, e fai push (`git push -u origin caffe-AAAA-MM-GG`). Il push fa partire da solo la raccolta su GitHub (`raccolta.yml`, evento `push`). Gli articoli li aggiungerai a questo stesso branch più tardi.
+2. Ogni 20-30 secondi controlla l'ultima esecuzione:
+   `gh api "repos/silve99/caffe-corretto/actions/workflows/raccolta.yml/runs?per_page=1" --jq '.workflow_runs[0] | [.event,.head_branch,.created_at,.status,.conclusion] | @tsv'`
+   finché quella del tuo branch, creata dopo il push, risulta `completed` (di solito meno di un minuto; aspetta al massimo 8 minuti).
+3. Se dopo 2 minuti non è partita nessuna esecuzione, o è fallita, prova a lanciarla a mano una volta: `gh api -X POST repos/silve99/caffe-corretto/actions/workflows/raccolta.yml/dispatches -f ref=main`. Se non si può o va male, prosegui con i dati che ci sono e scrivilo nella pull request.
+4. Non provare a raccogliere le notizie dalla tua sessione: la sua rete non raggiunge le fonti.
+5. Solo ora scarica il branch `dati` e controlla in `stato.json` l'ora dell'ultima raccolta (`eseguito`): deve essere di meno di 30 minuti fa. Scrivi nella pull request l'ora della raccolta usata (ora di Roma). Se è più vecchia, sii ancora più prudente e non presentare come "ieri sera" fatti che non lo sono.
+
+Nel branch `dati` trovi:
 
 - `selezione.json`: gruppi di notizie delle ultime 26 ore, già ordinati per `punteggio`.
   `verificata: true` = fonte ufficiale (Fed, BCE, comunicato della società) oppure almeno 2 testate indipendenti.
@@ -103,7 +115,7 @@ Aiuta i lettori che partono da zero e fa salire le guide su Google.
 Daniele ha deciso (23/11/2026) che Claude revisiona e pubblica da solo: alle 05:20 lui non può approvare.
 Dal 01/12/2026 l'unione la fa il workflow GitHub **Pubblica** (`.github/workflows/pubblica.yml`): tu non unisci la pull request.
 
-1. Crea il branch `caffe-AAAA-MM-GG` e fai commit degli articoli. **Non aprire ancora la pull request.**
+1. Sul branch `caffe-AAAA-MM-GG` (già creato all'inizio, sezione 1) fai commit degli articoli. **Non aprire ancora la pull request.**
 2. **Revisione**, prima di aprire la pull request: rileggi ogni articolo da capo come un caporedattore severo, con i dati sotto mano:
    - ogni numero confrontato uno per uno con `mercati/ultimo.json` o con il titolo della fonte citata;
    - ogni fatto presente in una fonte verificata dell'elenco `fonti`;
