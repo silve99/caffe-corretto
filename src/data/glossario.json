@@ -504,6 +504,21 @@
       "id": "nft",
       "termine": "NFT",
       "spiegazione": "Token non fungibile: un certificato digitale unico registrato su una blockchain, legato per esempio a un'opera d'arte o a un biglietto."
+    },
+    {
+      "id": "bene-rifugio",
+      "termine": "Bene rifugio",
+      "spiegazione": "Attività che i risparmiatori cercano nei momenti di paura sui mercati, come l'oro, perché ritenuta capace di conservare valore meglio di altre."
+    },
+    {
+      "id": "etc",
+      "termine": "ETC",
+      "spiegazione": "Exchange Traded Commodity: titolo quotato in Borsa che segue il prezzo di una materia prima, come l'oro. Non è un fondo ma un titolo emesso da una società."
+    },
+    {
+      "id": "oncia",
+      "termine": "Oncia",
+      "spiegazione": "Unità di peso usata per i metalli preziosi: un'oncia troy vale circa 31,1 grammi. Il prezzo dell'oro si indica in dollari per oncia."
     }
   ]
 }
