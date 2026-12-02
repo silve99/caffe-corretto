@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-02T08:08:20.099328+00:00",
+ "aggiornato": "2026-12-02T08:13:15.026264+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 169,
+ "notizie_considerate": 186,
  "gruppi": [
   {
    "id": "490b20421898a602",
@@ -79,6 +79,48 @@
    ]
   },
   {
+   "id": "16b1d23202961134",
+   "titolo": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps - Ultima ora",
+   "punteggio": 7.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps_f7d08602-db0e-4605-83c1-869339a1252a.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps",
+     "url": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Intesa: Antitrust autorizza con condizioni acquisizione Mps",
+     "url": "https://www.ilsole24ore.com/art/intesa-antitrust-autorizza-condizioni-acquisizione-mps-AJ3IRJZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps_9fc12486-c7d2-4eeb-8879-1e5e554d673e.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "2629a5dfe82972b8",
    "titolo": "MCX Gold rates crash from  ₹1.8 lakh in Jan to  ₹1.25 lakh/10 gms. Can it fall below  ₹1 lakh? What 50 yrs of history say?",
    "punteggio": 7.0,
@@ -111,6 +153,25 @@
      "titolo": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
      "url": "https://www.933thedrive.com/2026/12/01/analysis-bank-of-japan-faces-pressure-on-messaging-rate-hike-plans-from-hawkish-fed-and-strong-dollar/",
      "fonte": "933thedrive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "369830610dbe121e",
+   "titolo": "Dalla Bce al debito comune | Bruxelles si protegge dal pericolo degli elettori",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dalla Bce al debito comune | Bruxelles si protegge dal pericolo degli elettori",
+     "url": "https://www.zazoom.it/2026-12-02/dalla-bce-al-debito-comune-bruxelles-si-protegge-dal-pericolo-degli-elettori/20003233/",
+     "fonte": "zazoom.it",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -155,6 +216,25 @@
    ]
   },
   {
+   "id": "890e86cc160cd3b8",
+   "titolo": "Borsa, Asia in rialzo grazie all'AI. Petrolio su",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa, Asia in rialzo grazie all'AI. Petrolio su",
+     "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-mercoledi-2-dicembre-2026-AJRULGZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8dc23ec50a793537",
    "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
    "punteggio": 4.6,
@@ -189,6 +269,62 @@
      "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e070286694d97164",
+   "titolo": "Stellantis, nonostante i fermi produttivi vendite in linea, da inizio anno +11% - Industria e Analisi",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Stellantis, nonostante i fermi produttivi vendite in linea, da inizio anno +11% - Industria e Analisi",
+     "url": "https://www.ansa.it/canale_motori/notizie/industria_analisi/2026/12/01/stellantis-nonostante-i-fermi-produttivi-vendite-in-linea-da-inizio-anno-11_4ff165bd-f24a-42c1-bbed-f1258e3a30a4.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stellantis, nonostante i fermi produttivi vendite in linea, da inizio anno +11%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/stellantis-nonostante-i-fermi-produttivi-vendite-in-linea-da-inizio-anno-11_055bdb09-a736-420e-a5d2-c9df16a18954.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "295b7718f448b74b",
+   "titolo": "Leapmotor (Stellantis), quota del 14,4% nel mercato delle elettriche - Industria e Analisi",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-02T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Leapmotor (Stellantis), quota del 14,4% nel mercato delle elettriche - Industria e Analisi",
+     "url": "https://www.ansa.it/canale_motori/notizie/industria_analisi/2026/12/01/leapmotor-stellantis-quota-del-144-nel-mercato-delle-elettriche_8d34af5d-31fb-4960-bf34-ea88a54f0f3d.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Leapmotor (Stellantis), quota del 14,4% nel mercato delle elettriche",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/leapmotor-stellantis-quota-del-144-nel-mercato-delle-elettriche_e2a87c02-8305-46da-af3a-05056ac963ff.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
     }
    ]
   },
@@ -250,6 +386,63 @@
    ]
   },
   {
+   "id": "cb030abd60af5785",
+   "titolo": "Dem, 'Trump chiese una donazione a Nvidia per la ballroom' - Nord America",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Dem, 'Trump chiese una donazione a Nvidia per la ballroom' - Nord America",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/dem-trump-chiese-una-donazione-a-nvidia-per-la-ballroom_2862f993-6c77-467f-b373-5075d1f86d7d.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "de5c0c1121b4301a",
+   "titolo": "Nvidia, Huang al Congresso: i nostri chip introdotti illegamente in Cina. Vance mi ha chiesto di tornare",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia, Huang al Congresso: i nostri chip introdotti illegamente in Cina. Vance mi ha chiesto di tornare",
+     "url": "https://www.ilsole24ore.com/art/nvidia-huang-congresso-nostri-chip-introdotti-illegamente-cina-vance-mi-ha-chiesto-tornare-AJ8ASHZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3544241e34c6495d",
+   "titolo": "Borsa: Europa verso avvio debole, riflettori ancora puntati sui tech",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Europa verso avvio debole, riflettori ancora puntati sui tech",
+     "url": "https://www.ilsole24ore.com/art/borsa-europa-avvio-debole-riflettori-ancora-puntati-tech-AJbowJZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b749eea11c91cc46",
    "titolo": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
    "punteggio": 2.5,
@@ -263,6 +456,129 @@
      "titolo": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
      "url": "https://www.business-standard.com/finance/news/top-economists-expect-bigger-rate-hike-by-rbi-in-dec-on-growth-inflation-126120100440_1.html",
      "fonte": "business-standard.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a73e24dd300d5fc6",
+   "titolo": "Il gas scende sotto quota 83 euro sulla piazza Ttf di Amsterdam - Ultima ora",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Il gas scende sotto quota 83 euro sulla piazza Ttf di Amsterdam - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/il-gas-scende-sotto-quota-83-euro-sulla-piazza-ttf-di-amsterdam_a03d0cea-a5a2-4d39-8456-674e76f3fdae.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Il gas scende sotto quota 83 euro sulla piazza Ttf di Amsterdam",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/il-gas-scende-sotto-quota-83-euro-sulla-piazza-ttf-di-amsterdam_2b056d95-66c9-4cd1-9419-9b6c8b4f17e9.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "1dc7096ed96b0a0e",
+   "titolo": "Mercati: si è spento a 96 anni Warren Buffett, \"l'oracolo di Omaha\"",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Mercati: si è spento a 96 anni Warren Buffett, \"l'oracolo di Omaha\"",
+     "url": "https://www.ilsole24ore.com/art/mercati-si-e-spento-96-anni-warren-buffett-l-oracolo-omaha-AJVqlIZC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3e2de745bdafd2db",
+   "titolo": "Warren Buffett, il miliardario che sapeva aspettare: i trionfi, gli errori e le lezioni dell'Oracolo di Omaha",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Warren Buffett, il miliardario che sapeva aspettare: i trionfi, gli errori e le lezioni dell'Oracolo di Omaha",
+     "url": "https://www.corriere.it/economia/finanza/26_dicembre_02/warren-buffett-il-miliardario-che-sapeva-aspettare-i-trionfi-gli-errori-e-le-lezioni-dell-oracolo-di-omaha-6c570525-f6e4-4158-a1f3-aed31b556xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "48ea18f8d9807c0b",
+   "titolo": "Pensioni minime 2027, l'aumento si ferma a 11 euro al mese: ecco il perché e chi riguarda",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Pensioni minime 2027, l'aumento si ferma a 11 euro al mese: ecco il perché e chi riguarda",
+     "url": "https://www.corriere.it/economia/pensioni/26_dicembre_02/pensioni-minime-2027-l-aumento-si-ferma-a-11-euro-al-mese-ecco-il-perche-e-chi-riguarda-304d61ea-9327-444c-a2f9-cbfaf0c53xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fe7a4e2046a58e58",
+   "titolo": "Santo Versace ricorda il fratello Gianni: «Aveva un carisma unico, lo ha pianto anche Lady D. Ora sogno un museo»",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Santo Versace ricorda il fratello Gianni: «Aveva un carisma unico, lo ha pianto anche Lady D. Ora sogno un museo»",
+     "url": "https://www.corriere.it/cronache/26_dicembre_02/santo-versace-intervista-gianni-3512f527-6a6e-4492-892a-90296b123xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "abc6d815b48daf3b",
+   "titolo": "Inditex: utile 9 mesi +7,8% su anno a circa 5 mld, fatturato +8,4% a 30,5 mld",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-02T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Inditex: utile 9 mesi +7,8% su anno a circa 5 mld, fatturato +8,4% a 30,5 mld",
+     "url": "https://www.ilsole24ore.com/art/inditex-utile-9-mesi-78percento-anno-circa-5-mld-fatturato-84percento-305-mld-AJi8MJZC",
+     "fonte": "Il Sole 24 Ore",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -962,278 +1278,6 @@
     {
      "titolo": "Home equity loan and HELOC rates: Dec. 1, 2026",
      "url": "https://fortune.com/article/home-equity-rates-12-01-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3fafff78b8d8038f",
-   "titolo": "Current refi mortgage rates report for Dec. 1, 2026",
-   "punteggio": -1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-01T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Current refi mortgage rates report for Dec. 1, 2026",
-     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-01-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Mortgage rates today, Dec. 1, 2026",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-01-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current ARM mortgage rates report for Dec. 1, 2026",
-     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-01-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3c8ca91631027aeb",
-   "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T08:33:00+00:00",
-   "link": [
-    {
-     "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
-     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953703.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
-     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f7c49a619e122c64",
-   "titolo": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of Congress",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-01T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of Congress",
-     "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "007cb75264b3ef93",
-   "titolo": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
-   "punteggio": -3.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
-     "url": "https://www.prnewswire.com/news-releases/ifg-brings-on-220-million-in-client-assets-with-firms-from-lpl-and-cambridge-302950913.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "076df92fdc212712",
-   "titolo": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
-   "punteggio": -3.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
-     "url": "https://www.prnewswire.com/news-releases/kucoin-marks-one-year-of-security-guard-with-us2-07-billion-in-user-funds-protected-302953465.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a97591331220807c",
-   "titolo": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
-   "punteggio": -3.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
-     "url": "https://www.prnewswire.com/news-releases/ilikos-launches-advanced-investment-intelligence-advisory-solutions-302932737.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "54046b2553f793a5",
-   "titolo": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
-   "punteggio": -3.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T09:59:00+00:00",
-   "link": [
-    {
-     "titolo": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
-     "url": "https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "61726cbfc24610b9",
-   "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T09:03:00+00:00",
-   "link": [
-    {
-     "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
-     "url": "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953730.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
-     "url": "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953712.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4798db7cd1c8a181",
-   "titolo": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
-     "url": "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "100dcb3c4799bdec",
-   "titolo": "The North Carolina Railroad Company Invests $150,000 in Rail Infrastructure to Support JBB Packaging's Expansion in Halifax County",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The North Carolina Railroad Company Invests $150,000 in Rail Infrastructure to Support JBB Packaging's Expansion in Halifax County",
-     "url": "https://www.prnewswire.com/news-releases/the-north-carolina-railroad-company-invests-150-000-in-rail-infrastructure-to-support-jbb-packagings-expansion-in-halifax-county-302953143.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8dfc312cd5afbf8b",
-   "titolo": "School trips should be exempt from tourist tax, say charities",
-   "punteggio": -4.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-01T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "School trips should be exempt from tourist tax, say charities",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrn3ykgdwo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "02ad2516b53da8b8",
-   "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
-   "punteggio": -4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-01T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
-     "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
      "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
