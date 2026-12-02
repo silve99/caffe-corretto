@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Raccolta notizie di Caffè Corretto.
 
-Gira ogni 30 minuti su GitHub Actions. Scarica titoli e link da fonti gratuite
+Gira su GitHub Actions (cron ogni 30 minuti, più il lancio della redazione del mattino). Scarica titoli e link da fonti gratuite
 (RSS istituzionali e comunicati, GDELT) e alcuni dati di mercato (BCE, CoinGecko),
 toglie i doppioni, raggruppa le notizie uguali, assegna un punteggio di rilevanza
 e scrive tutto in una cartella di dati (il branch `dati` del repository).

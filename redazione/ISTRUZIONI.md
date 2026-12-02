@@ -5,7 +5,19 @@ Le modifica solo Daniele, o Claude su sua richiesta.
 
 ## 1. Da dove prendere le notizie
 
-Tutto è nel branch `dati` del repository (aggiornato ogni 30 minuti):
+Tutto è nel branch `dati` del repository. La raccolta automatica di GitHub dovrebbe girare ogni 30 minuti, ma in pratica GitHub la fa partire solo 2-3 volte al giorno: per questo **la raccolta la lanci tu, ogni mattina, prima di leggere i dati** (decisione di Daniele del 02/12/2026, dopo un caffè uscito con notizie vecchie di 18 ore).
+
+**Prima di scaricare il branch `dati`**, fai così:
+
+1. Lancia la raccolta: `gh api -X POST repos/silve99/caffe-corretto/actions/workflows/raccolta.yml/dispatches -f ref=main`
+2. Ogni 20-30 secondi controlla l'ultima esecuzione:
+   `gh api "repos/silve99/caffe-corretto/actions/workflows/raccolta.yml/runs?per_page=1" --jq '.workflow_runs[0] | [.event,.created_at,.status,.conclusion] | @tsv'`
+   finché quella `workflow_dispatch` creata dopo il tuo lancio risulta `completed` (di solito meno di un minuto; aspetta al massimo 8 minuti).
+3. Se il lancio viene rifiutato, fallisce o non finisce in tempo, riprova una volta. Se va male di nuovo, prosegui con i dati che ci sono e scrivilo nella pull request.
+4. Non provare a raccogliere le notizie dalla tua sessione: la sua rete non raggiunge le fonti.
+5. Solo ora scarica il branch `dati` e controlla in `stato.json` l'ora dell'ultima raccolta (`eseguito`): deve essere di meno di 30 minuti fa. Scrivi nella pull request l'ora della raccolta usata (ora di Roma). Se è più vecchia, sii ancora più prudente e non presentare come "ieri sera" fatti che non lo sono.
+
+Nel branch `dati` trovi:
 
 - `selezione.json`: gruppi di notizie delle ultime 26 ore, già ordinati per `punteggio`.
   `verificata: true` = fonte ufficiale (Fed, BCE, comunicato della società) oppure almeno 2 testate indipendenti.
