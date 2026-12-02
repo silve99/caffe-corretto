@@ -1,31 +1,33 @@
 {
- "aggiornato": "2026-12-01T10:09:03.701660+00:00",
+ "aggiornato": "2026-12-02T08:06:10.453901+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 152,
+ "notizie_considerate": 150,
  "gruppi": [
   {
-   "id": "683ee3e2a05c2579",
-   "titolo": "Credit card and auto loan delinquency rates are close to their Great Recession peak. Is the Fed fighting the *wrong kind* of inflation?",
-   "punteggio": 9.4,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "2e31e5c2fb225c57",
+   "titolo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "punteggio": 8.8,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-01T21:00:00+00:00",
    "link": [
     {
-     "titolo": "Credit card and auto loan delinquency rates are close to their Great Recession peak. Is the Fed fighting the *wrong kind* of inflation?",
-     "url": "https://www.investmentwatchblog.com/is-the-fed-fighting-the-wrong-kind-of-inflation/",
-     "fonte": "investmentwatchblog.com",
+     "titolo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "fonte": "Federal Reserve",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "8dc23ec50a793537",
    "titolo": "ECB's Lagarde set to be appointed chair of World Economic Forum   – The Irish Times",
-   "punteggio": 9.0,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +46,7 @@
   {
    "id": "b749eea11c91cc46",
    "titolo": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
-   "punteggio": 6.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -61,30 +63,9 @@
    ]
   },
   {
-   "id": "35e83c3831ea1149",
-   "titolo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "punteggio": 6.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-11-30T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "567747fb0ac750ea",
    "titolo": "Crisil lifts India's FY27 GDP growth forecast to 7.3%; warns of inflation, weather headwinds",
-   "punteggio": 6.0,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -103,7 +84,7 @@
   {
    "id": "a98b4678df73bead",
    "titolo": "Bitcoin loses $350 billion in a month: Five factors behind its worst sell off in four years",
-   "punteggio": 6.0,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -122,7 +103,7 @@
   {
    "id": "0dfe11361d2ee9d6",
    "titolo": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
-   "punteggio": 5.9,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -148,7 +129,7 @@
   {
    "id": "12cbbc0f6272fc2c",
    "titolo": "Piero Cipollone: Interview with The Banker",
-   "punteggio": 5.6,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -163,39 +144,167 @@
      "fonte": "Banca Centrale Europea",
      "solo_verifica": false,
      "via": null
-    },
+    }
+   ]
+  },
+  {
+   "id": "9e2ff110001de206",
+   "titolo": "Rocket Companies Set to Join S&P 500",
+   "punteggio": 1.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:47:00+00:00",
+   "link": [
     {
-     "titolo": "Piero Cipollone: Interview with The Asian Banker",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-     "fonte": "Banca Centrale Europea",
+     "titolo": "Rocket Companies Set to Join S&P 500",
+     "url": "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
     }
    ]
   },
   {
-   "id": "16d6cfe06eb9491e",
-   "titolo": "Euro-area households report higher perceived inflation in ECB survey",
-   "punteggio": 5.3,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "7dd011eb8c8123e5",
+   "titolo": "GreenPointe Holdings completes acquisition of Treasure Cay",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T20:45:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:11:00+00:00",
    "link": [
     {
-     "titolo": "Euro-area households report higher perceived inflation in ECB survey",
-     "url": "https://www.newdelhitimes.com/ecb-consumer-expectations-october-2026/",
-     "fonte": "newdelhitimes.com",
+     "titolo": "GreenPointe Holdings completes acquisition of Treasure Cay",
+     "url": "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d882cdfbce4e83d5",
+   "titolo": "From Landing in China to Connecting the World: Why Shanghai Pudong Has Become a Win-Win Partner for Enterprises",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T07:49:00+00:00",
+   "link": [
+    {
+     "titolo": "From Landing in China to Connecting the World: Why Shanghai Pudong Has Become a Win-Win Partner for Enterprises",
+     "url": "https://www.prnewswire.com/news-releases/from-landing-in-china-to-connecting-the-world-why-shanghai-pudong-has-become-a-win-win-partner-for-enterprises-302955137.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "22696bf990255839",
+   "titolo": "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T07:06:00+00:00",
+   "link": [
+    {
+     "titolo": "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy",
+     "url": "https://www.prnewswire.com/news-releases/bci-sonics-announces-nearly-us42-million-in-cumulative-funding-outlines-neuroai-strategy-302955059.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ac034262279996a3",
+   "titolo": "Platcorp Group wins Excellence in Financial Inclusion at the 2026 Finovate Awards",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T06:35:00+00:00",
+   "link": [
+    {
+     "titolo": "Platcorp Group wins Excellence in Financial Inclusion at the 2026 Finovate Awards",
+     "url": "https://www.prnewswire.com/news-releases/platcorp-group-wins-excellence-in-financial-inclusion-at-the-2026-finovate-awards-302955013.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Platcorp Group wins Excellence in Financial Inclusion at the 2026 Finovate Awards",
+     "url": "https://www.prnewswire.com/news-releases/platcorp-group-wins-excellence-in-financial-inclusion-at-the-2026-finovate-awards-302955009.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "19948be53583702e",
+   "titolo": "Stronger Revenues Support ASEAN+3 Fiscal Response as Financing Conditions Diverge",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T06:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Stronger Revenues Support ASEAN+3 Fiscal Response as Financing Conditions Diverge",
+     "url": "https://www.prnewswire.com/news-releases/stronger-revenues-support-asean3-fiscal-response-as-financing-conditions-diverge-302954765.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "583dbc6b32776732",
+   "titolo": "Coventry erweitert das LILY-Finanzierungsprogramm auf 1,25 Milliarden US-Dollar an lebensversicherungsgestützten Finanzierungen",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T06:03:00+00:00",
+   "link": [
+    {
+     "titolo": "Coventry erweitert das LILY-Finanzierungsprogramm auf 1,25 Milliarden US-Dollar an lebensversicherungsgestützten Finanzierungen",
+     "url": "https://www.prnewswire.com/news-releases/coventry-erweitert-das-lily-finanzierungsprogramm-auf-1-25-milliarden-us-dollar-an-lebensversicherungsgestutzten-finanzierungen-302954966.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "7f1b1c22075b6091",
    "titolo": "U.S. Bitcoin Products Record $6.2 Billion in Outflows as NEAR Draws $7.7 Million",
-   "punteggio": 5.0,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -212,9 +321,93 @@
    ]
   },
   {
+   "id": "513e4f711731b66e",
+   "titolo": "Berlin Heals schließt Finanzierung über 38 Millionen US-Dollar ab",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T03:40:00+00:00",
+   "link": [
+    {
+     "titolo": "Berlin Heals schließt Finanzierung über 38 Millionen US-Dollar ab",
+     "url": "https://www.prnewswire.com/news-releases/berlin-heals-schlieWt-finanzierung-uber-38-millionen-us-dollar-ab-302954793.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "97aa967e8bc1e988",
+   "titolo": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T03:14:00+00:00",
+   "link": [
+    {
+     "titolo": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
+     "url": "https://www.prnewswire.com/news-releases/paamc-hk-earns-biamac-recommendations-for-sixth-consecutive-year-underscoring-investment-expertise-302954778.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f2daeb85f11fb636",
+   "titolo": "KuCoin Deepens Its Commitment to Australia, Bringing Its Community Together Through Music at CryptoCon Sydney",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "KuCoin Deepens Its Commitment to Australia, Bringing Its Community Together Through Music at CryptoCon Sydney",
+     "url": "https://www.prnewswire.com/news-releases/kucoin-deepens-its-commitment-to-australia-bringing-its-community-together-through-music-at-cryptocon-sydney-302954703.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "a38dbc87b59d1514",
+   "titolo": "TriStar Bank Helps Package Opportunity With Box Printing Sponsorship for The King's Daughters' School",
+   "punteggio": -0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T01:30:00+00:00",
+   "link": [
+    {
+     "titolo": "TriStar Bank Helps Package Opportunity With Box Printing Sponsorship for The King's Daughters' School",
+     "url": "https://www.prnewswire.com/news-releases/tristar-bank-helps-package-opportunity-with-box-printing-sponsorship-for-the-kings-daughters-school-302954632.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0d38075a58b50096",
    "titolo": "Eurozone growth outlook improves on AI investment, manufacturing demand: Lagarde",
-   "punteggio": 4.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -233,7 +426,7 @@
   {
    "id": "eee878f4d936d31d",
    "titolo": "Gujarat Alkalies shares rally 13% after company announces 26% stake acquisition in Clean Max Gangotri",
-   "punteggio": 4.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,7 +445,7 @@
   {
    "id": "27aabd0e0de69e22",
    "titolo": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk's influence",
-   "punteggio": 3.9,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -271,7 +464,7 @@
   {
    "id": "4ccf1fedb233baab",
    "titolo": "Petrol Price falls to Rs310, Diesel at Rs341 after first Rate Cut of this week",
-   "punteggio": 3.9,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -288,9 +481,177 @@
    ]
   },
   {
+   "id": "29b464ad4164a4e4",
+   "titolo": "NSV raises S$70 million in first close of inaugural fund to build next-gen biotech companies",
+   "punteggio": -0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "NSV raises S$70 million in first close of inaugural fund to build next-gen biotech companies",
+     "url": "https://www.prnewswire.com/news-releases/nsv-raises-s70-million-in-first-close-of-inaugural-fund-to-build-next-gen-biotech-companies-302951061.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "a843843147e48ea4",
+   "titolo": "DigitalTrust.com Names Kurt DeVries Chief Institutional Officer",
+   "punteggio": -0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T23:47:00+00:00",
+   "link": [
+    {
+     "titolo": "DigitalTrust.com Names Kurt DeVries Chief Institutional Officer",
+     "url": "https://www.prnewswire.com/news-releases/digitaltrustcom-names-kurt-devries-chief-institutional-officer-302954640.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "dd1103839b5aaf63",
+   "titolo": "RJA Asset Management is now Lutris Options Advisors",
+   "punteggio": -0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T23:29:00+00:00",
+   "link": [
+    {
+     "titolo": "RJA Asset Management is now Lutris Options Advisors",
+     "url": "https://www.prnewswire.com/news-releases/rja-asset-management-is-now-lutris-options-advisors-302954631.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "549232450e4838c1",
+   "titolo": "PayPal and Venmo Commit More Than $3.5 Million in Giving Tuesday Donation Matches",
+   "punteggio": -0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T23:12:00+00:00",
+   "link": [
+    {
+     "titolo": "PayPal and Venmo Commit More Than $3.5 Million in Giving Tuesday Donation Matches",
+     "url": "https://www.prnewswire.com/news-releases/paypal-and-venmo-commit-more-than-3-5-million-in-giving-tuesday-donation-matches-302954621.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "71ea8bda3cc42e35",
+   "titolo": "Monarch Landing and Sedgebrook Senior Living Communities Join HumanGood",
+   "punteggio": -0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:29:00+00:00",
+   "link": [
+    {
+     "titolo": "Monarch Landing and Sedgebrook Senior Living Communities Join HumanGood",
+     "url": "https://www.prnewswire.com/news-releases/monarch-landing-and-sedgebrook-senior-living-communities-join-humangood-302954590.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7963e6744e6598bf",
+   "titolo": "Huntington Bancshares Incorporated to Present at the Goldman Sachs 2026 Financial Services Conference",
+   "punteggio": -1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:20:00+00:00",
+   "link": [
+    {
+     "titolo": "Huntington Bancshares Incorporated to Present at the Goldman Sachs 2026 Financial Services Conference",
+     "url": "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-to-present-at-the-goldman-sachs-2026-financial-services-conference-302954584.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5f97cd22a56e025f",
+   "titolo": "BingX VIP Launches Exclusive 2026 Year-End Gift Initiative",
+   "punteggio": -1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:04:00+00:00",
+   "link": [
+    {
+     "titolo": "BingX VIP Launches Exclusive 2026 Year-End Gift Initiative",
+     "url": "https://www.prnewswire.com/news-releases/bingx-vip-launches-exclusive-2026-year-end-gift-initiative-302954574.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4d18c8c8cf0a161f",
+   "titolo": "Highland Opportunities and Income Fund Announces the Regular Monthly Distribution",
+   "punteggio": -1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-01T22:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Highland Opportunities and Income Fund Announces the Regular Monthly Distribution",
+     "url": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "b3ba490a7b167f74",
    "titolo": "Home equity loan and HELOC rates: Dec. 1, 2026",
-   "punteggio": 2.9,
+   "punteggio": -1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +670,7 @@
   {
    "id": "3fafff78b8d8038f",
    "titolo": "Current refi mortgage rates report for Dec. 1, 2026",
-   "punteggio": 2.9,
+   "punteggio": -1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -342,7 +703,7 @@
   {
    "id": "3c8ca91631027aeb",
    "titolo": "Trading in SKF Vertevo's shares commences today on Nasdaq Stockholm",
-   "punteggio": 2.7,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -368,49 +729,9 @@
    ]
   },
   {
-   "id": "43fe13768861dd0e",
-   "titolo": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall.  Stock price below MA target.",
-   "punteggio": 2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia board reportedly puts major changes on hold as GPU rental rates fall.  Stock price below MA target.",
-     "url": "https://investinglive.com/stocks/nvidia-board-reportedly-puts-major-changes-on-hold-as-gpu-rental-rates-fall-stock-price-below-ma-target/",
-     "fonte": "investinglive.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "219ffce60b96bc31",
-   "titolo": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
-   "punteggio": 2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T19:53:00+00:00",
-   "link": [
-    {
-     "titolo": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
-     "url": "https://www.prnewswire.com/news-releases/buybacks-are-booming-advisorshares-sure-etf-outpaced-the-sp-500-by-10-percentage-points-through-october-302952977.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "f7c49a619e122c64",
    "titolo": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of Congress",
-   "punteggio": 1.9,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -427,47 +748,9 @@
    ]
   },
   {
-   "id": "2ec22c7a27ed2f8d",
-   "titolo": "Wall Street climbs; Alphabet and other AI stocks rebound",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street climbs; Alphabet and other AI stocks rebound",
-     "url": "http://www.kitco.com/news/off-the-wire/2026-11-30/wall-street-climbs-alphabet-and-other-ai-stocks-rebound",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3ceeb411f0c98c63",
-   "titolo": "Tesla-SpaceX merger talks: What investors should know",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla-SpaceX merger talks: What investors should know",
-     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "007cb75264b3ef93",
    "titolo": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
-   "punteggio": 1.0,
+   "punteggio": -3.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -488,7 +771,7 @@
   {
    "id": "076df92fdc212712",
    "titolo": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
-   "punteggio": 1.0,
+   "punteggio": -3.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -509,7 +792,7 @@
   {
    "id": "a97591331220807c",
    "titolo": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
-   "punteggio": 1.0,
+   "punteggio": -3.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -530,7 +813,7 @@
   {
    "id": "54046b2553f793a5",
    "titolo": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
-   "punteggio": 1.0,
+   "punteggio": -3.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -551,7 +834,7 @@
   {
    "id": "61726cbfc24610b9",
    "titolo": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
-   "punteggio": 0.8,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -579,7 +862,7 @@
   {
    "id": "4798db7cd1c8a181",
    "titolo": "Aries Global Raises $500 Million from General Catalyst to Acquire Technology Businesses and Transform Them with AI",
-   "punteggio": 0.6,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -600,7 +883,7 @@
   {
    "id": "100dcb3c4799bdec",
    "titolo": "The North Carolina Railroad Company Invests $150,000 in Rail Infrastructure to Support JBB Packaging's Expansion in Halifax County",
-   "punteggio": 0.6,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -619,140 +902,9 @@
    ]
   },
   {
-   "id": "b467ec7922663953",
-   "titolo": "Law firm that beat Trump's 'liberation day' tariffs weighs new suit",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Law firm that beat Trump's 'liberation day' tariffs weighs new suit",
-     "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5de9a7f01b542fdc",
-   "titolo": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
-     "url": "https://www.prnewswire.com/news-releases/brixmor-property-group-announces-fourth-quarter-2026-earnings-release-and-teleconference-dates-302953000.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "38337054aa906eaa",
-   "titolo": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-     "url": "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6ac22187603a7879",
-   "titolo": "REI Nation Names The Uptown Agency as Agency of Record",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T20:56:00+00:00",
-   "link": [
-    {
-     "titolo": "REI Nation Names The Uptown Agency as Agency of Record",
-     "url": "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Move Concierge Names The Uptown Agency Its Agency of Record",
-     "url": "https://www.prnewswire.com/news-releases/move-concierge-names-the-uptown-agency-its-agency-of-record-302952983.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "105c06db863fa713",
-   "titolo": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T05:57:00+00:00",
-   "link": [
-    {
-     "titolo": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
-     "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "39cfc22ba9915919",
-   "titolo": "Victory Square Technologies Reports $90.2 Million in Revenue Through Nine Months of 2026, Including $37.2 Million in Q3",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T05:36:00+00:00",
-   "link": [
-    {
-     "titolo": "Victory Square Technologies Reports $90.2 Million in Revenue Through Nine Months of 2026, Including $37.2 Million in Q3",
-     "url": "https://www.prnewswire.com/news-releases/victory-square-technologies-reports-90-2-million-in-revenue-through-nine-months-of-2026--including-37-2-million-in-q3--302953477.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "8dfc312cd5afbf8b",
    "titolo": "School trips should be exempt from tourist tax, say charities",
-   "punteggio": 0.0,
+   "punteggio": -4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -769,58 +921,9 @@
    ]
   },
   {
-   "id": "03889755ff37d84b",
-   "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
-   "punteggio": 0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T05:24:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
-     "url": "https://www.prnewswire.com/news-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abuse-302953467.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Binance vows global crackdown on organised gangs profiting from child sexual abuse.",
-     "url": "https://www.prnewswire.com/news-releases/binance-vows-global-crackdown-on-organised-gangs-profiting-from-child-sexual-abuse-302953431.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "06c4458071469a77",
-   "titolo": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T05:01:00+00:00",
-   "link": [
-    {
-     "titolo": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
-     "url": "https://www.prnewswire.com/news-releases/spire-inc-announces-pricing-of-450-million-of-convertible-senior-notes-offering-302953429.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "02ad2516b53da8b8",
    "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
-   "punteggio": -0.1,
+   "punteggio": -4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -831,445 +934,6 @@
      "titolo": "Michael Dell put $250 in 25 million Trump accounts. More than 90% of parents haven't claimed it",
      "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
      "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d57a60fb89732578",
-   "titolo": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T03:49:00+00:00",
-   "link": [
-    {
-     "titolo": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets",
-     "url": "https://www.prnewswire.com/news-releases/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australias-crypto-and-financial-services-markets-302953353.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e14f1a4b4f50cfb3",
-   "titolo": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302951938.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b1c2465a353c5c05",
-   "titolo": "CA Trust Litigator Michael Hackard Interviewed by The New Yorker; Article Cites The Hackard Pattern Atlas",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-01T00:57:00+00:00",
-   "link": [
-    {
-     "titolo": "CA Trust Litigator Michael Hackard Interviewed by The New Yorker; Article Cites The Hackard Pattern Atlas",
-     "url": "https://www.prnewswire.com/news-releases/ca-trust-litigator-michael-hackard-interviewed-by-the-new-yorker-article-cites-the-hackard-pattern-atlas-302953211.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "44da07cb4c0c9d71",
-   "titolo": "Tempus Realty Partners Names Clay Ramey Chief Operating Officer",
-   "punteggio": -1.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T23:28:00+00:00",
-   "link": [
-    {
-     "titolo": "Tempus Realty Partners Names Clay Ramey Chief Operating Officer",
-     "url": "https://www.prnewswire.com/news-releases/tempus-realty-partners-names-clay-ramey-chief-operating-officer-302953137.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "09d850b3c9439827",
-   "titolo": "Guardian Releases Free NIST SP 800-88 Revision 2 Reference Guide for Media Sanitization",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T23:22:00+00:00",
-   "link": [
-    {
-     "titolo": "Guardian Releases Free NIST SP 800-88 Revision 2 Reference Guide for Media Sanitization",
-     "url": "https://www.prnewswire.com/news-releases/guardian-releases-free-nist-sp-800-88-revision-2-reference-guide-for-media-sanitization-302953106.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3f67ef9c72c62801",
-   "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES INCREASE IN DISTRIBUTION RATE AND DECLARATION OF NEXT MONTHLY DISTRIBUTION",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T23:18:00+00:00",
-   "link": [
-    {
-     "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES INCREASE IN DISTRIBUTION RATE AND DECLARATION OF NEXT MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-announces-increase-in-distribution-rate-and-declaration-of-next-monthly-distribution-302953128.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "988eccfc0a0a1a5c",
-   "titolo": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-     "url": "https://www.prnewswire.com/news-releases/john-hancock-premium-dividend-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302952796.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8dcfbfb61648d393",
-   "titolo": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
-     "url": "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4a2aa02da3092cd5",
-   "titolo": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T20:48:00+00:00",
-   "link": [
-    {
-     "titolo": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
-     "url": "https://www.prnewswire.com/news-releases/homeowners-insurance-claim-article-in-hellonation-explains-insurance-deductibles-featuring-insurance-expert-sam-kessler-302917717.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "21ee2078099fcc56",
-   "titolo": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T20:46:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
-     "url": "https://www.prnewswire.com/news-releases/us-news--world-report-expands-personal-finance-coverage-with-launch-of-best-wealth-management-and-financial-advisory-firms-ratings-in-2027-302953022.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ed9aee1f837a3d22",
-   "titolo": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T20:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
-     "url": "https://www.prnewswire.com/news-releases/merchants-bancorp-responds-to-united-fidelity-bank-regulatory-action-302953007.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c940c93d26015367",
-   "titolo": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T20:14:00+00:00",
-   "link": [
-    {
-     "titolo": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
-     "url": "https://www.prnewswire.com/news-releases/hellonation-explains-reynolds-lake-oconee-living-options-with-insights-from-real-estate-expert-brian-quinn-302912637.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f764b0115ced58bd",
-   "titolo": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T19:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
-     "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032--5-875-first-priority-senior-se-302952978.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e9347e399cf25bf8",
-   "titolo": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
-   "punteggio": -2.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T19:12:00+00:00",
-   "link": [
-    {
-     "titolo": "Composition Wealth Acquires Snider Financial Group and Evexia Wealth, Adding $1 Billion in Client Assets",
-     "url": "https://www.prnewswire.com/news-releases/composition-wealth-acquires-snider-financial-group-and-evexia-wealth-adding-1-billion-in-client-assets-302952951.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f917e49571199b33",
-   "titolo": "ANDD Leads for a Third Straight Day: Leverage Shares by Themes Anthropic (ANT) ETFs Trade Over $200 Million on Day Three",
-   "punteggio": -2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T18:45:00+00:00",
-   "link": [
-    {
-     "titolo": "ANDD Leads for a Third Straight Day: Leverage Shares by Themes Anthropic (ANT) ETFs Trade Over $200 Million on Day Three",
-     "url": "https://www.prnewswire.com/news-releases/andd-leads-for-a-third-straight-day-leverage-shares-by-themes-anthropic-ant-etfs-trade-over-200-million-on-day-three-302952935.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c1be64fcb3f38567",
-   "titolo": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
-   "punteggio": -2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T18:25:00+00:00",
-   "link": [
-    {
-     "titolo": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
-     "url": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5882ed49257304dd",
-   "titolo": "BGL Welcomes Vincent Van Gerven as a Managing Director in Industrials",
-   "punteggio": -2.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T18:03:00+00:00",
-   "link": [
-    {
-     "titolo": "BGL Welcomes Vincent Van Gerven as a Managing Director in Industrials",
-     "url": "https://www.prnewswire.com/news-releases/bgl-welcomes-vincent-van-gerven-as-a-managing-director-in-industrials-302952906.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f74637597036e63b",
-   "titolo": "Egan-Jones Examines Why Foreign Conflicts Remain a Risk After the Midterms",
-   "punteggio": -2.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Egan-Jones Examines Why Foreign Conflicts Remain a Risk After the Midterms",
-     "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-why-foreign-conflicts-remain-a-risk-after-the-midterms-302950850.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ce2bf669078e013a",
-   "titolo": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
-   "punteggio": -2.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T17:06:00+00:00",
-   "link": [
-    {
-     "titolo": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
-     "url": "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "01c959f86bd3f1e1",
-   "titolo": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
-   "punteggio": -2.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-11-30T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Arcline-Backed Continental Aerospace Technologies Acquires Western Skyways",
-     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-acquires-western-skyways-302952734.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "807475602e0a25ce",
-   "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
-   "punteggio": -2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-11-30T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "The stock market has made a powerful bounce out of a correction. Chart analysts don't trust it",
-     "url": "https://www.cnbc.com/2026/11/30/the-stock-market-has-made-a-powerful-bounce-out-of-a-correction-chart-analysts-dont-trust-it.html",
-     "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
