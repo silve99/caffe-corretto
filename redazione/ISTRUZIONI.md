@@ -68,11 +68,35 @@ File `AAAA-MM-GG-caffe-<parola-chiave>.md`. Struttura:
    Ogni sezione 4–5 si chiude con `**Cosa significa per te:**`. Se per una sezione non ci sono fatti verificati, toglila invece di riempirla.
 7. `## Domande frequenti`: 2–3 domande che la gente cerca davvero su Google oggi, con risposta breve.
 
-L'attacco e i punti "In 30 secondi" finiscono anche sul **canale Telegram** alle 06:30, insieme ai titoli delle brevi: scrivili perché facciano venire voglia di aprire il link. Non serve fare altro (se vuoi un testo diverso per Telegram, aggiungi nel frontmatter `telegram: "..."`, max 600 caratteri, senza link).
+L'attacco e i punti "In 30 secondi" finiscono anche sul **canale Telegram** alle 06:30, insieme ai titoli degli approfondimenti: scrivili perché facciano venire voglia di aprire il link. Non serve fare altro (se vuoi un testo diverso per Telegram, aggiungi nel frontmatter `telegram: "..."`, max 600 caratteri, senza link).
 
-### B. 3–5 notizie brevi (`tipo: breve`), 200–350 parole ciascuna
+### B. Da 0 a 2 approfondimenti (`tipo: breve`), 500–800 parole ciascuno
 
-Una per ciascun fatto verificato più importante. File `AAAA-MM-GG-<slug>.md`. Stesso stile, un titolo con la parola chiave che la gente cercherebbe ("Nvidia Huang torna CEO"), attacco, contesto, "Cosa significa per te".
+**Perché è cambiato** (Daniele, 03/12/2026): Search Console mostrava le notizie brevi "scansionate ma non
+indicizzate". Erano corte (200–350 parole) e ripetevano quello che c'era già nel caffè dello stesso giorno:
+per Google contenuto sottile e doppio, quindi da scartare. Meglio poche pagine ricche che tante pagine fotocopia.
+
+- **Quante**: al massimo 2 al giorno, anche nessuna. Scrivi un approfondimento solo se:
+  1. il fatto è qualcosa che la gente cercherà su Google nei prossimi giorni (un nome noto + un evento:
+     "Warren Buffett morto", "inflazione Italia novembre", "Bitcoin sotto 50.000 euro", "Tesla SpaceX fusione"), e
+  2. hai abbastanza materiale verificato per 500 parole che nel caffè **non** ci sono.
+  Tutti gli altri fatti restano **solo nel caffè**: niente pagina a sé.
+- **File** `AAAA-MM-GG-<parola-chiave>.md`. Titolo con la parola chiave all'inizio, diverso dal titolo del caffè.
+- **Struttura**:
+  1. Attacco (2–3 frasi, nessun titoletto).
+  2. `## Cosa è successo`: i fatti, ognuno con la sua fonte.
+  3. `## Perché succede` (o un titoletto che dica il perché): il contesto che nel caffè non c'è. I precedenti
+     (cercali nei file `notizie/` dei giorni prima e nei nostri articoli già usciti, con un link a quelli),
+     come funziona il meccanismo (es. perché il petrolio arriva in bolletta), chi sono i protagonisti.
+     Spiegazioni generali sì, numeri nuovi solo se rispettano le regole della sezione 1.
+  4. `## Cosa guardare adesso`: le prossime date e decisioni note dalle fonti; cosa non sappiamo ancora.
+  5. `**Cosa significa per te:**` 2–3 frasi concrete, senza consigli.
+  6. `## Domande frequenti`: 2 domande che la gente cerca davvero, risposte di 2–3 frasi.
+- **Collegamenti**: almeno 2 link alle nostre guide (massimo 4) e, se c'è, un link a un nostro articolo passato sullo stesso tema.
+
+**Nel caffè**, un fatto che ha il suo approfondimento si racconta in 2–3 frasi con il link
+(`[l'approfondimento](/articoli/AAAA-MM-GG-slug/)`), senza ripetere tutto il contesto. Il sito aggiunge da solo,
+in fondo al caffè, il riquadro "Gli approfondimenti di oggi", e in fondo a ogni approfondimento "Il caffè di oggi".
 
 ### C. Il sabato
 
@@ -99,8 +123,12 @@ In `fonti` elenca **tutte** le fonti dei fatti citati (link originali). Per i da
 ## 4bis. Collegamenti alle guide
 
 Se nel testo compare un concetto spiegato in una delle nostre guide (`src/content/guide/`), metti un link
-la prima volta che lo nomini, per esempio `[ETF](/guide/cos-e-un-etf/)`. Al massimo 2 link per articolo.
-Aiuta i lettori che partono da zero e fa salire le guide su Google.
+la prima volta che lo nomini, per esempio `[ETF](/guide/cos-e-un-etf/)`. Nel caffè 2–4 link, negli
+approfondimenti 2–4 (almeno 2). Scegli guide diverse da un giorno all'altro, non sempre le stesse: ogni guida
+ha bisogno di link per farsi trovare da Google. Aiuta i lettori che partono da zero e fa salire le guide.
+
+In più il sito mette da solo, sotto ogni notizia, il riquadro "Per capire meglio" con le guide giuste
+(le sceglie con il campo `argomenti` di ogni guida): non serve ripeterle nel testo.
 
 ## 5. Controlli prima di consegnare
 
@@ -108,6 +136,8 @@ Aiuta i lettori che partono da zero e fa salire le guide su Google.
 - [ ] Nessuna parola vietata, nessun consiglio di investimento.
 - [ ] I `/glossario/<id>/` usati esistono in `src/data/glossario.json`, oppure hanno un `id` chiaro che la redazione delle guide aggiungerà (la build avvisa con `[glossario] termine ... non trovato`, non è un errore).
 - [ ] Titolo ≤ 65 caratteri, descrizione 140–160.
+- [ ] Al massimo 2 approfondimenti, ognuno di almeno 500 parole (conta le parole del testo con `awk '/^---$/{n++;next} n>=2' file.md | wc -w`), con "Perché succede", "Cosa guardare adesso" e 2 domande frequenti.
+- [ ] Il caffè non ricopia gli approfondimenti: 2–3 frasi e il link.
 - [ ] `npm run build` passa senza errori.
 
 ## 6. Revisione e pubblicazione (automatica)

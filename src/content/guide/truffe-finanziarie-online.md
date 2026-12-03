@@ -3,6 +3,7 @@ titolo: "Truffe finanziarie online: come riconoscerle e difendersi"
 descrizione: "Come riconoscere le truffe finanziarie online: falsi broker, gruppi WhatsApp e Telegram, finte pubblicità con vip, recupero crediti. Come controllare e a chi segnalare."
 data: 2026-11-27T08:20:00+01:00
 tema: basi
+argomenti: ["truffa", "truffe", "frode", "frodi", "phishing", "hacker", "furto", "attacco informatico"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria e avvisi ai risparmiatori"

@@ -3,6 +3,7 @@ titolo: "Come si dichiarano le criptovalute in Italia"
 descrizione: "Come si dichiarano le criptovalute: quadro RW anche senza vendere, quadro RT per i guadagni, imposta dello 0,2% sul valore, tasse al 33% dal 2026 ed errori da evitare."
 data: 2026-11-30T08:00:00+01:00
 tema: tasse
+argomenti: ["criptovalut", "cripto", "binance", "coinbase", "exchange", "dichiarazione dei redditi"]
 livello: intermedio
 fonti:
   - nome: "Agenzia delle Entrate – Modello Redditi Persone fisiche e istruzioni"

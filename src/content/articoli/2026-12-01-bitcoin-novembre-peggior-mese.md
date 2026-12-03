@@ -2,6 +2,7 @@
 titolo: "Bitcoin novembre: quasi −25%, il mese peggiore dal 2022"
 descrizione: "Bitcoin chiude novembre vicino ai minimi, con un calo di quasi il 25% secondo CoinDesk. Oggi vale 54.006 € (−1,47% in 24 ore). Cosa sapere se ne hai."
 data: 2026-12-01T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [cripto]
 fonti:
@@ -37,3 +38,11 @@ Il motivo è meccanico. Molti fondi replicano gli indici in automatico: quando u
 Secondo CoinDesk, tra gli appuntamenti che possono muovere le cripto in questi giorni ci sono i dati sul lavoro negli Stati Uniti. Sono numeri che influenzano le scelte della Fed sui tassi, e quindi la voglia degli investitori di prendersi rischi.
 
 **Cosa significa per te:** un −25% in un mese è la prova concreta di quanto le cripto siano [volatili](/glossario/volatilita/). Se le hai, chiediti quanto pesano sul totale dei tuoi risparmi. Per ripassare le basi c'è la guida su [Bitcoin spiegato semplice](/guide/bitcoin-spiegato-semplice/).
+
+## Domande frequenti
+
+**Perché Bitcoin è sceso così tanto a novembre?**
+Le fonti non indicano un solo motivo. CoinDesk segnala l'uscita di Strategy dall'indice MSCI come possibile fattore di pressione, e tra gli appuntamenti della settimana cita i dati sul lavoro americano, che orientano la Fed sui tassi. Le cripto reagiscono molto alla voglia di rischio dei mercati.
+
+**Le perdite sulle cripto contano per le tasse?**
+Sì: guadagni e perdite realizzati sulle criptovalute hanno regole fiscali proprie e vanno indicati in dichiarazione. Come si fa è spiegato nella guida su [come si dichiarano le criptovalute](/guide/come-dichiarare-criptovalute/).

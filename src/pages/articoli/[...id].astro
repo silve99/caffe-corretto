@@ -6,6 +6,7 @@ import { articoliPubblicati, formatoData, etichettaTipo, type Articolo } from '.
 import SchedaGuida from '../../components/SchedaGuida.astro';
 import { guidePubblicate, SEZIONE_GUIDE, type Guida } from '../../lib/guide';
 import { SITO, editore } from '../../config';
+import { testoPiano, punteggioArgomenti } from '../../lib/vicinanza';
 import SeguiciTelegram from '../../components/SeguiciTelegram.astro';
 
 export async function getStaticPaths() {
@@ -14,7 +15,8 @@ export async function getStaticPaths() {
   return tutti.map((articolo) => ({ params: { id: articolo.id }, props: { articolo, tutti, guide } }));
 }
 const { articolo, tutti, guide } = Astro.props as { articolo: Articolo; tutti: Articolo[]; guide: Guida[] };
-const { titolo, descrizione, data, tipo, fonti, categorie } = articolo.data;
+const { titolo, descrizione, data, aggiornato, tipo, fonti, categorie } = articolo.data;
+const ultimaModifica = aggiornato ?? data;
 // Link interni automatici: altre notizie (prima quelle sugli stessi temi) e le guide collegate.
 const altri = tutti.filter((a) => a.id !== articolo.id);
 const stessoTema = (a: Articolo) => a.data.categorie.some((c) => categorie.includes(c));
@@ -36,7 +38,9 @@ const precedenti = altri
   .slice(0, 3)
   .map(({ a }) => a);
 const giaMostrati = new Set(precedenti.map((a) => a.id));
-const restanti = altri.filter((a) => !giaMostrati.has(a.id));
+// Il caffè e gli approfondimenti dello stesso giorno hanno un riquadro proprio (più sotto).
+const giornoDi = (d: Date) => d.toLocaleDateString('it-IT', { timeZone: 'Europe/Rome' });
+const restanti = altri.filter((a) => !giaMostrati.has(a.id) && giornoDi(a.data.data) !== giornoDi(data));
 const correlati = [...restanti.filter(stessoTema), ...restanti.filter((a) => !stessoTema(a))].slice(0, 3);
 const copertina = `/immagini/articoli/${articolo.id}.png`;
 const TEMI_PER_CATEGORIA: Record<string, string[]> = {
@@ -50,7 +54,22 @@ const temiUtili = new Set(categorie.flatMap((c) => TEMI_PER_CATEGORIA[c] ?? []))
 // Le guide già citate nel testo non si ripetono.
 const giaCitate = new Set([...(articolo.body ?? '').matchAll(/\(\/guide\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1]));
 const guideUtili = guide.filter((g) => !giaCitate.has(g.id));
-const guideCorrelate = [...guideUtili.filter((g) => temiUtili.has(g.data.tema)), ...guideUtili.filter((g) => !temiUtili.has(g.data.tema))].slice(0, 2);
+// "Per capire meglio": prima le guide che spiegano l'argomento della notizia (campo `argomenti`
+// delle guide trovato nel titolo o nel testo), poi quelle dello stesso tema. Prima si sceglieva solo per tema e data,
+// e le guide più vecchie non ricevevano più collegamenti.
+const testa = testoPiano(`${titolo} ${descrizione}`);
+const corpo = testoPiano(articolo.body);
+const argomenti = punteggioArgomenti(guide);
+const puntiGuida = (g: Guida) => argomenti(g, testa, corpo) + (temiUtili.has(g.data.tema) ? 0.5 : 0);
+const guideCorrelate = guideUtili
+  .map((g) => ({ g, punti: puntiGuida(g) }))
+  .sort((x, y) => y.punti - x.punti || y.g.data.data.getTime() - x.g.data.data.getTime())
+  .slice(0, 3)
+  .map(({ g }) => g);
+// Il caffè e gli approfondimenti dello stesso giorno si collegano a vicenda.
+const stessoGiorno = altri.filter((a) => giornoDi(a.data.data) === giornoDi(data));
+const approfondimenti = tipo === 'breve' ? [] : stessoGiorno.filter((a) => a.data.tipo === 'breve');
+const caffeDelGiorno = tipo === 'breve' ? stessoGiorno.filter((a) => a.data.tipo !== 'breve').slice(0, 1) : [];
 const { Content } = await render(articolo);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const jsonLd = {
@@ -59,7 +78,7 @@ const jsonLd = {
   headline: titolo,
   description: descrizione,
   datePublished: data.toISOString(),
-  dateModified: data.toISOString(),
+  dateModified: ultimaModifica.toISOString(),
   inLanguage: SITO.lingua,
   mainEntityOfPage: url,
   image: [new URL(copertina, Astro.site).toString(), new URL(SITO.immagineCondivisione, Astro.site).toString()],
@@ -77,7 +96,7 @@ const briciole = {
   ],
 };
 ---
-<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={{ '@context': 'https://schema.org', '@graph': [jsonLd, briciole] }} pubblicato={data} modificato={data} copertina={copertina}>
+<Base titolo={titolo} descrizione={descrizione} tipoOg="article" jsonLd={{ '@context': 'https://schema.org', '@graph': [jsonLd, briciole] }} pubblicato={data} modificato={ultimaModifica} copertina={copertina}>
   <article class="testo">
     <p class="briciole"><a href="/articoli/">Notizie</a> › {etichettaTipo[tipo] ?? tipo}</p>
     <h1>{titolo}</h1>
@@ -96,6 +115,19 @@ const briciole = {
       e ha solo scopo informativo: non è una consulenza finanziaria. <a href="/come-lavoriamo/">Come lavoriamo</a>.
     </p>
   </article>
+  {approfondimenti.length > 0 && (
+    <section>
+      <h2>Gli approfondimenti di oggi</h2>
+      <ul class="lista">{approfondimenti.map((a) => <SchedaArticolo articolo={a} />)}</ul>
+    </section>
+  )}
+  {caffeDelGiorno.length > 0 && (
+    <section>
+      <h2>Il caffè di oggi</h2>
+      <p class="meta">Tutte le notizie della mattina in cinque minuti.</p>
+      <ul class="lista">{caffeDelGiorno.map((a) => <SchedaArticolo articolo={a} />)}</ul>
+    </section>
+  )}
   <SeguiciTelegram />
   {guideCorrelate.length > 0 && (
     <section>

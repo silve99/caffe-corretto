@@ -2,6 +2,7 @@
 titolo: "Bce manovra e banche: l'avvertimento all'Italia"
 descrizione: "La BCE critica la manovra: la stretta sulle banche porta rischi e la norma sul Superbonus crea incertezza. E Lagarde al Parlamento Ue: Pil sopra le stime."
 data: 2026-12-01T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [macro]
 fonti:
@@ -35,3 +36,11 @@ Lunedì Lagarde è stata ascoltata dalla commissione Affari economici e monetari
 Il messaggio, secondo l'agenzia, ha due facce. La crescita dell'area euro va meglio delle stime. Un rialzo dei [tassi](/glossario/tassi/), però, resta un'incognita. Con l'inflazione italiana ferma al 5,5% a novembre, secondo l'Istat, il tema è tutt'altro che teorico.
 
 **Cosa significa per te:** se hai un mutuo a tasso variabile o stai per chiederne uno, le prossime mosse della BCE contano davvero. Ne parliamo nella guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/). Per chi ha un conto in banca, le critiche sulla stretta agli istituti sono un tema da seguire, non un allarme.
+
+## Domande frequenti
+
+**Cosa c'entra la BCE con la manovra italiana?**
+La BCE viene consultata sulle leggi nazionali che toccano banche e sistema finanziario, e dà il suo parere. Non è vincolante: il governo e il Parlamento possono tenerne conto oppure no, ma pesa nel dibattito.
+
+**Se una banca è in difficoltà, i soldi sul conto sono al sicuro?**
+In Italia i depositi sono protetti fino a 100.000 euro per persona e per banca dal fondo di garanzia. Cosa copre e cosa no è spiegato nella guida sul [fondo di garanzia dei depositi](/guide/fondo-garanzia-depositi-100000-euro/).

@@ -3,6 +3,7 @@ titolo: "Dividendi: cosa sono, quando si incassano e come sono tassati"
 descrizione: "I dividendi spiegati semplici: cosa sono, data di stacco e di pagamento, perché il prezzo dell'azione scende, il rendimento da dividendo e le tasse al 26%."
 data: 2026-11-27T08:00:00+01:00
 tema: azioni
+argomenti: ["dividend", "utili", "cedola"]
 livello: principiante
 fonti:
   - nome: "Borsa Italiana – Calendario e glossario"

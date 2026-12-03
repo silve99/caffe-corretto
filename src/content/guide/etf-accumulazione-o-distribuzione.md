@@ -3,6 +3,7 @@ titolo: "ETF ad accumulazione o a distribuzione: le differenze"
 descrizione: "ETF ad accumulazione o a distribuzione? Cosa cambia per dividendi, tasse, interesse composto e reddito periodico, con esempi semplici e le sigle Acc e Dist."
 data: 2026-11-25T08:15:00+01:00
 tema: etf-fondi
+argomenti: ["etf", "dividend"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria"

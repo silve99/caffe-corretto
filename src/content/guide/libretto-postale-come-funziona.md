@@ -3,6 +3,7 @@ titolo: "Libretto postale: come funziona, interessi, costi e tasse"
 descrizione: "Libretto postale spiegato semplice: ordinario, Smart e per minori, garanzia dello Stato, interessi, tasse al 26%, bollo, ISEE e libretti dormienti."
 data: 2026-11-28T15:15:00+01:00
 tema: risparmio
+argomenti: ["libretto", "poste"]
 livello: principiante
 fonti:
   - nome: "Cassa Depositi e Prestiti – Risparmio Postale"

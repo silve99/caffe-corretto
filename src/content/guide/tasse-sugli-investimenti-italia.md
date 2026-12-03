@@ -3,6 +3,7 @@ titolo: "Tasse sugli investimenti in Italia: 12,5%, 26% e bollo"
 descrizione: "Quanto si paga di tasse sugli investimenti in Italia: 26% su azioni, ETF e conti deposito, 12,5% sui titoli di Stato, 33% sulle cripto, bollo e successione."
 data: 2026-11-25T08:00:00+01:00
 tema: tasse
+argomenti: ["tasse", "tassazion", "aliquot", "bollo", "manovra", "legge di bilancio"]
 livello: principiante
 fonti:
   - nome: "Agenzia delle Entrate"

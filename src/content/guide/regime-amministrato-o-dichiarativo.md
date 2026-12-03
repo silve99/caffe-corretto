@@ -3,6 +3,7 @@ titolo: "Regime amministrato o dichiarativo: le differenze"
 descrizione: "Regime amministrato o dichiarativo? Chi paga le tasse sugli investimenti, cosa cambia con un broker estero, come si usano le minusvalenze e quali obblighi hai."
 data: 2026-11-25T08:05:00+01:00
 tema: tasse
+argomenti: ["regime amministrato", "dichiarativo", "plusvalen", "broker"]
 livello: intermedio
 fonti:
   - nome: "Agenzia delle Entrate – Dichiarazione dei redditi"

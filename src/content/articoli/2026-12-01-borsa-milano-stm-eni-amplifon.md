@@ -2,6 +2,7 @@
 titolo: "Borsa Milano piatta: Stm, Eni e Amplifon fanno notizia"
 descrizione: "Ftse Mib a +0,04% e spread a 100,7 punti. Intanto Stm firma un accordo da 9,7 miliardi di investimenti in Italia, Eni investe in Argentina e Amplifon cresce."
 data: 2026-12-01T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [azioni]
 fonti:
@@ -43,3 +44,11 @@ Eni ha firmato la decisione finale di investimento su un grande progetto di gas 
 Amplifon, specialista degli apparecchi acustici, ha completato l'acquisizione di Gn Hearing. Secondo l'ANSA nasce così un gruppo integrato.
 
 **Cosa significa per te:** se hai un [ETF](/guide/cos-e-un-etf/) sul Ftse Mib o un fondo azionario italiano, Eni e Stm sono tra i nomi che ne muovono il valore. Un grande investimento non fa salire il titolo in automatico: conta come il mercato giudica costi e ritorni nel tempo.
+
+## Domande frequenti
+
+**Cos'è il Ftse Mib?**
+È l'indice delle 40 società più grandi quotate a Piazza Affari: quando si dice "Milano sale" o "Milano scende" si parla di lui. Come è fatto e come si muove lo spieghiamo nella guida su [cos'è il Ftse Mib](/guide/cos-e-il-ftse-mib/).
+
+**Cosa vuol dire spread a 100 punti?**
+Lo spread misura quanto rende in più un BTP decennale rispetto al Bund tedesco. 100,7 punti vuol dire poco più di un punto percentuale: è il "premio" che l'Italia paga per farsi prestare soldi. Tutto nella guida sullo [spread BTP-Bund](/guide/cos-e-lo-spread-btp-bund/).

@@ -3,6 +3,7 @@ titolo: "Cos'è un ETF: la guida semplice per chi parte da zero"
 descrizione: "Cos'è un ETF, come funziona, quanto costa e come si compra in Italia: la guida semplice a fondi indicizzati, costi (TER), tasse al 26% e rischi."
 data: 2026-11-24T08:30:00+01:00
 tema: etf-fondi
+argomenti: ["etf", "indice"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria"

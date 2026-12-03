@@ -3,6 +3,7 @@ titolo: "Conto titoli: cos'è, quanto costa e come si apre"
 descrizione: "Il conto titoli spiegato semplice: cos'è, a cosa serve, quanto costa tra canone, commissioni e bollo, banca o broker online, e perché i titoli restano tuoi."
 data: 2026-11-27T08:15:00+01:00
 tema: basi
+argomenti: ["conto titoli", "broker", "commission", "imposta di bollo"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria"

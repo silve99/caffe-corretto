@@ -3,6 +3,7 @@ titolo: "Ethereum spiegato semplice: cos'è e perché non è Bitcoin"
 descrizione: "Ethereum spiegato semplice: cos'è, a cosa servono gli smart contract, come funzionano ether, gas e staking, come si compra in Italia, tasse al 33% e rischi."
 data: 2026-12-01T10:00:00+01:00
 tema: cripto
+argomenti: ["ethereum", "ether", "smart contract", "criptovalut", "cripto", "solana"]
 livello: principiante
 fonti:
   - nome: "ethereum.org – The Merge"

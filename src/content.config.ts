@@ -9,6 +9,7 @@ const articoli = defineCollection({
     titolo: z.string().max(110),
     descrizione: z.string().max(170), // meta description SEO
     data: z.coerce.date(),
+    aggiornato: z.coerce.date().optional(), // data dell'ultima modifica importante (es. domande frequenti aggiunte)
     tipo: z.enum(['riepilogo', 'breve', 'settimanale', 'pagina']).default('breve'),
     categorie: z.array(z.enum(['azioni', 'cripto', 'macro', 'valute', 'materie-prime'])).default([]),
     fonti: z
@@ -31,6 +32,9 @@ const guide = defineCollection({
     aggiornato: z.coerce.date().optional(), // data dell'ultima revisione importante
     tema: z.enum(TEMI_GUIDE).default('basi'),
     livello: z.enum(['principiante', 'intermedio']).default('principiante'),
+    // Parole che, se compaiono in una notizia, la collegano a questa guida (riquadro "Per capire meglio").
+    // Minuscole; valgono anche come inizio di parola ("obbligazion" → obbligazione, obbligazioni).
+    argomenti: z.array(z.string()).default([]),
     fonti: z
       .array(z.object({ nome: z.string(), url: z.string().url() }))
       .default([]),

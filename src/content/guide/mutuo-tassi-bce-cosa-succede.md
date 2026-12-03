@@ -3,6 +3,7 @@ titolo: "Cosa succede al tuo mutuo quando la BCE cambia i tassi"
 descrizione: "Quando la BCE alza o taglia i tassi cosa succede alla rata del mutuo? Variabile, fisso e misto a confronto, con esempi di rata, Euribor, IRS, surroga e rinegoziazione."
 data: 2026-11-30T08:05:00+01:00
 tema: basi
+argomenti: ["mutuo", "mutui", "euribor", "tassi", "bce"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Il mutuo ipotecario in parole semplici"

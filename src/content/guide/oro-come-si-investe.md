@@ -3,6 +3,7 @@ titolo: "Oro: come si investe e cosa sapere prima di comprarlo"
 descrizione: "Oro spiegato semplice: perché è un bene rifugio, lingotti e monete, ETC in Borsa, quanto costa, come si pagano le tasse in Italia e quali sono i rischi."
 data: 2026-12-02T10:00:00+01:00
 tema: basi
+argomenti: ["oro", "beni rifugio", "bene rifugio", "materie prime"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Riserve in oro"

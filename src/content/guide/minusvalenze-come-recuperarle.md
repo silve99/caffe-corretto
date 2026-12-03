@@ -3,6 +3,7 @@ titolo: "Minusvalenze: come si recuperano e quando scadono"
 descrizione: "Minusvalenze spiegate semplici: cosa sono, come si recuperano entro quattro anni, perché non si compensano con gli ETF e come funziona lo zainetto fiscale."
 data: 2026-11-25T08:10:00+01:00
 tema: tasse
+argomenti: ["minusvalen", "plusvalen", "perdit", "crollo", "peggior"]
 livello: intermedio
 fonti:
   - nome: "Agenzia delle Entrate"

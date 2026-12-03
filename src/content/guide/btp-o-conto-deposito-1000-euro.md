@@ -3,6 +3,7 @@ titolo: "BTP o conto deposito con 1.000 euro: cosa rende di più al netto"
 descrizione: "Con 1.000 euro rende di più un BTP o un conto deposito? Il calcolo al netto di tasse, bollo e commissioni, con tre esempi e la soglia oltre cui conviene fare i conti."
 data: 2026-11-28T08:05:00+01:00
 tema: risparmio
+argomenti: ["conto deposito", "conti deposito", "btp"]
 livello: principiante
 fonti:
   - nome: "Ministero dell'Economia e delle Finanze – Titoli di Stato"

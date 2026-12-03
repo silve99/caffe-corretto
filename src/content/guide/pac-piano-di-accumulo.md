@@ -3,6 +3,7 @@ titolo: "PAC: cos'è il piano di accumulo e come funziona"
 descrizione: "Il PAC spiegato semplice: cos'è il piano di accumulo, come funziona con fondi ed ETF, quanto costa, l'effetto del prezzo medio e i rischi da conoscere."
 data: 2026-11-24T21:45:00+01:00
 tema: etf-fondi
+argomenti: ["piano di accumulo", "pac", "investire"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria"

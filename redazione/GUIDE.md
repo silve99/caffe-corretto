@@ -63,12 +63,19 @@ descrizione: "..."         # 140–160 caratteri: la meta description di Google
 data: 2026-11-24T10:00:00+01:00
 tema: basi                 # basi | risparmio | azioni | obbligazioni | etf-fondi | cripto | tasse
 livello: principiante      # principiante | intermedio
+argomenti: ["etf", "indice"]  # 2–6 parole che, se compaiono in una notizia, la collegano a questa guida
 fonti:
   - nome: "Ministero dell'Economia e delle Finanze"
     url: "https://..."
 bozza: false
 ---
 ```
+
+`argomenti` (obbligatorio): le parole che la gente legge nelle notizie quando questa guida serve
+(es. per la guida su Ethereum: `["ethereum", "ether", "smart contract", "criptovalut"]`). In minuscolo,
+senza accenti; una parola di 6 lettere o più vale anche come inizio di parola (`"obbligazion"` trova
+obbligazione e obbligazioni). Il sito le usa per mettere la guida nel riquadro "Per capire meglio" sotto
+le notizie giuste e nel "Leggi anche" delle altre guide. Evita parole troppo generiche ("soldi", "euro").
 
 Se aggiorni una guida esistente (es. cambia un'aliquota), correggi il testo e aggiungi
 `aggiornato: <data>`: Google apprezza le guide tenute aggiornate.
