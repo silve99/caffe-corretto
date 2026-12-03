@@ -76,7 +76,7 @@ L'attacco e i punti "In 30 secondi" finiscono anche sul **canale Telegram** alle
 indicizzate". Erano corte (200–350 parole) e ripetevano quello che c'era già nel caffè dello stesso giorno:
 per Google contenuto sottile e doppio, quindi da scartare. Meglio poche pagine ricche che tante pagine fotocopia.
 
-- **Quante**: al massimo 2 al giorno, anche nessuna. Scrivi un approfondimento solo se:
+- **Quante**: al massimo 2 al giorno, anche nessuna. Questa regola vale anche se il messaggio che ti avvia ogni mattina dice ancora "3-5 notizie brevi": è più recente e lo sostituisce. Scrivi un approfondimento solo se:
   1. il fatto è qualcosa che la gente cercherà su Google nei prossimi giorni (un nome noto + un evento:
      "Warren Buffett morto", "inflazione Italia novembre", "Bitcoin sotto 50.000 euro", "Tesla SpaceX fusione"), e
   2. hai abbastanza materiale verificato per 500 parole che nel caffè **non** ci sono.
