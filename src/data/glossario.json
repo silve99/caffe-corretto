@@ -554,6 +554,46 @@
       "id": "stagflazione",
       "termine": "Stagflazione",
       "spiegazione": "Situazione in cui l'economia ristagna o cala mentre i prezzi continuano a salire: unisce stagnazione e inflazione."
+    },
+    {
+      "id": "value-investing",
+      "termine": "Value investing",
+      "spiegazione": "Metodo che cerca azioni quotate in Borsa a un prezzo più basso del valore reale dell'azienda, per tenerle finché il mercato non se ne accorge."
+    },
+    {
+      "id": "conglomerata",
+      "termine": "Conglomerata",
+      "spiegazione": "Grande gruppo che possiede tante aziende diverse, anche in settori che non c'entrano tra loro, sotto un'unica società madre."
+    },
+    {
+      "id": "valore-intrinseco",
+      "termine": "Valore intrinseco",
+      "spiegazione": "Quanto vale davvero un'azienda in base ai soldi che produrrà negli anni. È una stima: può essere sopra o sotto il prezzo di Borsa."
+    },
+    {
+      "id": "margine-di-sicurezza",
+      "termine": "Margine di sicurezza",
+      "spiegazione": "Lo sconto tra il valore stimato di un'azienda e il prezzo pagato: un cuscinetto che protegge se la stima si rivela sbagliata."
+    },
+    {
+      "id": "vantaggio-competitivo",
+      "termine": "Vantaggio competitivo",
+      "spiegazione": "Ciò che protegge un'azienda dai concorrenti, come un marchio famoso o costi più bassi. Buffett lo chiamava \"fossato\" (moat)."
+    },
+    {
+      "id": "circolo-di-competenza",
+      "termine": "Circolo di competenza",
+      "spiegazione": "L'insieme di settori e prodotti che conosci davvero bene. Per Buffett si investe solo lì dentro."
+    },
+    {
+      "id": "fondo-indicizzato",
+      "termine": "Fondo indicizzato",
+      "spiegazione": "Fondo che non sceglie i titoli ma copia un indice di Borsa, come l'S&P 500. Per questo costa poco. Gli ETF sono la versione quotata."
+    },
+    {
+      "id": "hedge-fund",
+      "termine": "Hedge fund",
+      "spiegazione": "Fondo speculativo per grandi investitori, con poche regole su cosa comprare e commissioni alte, spesso anche una quota dei guadagni."
     }
   ]
 }
