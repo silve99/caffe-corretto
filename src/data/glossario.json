@@ -519,6 +519,41 @@
       "id": "oncia",
       "termine": "Oncia",
       "spiegazione": "Unità di peso usata per i metalli preziosi: un'oncia troy vale circa 31,1 grammi. Il prezzo dell'oro si indica in dollari per oncia."
+    },
+    {
+      "id": "recessione",
+      "termine": "Recessione",
+      "spiegazione": "Periodo in cui l'economia di un Paese si restringe. La regola più citata: due trimestri di fila con il PIL in calo (recessione tecnica)."
+    },
+    {
+      "id": "pil",
+      "termine": "PIL (prodotto interno lordo)",
+      "spiegazione": "Valore di tutti i beni e servizi finali prodotti in un Paese in un periodo. È la misura principale della crescita di un'economia."
+    },
+    {
+      "id": "istat",
+      "termine": "Istat",
+      "spiegazione": "Istituto nazionale di statistica: l'ente pubblico che in Italia misura PIL, inflazione, occupazione e molti altri dati ufficiali."
+    },
+    {
+      "id": "ciclo-economico",
+      "termine": "Ciclo economico",
+      "spiegazione": "Alternarsi nel tempo di fasi di crescita (espansione) e di calo (recessione) dell'attività economica."
+    },
+    {
+      "id": "pmi",
+      "termine": "PMI (indice dei direttori acquisti)",
+      "spiegazione": "Sondaggio mensile tra i responsabili acquisti delle aziende. Sopra 50 indica attività in crescita, sotto 50 attività in calo."
+    },
+    {
+      "id": "curva-dei-rendimenti",
+      "termine": "Curva dei rendimenti",
+      "spiegazione": "Grafico dei rendimenti dei titoli di Stato per scadenza. Di solito sale con la durata; quando si inverte, i tassi brevi superano quelli lunghi."
+    },
+    {
+      "id": "stagflazione",
+      "termine": "Stagflazione",
+      "spiegazione": "Situazione in cui l'economia ristagna o cala mentre i prezzi continuano a salire: unisce stagnazione e inflazione."
     }
   ]
 }
