@@ -87,7 +87,8 @@ intestatario (lotto "domande più cercate", 28/11/2026) · Cos'è un'obbligazion
 rendimento (29/11/2026) · Tasse sugli ETF con esempi · BTP o conto deposito con 1.000 euro ·
 Come si dichiarano le criptovalute · Mutuo e tassi BCE (richiesta di Daniele del 25/11) ·
 Ethereum spiegato semplice (01/12/2026) · Oro: come si investe (02/12/2026) ·
-Recessione: cos'è e come si riconosce (03/12/2026).
+Recessione: cos'è e come si riconosce (03/12/2026) · Warren Buffett: chi era e le sue lezioni
+(richiesta di Daniele, 03/12/2026).
 
 Prossime guide automatiche, in ordine. Dalla 13 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
