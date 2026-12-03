@@ -594,6 +594,16 @@
       "id": "hedge-fund",
       "termine": "Hedge fund",
       "spiegazione": "Fondo speculativo per grandi investitori, con poche regole su cosa comprare e commissioni alte, spesso anche una quota dei guadagni."
+    },
+    {
+      "id": "capitalizzazione-interessi",
+      "termine": "Capitalizzazione degli interessi",
+      "spiegazione": "Il momento in cui gli interessi maturati vengono aggiunti al capitale: da lì in poi producono anche loro interessi."
+    },
+    {
+      "id": "giacenza-media",
+      "termine": "Giacenza media",
+      "spiegazione": "La media dei soldi presenti su un conto o libretto giorno per giorno nell'anno. Serve per il bollo e per l'ISEE."
     }
   ]
 }

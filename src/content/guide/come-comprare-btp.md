@@ -1,6 +1,7 @@
 ---
-titolo: "Come si comprano i BTP: la guida passo passo"
-descrizione: "Come comprare i BTP dalla banca o dall'home banking: asta o Borsa, taglio minimo da 1.000 euro, tasse al 12,5%, cedole e rischi spiegati in modo semplice."
+titolo: "Come comprare BTP e titoli di Stato: la guida passo passo"
+descrizione: "Acquisto di BTP e titoli di Stato passo passo: in banca, online o in Posta, all'asta o in Borsa. Taglio minimo 1.000 euro, tasse al 12,5%, cedole e rischi."
+aggiornato: 2026-12-03T17:30:00+01:00
 data: 2026-11-24T08:35:00+01:00
 tema: obbligazioni
 argomenti: ["btp", "titoli di stato", "asta", "tesoro"]
@@ -57,7 +58,7 @@ Più lunga è la scadenza, più forte è l'altalena. Se però tieni il BTP fino 
 
 ## Come si comprano, passo passo
 
-Ci sono due strade.
+Prima di tutto ti serve un [conto titoli](/guide/conto-titoli-cos-e-quanto-costa/), il "contenitore" dove stanno i titoli che compri. Lo offrono le banche, i broker online e anche Poste Italiane, collegato al conto BancoPosta. Poi ci sono due strade.
 
 ### 1. All'emissione
 
@@ -97,6 +98,9 @@ Il taglio minimo è 1.000 euro di valore nominale, più eventuali commissioni. P
 
 **Meglio un BTP o un conto deposito?**
 Sono strumenti diversi. Il conto deposito vincolato ha un tasso fisso e niente oscillazioni di prezzo, ma è tassato al 26%. Il BTP ha tasse più basse e si può vendere in ogni momento, ma il prezzo oscilla.
+
+**Si possono comprare titoli di Stato in Posta?**
+Sì, se hai un conto BancoPosta con il deposito titoli collegato: l'acquisto si fa allo sportello, sul sito o nell'app, sia all'emissione sia in Borsa. Prima di scegliere, confronta commissioni e costi del deposito con quelli di una banca o di un broker.
 
 **Che cosa succede se vendo prima della scadenza?**
 Vendi al prezzo di mercato del giorno: puoi guadagnare o perdere rispetto all'acquisto. Le cedole già incassate restano tue.
