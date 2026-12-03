@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-03T04:18:50.639989+00:00",
+ "aggiornato": "2026-12-03T04:23:34.692153+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 142,
+ "notizie_considerate": 145,
  "gruppi": [
   {
    "id": "490b20421898a602",
@@ -284,9 +284,28 @@
    ]
   },
   {
+   "id": "9308afe29d2645a4",
+   "titolo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-03T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "url": "https://www.bbc.com/news/articles/cr62pdz2d67eo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6169ff5445cdaea0",
    "titolo": "EQB reports fourth quarter and fiscal 2026 results with record revenues including a full quarter contribution from PC Financial, and announces dividend increase",
-   "punteggio": 1.8,
+   "punteggio": 1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -307,7 +326,7 @@
   {
    "id": "493963a4dedd2467",
    "titolo": "Bit Digital, Inc. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-   "punteggio": 1.7,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -516,6 +535,44 @@
    ]
   },
   {
+   "id": "01282b14ee3eb678",
+   "titolo": "US charges four British men in kidnapping-for-crypto case",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-03T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US charges four British men in kidnapping-for-crypto case",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6cb3048866729359",
+   "titolo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-03T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+     "url": "https://www.bbc.com/news/articles/c804wv23dk5yo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0dbc8ea6cf9f4fcb",
    "titolo": "ORVANA ANNOUNCES EXTENSION OF CURE PERIOD FOR EMIPA BONDS II",
    "punteggio": 0.0,
@@ -530,27 +587,6 @@
     {
      "titolo": "ORVANA ANNOUNCES EXTENSION OF CURE PERIOD FOR EMIPA BONDS II",
      "url": "https://www.prnewswire.com/news-releases/orvana-announces-extension-of-cure-period-for-emipa-bonds-ii-302956026.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f78c409ad47cd656",
-   "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T23:04:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
-     "url": "https://www.prnewswire.com/news-releases/cockroach-labs-and-taurus-launch-partnership-to-advance-resilient-digital-asset-infrastructure-302954811.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -573,6 +609,27 @@
      "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f78c409ad47cd656",
+   "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-02T23:04:00+00:00",
+   "link": [
+    {
+     "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
+     "url": "https://www.prnewswire.com/news-releases/cockroach-labs-and-taurus-launch-partnership-to-advance-resilient-digital-asset-infrastructure-302954811.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
@@ -775,7 +832,7 @@
   {
    "id": "0a3974afefb96b91",
    "titolo": "Washington Trust provides $11.2 million in financing for new Noble Gas service center in East Hartford, Conn.",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1109,7 +1166,7 @@
   {
    "id": "22696bf990255839",
    "titolo": "BCI SONICS Announces Nearly US$42 Million in Cumulative Funding, Outlines NeuroAI Strategy",
-   "punteggio": -3.2,
+   "punteggio": -3.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1130,7 +1187,7 @@
   {
    "id": "ac034262279996a3",
    "titolo": "Platcorp Group wins Excellence in Financial Inclusion at the 2026 Finovate Awards",
-   "punteggio": -3.3,
+   "punteggio": -3.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1212,65 +1269,6 @@
     {
      "titolo": "Berlin Heals schließt Finanzierung über 38 Millionen US-Dollar ab",
      "url": "https://www.prnewswire.com/news-releases/berlin-heals-schlieWt-finanzierung-uber-38-millionen-us-dollar-ab-302954793.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1ff067fda72b01eb",
-   "titolo": "Women behind the lens: 'It shows what it means to be young in Nigeria, striving despite the odds' | Global development",
-   "punteggio": -4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-02T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Women behind the lens: 'It shows what it means to be young in Nigeria, striving despite the odds' | Global development",
-     "url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3f561306592c1e38",
-   "titolo": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
-   "punteggio": -4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-02T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "97aa967e8bc1e988",
-   "titolo": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T03:14:00+00:00",
-   "link": [
-    {
-     "titolo": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
-     "url": "https://www.prnewswire.com/news-releases/paamc-hk-earns-biamac-recommendations-for-sixth-consecutive-year-underscoring-investment-expertise-302954778.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
