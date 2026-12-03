@@ -3,6 +3,7 @@ titolo: "Come leggere il KID di un fondo o di un ETF"
 descrizione: "Come leggere il KID, il documento di tre pagine di fondi, ETF e polizze: indicatore di rischio da 1 a 7, scenari di performance, costi e periodo di detenzione."
 data: 2026-11-25T08:20:00+01:00
 tema: etf-fondi
+argomenti: ["kid", "fondo comune", "fondi comuni", "costi dei fondi"]
 livello: principiante
 fonti:
   - nome: "Consob – Il KID dei prodotti d'investimento (PRIIPs)"

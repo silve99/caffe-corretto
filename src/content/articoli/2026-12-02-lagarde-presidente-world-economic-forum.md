@@ -2,6 +2,7 @@
 titolo: "Lagarde presidente del World Economic Forum: nomina venerdì"
 descrizione: "Christine Lagarde verso la guida del World Economic Forum, il club di Davos: la nomina è attesa venerdì. Cosa sappiamo e cosa cambia, in 3 punti, per la BCE."
 data: 2026-12-02T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [macro]
 fonti:
@@ -33,3 +34,11 @@ Da Francoforte a Davos. Christine Lagarde, la presidente della Banca centrale eu
 Le fonti parlano di una nomina attesa, non ancora ufficiale. Non indicano nemmeno quando Lagarde lascerà davvero la BCE per il nuovo ruolo. Su questo aspettiamo comunicazioni formali.
 
 **Cosa significa per te:** per il tuo mutuo o il tuo conto deposito non cambia nulla oggi. Le decisioni sui [tassi](/glossario/tassi/) restano al Consiglio direttivo della BCE. Conta di più chi arriverà dopo di lei: per capire perché, c'è la nostra guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/).
+
+## Domande frequenti
+
+**Chi prenderà il posto di Lagarde alla BCE?**
+I Paesi dell'euro hanno trovato l'accordo sullo spagnolo Pablo Hernández de Cos, ex governatore della Banca di Spagna. La data del passaggio di consegne non è ancora indicata dalle fonti.
+
+**Chi decide i tassi della BCE?**
+Il Consiglio direttivo, formato dal comitato esecutivo della BCE e dai governatori delle banche centrali dell'area euro. Si riunisce sui tassi circa ogni sei settimane. Cosa cambia per mutuo e conto è spiegato nella guida sui [tassi della BCE](/guide/tassi-bce-mutuo-conto/).

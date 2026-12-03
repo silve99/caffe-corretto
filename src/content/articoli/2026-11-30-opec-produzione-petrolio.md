@@ -2,6 +2,7 @@
 titolo: "Opec+ produzione petrolio: verso nessun cambio"
 descrizione: "Opec+ riunita il 29 novembre: secondo 3 testate internazionali il gruppo va verso una produzione di petrolio invariata. Cosa sappiamo e cosa cambia per te."
 data: 2026-11-30T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [macro]
 fonti:
@@ -33,3 +34,11 @@ Il rubinetto del mondo resta, con ogni probabilità, dov'è. Domenica i grandi p
 Domenica sera l'ANSA scriveva che le consultazioni per definire i livelli di produzione proseguivano. Quando abbiamo chiuso la raccolta dei dati, un comunicato ufficiale del gruppo non era ancora uscito. Non sappiamo quindi se ci saranno eccezioni per singoli Paesi, né come reagirà il prezzo del greggio all'apertura di oggi.
 
 **Cosa significa per te:** se i produttori non aumentano l'offerta, viene meno una spinta al ribasso sul prezzo del petrolio. È il prezzo che ritrovi nel pieno di benzina e, con qualche mese di ritardo, nelle bollette e nell'[inflazione](/guide/inflazione-cos-e-come-funziona/). Una produzione ferma non è una cattiva notizia in sé, ma toglie un possibile sconto.
+
+## Domande frequenti
+
+**Che cos'è l'Opec+?**
+È l'alleanza tra i Paesi dell'Opec, guidati dall'Arabia Saudita, e altri grandi produttori come la Russia. Insieme decidono quanto petrolio estrarre, e così influenzano il prezzo del greggio in tutto il mondo.
+
+**Perché il prezzo del petrolio pesa sul mutuo e sul conto?**
+Il petrolio entra nel costo di carburanti, trasporti ed energia, quindi spinge i prezzi in generale. Se l'inflazione resta alta, la BCE può tenere alti i tassi, e questo arriva a mutui e conti deposito: lo spieghiamo nella guida sui [tassi della BCE](/guide/tassi-bce-mutuo-conto/).

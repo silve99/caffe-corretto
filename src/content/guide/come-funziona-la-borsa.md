@@ -3,6 +3,7 @@ titolo: "Come funziona la Borsa: azioni, indici e ordini spiegati"
 descrizione: "Come funziona la Borsa spiegato semplice: cosa sono azioni e indici, gli orari di Piazza Affari, come si forma il prezzo e i tipi di ordine: limite e al meglio."
 data: 2026-11-27T10:00:00+01:00
 tema: azioni
+argomenti: ["borsa", "wall street", "nasdaq", "dow jones", "s&p 500", "indici", "quotat"]
 livello: principiante
 fonti:
   - nome: "Borsa Italiana – Le negoziazioni su Euronext Milan"

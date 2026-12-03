@@ -3,6 +3,7 @@ titolo: "Cos'è lo spread BTP-Bund e perché ti riguarda"
 descrizione: "Lo spread BTP-Bund spiegato semplice: cos'è, come si calcola in punti base, perché sale e scende e cosa cambia per mutuo, BTP e conti pubblici."
 data: 2026-11-24T21:35:00+01:00
 tema: basi
+argomenti: ["spread", "bund", "btp", "debito pubblico"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Economia per tutti"

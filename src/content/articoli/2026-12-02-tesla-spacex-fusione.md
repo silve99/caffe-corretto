@@ -2,6 +2,7 @@
 titolo: "Tesla SpaceX fusione: cosa sappiamo del maxi accordo di Musk"
 descrizione: "Tesla e SpaceX trattano la fusione: per Fortune un'operazione da 4.000 miliardi di dollari. Cosa sappiamo, cosa manca e perché interessa anche chi ha un ETF."
 data: 2026-12-02T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [azioni]
 fonti:
@@ -29,3 +30,11 @@ Tesla è quotata al [Nasdaq](/glossario/nasdaq/), SpaceX no. Una fusione portere
 Le fonti parlano di trattative, non di un accordo firmato. Non ci sono ancora condizioni ufficiali né una data. Servirà anche il voto degli azionisti.
 
 **Cosa significa per te:** se hai un [ETF](/glossario/etf/) sulla Borsa americana, come quelli sull'[S&P 500](/glossario/s-p-500/), Tesla è quasi certamente dentro. Una fusione di queste dimensioni peserebbe quindi anche sul tuo portafoglio, anche se non hai mai acquistato direttamente il titolo.
+
+## Domande frequenti
+
+**Si possono comprare azioni SpaceX?**
+Oggi no: SpaceX non è quotata in Borsa. Se la fusione andasse in porto, gli azionisti di Tesla diventerebbero di fatto anche proprietari di razzi e satelliti. Per le basi su azioni e quotazioni c'è la guida su [come funziona la Borsa](/guide/come-funziona-la-borsa/).
+
+**Cosa succede alle azioni in una fusione?**
+Di solito gli azionisti della società che viene assorbita ricevono azioni del nuovo gruppo, secondo un rapporto di cambio fissato nell'accordo. Le condizioni per Tesla e SpaceX non sono ancora note. Se hai un [ETF](/guide/cos-e-un-etf/) sulla Borsa americana, l'operazione ti riguarda comunque in modo indiretto.

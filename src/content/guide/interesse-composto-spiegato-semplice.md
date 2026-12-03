@@ -3,6 +3,7 @@ titolo: "Interesse composto: cos'è e come si calcola, spiegato semplice"
 descrizione: "L'interesse composto spiegato con il caffè: cos'è, la formula senza paura, la regola del 72 ed esempi numerici. Perché il tempo conta più della cifra iniziale."
 data: 2026-11-24T21:40:00+01:00
 tema: risparmio
+argomenti: ["interess", "rendiment", "lungo periodo"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Economia per tutti"

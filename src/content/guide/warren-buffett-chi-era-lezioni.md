@@ -3,6 +3,7 @@ titolo: "Warren Buffett: chi era e le sue lezioni per chi risparmia"
 descrizione: "Chi era Warren Buffett, come ha costruito Berkshire Hathaway e come investiva: le sue lezioni più famose spiegate semplici, per chi risparmia anche poco."
 data: 2026-12-03T17:30:00+01:00
 tema: azioni
+argomenti: ["buffett", "berkshire"]
 livello: principiante
 fonti:
   - nome: "Berkshire Hathaway – Comunicato del 1° dicembre 2026"

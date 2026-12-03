@@ -2,6 +2,7 @@
 titolo: "Cyber Monday 2026: dopo il Black Friday stime in rialzo"
 descrizione: "Black Friday positivo negli Usa e stime in rialzo per il Cyber Monday di oggi, 30 novembre. Perché la spesa degli americani conta anche per i tuoi risparmi."
 data: 2026-11-30T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [azioni, macro]
 fonti:
@@ -31,3 +32,11 @@ I titoli delle fonti non danno ancora una cifra definitiva della spesa, né dico
 La spesa delle famiglie è il cuore dell'economia americana. Se gli americani continuano a spendere, le aziende del commercio e della tecnologia ne beneficiano, e con loro gli indici come l'[S&P 500](/glossario/s-p-500/). Ma una domanda forte può anche tenere alti i prezzi, e quindi spingere la [Fed](/glossario/fed/) a restare severa sui tassi.
 
 **Cosa significa per te:** se hai un [ETF](/guide/cos-e-un-etf/) sull'azionario americano o mondiale, i numeri di questa settimana sugli acquisti sono uno dei segnali da seguire. E se fai acquisti online oggi, attenzione ai siti falsi: il Cyber Monday è anche la festa dei truffatori.
+
+## Domande frequenti
+
+**Perché la spesa degli americani muove le Borse?**
+I consumi delle famiglie sono la voce più grande dell'economia americana. Quando reggono, le aziende vendono di più e i loro utili crescono, e la Borsa ne tiene conto. Per capire come gli indici riflettono tutto questo c'è la guida su [come funziona la Borsa](/guide/come-funziona-la-borsa/).
+
+**Come si riconosce un sito falso durante gli sconti?**
+Diffida dei prezzi troppo bassi, degli indirizzi web strani e delle richieste di pagare con bonifico o carta ricaricabile. Gli altri segnali, e cosa fare se ci caschi, sono nella guida sulle [truffe finanziarie online](/guide/truffe-finanziarie-online/).

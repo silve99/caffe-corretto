@@ -3,6 +3,7 @@ titolo: "Fondo pensione: come funziona e i vantaggi fiscali"
 descrizione: "Il fondo pensione spiegato semplice: tipi di fondo, deduzione fino a 5.300 euro dal 2026, tasse sui rendimenti e sulla pensione, anticipazioni e rischi."
 data: 2026-11-26T08:00:00+01:00
 tema: risparmio
+argomenti: ["pension", "previdenza", "tfr"]
 livello: principiante
 fonti:
   - nome: "COVIP – Commissione di vigilanza sui fondi pensione"

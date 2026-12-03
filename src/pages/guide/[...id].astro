@@ -4,22 +4,44 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SchedaGuida from '../../components/SchedaGuida.astro';
 import { guidePubblicate, etichettaTema, minutiLettura, SEZIONE_GUIDE, type Guida } from '../../lib/guide';
-import { formatoData } from '../../lib/articoli';
+import { formatoData, articoliPubblicati, type Articolo } from '../../lib/articoli';
+import SchedaArticolo from '../../components/SchedaArticolo.astro';
+import { testoPiano, punteggioArgomenti } from '../../lib/vicinanza';
 import { SITO, editore } from '../../config';
 
 export async function getStaticPaths() {
   const tutte = await guidePubblicate();
-  return tutte.map((guida) => ({ params: { id: guida.id }, props: { guida, tutte } }));
+  const notizie = await articoliPubblicati();
+  return tutte.map((guida) => ({ params: { id: guida.id }, props: { guida, tutte, notizie } }));
 }
-const { guida, tutte } = Astro.props as { guida: Guida; tutte: Guida[] };
+const { guida, tutte, notizie } = Astro.props as { guida: Guida; tutte: Guida[]; notizie: Articolo[] };
 const { titolo, descrizione, data, aggiornato, tema, fonti } = guida.data;
 const { Content } = await render(guida);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const ultimaModifica = aggiornato ?? data;
 const copertina = `/immagini/guide/${guida.id}.png`;
-// "Leggi anche": prima le guide dello stesso tema, poi le più recenti.
+// "Leggi anche": prima le guide sullo stesso argomento (i loro `argomenti` compaiono nel titolo o
+// nella descrizione di questa, e viceversa) e dello stesso tema, poi le altre. Non solo le più
+// recenti: così ogni guida, anche la più vecchia, continua a ricevere collegamenti dalle altre.
+const argomenti = punteggioArgomenti(tutte);
+const mia = testoPiano(`${titolo} ${descrizione}`);
 const altre = tutte.filter((g) => g.id !== guida.id);
-const correlate = [...altre.filter((g) => g.data.tema === tema), ...altre.filter((g) => g.data.tema !== tema)].slice(0, 3);
+const puntiGuida = (g: Guida) =>
+  argomenti(g, mia) + argomenti(guida, testoPiano(`${g.data.titolo} ${g.data.descrizione}`)) + (g.data.tema === tema ? 1.5 : 0);
+const correlate = altre
+  .map((g, i) => ({ g, punti: puntiGuida(g), i }))
+  .sort((x, y) => y.punti - x.punti || x.i - y.i)
+  .slice(0, 4)
+  .map(({ g }) => g);
+// "Se ne parla nelle notizie": le notizie che citano questa guida nel testo, poi quelle che
+// parlano dei suoi argomenti nel titolo o nella descrizione. Collega le guide alle notizie.
+const citata = (a: Articolo) => (a.body ?? '').includes(`/guide/${guida.id}/`);
+const notizieCollegate = notizie
+  .map((a) => ({ a, punti: (citata(a) ? 10 : 0) + argomenti(guida, testoPiano(`${a.data.titolo} ${a.data.descrizione}`)) }))
+  .filter(({ punti }) => punti >= 1.5)
+  .sort((x, y) => y.punti - x.punti || y.a.data.data.getTime() - x.a.data.data.getTime())
+  .slice(0, 3)
+  .map(({ a }) => a);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -72,6 +94,12 @@ const jsonLd = {
     <section>
       <h2>Leggi anche</h2>
       <ul class="lista">{correlate.map((g) => <SchedaGuida guida={g} />)}</ul>
+    </section>
+  )}
+  {notizieCollegate.length > 0 && (
+    <section>
+      <h2>Se ne parla nelle notizie</h2>
+      <ul class="lista">{notizieCollegate.map((a) => <SchedaArticolo articolo={a} />)}</ul>
     </section>
   )}
 </Base>

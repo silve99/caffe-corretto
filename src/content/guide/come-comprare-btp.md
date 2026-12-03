@@ -3,6 +3,7 @@ titolo: "Come si comprano i BTP: la guida passo passo"
 descrizione: "Come comprare i BTP dalla banca o dall'home banking: asta o Borsa, taglio minimo da 1.000 euro, tasse al 12,5%, cedole e rischi spiegati in modo semplice."
 data: 2026-11-24T08:35:00+01:00
 tema: obbligazioni
+argomenti: ["btp", "titoli di stato", "asta", "tesoro"]
 livello: principiante
 fonti:
   - nome: "Ministero dell'Economia e delle Finanze – Titoli di Stato"

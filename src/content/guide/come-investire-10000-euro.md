@@ -3,6 +3,7 @@ titolo: "Come investire 10.000 euro: le strade possibili, spiegate"
 descrizione: "Come investire 10.000 euro senza farsi male: le domande da farsi prima, le strade per 1, 5 o 10 anni, costi, tasse e rischi. Spiegato semplice, senza consigli."
 data: 2026-11-28T15:00:00+01:00
 tema: risparmio
+argomenti: ["investire", "risparmiator", "risparmi"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Economia per tutti"

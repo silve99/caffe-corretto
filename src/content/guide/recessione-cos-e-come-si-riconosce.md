@@ -3,6 +3,7 @@ titolo: "Recessione: cos'è, come si riconosce e cosa cambia per te"
 descrizione: "Recessione spiegata semplice: cos'è, la regola dei due trimestri di PIL in calo, i segnali da guardare, cosa succede a lavoro, tassi e risparmi."
 data: 2026-12-03T10:00:00+01:00
 tema: basi
+argomenti: ["recession", "pil", "crescita", "economia", "disoccupa", "occupat"]
 livello: principiante
 fonti:
   - nome: "Istat – Stima preliminare del PIL (nota metodologica)"

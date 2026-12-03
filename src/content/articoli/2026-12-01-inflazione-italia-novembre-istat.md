@@ -2,6 +2,7 @@
 titolo: "Inflazione Italia novembre: ferma al 5,5%, pesa l'energia"
 descrizione: "Istat: a novembre l'inflazione in Italia resta al 5,5%, spinta dall'energia. In Germania scende al 2,6%. Cosa vuol dire per spesa, conti e risparmi."
 data: 2026-12-01T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [macro]
 fonti:
@@ -35,3 +36,11 @@ Perché conta? La [BCE](/glossario/bce/) decide i tassi guardando a tutta l'area
 Se l'energia è il problema, c'è una novità da conoscere. Da oggi, scrive l'ANSA, per cambiare fornitore della luce c'è una procedura accelerata in 6 giorni. Confrontare le offerte diventa più semplice da mettere in pratica.
 
 **Cosa significa per te:** se il tuo conto o il tuo libretto rende meno del 5,5%, i tuoi risparmi perdono potere d'acquisto anche se il saldo non scende. Per capire come funziona il meccanismo c'è la guida su [cos'è l'inflazione](/guide/inflazione-cos-e-come-funziona/).
+
+## Domande frequenti
+
+**L'inflazione alta fa salire le rate del mutuo?**
+Può succedere. Per frenare i prezzi la BCE può alzare i tassi, e chi ha un mutuo a tasso variabile lo vede nella rata nel giro di qualche mese. Il meccanismo è spiegato nella guida sui [tassi della BCE](/guide/tassi-bce-mutuo-conto/).
+
+**Come capire se i miei risparmi tengono il passo dei prezzi?**
+Confronta il rendimento netto, cioè dopo tasse e costi, con l'inflazione. Se è più basso, il potere d'acquisto scende anche se il saldo resta uguale. Nella guida su [BTP o conto deposito](/guide/btp-o-conto-deposito-1000-euro/) facciamo i conti con un esempio.

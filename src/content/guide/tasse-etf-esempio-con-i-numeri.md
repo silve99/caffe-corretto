@@ -3,6 +3,7 @@ titolo: "Tasse sugli ETF in Italia: quanto si paga, esempio con i numeri"
 descrizione: "Quanto si paga di tasse su un ETF in Italia? Esempi con i numeri: vendita in guadagno, ETF di titoli di Stato, dividendi, bollo e cosa succede se sei in perdita."
 data: 2026-11-28T08:00:00+01:00
 tema: tasse
+argomenti: ["etf", "tasse", "tassazion"]
 livello: principiante
 fonti:
   - nome: "Agenzia delle Entrate"

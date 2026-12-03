@@ -3,6 +3,7 @@ titolo: "Buoni fruttiferi postali: come funzionano e come si calcola"
 descrizione: "Buoni fruttiferi postali spiegati semplici: i tipi di buono, come si calcola il rendimento, tasse al 12,5%, bollo, ISEE, successione e prescrizione."
 data: 2026-11-28T15:20:00+01:00
 tema: risparmio
+argomenti: ["buoni fruttiferi", "buoni postali", "poste italiane", "cassa depositi"]
 livello: principiante
 fonti:
   - nome: "Cassa Depositi e Prestiti – Risparmio Postale"

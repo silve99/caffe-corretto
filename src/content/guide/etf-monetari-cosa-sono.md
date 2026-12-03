@@ -3,6 +3,7 @@ titolo: "ETF monetari: cosa sono e differenze con il conto deposito"
 descrizione: "ETF monetari spiegati semplici: cosa contengono, come seguono i tassi BCE, tasse, costi e rischi. E il confronto con il conto deposito, punto per punto."
 data: 2026-11-28T15:05:00+01:00
 tema: etf-fondi
+argomenti: ["etf monetar", "liquidita", "conto deposito", "tassi"]
 livello: principiante
 fonti:
   - nome: "Banca Centrale Europea – Euro short-term rate (€STR)"

@@ -208,6 +208,10 @@ content:
             - { name: etf-fondi, label: ETF e fondi }
             - { name: cripto, label: Cripto }
             - { name: tasse, label: Tasse }
+      - name: argomenti
+        label: Argomenti (parole che collegano la guida alle notizie)
+        type: string
+        list: true
       - name: livello
         label: Livello
         type: select

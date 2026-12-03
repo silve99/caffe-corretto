@@ -2,6 +2,7 @@
 titolo: "Binance azioni Hong Kong: l'exchange cripto si allarga"
 descrizione: "Binance annuncia le azioni di Hong Kong, nuovi strumenti di IA e un polo asiatico in Bhutan: 3 comunicati in 2 giorni. Cosa cambia per chi usa la piattaforma."
 data: 2026-11-30T06:30:00+01:00
+aggiornato: 2026-12-03T18:00:00+01:00
 tipo: breve
 categorie: [cripto]
 fonti:
@@ -27,3 +28,11 @@ Non più solo cripto. Binance, una delle piattaforme di scambio di criptovalute 
 Sono annunci dell'azienda stessa. I titoli dei comunicati non dicono quando le azioni di Hong Kong saranno disponibili, per quali Paesi, né a quali costi. Un protocollo d'intesa, poi, è un accordo di principio: non è ancora un servizio attivo.
 
 **Cosa significa per te:** le piattaforme cripto stanno diventando sempre più simili a [broker](/glossario/broker/) tradizionali. Prima di usarne una per le azioni, verifica sempre da chi è autorizzata in Italia o in Europa e quali tutele offre: non sono le stesse di una banca. La [Consob](/glossario/consob/) pubblica l'elenco dei soggetti autorizzati.
+
+## Domande frequenti
+
+**Si possono comprare azioni su una piattaforma di criptovalute?**
+Alcune piattaforme cripto stanno aggiungendo strumenti legati alle azioni, come ha annunciato Binance per Hong Kong. Prima di usarli, controlla che cosa compri davvero (l'azione o uno strumento che ne segue il prezzo) e quali regole valgono in Italia. Per le basi su azioni, indici e ordini c'è la guida su [come funziona la Borsa](/guide/come-funziona-la-borsa/).
+
+**Le criptovalute tenute su Binance vanno dichiarate?**
+Sì: in Italia le cripto vanno indicate nella dichiarazione dei redditi anche quando restano su una piattaforma estera, e i guadagni sono tassati. Tutti i passaggi sono nella guida su [come si dichiarano le criptovalute](/guide/come-dichiarare-criptovalute/).

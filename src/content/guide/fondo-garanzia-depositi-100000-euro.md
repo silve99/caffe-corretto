@@ -3,6 +3,7 @@ titolo: "Fondo di garanzia dei depositi: cosa coprono i 100.000 euro"
 descrizione: "Se la banca fallisce cosa succede ai tuoi soldi? Come funziona la garanzia dei depositi fino a 100.000 euro, cosa copre, cosa no, conti cointestati e tempi."
 data: 2026-11-26T08:10:00+01:00
 tema: risparmio
+argomenti: ["depositi", "banca", "banche", "conto corrente", "conti correnti", "fallimento"]
 livello: principiante
 fonti:
   - nome: "Fondo Interbancario di Tutela dei Depositi (FITD)"

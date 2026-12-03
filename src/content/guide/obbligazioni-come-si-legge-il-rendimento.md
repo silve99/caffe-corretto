@@ -3,6 +3,7 @@ titolo: "Cos'è un'obbligazione e come si legge il rendimento"
 descrizione: "Cos'è un'obbligazione, perché il prezzo sale e scende e come si legge il rendimento a scadenza: cedola, prezzo sopra o sotto 100, tasse. Con esempi semplici."
 data: 2026-11-29T10:00:00+01:00
 tema: obbligazioni
+argomenti: ["obbligazion", "rendiment", "cedola", "cedole", "bond"]
 livello: principiante
 fonti:
   - nome: "Borsa Italiana – Glossario: curva prezzo-rendimento"

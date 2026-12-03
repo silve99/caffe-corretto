@@ -3,6 +3,7 @@ titolo: "Stablecoin: cosa sono, come funzionano e a cosa servono"
 descrizione: "Le stablecoin spiegate semplici: cripto legate al dollaro o all'euro, come mantengono il valore, cosa cambia con il regolamento MiCA, tasse in Italia e rischi."
 data: 2026-11-27T08:10:00+01:00
 tema: cripto
+argomenti: ["stablecoin", "tether", "usdt", "usdc", "cripto", "binance"]
 livello: principiante
 fonti:
   - nome: "Regolamento (UE) 2023/1114 sui mercati delle cripto-attività (MiCA) – EUR-Lex"

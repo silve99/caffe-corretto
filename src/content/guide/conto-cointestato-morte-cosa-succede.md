@@ -3,6 +3,7 @@ titolo: "Conto cointestato: cosa succede se uno dei due muore"
 descrizione: "Conto cointestato e morte di un intestatario: di chi sono i soldi, firma disgiunta o congiunta, cosa blocca la banca, eredi e successione."
 data: 2026-11-28T15:25:00+01:00
 tema: risparmio
+argomenti: ["cointestat", "successione", "eredit"]
 livello: principiante
 fonti:
   - nome: "Codice civile, artt. 1298 e 1854 (Normattiva)"

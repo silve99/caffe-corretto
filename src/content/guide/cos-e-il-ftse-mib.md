@@ -3,6 +3,7 @@ titolo: "Cos'è il FTSE MIB e come si muove Piazza Affari"
 descrizione: "Il FTSE MIB spiegato semplice: le 40 società di Piazza Affari, come si calcola, chi decide chi entra ed esce, perché pesano tanto banche ed energia e come si investe."
 data: 2026-11-27T08:05:00+01:00
 tema: azioni
+argomenti: ["ftse mib", "piazza affari", "borsa di milano", "borsa milano"]
 livello: principiante
 fonti:
   - nome: "Borsa Italiana – Indici FTSE MIB"

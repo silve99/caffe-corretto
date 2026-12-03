@@ -3,6 +3,7 @@ titolo: "Fondo d'emergenza: quanti soldi tenere da parte e dove"
 descrizione: "Fondo d'emergenza: quanti mesi di spese tenere da parte, come calcolarlo, dove parcheggiarlo e come costruirlo un passo alla volta, senza accorgertene."
 data: 2026-11-24T21:50:00+01:00
 tema: risparmio
+argomenti: ["spese", "natale", "tredicesima", "imprevist", "lavoro", "occupat", "disoccupa"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Economia per tutti"

@@ -3,6 +3,7 @@ titolo: "Bitcoin spiegato semplice: cos'è e come funziona davvero"
 descrizione: "Bitcoin spiegato semplice: cos'è, come funziona la blockchain, perché ne esisteranno solo 21 milioni, come si compra in Italia, le tasse al 33% e i rischi."
 data: 2026-11-24T08:40:00+01:00
 tema: cripto
+argomenti: ["bitcoin", "btc", "halving"]
 livello: principiante
 fonti:
   - nome: "Satoshi Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System (2008)"

@@ -3,6 +3,7 @@ titolo: "TFR in azienda o nel fondo pensione: le differenze"
 descrizione: "TFR in azienda o nel fondo pensione? Come si rivaluta, come è tassato, cosa cambia dal 2026 con l'adesione automatica dei neoassunti e i 60 giorni per scegliere."
 data: 2026-11-26T08:05:00+01:00
 tema: risparmio
+argomenti: ["tfr", "pension", "lavorator", "stipend"]
 livello: principiante
 fonti:
   - nome: "Ministero del Lavoro – Novità della legge di bilancio 2026 sulla previdenza complementare"

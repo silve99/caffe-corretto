@@ -3,6 +3,7 @@ titolo: "Differenza tra azioni e obbligazioni: la guida semplice"
 descrizione: "Azioni e obbligazioni: qual è la differenza? Socio o creditore, dividendi e cedole, rischi, tasse e cosa succede se l'azienda fallisce. Spiegato con esempi."
 data: 2026-11-28T15:10:00+01:00
 tema: basi
+argomenti: ["azioni", "azionari", "obbligazion", "cedola", "cedole", "titoli di stato"]
 livello: principiante
 fonti:
   - nome: "Consob – Educazione finanziaria"

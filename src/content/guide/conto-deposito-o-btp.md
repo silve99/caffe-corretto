@@ -3,6 +3,7 @@ titolo: "Conto deposito o BTP: differenze, tasse e rischi"
 descrizione: "Conto deposito o BTP? Le differenze spiegate semplici: tasse al 26% o al 12,5%, garanzia dei 100.000 euro, vincoli e cosa succede se ritiri prima."
 data: 2026-11-24T21:30:00+01:00
 tema: risparmio
+argomenti: ["conto deposito", "conti deposito", "btp"]
 livello: principiante
 fonti:
   - nome: "Banca d'Italia – Il conto deposito (Guide pratiche)"

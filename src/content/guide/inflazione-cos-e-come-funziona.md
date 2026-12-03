@@ -3,6 +3,7 @@ titolo: "Inflazione: cos'è e come mangia i tuoi risparmi"
 descrizione: "L'inflazione spiegata semplice: cos'è, come la misura l'ISTAT, perché la BCE punta al 2%, come riduce il potere d'acquisto dei risparmi e il rendimento reale."
 data: 2026-11-26T08:15:00+01:00
 tema: basi
+argomenti: ["inflazion", "prezzi", "carovita", "istat", "potere d'acquisto", "bollette", "petrolio"]
 livello: principiante
 fonti:
   - nome: "ISTAT – Prezzi al consumo"

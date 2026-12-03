@@ -3,6 +3,7 @@ titolo: "Tassi della BCE: cosa sono e cosa cambiano per mutuo e conto"
 descrizione: "I tassi della BCE spiegati semplici: quali sono, chi li decide e quando, e cosa cambiano per mutuo fisso e variabile, Euribor, conti deposito e BTP."
 data: 2026-11-26T08:20:00+01:00
 tema: basi
+argomenti: ["bce", "tassi", "lagarde", "de cos", "fed", "banca centrale", "banche centrali"]
 livello: principiante
 fonti:
   - nome: "Banca Centrale Europea – Tassi di interesse ufficiali"
