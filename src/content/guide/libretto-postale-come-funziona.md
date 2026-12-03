@@ -1,6 +1,7 @@
 ---
-titolo: "Libretto postale: come funziona, interessi, costi e tasse"
-descrizione: "Libretto postale spiegato semplice: ordinario, Smart e per minori, garanzia dello Stato, interessi, tasse al 26%, bollo, ISEE e libretti dormienti."
+titolo: "Libretto postale: interessi, come funziona, costi e tasse"
+descrizione: "Interessi del libretto postale: come si calcolano, quando arrivano e quanto resta dopo tasse e bollo. Poi tipi di libretto, garanzia, ISEE e dormienti."
+aggiornato: 2026-12-03T17:30:00+01:00
 data: 2026-11-28T15:15:00+01:00
 tema: risparmio
 argomenti: ["libretto", "poste"]
@@ -21,6 +22,7 @@ In tante case italiane c'è un cassetto con dentro un libretto postale: quello a
 
 > **In 30 secondi.**
 > - Il libretto di risparmio postale è un deposito nominativo emesso da Cassa Depositi e Prestiti e collocato da Poste Italiane.
+> - Gli interessi maturano **giorno per giorno** sul saldo e vengono aggiunti al libretto **una volta l'anno, al 31 dicembre**.
 > - È **garantito dallo Stato italiano**, non dal fondo di garanzia delle banche.
 > - Gli interessi sono tassati al 26%; sopra 5.000 euro di giacenza media si pagano 34,20 euro l'anno di imposta di bollo.
 > - Dal 2025 i libretti, insieme a buoni postali e titoli di Stato, sono esclusi dal calcolo dell'ISEE fino a 50.000 euro complessivi.
@@ -47,11 +49,33 @@ Per sapere il tasso di oggi bisogna guardare il **foglio informativo** del libre
 
 Un esempio di pura matematica, non una previsione: 10.000 euro all'1% lordo per un anno danno 100 euro di interessi. Tolto il 26% (26 euro) e i 34,20 euro di bollo, restano circa 40 euro. Con l'[inflazione](/glossario/inflazione/) al 2%, il potere d'acquisto di quei 10.000 euro sarebbe comunque calato.
 
+## Come si calcolano gli interessi del libretto postale
+
+È la domanda che più spesso porta qui da Google, quindi andiamo con calma. Il meccanismo, scritto nei fogli informativi di CDP, è sempre lo stesso:
+
+1. **Ogni giorno** gli interessi maturano sul saldo di quel giorno, al tasso lordo in vigore. Contano i soldi presenti dal giorno del versamento fino al giorno del prelievo.
+2. **Il 31 dicembre** gli interessi dell'anno vengono sommati al libretto: è la [capitalizzazione degli interessi](/glossario/capitalizzazione-interessi/), una volta l'anno. Da gennaio quegli interessi fanno parte del saldo e producono a loro volta interessi, come spiega la guida sull'[interesse composto](/guide/interesse-composto-spiegato-semplice/).
+3. **Sugli interessi** Poste trattiene in automatico il 26% di tasse: sul libretto arriva già la cifra netta.
+4. **Se chiudi il libretto** a metà anno, ricevi gli interessi maturati fino al giorno della chiusura.
+
+Sul libretto di carta gli interessi compaiono stampati quando lo presenti allo sportello; su quello Smart li vedi nell'app e nella lista movimenti.
+
+Per un conto a mano, con il tasso lordo del foglio informativo, basta questa formula:
+
+**saldo × tasso lordo × giorni ÷ 365 = interessi lordi**, poi togli il 26%.
+
+Un esempio di pura matematica, non una previsione: 5.000 euro lasciati fermi per 6 mesi (182 giorni) all'1% lordo fanno 5.000 × 0,01 × 182 ÷ 365 ≈ 24,93 euro lordi. Tolto il 26% (6,48 euro), restano circa 18,45 euro netti. Se a metà anno prelevi 2.000 euro, da quel giorno gli interessi si calcolano su 3.000 euro.
+
+Due attenzioni pratiche:
+
+- **Tasso base e offerte sono due cose diverse.** Le somme "libere" prendono il tasso base, di solito basso. Le offerte più alte valgono solo per le somme che vincoli o accantoni secondo le regole dell'offerta, e spesso hanno un calcolo tutto loro: leggi il foglio informativo di quell'offerta.
+- **Il tasso può cambiare.** CDP aggiorna i tassi nel tempo; il nuovo tasso vale dal giorno indicato, non per il passato.
+
 ## Costi e tasse
 
 - **Spese**: il libretto di solito non ha spese di apertura, gestione o chiusura. Verifica il foglio informativo per eventuali costi di servizi particolari.
 - **Tasse sugli interessi**: 26%, trattenute direttamente. Attenzione: a differenza dei [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/) e dei titoli di Stato, il libretto **non** ha l'aliquota agevolata del 12,5%.
-- **[Imposta di bollo](/glossario/bollo/)**: 34,20 euro all'anno per le persone fisiche, come per i conti correnti. Non si paga se la giacenza media annua, sommando i libretti e i conti postali dello stesso cliente, non supera 5.000 euro.
+- **[Imposta di bollo](/glossario/bollo/)**: 34,20 euro all'anno per le persone fisiche, come per i conti correnti. Non si paga se la [giacenza media](/glossario/giacenza-media/) annua, sommando i libretti dello stesso cliente, non supera 5.000 euro. Se la soglia viene superata, i 34,20 euro si pagano **per ciascun libretto** con la stessa intestazione. Il bollo viene addebitato al 31 dicembre, oppure alla chiusura in proporzione ai giorni.
 
 Le regole sono quelle in vigore nel 2026: controlla sempre che non siano cambiate.
 
@@ -81,6 +105,9 @@ Non vuol dire che i soldi sono persi per sempre: intestatari ed eredi possono ch
 
 **Su un libretto postale cointestato di chi sono i soldi?**
 La legge presume che i soldi appartengano in parti uguali agli intestatari, salvo prova contraria: per esempio se si dimostra che li ha versati tutti uno solo. È la stessa regola dei conti cointestati.
+
+**Quando vengono accreditati gli interessi del libretto postale?**
+Una volta l'anno, al 31 dicembre, già al netto del 26% di tasse. Maturano però giorno per giorno: se chiudi il libretto prima, ricevi quelli maturati fino alla chiusura.
 
 **Si pagano tasse sul libretto postale?**
 Sì: il 26% sugli interessi, trattenuto in automatico, e 34,20 euro di bollo all'anno se la giacenza media complessiva supera 5.000 euro.

@@ -1,6 +1,7 @@
 ---
-titolo: "Buoni fruttiferi postali: come funzionano e come si calcola"
-descrizione: "Buoni fruttiferi postali spiegati semplici: i tipi di buono, come si calcola il rendimento, tasse al 12,5%, bollo, ISEE, successione e prescrizione."
+titolo: "Buoni fruttiferi postali: cosa sono, rendimento e bollo"
+descrizione: "Cosa sono i buoni fruttiferi postali, come si calcola il rendimento e l'imposta di bollo con esempi in euro. Tasse al 12,5%, ISEE, eredità e prescrizione."
+aggiornato: 2026-12-03T17:30:00+01:00
 data: 2026-11-28T15:20:00+01:00
 tema: risparmio
 argomenti: ["buoni fruttiferi", "buoni postali", "poste italiane", "cassa depositi"]
@@ -24,6 +25,10 @@ Chi non ha mai trovato, dentro una vecchia busta, un buono postale di carta rega
 > - Il capitale non oscilla: puoi riscuoterlo quando vuoi e ricevi almeno la cifra versata, più gli interessi maturati secondo la tabella del buono.
 > - Gli interessi sono tassati al 12,5%, come quelli dei titoli di Stato, e non ci sono commissioni di acquisto o rimborso.
 > - Sono esenti dall'imposta di successione e, dal 2025, esclusi dall'ISEE fino a 50.000 euro insieme a titoli di Stato e libretti.
+
+## Cosa sono i buoni fruttiferi postali
+
+In una frase: un buono fruttifero è un **prestito che fai allo Stato passando dalla Posta**. Tu versi una somma, Cassa Depositi e Prestiti la usa e te la restituisce quando vuoi, con gli interessi che il buono ha maturato nel frattempo. Il valore non scende mai sotto quanto hai versato.
 
 ## Come funziona un buono
 
@@ -55,10 +60,32 @@ Un esempio di pura matematica, non una previsione: un buono da 10.000 euro con u
 
 Per i buoni di carta di vecchia emissione il calcolo è più complicato, perché le serie hanno tabelle diverse e alcune sono state modificate per legge. Il modo più sicuro è chiedere il valore in ufficio postale o usare il servizio di calcolo sul sito di Poste.
 
-## Tasse, bollo, ISEE e successione
+## Imposta di bollo sui buoni postali: come si calcola
+
+È la parte che crea più dubbi, e una delle ricerche che più spesso portano a questa guida. Le regole, in quattro punti:
+
+1. **Quanto**: lo 0,2% all'anno, cioè 2 euro ogni 1.000 euro.
+2. **Su cosa**: sul **valore di rimborso** dei buoni al 31 dicembre, cioè quanto ti darebbe Poste se li incassassi quel giorno (capitale più interessi maturati).
+3. **La soglia dei 5.000 euro**: si sommano **tutti** i buoni intestati alla stessa persona. Se il totale non supera 5.000 euro, il bollo non si paga. Se li supera, si paga sull'intero valore, non solo sulla parte oltre i 5.000.
+4. **Quando**: Poste lo calcola ogni anno al 31 dicembre. Secondo le sue disposizioni, per i buoni dematerializzati e per quelli di carta emessi dal 2009 l'importo viene accantonato anno per anno e **trattenuto al momento del rimborso**. Gli importi accantonati si vedono nel rendiconto di Poste.
+
+Qualche esempio di pura matematica, non una previsione:
+
+| Buoni intestati a te (valore al 31/12) | Bollo dell'anno |
+|---|---|
+| Un buono da 3.000 euro | 0 euro (sotto la soglia) |
+| Due buoni da 3.000 euro, totale 6.000 | 6.000 × 0,2% = **12 euro** |
+| Buoni per 20.000 euro | 20.000 × 0,2% = **40 euro** |
+| Buoni per 50.000 euro | 50.000 × 0,2% = **100 euro** |
+
+Se tieni un buono da 20.000 euro per 5 anni e il suo valore cresce piano piano, il bollo di ogni anno si calcola sul valore di quell'anno: circa 40 euro il primo anno, un po' di più gli anni dopo. Al rimborso troverai trattenuti la somma dei bolli accumulati e il 12,5% sugli interessi.
+
+Per i vecchi buoni di carta emessi prima del 2009 ci sono regole particolari: il calcolo si fa buono per buono. In caso di dubbio, il valore esatto te lo dà l'ufficio postale.
+
+## Tasse, ISEE e successione
 
 - **Tasse sugli interessi**: 12,5%, trattenute da Poste al momento del rimborso.
-- **[Imposta di bollo](/glossario/bollo/)**: lo 0,2% annuo sul valore di rimborso, ma solo se il valore complessivo dei buoni della stessa persona supera 5.000 euro. Sotto quella soglia non si paga.
+- **[Imposta di bollo](/glossario/bollo/)**: lo 0,2% annuo sul valore di rimborso, solo se il totale dei buoni della stessa persona supera 5.000 euro (vedi sopra).
 - **Commissioni**: nessuna, né all'acquisto né al rimborso.
 - **[ISEE](/glossario/isee/)**: dal 2025 buoni, libretti postali e titoli di Stato sono esclusi dal calcolo fino a 50.000 euro complessivi.
 - **Successione**: i buoni sono esenti dall'imposta di successione. Gli eredi devono comunque presentare la documentazione richiesta da Poste per riscuoterli.
@@ -83,6 +110,9 @@ I buoni non durano per sempre. Dopo la scadenza finale, hai **10 anni** di tempo
 
 **I buoni fruttiferi postali sono sicuri?**
 Sono garantiti dallo Stato italiano e il capitale versato non oscilla: in qualunque momento riscuoti almeno quanto hai versato. Il rischio principale è che il rendimento non tenga il passo con l'inflazione.
+
+**Quanto si paga di imposta di bollo sui buoni postali?**
+Lo 0,2% all'anno sul valore di rimborso, cioè 2 euro ogni 1.000 euro, ma solo se il totale dei tuoi buoni supera 5.000 euro. Con 10.000 euro di buoni sono circa 20 euro l'anno, trattenuti di solito quando li incassi.
 
 **Quanto rende un buono fruttifero postale?**
 Dipende dal tipo di buono e da quando lo hai sottoscritto: il tasso è fissato al momento dell'acquisto e scritto nel foglio informativo. Per conoscere il valore di un buono che possiedi, puoi chiederlo in ufficio postale o consultare il sito di Poste.
