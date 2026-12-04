@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-04T07:14:17.678800+00:00",
+ "aggiornato": "2026-12-04T13:48:17.648571+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 198,
+ "notizie_considerate": 244,
  "gruppi": [
   {
    "id": "6c84dbfd4da12326",
    "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-   "punteggio": 20.4,
+   "punteggio": 19.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 20,
@@ -100,9 +100,70 @@
    ]
   },
   {
+   "id": "7b2d83f8e7efdbbc",
+   "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+   "punteggio": 12.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.ohiostandard.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "ohiostandard.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.calcuttanews.net/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "calcuttanews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.afghanistansun.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "afghanistansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.shanghainews.net/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f7b4d79aa8075db4",
+   "titolo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "punteggio": 9.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-04T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "704802a08a978fcf",
    "titolo": "US Jobs Report Today: What Nonfarm Payrolls Could Mean for Gold, Bitcoin and the Dollar",
-   "punteggio": 9.4,
+   "punteggio": 8.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -119,9 +180,87 @@
    ]
   },
   {
+   "id": "29281f0b7abdf990",
+   "titolo": "Why Bitcoin price is falling despite long-term optimism: Is Bitcoin price still expected to rise after a 60% BTC crash? Elon Musk remains bullish as Mark Cuban warns, while $48,000 risks, quantum fears and ETF outflows threaten recovery",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Why Bitcoin price is falling despite long-term optimism: Is Bitcoin price still expected to rise after a 60% BTC crash? Elon Musk remains bullish as Mark Cuban warns, while $48,000 risks, quantum fears and ETF outflows threaten recovery",
+     "url": "https://economictimes.indiatimes.com/world/us/is-bitcoin-price-still-expected-to-rise-after-a-60-btc-crash-elon-musk-remains-bullish-as-mark-cuban-warns-while-48000-risks-quantum-fears-and-etf-outflows-threaten-recovery/articleshow/136451993.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6994370a287f99c8",
+   "titolo": "Reserve Bank of India hikes rates more than expected to tackle inflation",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Reserve Bank of India hikes rates more than expected to tackle inflation",
+     "url": "https://www.channelnewsasia.com/watch/reserve-bank-india-hikes-rates-more-expected-tackle-inflation-6605201",
+     "fonte": "channelnewsasia.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "065614b6f91f261c",
+   "titolo": "Bitcoin sell-off tests Trump Media's new $200 million loan",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin sell-off tests Trump Media's new $200 million loan",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "812f21e03e86e400",
+   "titolo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "punteggio": 5.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-04T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "421edf1ead00fc11",
    "titolo": "Gold price forecast: Will MCX rates go to  ₹1.5 lakh in Dec 2026? Yellow metal  ₹1.28 lakh/10 gms amid crash, rebound",
-   "punteggio": 7.0,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -140,7 +279,7 @@
   {
    "id": "1af6602de8b3b044",
    "titolo": "Sensex, Nifty, Rupee rebound after RBI steps up inflation fight with outsized rate hike",
-   "punteggio": 7.0,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -159,7 +298,7 @@
   {
    "id": "e2458985caf27bde",
    "titolo": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth",
-   "punteggio": 7.0,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -178,7 +317,7 @@
   {
    "id": "715511e4730759d4",
    "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-   "punteggio": 6.1,
+   "punteggio": 4.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -204,7 +343,7 @@
   {
    "id": "6f7341313bb2da8e",
    "titolo": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
-   "punteggio": 5.4,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -221,9 +360,142 @@
    ]
   },
   {
+   "id": "662748ccbbd5e264",
+   "titolo": "India bonds steady, shrug off outsized RBI rate hike",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "India bonds steady, shrug off outsized RBI rate hike",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "95ea2f453ae217cd",
+   "titolo": "Gold rose during four of the last five Fed hiking cycles. Here's what investors are missing",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold rose during four of the last five Fed hiking cycles. Here's what investors are missing",
+     "url": "https://fortune.com/2026/12/04/gold-fed-rate-hike-cycles-history-investors/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c0c7b7d9f3f11a81",
+   "titolo": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+     "url": "https://www.fool.com/investing/2026/12/04/amazon-challenge-microsoft-suite-office-new-ai-solution-displace-microsoft-unbreakable-grip/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "90be88c53772b0ea",
+   "titolo": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+     "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "de621eb92dcd1153",
+   "titolo": "RBI MPC outcome: Experts decode what the 50 basis point rate hike means for mutual fund investors",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI MPC outcome: Experts decode what the 50 basis point rate hike means for mutual fund investors",
+     "url": "https://economictimes.indiatimes.com/mf/analysis/rbi-mpc-outcome-experts-decode-what-the-50-basis-point-rate-hike-means-for-mutual-fund-investors/articleshow/136453973.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f589a53d17b1247e",
+   "titolo": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+     "url": "https://www.fool.com/investing/2026/12/04/wall-street-analyst-says-it-s-time-to-own-the-leader-in-ai-he-s-not-talking-about-nvidia-openai-or-spacex/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8d7646bc95e4695b",
+   "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
+     "url": "https://www.businesstoday.in/latest/economy/story/rbi-rate-hike-cycle-sbi-sees-repo-rate-peaking-at-6-morgan-stanley-bets-on-6-5-by-april-2027-571367-2026-12-04",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "be87fd077731a3c7",
    "titolo": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
-   "punteggio": 5.0,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -242,7 +514,7 @@
   {
    "id": "c264546c8c467450",
    "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
-   "punteggio": 4.4,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -259,9 +531,148 @@
    ]
   },
   {
+   "id": "d078ef069e21055a",
+   "titolo": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:40:00+00:00",
+   "link": [
+    {
+     "titolo": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
+     "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "be566b1b8cf52d66",
+   "titolo": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:39:00+00:00",
+   "link": [
+    {
+     "titolo": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+     "url": "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e95a6b892c4eeed1",
+   "titolo": "Ohmyswift Limited Completes Name Change and Redomiciliation to the British Virgin Islands and Announces Upcoming Nasdaq Ticker Symbol Change to \"OMSW\"",
+   "punteggio": 2.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Ohmyswift Limited Completes Name Change and Redomiciliation to the British Virgin Islands and Announces Upcoming Nasdaq Ticker Symbol Change to \"OMSW\"",
+     "url": "https://www.prnewswire.com/news-releases/ohmyswift-limited-completes-name-change-and-redomiciliation-to-the-british-virgin-islands-and-announces-upcoming-nasdaq-ticker-symbol-change-to-omsw-302956500.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "cec771b3976503b3",
+   "titolo": "Iraq versus OPEC: it's time for Iraq to take the OPEC exit door",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Iraq versus OPEC: it's time for Iraq to take the OPEC exit door",
+     "url": "https://fortune.com/2026/12/04/iraq-opec-exit-quota-uae-steve-hanke/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "969cc77e588b1271",
+   "titolo": "US jobs: ADP says option for many workers is longer hours to offset inflation",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US jobs: ADP says option for many workers is longer hours to offset inflation",
+     "url": "https://fortune.com/2026/12/04/adp-jobs-market-hours-low-hire-low-fire-labor/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f56c87e9646543b6",
+   "titolo": "Jobs Report Today: What to Expect From November's Data",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Jobs Report Today: What to Expect From November's Data",
+     "url": "https://www.businessinsider.com/jobs-report-today-november-data-live-updates-2026-12",
+     "fonte": "Business Insider",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ae479ee5b670608c",
+   "titolo": "Bitcoin price hovers at $50,000 mark after 'largest capitulation' ever",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin price hovers at $50,000 mark after 'largest capitulation' ever",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "bed1af21e1f6d50f",
    "titolo": "RBI MPC 50 bps rate hike impact on home loan EMIs:  ₹30 lakhs vs  ₹50 lakhs vs  ₹1 cr; calculation for borrowers here",
-   "punteggio": 4.0,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -280,7 +691,7 @@
   {
    "id": "eb57f961a3501f9a",
    "titolo": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
-   "punteggio": 4.0,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -299,7 +710,7 @@
   {
    "id": "b2fbb6c8adeb8761",
    "titolo": "Market rallies after RBI rate hike, Sensex jumps 1 pc",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -318,7 +729,7 @@
   {
    "id": "20f8752db7871bd1",
    "titolo": "RBI's 50 bps rate hike to raise home loan EMIs put affordable housing demand under pressure",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -337,7 +748,7 @@
   {
    "id": "7722a53595a0d999",
    "titolo": "RBI's 50-bps repo rate hike to raise home, auto loan costs",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -356,7 +767,7 @@
   {
    "id": "0568b9671e632da3",
    "titolo": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -375,7 +786,7 @@
   {
    "id": "9b230a14d8e40c58",
    "titolo": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -394,7 +805,7 @@
   {
    "id": "7c3a9f59956ba16d",
    "titolo": "Tesla and SpaceX Race to Finalise Historic Merger Deal Before Christmas",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -413,7 +824,7 @@
   {
    "id": "6e506ea64ff1e52b",
    "titolo": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -432,7 +843,7 @@
   {
    "id": "cdfd2642304911f3",
    "titolo": "Lagarde sets condition for heading World Economic Forum",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -451,7 +862,7 @@
   {
    "id": "f845cb881b7913d6",
    "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -477,7 +888,7 @@
   {
    "id": "e9822d20d05a413e",
    "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 4 December 2026",
-   "punteggio": 3.4,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -496,7 +907,7 @@
   {
    "id": "53d0d2bd94c25719",
    "titolo": "Gold, Silver Prices Today Live Updates: Safe-haven flow keeps gold supported; Check city-wise rates",
-   "punteggio": 3.4,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -515,7 +926,7 @@
   {
    "id": "9cbd16c6ca54ede8",
    "titolo": "Number of billionaires hits record high, banking giant says",
-   "punteggio": 3.3,
+   "punteggio": 2.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -541,7 +952,7 @@
   {
    "id": "79103940c724f408",
    "titolo": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang's testimony to Senate committee – Canon City Daily Record",
-   "punteggio": 3.3,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -560,7 +971,7 @@
   {
    "id": "5cb78cdd42afed01",
    "titolo": "Gold Rates Today 4 December 2026: Why Are Gold Prices Rising in India? Check 24K, 22K and 18K Rates in 20 Cities",
-   "punteggio": 3.3,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -577,9 +988,87 @@
    ]
   },
   {
+   "id": "4235f3e5fdfc60a5",
+   "titolo": "Cooper Standard Wins Gold Anthem Award for Advancing Workplace Inclusion",
+   "punteggio": 1.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Cooper Standard Wins Gold Anthem Award for Advancing Workplace Inclusion",
+     "url": "https://www.prnewswire.com/news-releases/cooper-standard-wins-gold-anthem-award-for-advancing-workplace-inclusion-302957276.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f43c39fe1c92f9fb",
+   "titolo": "Nvidia's turmoil shows the stakes of compliance leadership",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia's turmoil shows the stakes of compliance leadership",
+     "url": "https://fortune.com/2026/12/04/nvidias-turmoil-shows-the-stakes-of-compliance-leadership-cfo/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "aeec383ac72eb957",
+   "titolo": "Fortune Tech: What Nvidia's CEO said (and didn't say) during his Capitol Hill grilling",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Fortune Tech: What Nvidia's CEO said (and didn't say) during his Capitol Hill grilling",
+     "url": "https://fortune.com/2026/12/04/what-nvidia-ceo-said-and-didnt-say-during-capitol-hill-grilling/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1bfd3038e3b4e50e",
+   "titolo": "Formula 1 Team Valuations 2026: Ferrari leads at $10 billion",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Formula 1 Team Valuations 2026: Ferrari leads at $10 billion",
+     "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7f36e5abc4729c78",
    "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
-   "punteggio": 3.1,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -598,7 +1087,7 @@
   {
    "id": "04dcc89da38c2a90",
    "titolo": "BBC News - 06:00 BBC TV licence fee, Russell Brand, Bitcoin",
-   "punteggio": 3.0,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -615,72 +1104,92 @@
    ]
   },
   {
-   "id": "f50ccad0b4a2bafd",
-   "titolo": "Bitcoin selloff deepens amid cryptography concerns, rising rate hike bets",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin selloff deepens amid cryptography concerns, rising rate hike bets",
-     "url": "https://seekingalpha.com/news/4678996-bitcoin-drifts-toward-56000-as-crypto-selloff-deepens",
-     "fonte": "seekingalpha.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5ac8ac918ce9ca4b",
-   "titolo": "Dolphin sightings off west coast of Scotland reach record levels",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T07:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dolphin sightings off west coast of Scotland reach record levels",
-     "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3c3fa195cb54380a",
-   "titolo": "Middle East oil exports fall 2% in November, freight rates remain 7 times pre-conflict levels: Jefferies",
-   "punteggio": 1.9,
+   "id": "a5475fe53f798f4a",
+   "titolo": "Skyward Construction Group Opens New Flower Mound Headquarters as It Grows Its Concept to Keys Platform",
+   "punteggio": 1.0,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:46:00+00:00",
    "link": [
     {
-     "titolo": "Middle East oil exports fall 2% in November, freight rates remain 7 times pre-conflict levels: Jefferies",
-     "url": "http://www.middleeaststar.com/news/279480946/middle-east-oil-exports-fall-2-in-november-freight-rates-remain-7-times-pre-conflict-levels-jefferies",
-     "fonte": "middleeaststar.com",
+     "titolo": "Skyward Construction Group Opens New Flower Mound Headquarters as It Grows Its Concept to Keys Platform",
+     "url": "https://www.prnewswire.com/news-releases/skyward-construction-group-opens-new-flower-mound-headquarters-as-it-grows-its-concept-to-keys-platform-302957534.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Middle East oil exports fall 2% in November, freight rates remain 7 times pre-conflict levels: Jefferies",
-     "url": "http://www.britainnews.net/news/279480946/middle-east-oil-exports-fall-2-in-november-freight-rates-remain-7-times-pre-conflict-levels-jefferies",
-     "fonte": "britainnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
-   "id": "99b6b56eb047a715",
-   "titolo": "Skanska to build a clinical lab in Pleasanton, California, USA, for USD 72M, about SEK 680M",
+   "id": "95c133644abf4fbc",
+   "titolo": "Chartwell Partners Expands Executive Search Capabilities with Five New Hires",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:38:00+00:00",
+   "link": [
+    {
+     "titolo": "Chartwell Partners Expands Executive Search Capabilities with Five New Hires",
+     "url": "https://www.prnewswire.com/news-releases/chartwell-partners-expands-executive-search-capabilities-with-five-new-hires-302957500.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "89042126d5ddb763",
+   "titolo": "NOVA 35 Tops Out, Marking a New Milestone in Flushing's Residential Evolution",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:38:00+00:00",
+   "link": [
+    {
+     "titolo": "NOVA 35 Tops Out, Marking a New Milestone in Flushing's Residential Evolution",
+     "url": "https://www.prnewswire.com/news-releases/nova-35-tops-out-marking-a-new-milestone-in-flushings-residential-evolution-302957501.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9e6d15083d06171f",
+   "titolo": "One Oak Capital Management LLC Named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:36:00+00:00",
+   "link": [
+    {
+     "titolo": "One Oak Capital Management LLC Named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
+     "url": "https://www.prnewswire.com/news-releases/one-oak-capital-management-llc-named-to-psn-top-guns-list-of-best-performing-strategies-for-q3-2026-302957498.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6443f2f73848dd9e",
+   "titolo": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
    "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
@@ -688,11 +1197,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-04T06:47:00+00:00",
+   "ultima_ora": "2026-12-04T13:31:00+00:00",
    "link": [
     {
-     "titolo": "Skanska to build a clinical lab in Pleasanton, California, USA, for USD 72M, about SEK 680M",
-     "url": "https://www.prnewswire.com/news-releases/skanska-to-build-a-clinical-lab-in-pleasanton-california-usa-for-usd-72m-about-sek-680m-302957781.html",
+     "titolo": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
+     "url": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -700,552 +1209,18 @@
    ]
   },
   {
-   "id": "b839d37ea0e65c66",
-   "titolo": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T03:14:00+00:00",
-   "link": [
-    {
-     "titolo": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
-     "url": "https://www.prnewswire.com/news-releases/la-innovacion-transfronteriza-cobra-protagonismo-eficyent-conecta-con-pioneros-del-sector-en-sff-2026-302957559.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "dcfad2b9074c76b2",
-   "titolo": "L'innovation transfrontalière occupe le devant de la scène, alors qu'EFICYENT s'associe aux pionniers du secteur lors du SFF 2026",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T03:11:00+00:00",
-   "link": [
-    {
-     "titolo": "L'innovation transfrontalière occupe le devant de la scène, alors qu'EFICYENT s'associe aux pionniers du secteur lors du SFF 2026",
-     "url": "https://www.prnewswire.com/news-releases/linnovation-transfrontaliere-occupe-le-devant-de-la-scene-alors-queficyent-sassocie-aux-pionniers-du-secteur-lors-du-sff-2026-302957555.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "638bbac1413b6fcf",
-   "titolo": "Bluerock Private Real Estate Fund Announces Monthly Distribution for December 2026",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T02:31:00+00:00",
-   "link": [
-    {
-     "titolo": "Bluerock Private Real Estate Fund Announces Monthly Distribution for December 2026",
-     "url": "https://www.prnewswire.com/news-releases/bluerock-private-real-estate-fund-announces-monthly-distribution-for-december-2026-302957522.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7242ad4ceed8218f",
-   "titolo": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
-     "url": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5d85526d60b54ef3",
-   "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T01:34:00+00:00",
-   "link": [
-    {
-     "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
-     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-en-insead-lanceren-the-board-forum-waar-de-meest-ervaren-bestuurders-van-europa-de-governance-uitdagingen-van-vandaag-en-morgen-aanpakken-302957490.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3941370dd0fdfa94",
-   "titolo": "Gold Extends Gains Ahead Of US Jobs Report",
-   "punteggio": -0.1,
+   "id": "62360d6acd08f0e4",
+   "titolo": "Current price of oil as of Dec. 4, 2026",
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
+   "ultima_ora": "2026-12-04T13:30:00+00:00",
    "link": [
     {
-     "titolo": "Gold Extends Gains Ahead Of US Jobs Report",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/gold-extends-gains-ahead-of-us-jobs-report-1036820438",
-     "fonte": "finanzen.ch",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3db858470ffb6ef6",
-   "titolo": "RBI may deliver 50-bps rate hike in December policy meeting: HSBC's Pranjul Bhandari",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI may deliver 50-bps rate hike in December policy meeting: HSBC's Pranjul Bhandari",
-     "url": "https://ianslive.in/rbi-may-deliver-50-bps-rate-hike-in-dec-policy-meeting-hsbcs-pranjul-bhandari--20261203144134",
-     "fonte": "ianslive.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0b26a499979595f6",
-   "titolo": "Moneycontrol Pro Panorama | Will a 50-bps rate hike hurt equity market sentiment?",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Moneycontrol Pro Panorama | Will a 50-bps rate hike hurt equity market sentiment?",
-     "url": "https://www.moneycontrol.com/news/business/economy/moneycontrol-pro-panorama-will-a-50-bps-rate-hike-hurt-equity-market-sentiment-14094716.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b11703422c5c8f82",
-   "titolo": "Achieve closes $287.5 million, AAA-rated personal loan securitization",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T00:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Achieve closes $287.5 million, AAA-rated personal loan securitization",
-     "url": "https://www.prnewswire.com/news-releases/achieve-closes-287-5-million-aaa-rated-personal-loan-securitization-302957472.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7d862ee635491cd6",
-   "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T00:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
-     "url": "https://www.prnewswire.com/news-releases/health-net-brinda-asistencia-especial-a-los-miembros-y-los-proveedores-afectados-por-el-incendio-mp18-en-humboldt-877173256.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "382a4029774244cd",
-   "titolo": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T23:46:00+00:00",
-   "link": [
-    {
-     "titolo": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
-     "url": "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1f22b88f9cbfda3d",
-   "titolo": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1957203c68e4b8ac",
-   "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T23:06:00+00:00",
-   "link": [
-    {
-     "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
-     "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-michelle-dobbins-as-a-pinnacle-professional-of-the-year-302957309.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d305dd54a61fe91b",
-   "titolo": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
-     "url": "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8e692db5c34da497",
-   "titolo": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T22:46:00+00:00",
-   "link": [
-    {
-     "titolo": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
-     "url": "https://www.prnewswire.com/news-releases/global-financial-services-firm-to-cut-cloud-egress-costs-with-varnish-virtual-registry-302957418.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8bfd76f8d6da7a84",
-   "titolo": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T22:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
-     "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-election-of-japan-mehta-and-thomas-stoddard-to-board-of-directors-302957377.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "607fa96fd75ef446",
-   "titolo": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T22:10:00+00:00",
-   "link": [
-    {
-     "titolo": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
-     "url": "https://www.prnewswire.com/news-releases/collective-defence-fuhrt-q-defence-ein-um-unternehmen-und-regierungen-vor-den-risiken-des-q-day-zu-schutzen-302957396.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b67da1f6cab78c11",
-   "titolo": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
-     "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-appoints-greg-barnes-to-board-of-directors-302957357.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "de7283782dabc76e",
-   "titolo": "Cboe Global Markets Reports Trading Volume for November 2026",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Cboe Global Markets Reports Trading Volume for November 2026",
-     "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "42970461479da375",
-   "titolo": "Was this a smoke and mirrors Budget?",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Was this a smoke and mirrors Budget?",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y14p200jwo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "059fb6063f0e702c",
-   "titolo": "President of Brazil to Attend G20 Investment Week",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T21:59:00+00:00",
-   "link": [
-    {
-     "titolo": "President of Brazil to Attend G20 Investment Week",
-     "url": "https://www.prnewswire.com/news-releases/president-of-brazil-to-attend-g20-investment-week-302957384.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "647bb512b6d5dd00",
-   "titolo": "Heidrick & Struggles et l'INSEAD lancent le Board Forum : le lieu dans lequel les dirigeants de conseils d'administration les plus expérimentés d'Europe relèvent les défis de gouvernance actuels et futurs",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T21:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Heidrick & Struggles et l'INSEAD lancent le Board Forum : le lieu dans lequel les dirigeants de conseils d'administration les plus expérimentés d'Europe relèvent les défis de gouvernance actuels et futurs",
-     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-et-linsead-lancent-le-board-forum--le-lieu-dans-lequel-les-dirigeants-de-conseils-dadministration-les-plus-experimentes-deurope-relevent-les-defis-de-gouvernance-actuels-et-futurs-302957380.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "023d8cf78c94bc58",
-   "titolo": "Markel Group announces date and location for 2027 Reunion",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Markel Group announces date and location for 2027 Reunion",
-     "url": "https://www.prnewswire.com/news-releases/markel-group-announces-date-and-location-for-2027-reunion-302957250.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Markel Group announces date and location for 2027 Reunion",
-     "url": "https://www.prnewswire.com/news-releases/markel-group-announces-date-and-location-for-2027-reunion-302957267.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d602caeda4da1f69",
-   "titolo": "In HelloNation, Financial Advisor Ted Thatcher of Medford, Oregon Breaks Down the First Year of Retirement",
-   "punteggio": -1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T21:27:00+00:00",
-   "link": [
-    {
-     "titolo": "In HelloNation, Financial Advisor Ted Thatcher of Medford, Oregon Breaks Down the First Year of Retirement",
-     "url": "https://www.prnewswire.com/news-releases/in-hellonation-financial-advisor-ted-thatcher-of-medford-oregon-breaks-down-the-first-year-of-retirement-302957356.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d06c551ad4341673",
-   "titolo": "Bitcoin plunges 10% as quantum security worries grow",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin plunges 10% as quantum security worries grow",
-     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b25ce13b9e5f6c5b",
-   "titolo": "Mortgage rates today, Dec. 3, 2026",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Mortgage rates today, Dec. 3, 2026",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-03-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current ARM mortgage rates report for Dec. 3, 2026",
-     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-03-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current refi mortgage rates report for Dec. 3, 2026",
-     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-03-2026/",
+     "titolo": "Current price of oil as of Dec. 4, 2026",
+     "url": "https://fortune.com/article/price-of-oil-12-04-2026/",
      "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
@@ -1253,58 +1228,62 @@
    ]
   },
   {
-   "id": "405007b17ba185ac",
-   "titolo": "Home equity loan and HELOC rates: Dec. 3, 2026",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Home equity loan and HELOC rates: Dec. 3, 2026",
-     "url": "https://fortune.com/article/home-equity-rates-12-03-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c6a10d1f88abd4cd",
-   "titolo": "Nvidia's Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy | Jensen Huang",
-   "punteggio": -2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia's Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy | Jensen Huang",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0e6875292c87c3db",
-   "titolo": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
-   "punteggio": -3.1,
+   "id": "81bdabcafc1052de",
+   "titolo": "iCollecta's CXE500 Gives Trading Cards a Stock-Market-Style Index Built Only on Recorded Sales",
+   "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-03T10:31:00+00:00",
+   "ultima_ora": "2026-12-04T13:24:00+00:00",
    "link": [
     {
-     "titolo": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
-     "url": "https://www.prnewswire.com/news-releases/ntt-data-business-solutions-launches-glasswing-for-sap-cloud-erp-302956708.html",
+     "titolo": "iCollecta's CXE500 Gives Trading Cards a Stock-Market-Style Index Built Only on Recorded Sales",
+     "url": "https://www.prnewswire.com/news-releases/icollectas-cxe500-gives-trading-cards-a-stock-market-style-index-built-only-on-recorded-sales-302957990.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "45f73cf6a901ca44",
+   "titolo": "THE YEAR-END TAX COUNTDOWN: WHAT EVERY TAXPAYER SHOULD KNOW",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:02:00+00:00",
+   "link": [
+    {
+     "titolo": "THE YEAR-END TAX COUNTDOWN: WHAT EVERY TAXPAYER SHOULD KNOW",
+     "url": "https://www.prnewswire.com/news-releases/the-year-end-tax-countdown-what-every-taxpayer-should-know-302957352.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "712667f5ae86492d",
+   "titolo": "KB HOME OPENS THE CHARLES VILLAS: NEW PAIRED HOMES FROM THE LOW $300,000s IN CALDWELL, IDAHO",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "KB HOME OPENS THE CHARLES VILLAS: NEW PAIRED HOMES FROM THE LOW $300,000s IN CALDWELL, IDAHO",
+     "url": "https://www.prnewswire.com/news-releases/kb-home-opens-the-charles-villas-new-paired-homes-from-the-low-300-000s-in-caldwell-idaho-302957652.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
