@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T04:18:10.725485+00:00",
+ "aggiornato": "2026-12-04T04:22:51.807442+00:00",
  "finestra_ore": 26,
  "notizie_considerate": 190,
  "gruppi": [
@@ -573,27 +573,6 @@
    ]
   },
   {
-   "id": "5d85526d60b54ef3",
-   "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T01:34:00+00:00",
-   "link": [
-    {
-     "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
-     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-en-insead-lanceren-the-board-forum-waar-de-meest-ervaren-bestuurders-van-europa-de-governance-uitdagingen-van-vandaag-en-morgen-aanpakken-302957490.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "3941370dd0fdfa94",
    "titolo": "Gold Extends Gains Ahead Of US Jobs Report",
    "punteggio": 0.5,
@@ -609,6 +588,27 @@
      "fonte": "finanzen.ch",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5d85526d60b54ef3",
+   "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T01:34:00+00:00",
+   "link": [
+    {
+     "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
+     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-en-insead-lanceren-the-board-forum-waar-de-meest-ervaren-bestuurders-van-europa-de-governance-uitdagingen-van-vandaag-en-morgen-aanpakken-302957490.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
@@ -674,7 +674,7 @@
   {
    "id": "7d862ee635491cd6",
    "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
-   "punteggio": 0.3,
+   "punteggio": 0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -754,7 +754,7 @@
   {
    "id": "1957203c68e4b8ac",
    "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
-   "punteggio": -0.0,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
