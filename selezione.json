@@ -1,12 +1,118 @@
 {
- "aggiornato": "2026-12-03T10:36:28.418371+00:00",
+ "aggiornato": "2026-12-04T03:18:47.967099+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 149,
+ "notizie_considerate": 159,
  "gruppi": [
+  {
+   "id": "cac153ceb9abb784",
+   "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+   "punteggio": 20.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 7,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T02:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.japanherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "japanherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.shanghainews.net/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.hongkongherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "hongkongherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "https://news.webindia123.com/news/Articles/World/20261204/4528085.html",
+     "fonte": "webindia123.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.greekherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "greekherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.texasguardian.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "texasguardian.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.zimbabwestar.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "zimbabwestar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "715511e4730759d4",
+   "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+   "punteggio": 6.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T02:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+     "url": "https://www.advocate-news.com/2026/12/03/federal-reserve-warsh-trump/",
+     "fonte": "advocate-news.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+     "url": "https://www.montereyherald.com/2026/12/03/federal-reserve-warsh-trump/",
+     "fonte": "montereyherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7f36e5abc4729c78",
+   "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T02:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
+     "url": "https://www.elliotlakestandard.ca/press-releases/globe-newswire/major-drilling-announces-record-quarterly-revenue-34-increase-in-ebitda-and-83-increase-in-net-earnings/",
+     "fonte": "elliotlakestandard.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "f50ccad0b4a2bafd",
    "titolo": "Bitcoin selloff deepens amid cryptography concerns, rising rate hike bets",
-   "punteggio": 7.0,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +131,7 @@
   {
    "id": "3c3fa195cb54380a",
    "titolo": "Middle East oil exports fall 2% in November, freight rates remain 7 times pre-conflict levels: Jefferies",
-   "punteggio": 6.0,
+   "punteggio": 2.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -49,30 +155,9 @@
    ]
   },
   {
-   "id": "654dab05e029cec8",
-   "titolo": "ECB publishes new digital euro progress report",
-   "punteggio": 5.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-02T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB publishes new digital euro progress report",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "71a7fd55d09c4669",
    "titolo": "RBI set to deliver second consecutive rate hike amid inflation concerns",
-   "punteggio": 5.7,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,21 +174,105 @@
    ]
   },
   {
-   "id": "ac8ea5c48a57d6f7",
-   "titolo": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "punteggio": 4.8,
+   "id": "b839d37ea0e65c66",
+   "titolo": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
-    "macro"
+    "azioni"
    ],
-   "ultima_ora": "2026-12-02T08:40:00+00:00",
+   "ultima_ora": "2026-12-04T03:14:00+00:00",
    "link": [
     {
-     "titolo": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-     "fonte": "Banca Centrale Europea",
+     "titolo": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
+     "url": "https://www.prnewswire.com/news-releases/la-innovacion-transfronteriza-cobra-protagonismo-eficyent-conecta-con-pioneros-del-sector-en-sff-2026-302957559.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "dcfad2b9074c76b2",
+   "titolo": "L'innovation transfrontalière occupe le devant de la scène, alors qu'EFICYENT s'associe aux pionniers du secteur lors du SFF 2026",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T03:11:00+00:00",
+   "link": [
+    {
+     "titolo": "L'innovation transfrontalière occupe le devant de la scène, alors qu'EFICYENT s'associe aux pionniers du secteur lors du SFF 2026",
+     "url": "https://www.prnewswire.com/news-releases/linnovation-transfrontaliere-occupe-le-devant-de-la-scene-alors-queficyent-sassocie-aux-pionniers-du-secteur-lors-du-sff-2026-302957555.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "638bbac1413b6fcf",
+   "titolo": "Bluerock Private Real Estate Fund Announces Monthly Distribution for December 2026",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T02:31:00+00:00",
+   "link": [
+    {
+     "titolo": "Bluerock Private Real Estate Fund Announces Monthly Distribution for December 2026",
+     "url": "https://www.prnewswire.com/news-releases/bluerock-private-real-estate-fund-announces-monthly-distribution-for-december-2026-302957522.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7242ad4ceed8218f",
+   "titolo": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
+     "url": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5d85526d60b54ef3",
+   "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T01:34:00+00:00",
+   "link": [
+    {
+     "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
+     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-en-insead-lanceren-the-board-forum-waar-de-meest-ervaren-bestuurders-van-europa-de-governance-uitdagingen-van-vandaag-en-morgen-aanpakken-302957490.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
     }
@@ -112,7 +281,7 @@
   {
    "id": "3941370dd0fdfa94",
    "titolo": "Gold Extends Gains Ahead Of US Jobs Report",
-   "punteggio": 4.0,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -131,7 +300,7 @@
   {
    "id": "3db858470ffb6ef6",
    "titolo": "RBI may deliver 50-bps rate hike in December policy meeting: HSBC's Pranjul Bhandari",
-   "punteggio": 3.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -150,7 +319,7 @@
   {
    "id": "0b26a499979595f6",
    "titolo": "Moneycontrol Pro Panorama | Will a 50-bps rate hike hurt equity market sentiment?",
-   "punteggio": 3.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -167,9 +336,72 @@
    ]
   },
   {
+   "id": "b11703422c5c8f82",
+   "titolo": "Achieve closes $287.5 million, AAA-rated personal loan securitization",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T00:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Achieve closes $287.5 million, AAA-rated personal loan securitization",
+     "url": "https://www.prnewswire.com/news-releases/achieve-closes-287-5-million-aaa-rated-personal-loan-securitization-302957472.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7d862ee635491cd6",
+   "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T00:35:00+00:00",
+   "link": [
+    {
+     "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
+     "url": "https://www.prnewswire.com/news-releases/health-net-brinda-asistencia-especial-a-los-miembros-y-los-proveedores-afectados-por-el-incendio-mp18-en-humboldt-877173256.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "382a4029774244cd",
+   "titolo": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T23:46:00+00:00",
+   "link": [
+    {
+     "titolo": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
+     "url": "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f3dfd7ba58f893f0",
    "titolo": "Asian market rebound extends into sixth day as Nvidia and Fed loom",
-   "punteggio": 3.6,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,9 +418,266 @@
    ]
   },
   {
+   "id": "1957203c68e4b8ac",
+   "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T23:06:00+00:00",
+   "link": [
+    {
+     "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
+     "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-michelle-dobbins-as-a-pinnacle-professional-of-the-year-302957309.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d305dd54a61fe91b",
+   "titolo": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T23:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
+     "url": "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8e692db5c34da497",
+   "titolo": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T22:46:00+00:00",
+   "link": [
+    {
+     "titolo": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
+     "url": "https://www.prnewswire.com/news-releases/global-financial-services-firm-to-cut-cloud-egress-costs-with-varnish-virtual-registry-302957418.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8bfd76f8d6da7a84",
+   "titolo": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T22:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-election-of-japan-mehta-and-thomas-stoddard-to-board-of-directors-302957377.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "607fa96fd75ef446",
+   "titolo": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
+   "punteggio": -0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T22:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
+     "url": "https://www.prnewswire.com/news-releases/collective-defence-fuhrt-q-defence-ein-um-unternehmen-und-regierungen-vor-den-risiken-des-q-day-zu-schutzen-302957396.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "42970461479da375",
+   "titolo": "Was this a smoke and mirrors Budget?",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T02:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Was this a smoke and mirrors Budget?",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y14p200jwo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b67da1f6cab78c11",
+   "titolo": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T22:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-appoints-greg-barnes-to-board-of-directors-302957357.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "de7283782dabc76e",
+   "titolo": "Cboe Global Markets Reports Trading Volume for November 2026",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T22:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Cboe Global Markets Reports Trading Volume for November 2026",
+     "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "059fb6063f0e702c",
+   "titolo": "President of Brazil to Attend G20 Investment Week",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T21:59:00+00:00",
+   "link": [
+    {
+     "titolo": "President of Brazil to Attend G20 Investment Week",
+     "url": "https://www.prnewswire.com/news-releases/president-of-brazil-to-attend-g20-investment-week-302957384.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "647bb512b6d5dd00",
+   "titolo": "Heidrick & Struggles et l'INSEAD lancent le Board Forum : le lieu dans lequel les dirigeants de conseils d'administration les plus expérimentés d'Europe relèvent les défis de gouvernance actuels et futurs",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T21:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Heidrick & Struggles et l'INSEAD lancent le Board Forum : le lieu dans lequel les dirigeants de conseils d'administration les plus expérimentés d'Europe relèvent les défis de gouvernance actuels et futurs",
+     "url": "https://www.prnewswire.com/news-releases/heidrick--struggles-et-linsead-lancent-le-board-forum--le-lieu-dans-lequel-les-dirigeants-de-conseils-dadministration-les-plus-experimentes-deurope-relevent-les-defis-de-gouvernance-actuels-et-futurs-302957380.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "023d8cf78c94bc58",
+   "titolo": "Markel Group announces date and location for 2027 Reunion",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Markel Group announces date and location for 2027 Reunion",
+     "url": "https://www.prnewswire.com/news-releases/markel-group-announces-date-and-location-for-2027-reunion-302957250.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Markel Group announces date and location for 2027 Reunion",
+     "url": "https://www.prnewswire.com/news-releases/markel-group-announces-date-and-location-for-2027-reunion-302957267.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d602caeda4da1f69",
+   "titolo": "In HelloNation, Financial Advisor Ted Thatcher of Medford, Oregon Breaks Down the First Year of Retirement",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-03T21:27:00+00:00",
+   "link": [
+    {
+     "titolo": "In HelloNation, Financial Advisor Ted Thatcher of Medford, Oregon Breaks Down the First Year of Retirement",
+     "url": "https://www.prnewswire.com/news-releases/in-hellonation-financial-advisor-ted-thatcher-of-medford-oregon-breaks-down-the-first-year-of-retirement-302957356.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "d06c551ad4341673",
    "titolo": "Bitcoin plunges 10% as quantum security worries grow",
-   "punteggio": 3.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -207,7 +696,7 @@
   {
    "id": "b25ce13b9e5f6c5b",
    "titolo": "Mortgage rates today, Dec. 3, 2026",
-   "punteggio": 3.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -240,7 +729,7 @@
   {
    "id": "405007b17ba185ac",
    "titolo": "Home equity loan and HELOC rates: Dec. 3, 2026",
-   "punteggio": 3.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -257,72 +746,9 @@
    ]
   },
   {
-   "id": "75e6430cb2d4963e",
-   "titolo": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "punteggio": 2.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-02T17:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e7a0240e229d37e5",
-   "titolo": "Philip R. Lane: Interview with Die Zeit",
-   "punteggio": 2.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-02T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Philip R. Lane: Interview with Die Zeit",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "93dedeb43b0ed34f",
-   "titolo": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "punteggio": 2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-02T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "c6a10d1f88abd4cd",
    "titolo": "Nvidia's Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy | Jensen Huang",
-   "punteggio": 2.0,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -341,7 +767,7 @@
   {
    "id": "0e6875292c87c3db",
    "titolo": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
-   "punteggio": 1.0,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -362,7 +788,7 @@
   {
    "id": "9308afe29d2645a4",
    "titolo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "punteggio": 0.8,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,7 +807,7 @@
   {
    "id": "420bf6346df3c153",
    "titolo": "Heidrick & Struggles und INSEAD starten das Board Forum: Hier setzen sich Europas erfahrenste Vorstandsvorsitzende mit den Governance-Herausforderungen von heute und morgen auseinander",
-   "punteggio": 0.7,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -402,7 +828,7 @@
   {
    "id": "88b28623ad05daa5",
    "titolo": "Repealing the One Big Beautiful Bill's Health Reforms Would Cost Nearly $2.1 Trillion and Raise Health Insurance Premiums",
-   "punteggio": 0.7,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -423,7 +849,7 @@
   {
    "id": "924cabbdf3aeec6a",
    "titolo": "EA ve Coda ortaklığı, Asya ve Orta Doğu'daki EA uygulamasına 25 yerel ödeme yöntemi daha ekledi",
-   "punteggio": 0.6,
+   "punteggio": -2.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -444,7 +870,7 @@
   {
    "id": "148e935b8af52ce9",
    "titolo": "ELRON VENTURES ANNOUNCES DECEMBER 2026 INVESTOR AND INDUSTRY EVENT PARTICIPATION",
-   "punteggio": 0.5,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -465,7 +891,7 @@
   {
    "id": "ded9bc08567ca551",
    "titolo": "Heidrick & Struggles and INSEAD Launch The Board Forum: where Europe's Most Experienced Board Leaders Tackle Today's and Tomorrow's Governance Challenges",
-   "punteggio": 0.5,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -484,72 +910,9 @@
    ]
   },
   {
-   "id": "6169ff5445cdaea0",
-   "titolo": "EQB reports fourth quarter and fiscal 2026 results with record revenues including a full quarter contribution from PC Financial, and announces dividend increase",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T22:05:00+00:00",
-   "link": [
-    {
-     "titolo": "EQB reports fourth quarter and fiscal 2026 results with record revenues including a full quarter contribution from PC Financial, and announces dividend increase",
-     "url": "https://www.prnewswire.com/news-releases/eqb-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-pc-financial-and-announces-dividend-increase-302955951.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "493963a4dedd2467",
-   "titolo": "Bit Digital, Inc. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Bit Digital, Inc. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-     "url": "https://www.prnewswire.com/news-releases/bit-digital-inc-receives-nasdaq-minimum-bid-price-deficiency-notice-302954714.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9a743f179d44c481",
-   "titolo": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
-     "url": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "eef4a397170b06ac",
    "titolo": "Thunes to Acquire Januar in Landmark Move to Redefine Global Payments Interoperability Across Digital Asset and Fiat Infrastructure",
-   "punteggio": 0.3,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -570,7 +933,7 @@
   {
    "id": "96eba9cec3884e2a",
    "titolo": "Abacum and Constancia partner to bring AI-native planning to multi-entity finance teams",
-   "punteggio": 0.3,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -589,30 +952,9 @@
    ]
   },
   {
-   "id": "bee44c55481d7ced",
-   "titolo": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
-     "url": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "9ae7403f33ba0261",
    "titolo": "Why Norway's retailers are picking up the tab for coastal cleanups in one of the most remote places in the world | Plastic bags",
-   "punteggio": 0.0,
+   "punteggio": -3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -631,7 +973,7 @@
   {
    "id": "bcc1cceb2a99196f",
    "titolo": "Treasury yields ease as traders look ahead to jobs data",
-   "punteggio": 0.0,
+   "punteggio": -3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -650,7 +992,7 @@
   {
    "id": "5bd1d77001faffe0",
    "titolo": "Billionaires plan to double down on stocks and infrastructure",
-   "punteggio": 0.0,
+   "punteggio": -3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -669,7 +1011,7 @@
   {
    "id": "e79046ac1abb7af7",
    "titolo": "Customers Who Use AI for Financial Decisions Are up to Five Times as Likely to Switch Banks",
-   "punteggio": -0.1,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -690,7 +1032,7 @@
   {
    "id": "0a4257e5c83c93bf",
    "titolo": "/C O R R E C T I O N - Third Coast Bancshares/",
-   "punteggio": -0.6,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -709,79 +1051,9 @@
    ]
   },
   {
-   "id": "43520ff68557f16f",
-   "titolo": "Singapore Gulf Bank and Blockchain.com Partner on 24/7 Settlement and Institutional Liquidity",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T01:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Singapore Gulf Bank and Blockchain.com Partner on 24/7 Settlement and Institutional Liquidity",
-     "url": "https://www.prnewswire.com/news-releases/singapore-gulf-bank-and-blockchaincom-partner-on-247-settlement-and-institutional-liquidity-302956085.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ce8fb070fef6c1eb",
-   "titolo": "EA and Coda Partnership Adds 25 Local Payment Methods to the EA App in Asia and the Middle East",
-   "punteggio": -1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T00:49:00+00:00",
-   "link": [
-    {
-     "titolo": "EA and Coda Partnership Adds 25 Local Payment Methods to the EA App in Asia and the Middle East",
-     "url": "https://www.prnewswire.com/news-releases/ea-and-coda-partnership-adds-25-local-payment-methods-to-the-ea-app-in-asia-and-the-middle-east-302956093.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "EA and Coda Partnership Adds 25 Local Payment Methods to the EA App in Asia and the Middle East",
-     "url": "https://www.prnewswire.com/news-releases/ea-and-coda-partnership-adds-25-local-payment-methods-to-the-ea-app-in-asia-and-the-middle-east-302956084.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "31536213a20c57aa",
-   "titolo": "NNN REIT, Inc. Prices Offering of $450 Million of 5.800% Senior Unsecured Notes Due 2036",
-   "punteggio": -1.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "NNN REIT, Inc. Prices Offering of $450 Million of 5.800% Senior Unsecured Notes Due 2036",
-     "url": "https://www.prnewswire.com/news-releases/nnn-reit-inc-prices-offering-of-450-million-of-5-800-senior-unsecured-notes-due-2036--302956052.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "01282b14ee3eb678",
    "titolo": "US charges four British men in kidnapping-for-crypto case",
-   "punteggio": -1.2,
+   "punteggio": -4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -800,7 +1072,7 @@
   {
    "id": "6cb3048866729359",
    "titolo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "punteggio": -1.2,
+   "punteggio": -4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -813,237 +1085,6 @@
      "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0dbc8ea6cf9f4fcb",
-   "titolo": "ORVANA ANNOUNCES EXTENSION OF CURE PERIOD FOR EMIPA BONDS II",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "ORVANA ANNOUNCES EXTENSION OF CURE PERIOD FOR EMIPA BONDS II",
-     "url": "https://www.prnewswire.com/news-releases/orvana-announces-extension-of-cure-period-for-emipa-bonds-ii-302956026.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f78c409ad47cd656",
-   "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
-   "punteggio": -1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T23:04:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Cockroach Labs, Inc./",
-     "url": "https://www.prnewswire.com/news-releases/cockroach-labs-and-taurus-launch-partnership-to-advance-resilient-digital-asset-infrastructure-302954811.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b1c81d505f48e32b",
-   "titolo": "Telcoin Network Mainnet Is Live: The Telecom Industry's Trust Layer for Money and AI",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T22:32:00+00:00",
-   "link": [
-    {
-     "titolo": "Telcoin Network Mainnet Is Live: The Telecom Industry's Trust Layer for Money and AI",
-     "url": "https://www.prnewswire.com/news-releases/telcoin-network-mainnet-is-live-the-telecom-industrys-trust-layer-for-money-and-ai-302955999.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ab6f426f33668b6a",
-   "titolo": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T22:24:00+00:00",
-   "link": [
-    {
-     "titolo": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
-     "url": "https://www.prnewswire.com/news-releases/vail-resorts-shares-why-bob-chapek-is-not-the-right-fit-for-its-board-302955995.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3d013ed3ba27bc1f",
-   "titolo": "FIRST UNITED CORPORATION ANNOUNCES FIRST QUARTER 2027 DIVIDEND",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:43:00+00:00",
-   "link": [
-    {
-     "titolo": "FIRST UNITED CORPORATION ANNOUNCES FIRST QUARTER 2027 DIVIDEND",
-     "url": "https://www.prnewswire.com/news-releases/first-united-corporation-announces-first-quarter-2027-dividend-302955972.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0a3974afefb96b91",
-   "titolo": "Washington Trust provides $11.2 million in financing for new Noble Gas service center in East Hartford, Conn.",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:34:00+00:00",
-   "link": [
-    {
-     "titolo": "Washington Trust provides $11.2 million in financing for new Noble Gas service center in East Hartford, Conn.",
-     "url": "https://www.prnewswire.com/news-releases/washington-trust-provides-11-2-million-in-financing-for-new-noble-gas-service-center-in-east-hartford-conn-302955967.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "486f861ad6939144",
-   "titolo": "Simmons First National Corporation to Host Investor Day",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Simmons First National Corporation to Host Investor Day",
-     "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-to-host-investor-day-302955785.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bee3c03980ad24a9",
-   "titolo": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on December 8, 2026",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on December 8, 2026",
-     "url": "https://www.prnewswire.com/news-releases/evan-greenberg-chubb-chairman-and-chief-executive-officer-to-participate-in-a-fireside-chat-with-john-waldron-president-and-chief-operating-officer-of-goldman-sachs-at-the-goldman-sachs-us-financial-services-conference-on-de-302955920.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "623f309be8d5c56f",
-   "titolo": "Broadridge Launches Connectivity to Multiple Cryptocurrency Trading Venues",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Broadridge Launches Connectivity to Multiple Cryptocurrency Trading Venues",
-     "url": "https://www.prnewswire.com/news-releases/broadridge-launches-connectivity-to-multiple-cryptocurrency-trading-venues-302955584.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b75f79c80c9ae1d9",
-   "titolo": "Invesco Mortgage Capital Inc. Announces Share Repurchase Program",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Invesco Mortgage Capital Inc. Announces Share Repurchase Program",
-     "url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-announces-share-repurchase-program-302955911.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "54bf6bedabfe749d",
-   "titolo": "CORE LAB TO PARTICIPATE IN DANIEL ENERGY PARTNERS' NEW YORK EXECUTIVE SERIES",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-02T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "CORE LAB TO PARTICIPATE IN DANIEL ENERGY PARTNERS' NEW YORK EXECUTIVE SERIES",
-     "url": "https://www.prnewswire.com/news-releases/core-lab-to-participate-in-daniel-energy-partners-new-york-executive-series-302955869.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
