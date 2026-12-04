@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-04T13:48:17.648571+00:00",
+ "aggiornato": "2026-12-04T16:21:20.457046+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 244,
+ "notizie_considerate": 316,
  "gruppi": [
   {
    "id": "6c84dbfd4da12326",
    "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-   "punteggio": 19.1,
+   "punteggio": 18.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 20,
@@ -100,15 +100,36 @@
    ]
   },
   {
-   "id": "7b2d83f8e7efdbbc",
+   "id": "bf0a2f686eafc5db",
    "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
-   "punteggio": 12.9,
+   "punteggio": 17.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 4,
+   "fonti_distinte": 7,
    "categorie": [],
-   "ultima_ora": "2026-12-04T13:30:00+00:00",
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
    "link": [
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.newyorkstatesman.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "newyorkstatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.middleeaststar.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "middleeaststar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
+     "url": "http://www.floridastatesman.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
+     "fonte": "floridastatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
      "url": "http://www.ohiostandard.com/news/279483576/rbi-has-room-for-another-rate-hike-in-q4-as-food-inflation-risks-persist-crisil-economist",
@@ -140,9 +161,183 @@
    ]
   },
   {
+   "id": "900936c0c7a111eb",
+   "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+   "punteggio": 14.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 9,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.eastbaytimes.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "eastbaytimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Markets today: Nvidia and other AI stocks drag down Wall Street",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/",
+     "fonte": "bnnbloomberg.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.akronnewsreporter.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "akronnewsreporter.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.mainlinemedianews.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "mainlinemedianews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.citizensvoice.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "citizensvoice.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.readingeagle.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "readingeagle.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise",
+     "url": "http://www.rockymounttelegram.com/news/world/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-most-us-stocks-rise/article_cce96b1e-3b3a-5d26-bb33-211aa032c512.html",
+     "fonte": "rockymounttelegram.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise",
+     "url": "https://www.thesunchronicle.com/zz/1/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-most-us-stocks-rise/article_d28cb21a-f199-5ffc-943c-9259de0b7f6e.html",
+     "fonte": "thesunchronicle.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+     "url": "https://www.dailypress.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+     "fonte": "dailypress.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f83b2f523be5cbd6",
+   "titolo": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Federal Reserve decision?",
+   "punteggio": 12.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Federal Reserve decision?",
+     "url": "https://economictimes.indiatimes.com/world/business/jobs-report-november-impact-on-fed-interest-rate-hike-what-does-unexpected-payrolls-slash-mean-for-us-federal-reserve-decision/articleshow/136459077.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1c4e9bf216fcc399",
+   "titolo": "India hikes interest rates to control stubborn inflation",
+   "punteggio": 12.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "India hikes interest rates to control stubborn inflation",
+     "url": "http://www.indiagazette.com/news/279483668/india-hikes-interest-rates-to-control-stubborn-inflation",
+     "fonte": "indiagazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India hikes interest rates to control stubborn inflation",
+     "url": "http://www.africaleader.com/news/279483668/india-hikes-interest-rates-to-control-stubborn-inflation",
+     "fonte": "africaleader.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India hikes interest rates to control stubborn inflation",
+     "url": "http://www.middleeaststar.com/news/279483668/india-hikes-interest-rates-to-control-stubborn-inflation",
+     "fonte": "middleeaststar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India hikes interest rates to control stubborn inflation",
+     "url": "http://www.floridastatesman.com/news/279483668/india-hikes-interest-rates-to-control-stubborn-inflation",
+     "fonte": "floridastatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3bd541f60b5e6d88",
+   "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
+   "punteggio": 10.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
+     "url": "http://www.newyorkstatesman.com/news/279483643/rbi-50-bps-rate-hike-signals-prolonged-tightening-cycle-further-increases-likely-sbi-caps",
+     "fonte": "newyorkstatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
+     "url": "http://www.africaleader.com/news/279483643/rbi-50-bps-rate-hike-signals-prolonged-tightening-cycle-further-increases-likely-sbi-caps",
+     "fonte": "africaleader.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
+     "url": "http://www.floridastatesman.com/news/279483643/rbi-50-bps-rate-hike-signals-prolonged-tightening-cycle-further-increases-likely-sbi-caps",
+     "fonte": "floridastatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
+     "url": "http://www.middleeaststar.com/news/279483643/rbi-50-bps-rate-hike-signals-prolonged-tightening-cycle-further-increases-likely-sbi-caps",
+     "fonte": "middleeaststar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f7b4d79aa8075db4",
    "titolo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "punteggio": 9.9,
+   "punteggio": 9.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -161,9 +356,28 @@
    ]
   },
   {
+   "id": "7ecaf40a4504f13a",
+   "titolo": "Bitcoin BTC USD price prediction as crash fears grow: Will Bitcoin price crash to $30,000? $716 million in ETF outflows and a break below $52,00 raise fresh questions about how much further Bitcoin could fall",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin BTC USD price prediction as crash fears grow: Will Bitcoin price crash to $30,000? $716 million in ETF outflows and a break below $52,00 raise fresh questions about how much further Bitcoin could fall",
+     "url": "https://economictimes.indiatimes.com/world/us/will-bitcoin-btc-usd-price-crash-to-30000-716-million-in-etf-outflows-and-a-break-below-5200-raise-fresh-questions-about-how-much-further-bitcoin-could-fall/articleshow/136458374.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "704802a08a978fcf",
    "titolo": "US Jobs Report Today: What Nonfarm Payrolls Could Mean for Gold, Bitcoin and the Dollar",
-   "punteggio": 8.1,
+   "punteggio": 7.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -182,7 +396,7 @@
   {
    "id": "29281f0b7abdf990",
    "titolo": "Why Bitcoin price is falling despite long-term optimism: Is Bitcoin price still expected to rise after a 60% BTC crash? Elon Musk remains bullish as Mark Cuban warns, while $48,000 risks, quantum fears and ETF outflows threaten recovery",
-   "punteggio": 7.9,
+   "punteggio": 7.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -199,9 +413,47 @@
    ]
   },
   {
+   "id": "1985b0fe2ce10083",
+   "titolo": "Fed seen sticking to rate hike next week",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed seen sticking to rate hike next week",
+     "url": "http://www.kitco.com/news/off-the-wire/2026-12-04/fed-seen-sticking-rate-hike-next-week",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "92bdb3ff6d10d9c7",
+   "titolo": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+     "url": "https://aninews.in/news/business/rbi-rate-hike-to-make-home-auto-and-education-loans-costlier-10-year-g-sec-yield-seen-at-74-canara-bank-chief-economist20261204192657/",
+     "fonte": "aninews.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6994370a287f99c8",
    "titolo": "Reserve Bank of India hikes rates more than expected to tackle inflation",
-   "punteggio": 5.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -220,7 +472,7 @@
   {
    "id": "065614b6f91f261c",
    "titolo": "Bitcoin sell-off tests Trump Media's new $200 million loan",
-   "punteggio": 5.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -239,7 +491,7 @@
   {
    "id": "812f21e03e86e400",
    "titolo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "punteggio": 5.8,
+   "punteggio": 5.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -260,7 +512,7 @@
   {
    "id": "421edf1ead00fc11",
    "titolo": "Gold price forecast: Will MCX rates go to  ₹1.5 lakh in Dec 2026? Yellow metal  ₹1.28 lakh/10 gms amid crash, rebound",
-   "punteggio": 5.7,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +531,7 @@
   {
    "id": "1af6602de8b3b044",
    "titolo": "Sensex, Nifty, Rupee rebound after RBI steps up inflation fight with outsized rate hike",
-   "punteggio": 5.7,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +550,7 @@
   {
    "id": "e2458985caf27bde",
    "titolo": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth",
-   "punteggio": 5.6,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +569,7 @@
   {
    "id": "715511e4730759d4",
    "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-   "punteggio": 4.8,
+   "punteggio": 4.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -341,9 +593,187 @@
    ]
   },
   {
+   "id": "bc27314bd36b9172",
+   "titolo": "Gold rallies as crypto rout tests Bitcoin's haven appeal",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold rallies as crypto rout tests Bitcoin's haven appeal",
+     "url": "https://www.northernminer.com/news/gold-rallies-as-crypto-rout-tests-bitcoins-haven-appeal/1003898647/",
+     "fonte": "northernminer.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2e67655fc760cf7d",
+   "titolo": "Wall Street to launch all-night share trading",
+   "punteggio": 4.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street to launch all-night share trading",
+     "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Wall Street to launch all-night share trading",
+     "url": "https://www.bbc.com/news/articles/c94gnlype6g8o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8b39952afc2c8dd0",
+   "titolo": "Bank of Baroda raises lending rate by 50 bps after RBI's repo rate hike",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bank of Baroda raises lending rate by 50 bps after RBI's repo rate hike",
+     "url": "https://www.prokerala.com/news/articles/a1844858.html",
+     "fonte": "prokerala.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4207fa26de4c80b9",
+   "titolo": "Klaviyo Stock Rides 95% Rally. Why Wall Street Sees It As An AI Winner.",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Klaviyo Stock Rides 95% Rally. Why Wall Street Sees It As An AI Winner.",
+     "url": "https://www.investors.com:443/research/the-new-america/klaviyo-stock-ai-rally-ecommerce/",
+     "fonte": "investors.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "48e4b40c1e1ea626",
+   "titolo": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
+     "url": "http://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "53c8c1e4ee170546",
+   "titolo": "Swiss mortgage risks rise as interest rate hike looms",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Swiss mortgage risks rise as interest rate hike looms",
+     "url": "https://lenews.ch/2026/12/04/swiss-mortgage-risks-rise-as-interest-rate-hike-looms/",
+     "fonte": "lenews.ch",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c40c2e63820992e2",
+   "titolo": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI's rate hike boosts sentiment",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI's rate hike boosts sentiment",
+     "url": "https://www.ibtimes.co.in/sensex-rebounds-430-points-nifty-tops-25650-rbis-rate-hike-boosts-sentiment-908902",
+     "fonte": "ibtimes.co.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "66ec6e7b6d79e974",
+   "titolo": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+     "url": "http://www.kitco.com/news/off-the-wire/2026-12-04/nasdaq-pay-8-mln-settle-us-sec-charges-over-microcap-ipos",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f7e300ff3a9c16c9",
+   "titolo": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
+     "url": "http://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6f7341313bb2da8e",
    "titolo": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
-   "punteggio": 4.1,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -362,7 +792,7 @@
   {
    "id": "662748ccbbd5e264",
    "titolo": "India bonds steady, shrug off outsized RBI rate hike",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,7 +811,7 @@
   {
    "id": "95ea2f453ae217cd",
    "titolo": "Gold rose during four of the last five Fed hiking cycles. Here's what investors are missing",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,7 +830,7 @@
   {
    "id": "c0c7b7d9f3f11a81",
    "titolo": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -419,7 +849,7 @@
   {
    "id": "90be88c53772b0ea",
    "titolo": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -438,7 +868,7 @@
   {
    "id": "de621eb92dcd1153",
    "titolo": "RBI MPC outcome: Experts decode what the 50 basis point rate hike means for mutual fund investors",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,7 +887,7 @@
   {
    "id": "f589a53d17b1247e",
    "titolo": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -476,7 +906,7 @@
   {
    "id": "8d7646bc95e4695b",
    "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -495,7 +925,7 @@
   {
    "id": "be87fd077731a3c7",
    "titolo": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -512,9 +942,47 @@
    ]
   },
   {
+   "id": "288c0f937ad386c5",
+   "titolo": "What Are VA Loan Rates Today, Dec. 4, 2026 — and the Best Lenders",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "What Are VA Loan Rates Today, Dec. 4, 2026 — and the Best Lenders",
+     "url": "https://www.cnbc.com/select/what-are-va-loan-rates-today-dec-4-2026/",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c0784bf205ff0f14",
+   "titolo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c264546c8c467450",
    "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -531,9 +999,30 @@
    ]
   },
   {
+   "id": "3ca51dfe9b028572",
+   "titolo": "Eight Tech Giants Back Post-Quantum Encryption as Security Shares Rally",
+   "punteggio": 2.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T14:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Eight Tech Giants Back Post-Quantum Encryption as Security Shares Rally",
+     "url": "https://www.prnewswire.com/news-releases/eight-tech-giants-back-post-quantum-encryption-as-security-shares-rally-302958011.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "d078ef069e21055a",
    "titolo": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
-   "punteggio": 3.0,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -554,7 +1043,7 @@
   {
    "id": "be566b1b8cf52d66",
    "titolo": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
-   "punteggio": 3.0,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -575,7 +1064,7 @@
   {
    "id": "e95a6b892c4eeed1",
    "titolo": "Ohmyswift Limited Completes Name Change and Redomiciliation to the British Virgin Islands and Announces Upcoming Nasdaq Ticker Symbol Change to \"OMSW\"",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -596,7 +1085,7 @@
   {
    "id": "cec771b3976503b3",
    "titolo": "Iraq versus OPEC: it's time for Iraq to take the OPEC exit door",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -615,7 +1104,7 @@
   {
    "id": "969cc77e588b1271",
    "titolo": "US jobs: ADP says option for many workers is longer hours to offset inflation",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -634,7 +1123,7 @@
   {
    "id": "f56c87e9646543b6",
    "titolo": "Jobs Report Today: What to Expect From November's Data",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -653,7 +1142,7 @@
   {
    "id": "ae479ee5b670608c",
    "titolo": "Bitcoin price hovers at $50,000 mark after 'largest capitulation' ever",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -672,7 +1161,7 @@
   {
    "id": "bed1af21e1f6d50f",
    "titolo": "RBI MPC 50 bps rate hike impact on home loan EMIs:  ₹30 lakhs vs  ₹50 lakhs vs  ₹1 cr; calculation for borrowers here",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -691,7 +1180,7 @@
   {
    "id": "eb57f961a3501f9a",
    "titolo": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -710,7 +1199,7 @@
   {
    "id": "b2fbb6c8adeb8761",
    "titolo": "Market rallies after RBI rate hike, Sensex jumps 1 pc",
-   "punteggio": 2.6,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -729,7 +1218,7 @@
   {
    "id": "20f8752db7871bd1",
    "titolo": "RBI's 50 bps rate hike to raise home loan EMIs put affordable housing demand under pressure",
-   "punteggio": 2.6,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -748,7 +1237,7 @@
   {
    "id": "7722a53595a0d999",
    "titolo": "RBI's 50-bps repo rate hike to raise home, auto loan costs",
-   "punteggio": 2.6,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -765,9 +1254,47 @@
    ]
   },
   {
+   "id": "0700573955821a65",
+   "titolo": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+     "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a0a00b351504e30f",
+   "titolo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.com/news/articles/cm4gn0k3yl1do",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0568b9671e632da3",
    "titolo": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -786,7 +1313,7 @@
   {
    "id": "9b230a14d8e40c58",
    "titolo": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -805,7 +1332,7 @@
   {
    "id": "7c3a9f59956ba16d",
    "titolo": "Tesla and SpaceX Race to Finalise Historic Merger Deal Before Christmas",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -824,7 +1351,7 @@
   {
    "id": "6e506ea64ff1e52b",
    "titolo": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -843,7 +1370,7 @@
   {
    "id": "cdfd2642304911f3",
    "titolo": "Lagarde sets condition for heading World Economic Forum",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -856,437 +1383,6 @@
      "fonte": "en.apa.az",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f845cb881b7913d6",
-   "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-     "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-     "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e9822d20d05a413e",
-   "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 4 December 2026",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 4 December 2026",
-     "url": "https://pakobserver.net/gold-rates-in-pakistan-today-check-per-tola-10-gram-prices-on-4-december-2026/",
-     "fonte": "pakobserver.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "53d0d2bd94c25719",
-   "titolo": "Gold, Silver Prices Today Live Updates: Safe-haven flow keeps gold supported; Check city-wise rates",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, Silver Prices Today Live Updates: Safe-haven flow keeps gold supported; Check city-wise rates",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14095614.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9cbd16c6ca54ede8",
-   "titolo": "Number of billionaires hits record high, banking giant says",
-   "punteggio": 2.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Number of billionaires hits record high, banking giant says",
-     "url": "https://www.bbc.com/news/articles/cm742wxl49p1o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Number of billionaires hits record high, banking giant says",
-     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "79103940c724f408",
-   "titolo": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang's testimony to Senate committee – Canon City Daily Record",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang's testimony to Senate committee – Canon City Daily Record",
-     "url": "https://www.canoncitydailyrecord.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
-     "fonte": "canoncitydailyrecord.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5cb78cdd42afed01",
-   "titolo": "Gold Rates Today 4 December 2026: Why Are Gold Prices Rising in India? Check 24K, 22K and 18K Rates in 20 Cities",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Rates Today 4 December 2026: Why Are Gold Prices Rising in India? Check 24K, 22K and 18K Rates in 20 Cities",
-     "url": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-4-december-2026-why-are-gold-prices-rising-in-india-check-24k-22k-and-18k-rates-in-20-cities-1820014437-1",
-     "fonte": "jagranjosh.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4235f3e5fdfc60a5",
-   "titolo": "Cooper Standard Wins Gold Anthem Award for Advancing Workplace Inclusion",
-   "punteggio": 1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cooper Standard Wins Gold Anthem Award for Advancing Workplace Inclusion",
-     "url": "https://www.prnewswire.com/news-releases/cooper-standard-wins-gold-anthem-award-for-advancing-workplace-inclusion-302957276.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f43c39fe1c92f9fb",
-   "titolo": "Nvidia's turmoil shows the stakes of compliance leadership",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia's turmoil shows the stakes of compliance leadership",
-     "url": "https://fortune.com/2026/12/04/nvidias-turmoil-shows-the-stakes-of-compliance-leadership-cfo/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "aeec383ac72eb957",
-   "titolo": "Fortune Tech: What Nvidia's CEO said (and didn't say) during his Capitol Hill grilling",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fortune Tech: What Nvidia's CEO said (and didn't say) during his Capitol Hill grilling",
-     "url": "https://fortune.com/2026/12/04/what-nvidia-ceo-said-and-didnt-say-during-capitol-hill-grilling/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1bfd3038e3b4e50e",
-   "titolo": "Formula 1 Team Valuations 2026: Ferrari leads at $10 billion",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Formula 1 Team Valuations 2026: Ferrari leads at $10 billion",
-     "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7f36e5abc4729c78",
-   "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
-     "url": "https://www.elliotlakestandard.ca/press-releases/globe-newswire/major-drilling-announces-record-quarterly-revenue-34-increase-in-ebitda-and-83-increase-in-net-earnings/",
-     "fonte": "elliotlakestandard.ca",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "04dcc89da38c2a90",
-   "titolo": "BBC News - 06:00 BBC TV licence fee, Russell Brand, Bitcoin",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T07:00:00+00:00",
-   "link": [
-    {
-     "titolo": "BBC News - 06:00 BBC TV licence fee, Russell Brand, Bitcoin",
-     "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0prffj8",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a5475fe53f798f4a",
-   "titolo": "Skyward Construction Group Opens New Flower Mound Headquarters as It Grows Its Concept to Keys Platform",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:46:00+00:00",
-   "link": [
-    {
-     "titolo": "Skyward Construction Group Opens New Flower Mound Headquarters as It Grows Its Concept to Keys Platform",
-     "url": "https://www.prnewswire.com/news-releases/skyward-construction-group-opens-new-flower-mound-headquarters-as-it-grows-its-concept-to-keys-platform-302957534.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "95c133644abf4fbc",
-   "titolo": "Chartwell Partners Expands Executive Search Capabilities with Five New Hires",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:38:00+00:00",
-   "link": [
-    {
-     "titolo": "Chartwell Partners Expands Executive Search Capabilities with Five New Hires",
-     "url": "https://www.prnewswire.com/news-releases/chartwell-partners-expands-executive-search-capabilities-with-five-new-hires-302957500.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "89042126d5ddb763",
-   "titolo": "NOVA 35 Tops Out, Marking a New Milestone in Flushing's Residential Evolution",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:38:00+00:00",
-   "link": [
-    {
-     "titolo": "NOVA 35 Tops Out, Marking a New Milestone in Flushing's Residential Evolution",
-     "url": "https://www.prnewswire.com/news-releases/nova-35-tops-out-marking-a-new-milestone-in-flushings-residential-evolution-302957501.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9e6d15083d06171f",
-   "titolo": "One Oak Capital Management LLC Named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:36:00+00:00",
-   "link": [
-    {
-     "titolo": "One Oak Capital Management LLC Named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
-     "url": "https://www.prnewswire.com/news-releases/one-oak-capital-management-llc-named-to-psn-top-guns-list-of-best-performing-strategies-for-q3-2026-302957498.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6443f2f73848dd9e",
-   "titolo": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:31:00+00:00",
-   "link": [
-    {
-     "titolo": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
-     "url": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "62360d6acd08f0e4",
-   "titolo": "Current price of oil as of Dec. 4, 2026",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Current price of oil as of Dec. 4, 2026",
-     "url": "https://fortune.com/article/price-of-oil-12-04-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "81bdabcafc1052de",
-   "titolo": "iCollecta's CXE500 Gives Trading Cards a Stock-Market-Style Index Built Only on Recorded Sales",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:24:00+00:00",
-   "link": [
-    {
-     "titolo": "iCollecta's CXE500 Gives Trading Cards a Stock-Market-Style Index Built Only on Recorded Sales",
-     "url": "https://www.prnewswire.com/news-releases/icollectas-cxe500-gives-trading-cards-a-stock-market-style-index-built-only-on-recorded-sales-302957990.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "45f73cf6a901ca44",
-   "titolo": "THE YEAR-END TAX COUNTDOWN: WHAT EVERY TAXPAYER SHOULD KNOW",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:02:00+00:00",
-   "link": [
-    {
-     "titolo": "THE YEAR-END TAX COUNTDOWN: WHAT EVERY TAXPAYER SHOULD KNOW",
-     "url": "https://www.prnewswire.com/news-releases/the-year-end-tax-countdown-what-every-taxpayer-should-know-302957352.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "712667f5ae86492d",
-   "titolo": "KB HOME OPENS THE CHARLES VILLAS: NEW PAIRED HOMES FROM THE LOW $300,000s IN CALDWELL, IDAHO",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "KB HOME OPENS THE CHARLES VILLAS: NEW PAIRED HOMES FROM THE LOW $300,000s IN CALDWELL, IDAHO",
-     "url": "https://www.prnewswire.com/news-releases/kb-home-opens-the-charles-villas-new-paired-homes-from-the-low-300-000s-in-caldwell-idaho-302957652.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
