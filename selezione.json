@@ -1,64 +1,118 @@
 {
- "aggiornato": "2026-12-04T03:18:47.967099+00:00",
+ "aggiornato": "2026-12-04T04:18:10.725485+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 159,
+ "notizie_considerate": 190,
  "gruppi": [
   {
-   "id": "cac153ceb9abb784",
+   "id": "6c84dbfd4da12326",
    "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-   "punteggio": 20.9,
+   "punteggio": 21.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 7,
+   "fonti_distinte": 20,
    "categorie": [],
-   "ultima_ora": "2026-12-04T02:45:00+00:00",
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
    "link": [
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.japanherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "japanherald.com",
+     "url": "http://www.parisguardian.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "parisguardian.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.shanghainews.net/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "shanghainews.net",
+     "url": "http://www.azerbaijannews.net/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "azerbaijannews.net",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.hongkongherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "hongkongherald.com",
+     "url": "http://www.newyorkstatesman.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "newyorkstatesman.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "https://news.webindia123.com/news/Articles/World/20261204/4528085.html",
-     "fonte": "webindia123.com",
+     "url": "http://www.heraldglobe.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "heraldglobe.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.greekherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "greekherald.com",
+     "url": "http://www.newyorktelegraph.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "newyorktelegraph.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.texasguardian.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "texasguardian.com",
+     "url": "http://www.afghanistansun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "afghanistansun.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
      "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-     "url": "http://www.zimbabwestar.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
-     "fonte": "zimbabwestar.com",
+     "url": "http://www.kenyastar.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "kenyastar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.afghanistannews.net/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "afghanistannews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.caribbeanherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "caribbeanherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.irishsun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "irishsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.brazilsun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "brazilsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
+     "url": "http://www.newzealandstar.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+     "fonte": "newzealandstar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "704802a08a978fcf",
+   "titolo": "US Jobs Report Today: What Nonfarm Payrolls Could Mean for Gold, Bitcoin and the Dollar",
+   "punteggio": 10.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US Jobs Report Today: What Nonfarm Payrolls Could Mean for Gold, Bitcoin and the Dollar",
+     "url": "https://www.markets.com/news/us-jobs-report-today-what-nonfarm-payrolls-could-mean-for-gold-bitcoin-and-the-dollar",
+     "fonte": "markets.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -67,7 +121,7 @@
   {
    "id": "715511e4730759d4",
    "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-   "punteggio": 6.9,
+   "punteggio": 6.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -91,9 +145,270 @@
    ]
   },
   {
+   "id": "6f7341313bb2da8e",
+   "titolo": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-changing-inflation-index-impact-your-salary-hike-cpi-iw-da-and-fitment-factor-explained-11796344381477.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c264546c8c467450",
+   "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
+     "url": "https://www.ibtimes.com.au/asx-200-seven-session-rally-gold-miners-1879787",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0568b9671e632da3",
+   "titolo": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 4 December: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore",
+     "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-price-today-4-december-check-retail-rates-cities-chennai-mumbai-bangalore-kolkata-delhi-11796349745346.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9b230a14d8e40c58",
+   "titolo": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
+     "url": "https://ianslive.in/rbi-mpc-decision-today-economists-expect-up-to-50-bps-repo-rate-hike--20261204091800",
+     "fonte": "ianslive.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7c3a9f59956ba16d",
+   "titolo": "Tesla and SpaceX Race to Finalise Historic Merger Deal Before Christmas",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla and SpaceX Race to Finalise Historic Merger Deal Before Christmas",
+     "url": "https://slguardian.org/tesla-and-spacex-race-to-finalise-historic-merger-deal-before-christmas/",
+     "fonte": "slguardian.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6e506ea64ff1e52b",
+   "titolo": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
+     "url": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
+     "fonte": "investinglive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cdfd2642304911f3",
+   "titolo": "Lagarde sets condition for heading World Economic Forum",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Lagarde sets condition for heading World Economic Forum",
+     "url": "https://en.apa.az/europe/lagarde-sets-condition-for-heading-world-economic-forum-540121",
+     "fonte": "en.apa.az",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f845cb881b7913d6",
+   "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+     "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+     "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e9822d20d05a413e",
+   "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 4 December 2026",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 4 December 2026",
+     "url": "https://pakobserver.net/gold-rates-in-pakistan-today-check-per-tola-10-gram-prices-on-4-december-2026/",
+     "fonte": "pakobserver.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "53d0d2bd94c25719",
+   "titolo": "Gold, Silver Prices Today Live Updates: Safe-haven flow keeps gold supported; Check city-wise rates",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, Silver Prices Today Live Updates: Safe-haven flow keeps gold supported; Check city-wise rates",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14095614.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9cbd16c6ca54ede8",
+   "titolo": "Number of billionaires hits record high, banking giant says",
+   "punteggio": 3.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Number of billionaires hits record high, banking giant says",
+     "url": "https://www.bbc.com/news/articles/cm742wxl49p1o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Number of billionaires hits record high, banking giant says",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "79103940c724f408",
+   "titolo": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang's testimony to Senate committee – Canon City Daily Record",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang's testimony to Senate committee – Canon City Daily Record",
+     "url": "https://www.canoncitydailyrecord.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
+     "fonte": "canoncitydailyrecord.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5cb78cdd42afed01",
+   "titolo": "Gold Rates Today 4 December 2026: Why Are Gold Prices Rising in India? Check 24K, 22K and 18K Rates in 20 Cities",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Rates Today 4 December 2026: Why Are Gold Prices Rising in India? Check 24K, 22K and 18K Rates in 20 Cities",
+     "url": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-4-december-2026-why-are-gold-prices-rising-in-india-check-24k-22k-and-18k-rates-in-20-cities-1820014437-1",
+     "fonte": "jagranjosh.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7f36e5abc4729c78",
    "titolo": "Major Drilling Announces Record Quarterly Revenue, 34% Increase in EBITDA, and 83% Increase in Net Earnings",
-   "punteggio": 3.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -112,7 +427,7 @@
   {
    "id": "f50ccad0b4a2bafd",
    "titolo": "Bitcoin selloff deepens amid cryptography concerns, rising rate hike bets",
-   "punteggio": 3.7,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -131,7 +446,7 @@
   {
    "id": "3c3fa195cb54380a",
    "titolo": "Middle East oil exports fall 2% in November, freight rates remain 7 times pre-conflict levels: Jefferies",
-   "punteggio": 2.7,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -157,7 +472,7 @@
   {
    "id": "71a7fd55d09c4669",
    "titolo": "RBI set to deliver second consecutive rate hike amid inflation concerns",
-   "punteggio": 2.3,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -176,7 +491,7 @@
   {
    "id": "b839d37ea0e65c66",
    "titolo": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -197,7 +512,7 @@
   {
    "id": "dcfad2b9074c76b2",
    "titolo": "L'innovation transfrontalière occupe le devant de la scène, alors qu'EFICYENT s'associe aux pionniers du secteur lors du SFF 2026",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -218,7 +533,7 @@
   {
    "id": "638bbac1413b6fcf",
    "titolo": "Bluerock Private Real Estate Fund Announces Monthly Distribution for December 2026",
-   "punteggio": 0.8,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -239,7 +554,7 @@
   {
    "id": "7242ad4ceed8218f",
    "titolo": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
-   "punteggio": 0.7,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -260,7 +575,7 @@
   {
    "id": "5d85526d60b54ef3",
    "titolo": "Heidrick & Struggles en INSEAD lanceren The Board Forum: waar de meest ervaren bestuurders van Europa de governance-uitdagingen van vandaag en morgen aanpakken",
-   "punteggio": 0.7,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -281,7 +596,7 @@
   {
    "id": "3941370dd0fdfa94",
    "titolo": "Gold Extends Gains Ahead Of US Jobs Report",
-   "punteggio": 0.7,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -300,7 +615,7 @@
   {
    "id": "3db858470ffb6ef6",
    "titolo": "RBI may deliver 50-bps rate hike in December policy meeting: HSBC's Pranjul Bhandari",
-   "punteggio": 0.6,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -319,7 +634,7 @@
   {
    "id": "0b26a499979595f6",
    "titolo": "Moneycontrol Pro Panorama | Will a 50-bps rate hike hurt equity market sentiment?",
-   "punteggio": 0.6,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -338,7 +653,7 @@
   {
    "id": "b11703422c5c8f82",
    "titolo": "Achieve closes $287.5 million, AAA-rated personal loan securitization",
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -359,7 +674,7 @@
   {
    "id": "7d862ee635491cd6",
    "titolo": "Health Net brinda asistencia especial a los miembros y los proveedores afectados por el incendio MP18 en Humboldt",
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -380,7 +695,7 @@
   {
    "id": "382a4029774244cd",
    "titolo": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -401,7 +716,7 @@
   {
    "id": "f3dfd7ba58f893f0",
    "titolo": "Asian market rebound extends into sixth day as Nvidia and Fed loom",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,9 +733,28 @@
    ]
   },
   {
+   "id": "1f22b88f9cbfda3d",
+   "titolo": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "1957203c68e4b8ac",
    "titolo": "The Inner Circle acknowledges Michelle Dobbins, as a Pinnacle Professional of The Year",
-   "punteggio": 0.2,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -441,7 +775,7 @@
   {
    "id": "d305dd54a61fe91b",
    "titolo": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -462,7 +796,7 @@
   {
    "id": "8e692db5c34da497",
    "titolo": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -483,7 +817,7 @@
   {
    "id": "8bfd76f8d6da7a84",
    "titolo": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
-   "punteggio": 0.0,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -504,7 +838,7 @@
   {
    "id": "607fa96fd75ef446",
    "titolo": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
-   "punteggio": -0.0,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -525,7 +859,7 @@
   {
    "id": "42970461479da375",
    "titolo": "Was this a smoke and mirrors Budget?",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -544,7 +878,7 @@
   {
    "id": "b67da1f6cab78c11",
    "titolo": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -565,7 +899,7 @@
   {
    "id": "de7283782dabc76e",
    "titolo": "Cboe Global Markets Reports Trading Volume for November 2026",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -586,7 +920,7 @@
   {
    "id": "059fb6063f0e702c",
    "titolo": "President of Brazil to Attend G20 Investment Week",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -607,7 +941,7 @@
   {
    "id": "647bb512b6d5dd00",
    "titolo": "Heidrick & Struggles et l'INSEAD lancent le Board Forum : le lieu dans lequel les dirigeants de conseils d'administration les plus expérimentés d'Europe relèvent les défis de gouvernance actuels et futurs",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -628,7 +962,7 @@
   {
    "id": "023d8cf78c94bc58",
    "titolo": "Markel Group announces date and location for 2027 Reunion",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -656,7 +990,7 @@
   {
    "id": "d602caeda4da1f69",
    "titolo": "In HelloNation, Financial Advisor Ted Thatcher of Medford, Oregon Breaks Down the First Year of Retirement",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -677,7 +1011,7 @@
   {
    "id": "d06c551ad4341673",
    "titolo": "Bitcoin plunges 10% as quantum security worries grow",
-   "punteggio": -0.3,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -696,7 +1030,7 @@
   {
    "id": "b25ce13b9e5f6c5b",
    "titolo": "Mortgage rates today, Dec. 3, 2026",
-   "punteggio": -0.3,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -729,7 +1063,7 @@
   {
    "id": "405007b17ba185ac",
    "titolo": "Home equity loan and HELOC rates: Dec. 3, 2026",
-   "punteggio": -0.3,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -748,7 +1082,7 @@
   {
    "id": "c6a10d1f88abd4cd",
    "titolo": "Nvidia's Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy | Jensen Huang",
-   "punteggio": -1.3,
+   "punteggio": -1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -767,7 +1101,7 @@
   {
    "id": "0e6875292c87c3db",
    "titolo": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
-   "punteggio": -2.4,
+   "punteggio": -2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -788,7 +1122,7 @@
   {
    "id": "9308afe29d2645a4",
    "titolo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -807,7 +1141,7 @@
   {
    "id": "420bf6346df3c153",
    "titolo": "Heidrick & Struggles und INSEAD starten das Board Forum: Hier setzen sich Europas erfahrenste Vorstandsvorsitzende mit den Governance-Herausforderungen von heute und morgen auseinander",
-   "punteggio": -2.7,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -828,7 +1162,7 @@
   {
    "id": "88b28623ad05daa5",
    "titolo": "Repealing the One Big Beautiful Bill's Health Reforms Would Cost Nearly $2.1 Trillion and Raise Health Insurance Premiums",
-   "punteggio": -2.7,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -849,7 +1183,7 @@
   {
    "id": "924cabbdf3aeec6a",
    "titolo": "EA ve Coda ortaklığı, Asya ve Orta Doğu'daki EA uygulamasına 25 yerel ödeme yöntemi daha ekledi",
-   "punteggio": -2.8,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -870,7 +1204,7 @@
   {
    "id": "148e935b8af52ce9",
    "titolo": "ELRON VENTURES ANNOUNCES DECEMBER 2026 INVESTOR AND INDUSTRY EVENT PARTICIPATION",
-   "punteggio": -2.9,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -891,7 +1225,7 @@
   {
    "id": "ded9bc08567ca551",
    "titolo": "Heidrick & Struggles and INSEAD Launch The Board Forum: where Europe's Most Experienced Board Leaders Tackle Today's and Tomorrow's Governance Challenges",
-   "punteggio": -2.9,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -912,7 +1246,7 @@
   {
    "id": "eef4a397170b06ac",
    "titolo": "Thunes to Acquire Januar in Landmark Move to Redefine Global Payments Interoperability Across Digital Asset and Fiat Infrastructure",
-   "punteggio": -3.1,
+   "punteggio": -3.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -933,7 +1267,7 @@
   {
    "id": "96eba9cec3884e2a",
    "titolo": "Abacum and Constancia partner to bring AI-native planning to multi-entity finance teams",
-   "punteggio": -3.1,
+   "punteggio": -3.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -954,7 +1288,7 @@
   {
    "id": "9ae7403f33ba0261",
    "titolo": "Why Norway's retailers are picking up the tab for coastal cleanups in one of the most remote places in the world | Plastic bags",
-   "punteggio": -3.3,
+   "punteggio": -3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -973,7 +1307,7 @@
   {
    "id": "bcc1cceb2a99196f",
    "titolo": "Treasury yields ease as traders look ahead to jobs data",
-   "punteggio": -3.3,
+   "punteggio": -3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -984,105 +1318,6 @@
      "titolo": "Treasury yields ease as traders look ahead to jobs data",
      "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
      "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5bd1d77001faffe0",
-   "titolo": "Billionaires plan to double down on stocks and infrastructure",
-   "punteggio": -3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Billionaires plan to double down on stocks and infrastructure",
-     "url": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e79046ac1abb7af7",
-   "titolo": "Customers Who Use AI for Financial Decisions Are up to Five Times as Likely to Switch Banks",
-   "punteggio": -3.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T05:01:00+00:00",
-   "link": [
-    {
-     "titolo": "Customers Who Use AI for Financial Decisions Are up to Five Times as Likely to Switch Banks",
-     "url": "https://www.prnewswire.com/news-releases/customers-who-use-ai-for-financial-decisions-are-up-to-five-times-as-likely-to-switch-banks-302956201.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0a4257e5c83c93bf",
-   "titolo": "/C O R R E C T I O N - Third Coast Bancshares/",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-03T02:48:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Third Coast Bancshares/",
-     "url": "https://www.prnewswire.com/news-releases/third-coast-bank-names-jay-baldwin-to-lead-asset-based-lending-302955845.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "01282b14ee3eb678",
-   "titolo": "US charges four British men in kidnapping-for-crypto case",
-   "punteggio": -4.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US charges four British men in kidnapping-for-crypto case",
-     "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6cb3048866729359",
-   "titolo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "punteggio": -4.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-03T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-     "url": "https://www.bbc.com/news/articles/c804wv23dk5yo",
-     "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
