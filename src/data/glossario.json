@@ -604,6 +604,16 @@
       "id": "giacenza-media",
       "termine": "Giacenza media",
       "spiegazione": "La media dei soldi presenti su un conto o libretto giorno per giorno nell'anno. Serve per il bollo e per l'ISEE."
+    },
+    {
+      "id": "scarto-di-emissione",
+      "termine": "Scarto di emissione",
+      "spiegazione": "Differenza tra il prezzo di rimborso di un titolo (di solito 100) e il prezzo, più basso, a cui viene emesso: per i titoli senza cedola, come i BOT, è l'interesse."
+    },
+    {
+      "id": "crittografia",
+      "termine": "Crittografia",
+      "spiegazione": "Insieme di tecniche matematiche che rendono un messaggio leggibile solo da chi ha la chiave giusta: protegge pagamenti online, password e criptovalute."
     }
   ]
 }
