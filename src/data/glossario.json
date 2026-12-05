@@ -614,6 +614,41 @@
       "id": "crittografia",
       "termine": "Crittografia",
       "spiegazione": "Insieme di tecniche matematiche che rendono un messaggio leggibile solo da chi ha la chiave giusta: protegge pagamenti online, password e criptovalute."
+    },
+    {
+      "id": "indicizzazione",
+      "termine": "Indicizzazione",
+      "spiegazione": "Meccanismo che lega un pagamento a un indice, per esempio ai prezzi al consumo: se l'indice sale, sale anche l'importo pagato."
+    },
+    {
+      "id": "rendimento-reale",
+      "termine": "Rendimento reale",
+      "spiegazione": "Il guadagno di un investimento dopo aver tolto l'inflazione: se rendi il 3% e i prezzi salgono del 2%, il rendimento reale è circa l'1%."
+    },
+    {
+      "id": "foi",
+      "termine": "FOI",
+      "spiegazione": "Indice Istat dei prezzi al consumo per le famiglie di operai e impiegati. Nella versione senza tabacchi si usa per adeguare affitti e BTP Italia all'inflazione."
+    },
+    {
+      "id": "iapc",
+      "termine": "IAPC",
+      "spiegazione": "Indice armonizzato dei prezzi al consumo: misura l'inflazione con lo stesso metodo in tutti i Paesi Ue. La BCE lo usa per il suo obiettivo del 2%."
+    },
+    {
+      "id": "deflazione",
+      "termine": "Deflazione",
+      "spiegazione": "Calo generale e prolungato dei prezzi, il contrario dell'inflazione. Sembra una buona notizia, ma spesso accompagna un'economia debole."
+    },
+    {
+      "id": "premio-fedelta",
+      "termine": "Premio fedeltà",
+      "spiegazione": "Somma extra che il Tesoro paga a chi compra un titolo di Stato all'emissione e lo tiene fino alla scadenza. L'importo cambia a ogni emissione."
+    },
+    {
+      "id": "margin-call",
+      "termine": "Margin call",
+      "spiegazione": "Richiesta del broker di versare altri soldi quando un investimento fatto a debito perde valore. Se non paghi, la posizione viene chiusa in automatico."
     }
   ]
 }
