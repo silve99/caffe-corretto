@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-04T23:29:28.671904+00:00",
+ "aggiornato": "2026-12-05T04:18:07.561298+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 332,
+ "notizie_considerate": 334,
  "gruppi": [
   {
    "id": "6c84dbfd4da12326",
    "titolo": "Trump urges lower interest rates ahead of Fed meeting, says Federal Reserve Chair Warsh praised US economy during call",
-   "punteggio": 17.2,
+   "punteggio": 16.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 20,
@@ -102,7 +102,7 @@
   {
    "id": "bf0a2f686eafc5db",
    "titolo": "RBI has room for another rate hike in Q4 as food inflation risks persist: Crisil economist",
-   "punteggio": 15.6,
+   "punteggio": 14.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 7,
@@ -161,15 +161,29 @@
    ]
   },
   {
-   "id": "6b8723af2d73352f",
-   "titolo": "Christine Lagarde elected chair of World Economic Forum",
-   "punteggio": 14.0,
+   "id": "996e72450a706157",
+   "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
+   "punteggio": 13.9,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 10,
+   "fonti_distinte": 11,
    "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
+   "ultima_ora": "2026-12-05T04:00:00+00:00",
    "link": [
+    {
+     "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
+     "url": "http://www.parisguardian.com/news/279484337/2nd-ld-writethru-christine-lagarde-elected-chair-of-world-economic-forum",
+     "fonte": "parisguardian.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Christine Lagarde elected chair of World Economic Forum",
+     "url": "http://www.china.org.cn/2026-12/05/content_118801582.shtml",
+     "fonte": "china.org.cn",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Christine Lagarde elected chair of World Economic Forum",
      "url": "http://www.greekherald.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
@@ -227,13 +241,6 @@
      "via": "GDELT"
     },
     {
-     "titolo": "Christine Lagarde Has Been Asked To Lead The World Economic Forum",
-     "url": "https://charter97.org/en/news/2026/12/4/707884/",
-     "fonte": "charter97.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
      "titolo": "Christine Lagarde elected chair of World Economic Forum",
      "url": "http://www.sierraleonetimes.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
      "fonte": "sierraleonetimes.com",
@@ -245,7 +252,7 @@
   {
    "id": "900936c0c7a111eb",
    "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
-   "punteggio": 12.6,
+   "punteggio": 11.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 9,
@@ -318,9 +325,42 @@
    ]
   },
   {
+   "id": "452df3ed207295d0",
+   "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+   "punteggio": 11.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.greekherald.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "greekherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.utahindependent.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "utahindependent.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.zimbabwestar.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "zimbabwestar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8b5e9ed4819ffdeb",
    "titolo": "Federal Reserve to update interest rate policy amid inflation reports",
-   "punteggio": 12.0,
+   "punteggio": 11.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -353,7 +393,7 @@
   {
    "id": "327c2133d1d7dbdb",
    "titolo": "Federal Reserve Board announces approval of application by First Bancorp",
-   "punteggio": 10.6,
+   "punteggio": 9.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -374,7 +414,7 @@
   {
    "id": "f83b2f523be5cbd6",
    "titolo": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Federal Reserve decision?",
-   "punteggio": 10.6,
+   "punteggio": 9.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -393,7 +433,7 @@
   {
    "id": "1c4e9bf216fcc399",
    "titolo": "India hikes interest rates to control stubborn inflation",
-   "punteggio": 10.6,
+   "punteggio": 9.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -433,7 +473,7 @@
   {
    "id": "edc0ac9f54f5d8db",
    "titolo": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "punteggio": 9.0,
+   "punteggio": 8.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -452,7 +492,7 @@
   {
    "id": "3bd541f60b5e6d88",
    "titolo": "RBI's 50 bps rate hike signals prolonged tightening cycle; further increases likely: SBI Caps",
-   "punteggio": 8.6,
+   "punteggio": 7.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -492,7 +532,7 @@
   {
    "id": "f7b4d79aa8075db4",
    "titolo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "punteggio": 8.0,
+   "punteggio": 7.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -511,9 +551,92 @@
    ]
   },
   {
+   "id": "7a0362ed56a4db25",
+   "titolo": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+     "url": "https://www.asiaone.com/money/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost",
+     "fonte": "asiaone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "60c4be2c54b35984",
+   "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+     "url": "https://www.moneycontrol.com/news/business/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries-14096556.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0c864485fb34e9f4",
+   "titolo": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
+     "url": "https://www.aol.com/articles/trump-media-forced-cough-25-025044000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cd0bfcf3baa13035",
+   "titolo": "Inflation Worries Driving BoC and Fed Interest Rate Hikes",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Inflation Worries Driving BoC and Fed Interest Rate Hikes",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/663174-inflation-worries-driving-boc-and-fed-interest-rate-hikes/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7ecaf40a4504f13a",
    "titolo": "Bitcoin BTC USD price prediction as crash fears grow: Will Bitcoin price crash to $30,000? $716 million in ETF outflows and a break below $52,00 raise fresh questions about how much further Bitcoin could fall",
-   "punteggio": 6.6,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -532,7 +655,7 @@
   {
    "id": "704802a08a978fcf",
    "titolo": "US Jobs Report Today: What Nonfarm Payrolls Could Mean for Gold, Bitcoin and the Dollar",
-   "punteggio": 6.2,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -551,7 +674,7 @@
   {
    "id": "29281f0b7abdf990",
    "titolo": "Why Bitcoin price is falling despite long-term optimism: Is Bitcoin price still expected to rise after a 60% BTC crash? Elon Musk remains bullish as Mark Cuban warns, while $48,000 risks, quantum fears and ETF outflows threaten recovery",
-   "punteggio": 6.0,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -568,9 +691,47 @@
    ]
   },
   {
+   "id": "5f8d3119ce99f09a",
+   "titolo": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
+     "url": "https://www.businesstoday.in/crypto/story/crypto-fear-hits-record-extreme-after-bitcoin-crashes-below-42000-to-lowest-level-since-2024-571409-2026-12-05",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a821cb042b71b543",
+   "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
+     "url": "http://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
+     "fonte": "zerohedge.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c1b8021805e3c3e4",
    "titolo": "What does the weak jobs report mean for interest rates? Experts weigh in",
-   "punteggio": 5.9,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -589,7 +750,7 @@
   {
    "id": "1985b0fe2ce10083",
    "titolo": "Fed seen sticking to rate hike next week",
-   "punteggio": 5.5,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -608,7 +769,7 @@
   {
    "id": "0c5ca34f573aca5f",
    "titolo": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next.",
-   "punteggio": 5.0,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -634,7 +795,7 @@
   {
    "id": "92bdb3ff6d10d9c7",
    "titolo": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
-   "punteggio": 4.5,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -651,28 +812,9 @@
    ]
   },
   {
-   "id": "44cf5bb1dbc899e9",
-   "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-   "punteggio": 4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f1335f496872b94d",
    "titolo": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -691,7 +833,7 @@
   {
    "id": "d54f611b45223436",
    "titolo": "Davos After Schwab: What Christine Lagarde Could Change",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -710,7 +852,7 @@
   {
    "id": "a1beef59fcd3a842",
    "titolo": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -729,7 +871,7 @@
   {
    "id": "1bd3c2e9a0fe94d0",
    "titolo": "Hincks Flags Eroding Crypto Trust, Says Tesla-SpaceX Merger May Take Time",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -748,7 +890,7 @@
   {
    "id": "6994370a287f99c8",
    "titolo": "Reserve Bank of India hikes rates more than expected to tackle inflation",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -767,7 +909,7 @@
   {
    "id": "065614b6f91f261c",
    "titolo": "Bitcoin sell-off tests Trump Media's new $200 million loan",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -784,9 +926,28 @@
    ]
   },
   {
+   "id": "1624778a37772cf3",
+   "titolo": "Christine Lagarde Has Been Asked To Lead The World Economic Forum",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-04T23:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Christine Lagarde Has Been Asked To Lead The World Economic Forum",
+     "url": "https://charter97.org/en/news/2026/12/4/707884/",
+     "fonte": "charter97.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "812f21e03e86e400",
    "titolo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "punteggio": 3.9,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -807,7 +968,7 @@
   {
    "id": "421edf1ead00fc11",
    "titolo": "Gold price forecast: Will MCX rates go to  ₹1.5 lakh in Dec 2026? Yellow metal  ₹1.28 lakh/10 gms amid crash, rebound",
-   "punteggio": 3.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -826,7 +987,7 @@
   {
    "id": "1af6602de8b3b044",
    "titolo": "Sensex, Nifty, Rupee rebound after RBI steps up inflation fight with outsized rate hike",
-   "punteggio": 3.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -845,7 +1006,7 @@
   {
    "id": "e2458985caf27bde",
    "titolo": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth",
-   "punteggio": 3.7,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -864,7 +1025,7 @@
   {
    "id": "6b1a88f045677bb5",
    "titolo": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
-   "punteggio": 3.0,
+   "punteggio": 2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -885,7 +1046,7 @@
   {
    "id": "1f3de202e78d76e7",
    "titolo": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
-   "punteggio": 2.9,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -906,7 +1067,7 @@
   {
    "id": "715511e4730759d4",
    "titolo": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-   "punteggio": 2.9,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -930,9 +1091,30 @@
    ]
   },
   {
+   "id": "6970970e245bdf61",
+   "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+   "punteggio": 1.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-04T21:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
+     "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "bc27314bd36b9172",
    "titolo": "Gold rallies as crypto rout tests Bitcoin's haven appeal",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -951,7 +1133,7 @@
   {
    "id": "2e67655fc760cf7d",
    "titolo": "Wall Street to launch all-night share trading",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -977,7 +1159,7 @@
   {
    "id": "8b39952afc2c8dd0",
    "titolo": "Bank of Baroda raises lending rate by 50 bps after RBI's repo rate hike",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -994,30 +1176,9 @@
    ]
   },
   {
-   "id": "6970970e245bdf61",
-   "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-   "punteggio": 2.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-     "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "4207fa26de4c80b9",
    "titolo": "Klaviyo Stock Rides 95% Rally. Why Wall Street Sees It As An AI Winner.",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1036,7 +1197,7 @@
   {
    "id": "48e4b40c1e1ea626",
    "titolo": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1055,7 +1216,7 @@
   {
    "id": "53c8c1e4ee170546",
    "titolo": "Swiss mortgage risks rise as interest rate hike looms",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1074,7 +1235,7 @@
   {
    "id": "c40c2e63820992e2",
    "titolo": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI's rate hike boosts sentiment",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1093,7 +1254,7 @@
   {
    "id": "66ec6e7b6d79e974",
    "titolo": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1112,7 +1273,7 @@
   {
    "id": "f7e300ff3a9c16c9",
    "titolo": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1131,7 +1292,7 @@
   {
    "id": "6f7341313bb2da8e",
    "titolo": "8th Pay Commission: Will changing inflation index impact your salary hike? CPI-IW, DA and fitment factor explained",
-   "punteggio": 2.2,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1150,7 +1311,7 @@
   {
    "id": "9899e6664c23c71d",
    "titolo": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1169,7 +1330,7 @@
   {
    "id": "683dc9bbca2a8763",
    "titolo": "Jensen Huang House testimony transcript: Nvidia live updates",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1188,7 +1349,7 @@
   {
    "id": "a73559878c889b7a",
    "titolo": "Nvidia Delays Key Filing After Probe Showed 'Material Weaknesses'",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1207,7 +1368,7 @@
   {
    "id": "662748ccbbd5e264",
    "titolo": "India bonds steady, shrug off outsized RBI rate hike",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1226,7 +1387,7 @@
   {
    "id": "95ea2f453ae217cd",
    "titolo": "Gold rose during four of the last five Fed hiking cycles. Here's what investors are missing",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1245,7 +1406,7 @@
   {
    "id": "c0c7b7d9f3f11a81",
    "titolo": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1264,7 +1425,7 @@
   {
    "id": "90be88c53772b0ea",
    "titolo": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1283,7 +1444,7 @@
   {
    "id": "de621eb92dcd1153",
    "titolo": "RBI MPC outcome: Experts decode what the 50 basis point rate hike means for mutual fund investors",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1302,7 +1463,7 @@
   {
    "id": "f589a53d17b1247e",
    "titolo": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1321,7 +1482,7 @@
   {
    "id": "8d7646bc95e4695b",
    "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1334,145 +1495,6 @@
      "fonte": "businesstoday.in",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "be87fd077731a3c7",
-   "titolo": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T07:15:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-mpc-decision-50-bps-repo-rate-hike-to-6-what-does-it-mean-for-your-equity-investments-and-gold-returns-11796362580103.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "288c0f937ad386c5",
-   "titolo": "What Are VA Loan Rates Today, Dec. 4, 2026 — and the Best Lenders",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "What Are VA Loan Rates Today, Dec. 4, 2026 — and the Best Lenders",
-     "url": "https://www.cnbc.com/select/what-are-va-loan-rates-today-dec-4-2026/",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c0784bf205ff0f14",
-   "titolo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c264546c8c467450",
-   "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "ASX 200 Extends Winning Streak to Seven Days as Gold Rally Lifts Miners and Australian Shares Near Record High",
-     "url": "https://www.ibtimes.com.au/asx-200-seven-session-rally-gold-miners-1879787",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3ca51dfe9b028572",
-   "titolo": "Eight Tech Giants Back Post-Quantum Encryption as Security Shares Rally",
-   "punteggio": 1.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T14:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Eight Tech Giants Back Post-Quantum Encryption as Security Shares Rally",
-     "url": "https://www.prnewswire.com/news-releases/eight-tech-giants-back-post-quantum-encryption-as-security-shares-rally-302958011.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d078ef069e21055a",
-   "titolo": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:40:00+00:00",
-   "link": [
-    {
-     "titolo": "Yellow.ai and Bluerock Acquisition Corp. Advance Proposed Business Combination with Public Filing of Registration Statement on Form S-4",
-     "url": "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "be566b1b8cf52d66",
-   "titolo": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T13:39:00+00:00",
-   "link": [
-    {
-     "titolo": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
-     "url": "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
