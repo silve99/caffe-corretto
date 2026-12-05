@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-05T04:18:07.561298+00:00",
+ "aggiornato": "2026-12-05T04:22:05.379310+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 334,
+ "notizie_considerate": 339,
  "gruppi": [
   {
    "id": "6c84dbfd4da12326",
@@ -250,6 +250,46 @@
    ]
   },
   {
+   "id": "15d5619800943b7c",
+   "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+   "punteggio": 13.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.shanghainews.net/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.greekherald.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "greekherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.utahindependent.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "utahindependent.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
+     "url": "http://www.zimbabwestar.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
+     "fonte": "zimbabwestar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "900936c0c7a111eb",
    "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
    "punteggio": 11.6,
@@ -319,39 +359,6 @@
      "titolo": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
      "url": "https://www.dailypress.com/2026/12/04/nvidia-ai-stocks-wall-street/",
      "fonte": "dailypress.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "452df3ed207295d0",
-   "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-   "punteggio": 11.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.greekherald.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.utahindependent.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "utahindependent.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.zimbabwestar.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "zimbabwestar.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -465,6 +472,32 @@
      "titolo": "India hikes interest rates to control stubborn inflation",
      "url": "http://www.floridastatesman.com/news/279483668/india-hikes-interest-rates-to-control-stubborn-inflation",
      "fonte": "floridastatesman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c835a465a984b56b",
+   "titolo": "Fed rate hike seen next week, with two on tap in 2027",
+   "punteggio": 9.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed rate hike seen next week, with two on tap in 2027",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed seen sticking to rate hike next week",
+     "url": "http://www.kitco.com/news/off-the-wire/2026-12-04/fed-seen-sticking-rate-hike-next-week",
+     "fonte": "kitco.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -672,6 +705,32 @@
    ]
   },
   {
+   "id": "182e50788f3f736e",
+   "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
+     "url": "https://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
+     "fonte": "zerohedge.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
+     "url": "http://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
+     "fonte": "zerohedge.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "29281f0b7abdf990",
    "titolo": "Why Bitcoin price is falling despite long-term optimism: Is Bitcoin price still expected to rise after a 60% BTC crash? Elon Musk remains bullish as Mark Cuban warns, while $48,000 risks, quantum fears and ETF outflows threaten recovery",
    "punteggio": 5.0,
@@ -710,25 +769,6 @@
    ]
   },
   {
-   "id": "a821cb042b71b543",
-   "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-   "punteggio": 4.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-     "url": "http://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
-     "fonte": "zerohedge.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "c1b8021805e3c3e4",
    "titolo": "What does the weak jobs report mean for interest rates? Experts weigh in",
    "punteggio": 4.9,
@@ -742,25 +782,6 @@
      "titolo": "What does the weak jobs report mean for interest rates? Experts weigh in",
      "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
      "fonte": "abcnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1985b0fe2ce10083",
-   "titolo": "Fed seen sticking to rate hike next week",
-   "punteggio": 4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed seen sticking to rate hike next week",
-     "url": "http://www.kitco.com/news/off-the-wire/2026-12-04/fed-seen-sticking-rate-hike-next-week",
-     "fonte": "kitco.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -1017,6 +1038,25 @@
      "titolo": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth",
      "url": "https://www.prokerala.com/news/articles/a1844600.html",
      "fonte": "prokerala.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b88c8f966c9d20b8",
+   "titolo": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
+     "url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -1474,25 +1514,6 @@
      "titolo": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
      "url": "https://www.fool.com/investing/2026/12/04/wall-street-analyst-says-it-s-time-to-own-the-leader-in-ai-he-s-not-talking-about-nvidia-openai-or-spacex/",
      "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8d7646bc95e4695b",
-   "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
-     "url": "https://www.businesstoday.in/latest/economy/story/rbi-rate-hike-cycle-sbi-sees-repo-rate-peaking-at-6-morgan-stanley-bets-on-6-5-by-april-2027-571367-2026-12-04",
-     "fonte": "businesstoday.in",
      "solo_verifica": false,
      "via": "GDELT"
     }

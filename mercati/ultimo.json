@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-05T04:18:12.889591+00:00",
- "aggiornato_roma": "05/12/2026 05:18",
+ "aggiornato": "2026-12-05T04:22:08.439957+00:00",
+ "aggiornato_roma": "05/12/2026 05:22",
  "errori": [],
  "cambi_bce": {
   "fonte": "Banca Centrale Europea",
@@ -37,45 +37,45 @@
   "dati": {
    "BTC": {
     "nome": "Bitcoin",
-    "prezzo_eur": 41106,
-    "variazione_24h_pct": -14.12,
-    "capitalizzazione_eur": 826818685436
+    "prezzo_eur": 40947,
+    "variazione_24h_pct": -14.38,
+    "capitalizzazione_eur": 823844014601
    },
    "ETH": {
     "nome": "Ethereum",
-    "prezzo_eur": 1290.67,
-    "variazione_24h_pct": -11.8,
-    "capitalizzazione_eur": 157773253803
+    "prezzo_eur": 1289.03,
+    "variazione_24h_pct": -11.76,
+    "capitalizzazione_eur": 157619148990
    },
    "BNB": {
     "nome": "BNB",
-    "prezzo_eur": 397.99,
-    "variazione_24h_pct": -15.49,
-    "capitalizzazione_eur": 52331592186
+    "prezzo_eur": 395.93,
+    "variazione_24h_pct": -15.68,
+    "capitalizzazione_eur": 52068211044
    },
    "XRP": {
     "nome": "XRP",
-    "prezzo_eur": 0.668912,
-    "variazione_24h_pct": -14.16,
-    "capitalizzazione_eur": 42463276649
+    "prezzo_eur": 0.66808,
+    "variazione_24h_pct": -14.12,
+    "capitalizzazione_eur": 42434170125
    },
    "SOL": {
     "nome": "Solana",
-    "prezzo_eur": 52.62,
-    "variazione_24h_pct": -15.91,
-    "capitalizzazione_eur": 31187223527
+    "prezzo_eur": 52.46,
+    "variazione_24h_pct": -16.05,
+    "capitalizzazione_eur": 31111275706
    },
    "DOGE": {
     "nome": "Dogecoin",
-    "prezzo_eur": 0.04223069,
-    "variazione_24h_pct": -18.18,
-    "capitalizzazione_eur": 6626229655
+    "prezzo_eur": 0.04212765,
+    "variazione_24h_pct": -18.27,
+    "capitalizzazione_eur": 6614985868
    },
    "ADA": {
     "nome": "Cardano",
-    "prezzo_eur": 0.110248,
-    "variazione_24h_pct": -14.58,
-    "capitalizzazione_eur": 4142600304
+    "prezzo_eur": 0.110102,
+    "variazione_24h_pct": -14.45,
+    "capitalizzazione_eur": 4138855700
    }
   }
  },
