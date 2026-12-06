@@ -1,12 +1,45 @@
 {
- "aggiornato": "2026-12-06T10:32:12.505321+00:00",
+ "aggiornato": "2026-12-06T12:31:30.381614+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 76,
+ "notizie_considerate": 85,
  "gruppi": [
+  {
+   "id": "7beb5efaf7ec18fb",
+   "titolo": "US Federal Reserve Expected to Raise Rates as Inflation Bites",
+   "punteggio": 15.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "US Federal Reserve Expected to Raise Rates as Inflation Bites",
+     "url": "https://english.aawsat.com/business/5349641-us-federal-reserve-expected-raise-rates-inflation-bites",
+     "fonte": "aawsat.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US Federal Reserve expected to raise rates as inflation bites",
+     "url": "https://www.manilatimes.net/2026/12/06/business/%20/us-federal-reserve-expected-to-raise-rates-as-inflation-bites/2484400",
+     "fonte": "manilatimes.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed expected to raise rates as inflation bites",
+     "url": "https://www.hurriyetdailynews.com/fed-expected-to-raise-rates-as-inflation-bites-230199",
+     "fonte": "hurriyetdailynews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "863ca893ee75cc74",
    "titolo": "Rate hike respite on the cards as economic risks remain",
-   "punteggio": 10.5,
+   "punteggio": 10.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,28 +84,9 @@
    ]
   },
   {
-   "id": "ae52ddd7bb7b6eb8",
-   "titolo": "Fed expected to raise rates as inflation bites",
-   "punteggio": 9.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed expected to raise rates as inflation bites",
-     "url": "https://www.hurriyetdailynews.com/fed-expected-to-raise-rates-as-inflation-bites-230199",
-     "fonte": "hurriyetdailynews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "75545f1a1e4e11bb",
    "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "punteggio": 7.4,
+   "punteggio": 7.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,9 +103,47 @@
    ]
   },
   {
+   "id": "fd662d692f240964",
+   "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
+     "url": "https://aninews.in/news/business/indias-foodgrain-buffers-may-help-cushion-el-ni241o-driven-inflation-risks-amid-rbi-rate-hike20261206172427/",
+     "fonte": "aninews.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "902a06474cd63d62",
+   "titolo": "Fed-Zinsentscheid, Euro-Inflation, und US-Arbeitsmarkt im Fokus",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed-Zinsentscheid, Euro-Inflation, und US-Arbeitsmarkt im Fokus",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70314042-fed-zinsentscheid-euro-inflation-und-us-arbeitsmarkt-im-fokus-156.htm",
+     "fonte": "finanznachrichten.de",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "54a259ccf35a283a",
    "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-   "punteggio": 6.0,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -117,7 +169,7 @@
   {
    "id": "da5490ba3a959030",
    "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "punteggio": 5.9,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -134,9 +186,199 @@
    ]
   },
   {
+   "id": "e4d8d031082d45de",
+   "titolo": "Trump si dimette, la Cina conquista la Luna e i Btp volano: le 8 previsioni oltraggiose per il 2027",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump si dimette, la Cina conquista la Luna e i Btp volano: le 8 previsioni oltraggiose per il 2027",
+     "url": "https://www.milanofinanza.it/news/saxo-la-previsione-choc-per-il-2027-l-italia-salva-l-euro-e-i-btp-battono-i-bund-202612021541422917",
+     "fonte": "Milano Finanza",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0a0a2699349a7f14",
+   "titolo": "Top-Kryptos: Bitcoin, Ripple, Bitcoin Cash, Ethereum – Kurs-Check am Mittag",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Top-Kryptos: Bitcoin, Ripple, Bitcoin Cash, Ethereum – Kurs-Check am Mittag",
+     "url": "https://www.finanzen.net/nachricht/devisen/aktueller-marktbericht-zu-bitcoinkurs-etherkurs-und-ripplekurs-16104477",
+     "fonte": "finanzen.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "871119634f3d4282",
+   "titolo": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+     "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/",
+     "fonte": "newsbtc.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a148df616a5a5790",
+   "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
+     "url": "https://econotimes.com/Deaton-Says-Bitcoin-Futures-and-ETF-Traders-May-Have-Claims-Over-Dec-2-3-Losses-1783878",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9df3057e359c8834",
+   "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
+     "url": "https://www.ilsole24ore.com/art/mercati-settimana-banche-centrali-mercoledi-9-verdetto-fed-AJlk2jdC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ffd294bfd704f23e",
+   "titolo": "Bitcoin tenta il recupero sui 45mila dollari dopo l'allarme sicurezza",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin tenta il recupero sui 45mila dollari dopo l'allarme sicurezza",
+     "url": "https://www.ilsole24ore.com/art/bitcoin-tenta-recupero-45mila-dollari-l-allarme-sicurezza-AJkhhjdC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a06b96757d8d796f",
+   "titolo": "Bond yields up on price concerns, rate hike bets - BusinessWorld Online",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bond yields up on price concerns, rate hike bets - BusinessWorld Online",
+     "url": "https://bworldonline.com/banking-finance/2026/12/06/799004/bond-yields-up-on-price-concerns-rate-hike-bets/",
+     "fonte": "bworldonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fca7490804c87e4a",
+   "titolo": "Oro: un veloce rimbalzo tecnico | MilanoFinanza News",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Oro: un veloce rimbalzo tecnico | MilanoFinanza News",
+     "url": "https://www.milanofinanza.it/investimenti-trading/oro-un-veloce-rimbalzo-tecnico-202612060947231897",
+     "fonte": "Milano Finanza",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "131394ce1c11368b",
+   "titolo": "Wall Street, gli investitori guardano già oltre le big tech: pronta la rotazione verso altri settori",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street, gli investitori guardano già oltre le big tech: pronta la rotazione verso altri settori",
+     "url": "https://www.milanofinanza.it/news/wall-street-gli-investitori-guardano-oltre-i-big-tech-possibile-rotazione-verso-il-resto-del-mercato-202612031110066063",
+     "fonte": "Milano Finanza",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c8ef558f34b433d4",
+   "titolo": "Christine Lagarde a fost aleasă președinte al Forumului Economic Mondial (WEF) – Income Magazine",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Christine Lagarde a fost aleasă președinte al Forumului Economic Mondial (WEF) – Income Magazine",
+     "url": "https://incomemagazine.ro/christine-lagarde-a-fost-aleasa-presedinte-al-forumului-economic-mondial-wef/",
+     "fonte": "incomemagazine.ro",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "d1aaf5c3a910d552",
    "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-   "punteggio": 4.0,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -155,7 +397,7 @@
   {
    "id": "07608497e704a350",
    "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
-   "punteggio": 3.9,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -174,7 +416,7 @@
   {
    "id": "9e851648a1929cfb",
    "titolo": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-   "punteggio": 3.9,
+   "punteggio": 3.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -200,7 +442,7 @@
   {
    "id": "ea4ef574e97d3a4b",
    "titolo": "India hikes rates sharply as inflation risks mount",
-   "punteggio": 3.4,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -219,7 +461,7 @@
   {
    "id": "2ac9df381960a364",
    "titolo": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
-   "punteggio": 3.4,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -236,9 +478,28 @@
    ]
   },
   {
+   "id": "82bfdcaa4b848fee",
+   "titolo": "British runner Mike Humphreys 'stable' after Colombia crash",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "British runner Mike Humphreys 'stable' after Colombia crash",
+     "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e736fb081a21ab44",
    "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
-   "punteggio": 2.4,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -255,9 +516,47 @@
    ]
   },
   {
+   "id": "2f9c2fc64e7785c4",
+   "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
+     "url": "https://www.corriere.it/economia/pensioni/26_dicembre_06/bonus-natale-per-pensionati-a-dicembre-fino-a-155-euro-in-piu-a-chi-spetta-e-quali-sono-i-requisiti-d6d06d21-f749-4f38-8add-19d37fe2cxlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bf0909ff17928216",
+   "titolo": "Perché l'Europa paga l'energia il doppio degli Usa e cosa c'entra la Cina",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Perché l'Europa paga l'energia il doppio degli Usa e cosa c'entra la Cina",
+     "url": "https://www.milanofinanza.it/news/ue-sull-indipendenza-energetica-la-rete-elettrica-e-il-vero-collo-di-bottiglia-202612021501554891",
+     "fonte": "Milano Finanza",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a15beba7fa04b649",
    "titolo": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls",
-   "punteggio": 1.9,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -274,35 +573,9 @@
    ]
   },
   {
-   "id": "1db32a9e251a8dd8",
-   "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
-   "punteggio": 1.8,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T13:45:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-governors-policy-tone-softens-despite-50-bps-rate-hike-signalling-possible-pause-sbi-research/article71780443.ece",
-     "fonte": "thehindubusinessline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
-     "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528708.html",
-     "fonte": "webindia123.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "16e8c9031bb7c3de",
    "titolo": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-   "punteggio": 1.4,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -319,9 +592,30 @@
    ]
   },
   {
+   "id": "0547ce2b3957f04c",
+   "titolo": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-06T10:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
+     "url": "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "9d28958496ce82cc",
    "titolo": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
-   "punteggio": 0.9,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -342,7 +636,7 @@
   {
    "id": "c63b6b2d19504a58",
    "titolo": "Bitcoin faces a new reckoning: Quantum computing fears, $30 billion in ETF losses and nervous investors",
-   "punteggio": 0.9,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -359,9 +653,47 @@
    ]
   },
   {
+   "id": "1cbedf87b380d470",
+   "titolo": "Columbia study: Americans can thank an economic crisis from 45 years ago for today's wage gap",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Columbia study: Americans can thank an economic crisis from 45 years ago for today's wage gap",
+     "url": "https://fortune.com/2026/12/06/paul-volcker-tamed-inflation-1980s-recession-caused-lasting-wage-gap-columbia-study/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5c3b9d3340b599ac",
+   "titolo": "OpenAI Chief Scientist Warns AI Labs May Need to Slow Down",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "OpenAI Chief Scientist Warns AI Labs May Need to Slow Down",
+     "url": "https://decrypt.co/377635/openai-chief-scientist-warns-ai-slow-down&t=OpenAI%20Chief%20Scientist%20Warns%20AI%20Labs%20May%20Need%20to%20Slow%20Down&fnp_t=1796556994.b740e251abae6c98",
+     "fonte": "Decrypt",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7e5d2cc402b5ddb2",
    "titolo": "'Mixed emotions' as Leeds bed poverty charity makes 20,000th delivery",
-   "punteggio": -0.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -380,7 +712,7 @@
   {
    "id": "2a2ed46f9a37ecf3",
    "titolo": "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin | Culture",
-   "punteggio": -0.1,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -399,7 +731,7 @@
   {
    "id": "896ed2ad1904c01b",
    "titolo": "After California's wealth tax fails, Sanders and Khanna push a 5% federal billionaire tax",
-   "punteggio": -0.1,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,7 +750,7 @@
   {
    "id": "bff40af15d70258c",
    "titolo": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, 3x the CBO's estimate",
-   "punteggio": -0.1,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -437,7 +769,7 @@
   {
    "id": "81a27b0b7b6eaeba",
    "titolo": "RBI Repo Rate Hike 50 bps Impact on Banks Net Interest Margins",
-   "punteggio": -0.2,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,9 +786,28 @@
    ]
   },
   {
+   "id": "1db32a9e251a8dd8",
+   "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
+   "punteggio": -0.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T13:45:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-governors-policy-tone-softens-despite-50-bps-rate-hike-signalling-possible-pause-sbi-research/article71780443.ece",
+     "fonte": "thehindubusinessline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6e0a2199ea576b3f",
    "titolo": "Cheniere, Roivant to join the S&P 500 (ROIV:NASDAQ)",
-   "punteggio": -0.2,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -475,7 +826,7 @@
   {
    "id": "41ef458937754e7c",
    "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
-   "punteggio": -0.4,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -496,7 +847,7 @@
   {
    "id": "0542a62269c7d8de",
    "titolo": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "punteggio": -0.5,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -515,7 +866,7 @@
   {
    "id": "36aff6739679bf57",
    "titolo": "I 'Racconti' a Spoleto. Mellone, al centro la narrazione orale e l'ascolto - Libri - Il libro in piazza",
-   "punteggio": -0.6,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -541,7 +892,7 @@
   {
    "id": "a2af180c020a2288",
    "titolo": "One Ocean Foundation, come le aziende possono essere davvero virtuose",
-   "punteggio": -0.6,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -560,7 +911,7 @@
   {
    "id": "097be109d3d79c99",
    "titolo": "Atreju, Meloni: \"Presto altri 2,5 miliardi contro il caro bollette. Ius soli? Non si dà coi punti\"",
-   "punteggio": -0.6,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -577,47 +928,9 @@
    ]
   },
   {
-   "id": "08f4e3e715ac5901",
-   "titolo": "RBI sees limited growth impact from rate hike - News Today",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI sees limited growth impact from rate hike - News Today",
-     "url": "https://newstodaynet.com/2026/12/05/rbi-sees-limited-growth-impact-from-rate-hike/",
-     "fonte": "newstodaynet.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "419c9240eb1a2212",
-   "titolo": "RBI 50 bps repo rate hike impact:  ₹50 lakh home loan — Should you make one-time  ₹1.76 lakh prepayment or increase EMI?",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI 50 bps repo rate hike impact:  ₹50 lakh home loan — Should you make one-time  ₹1.76 lakh prepayment or increase EMI?",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ad773b22ec1cd276",
    "titolo": "Dozens of areas in England could face tax rises in parish council surge",
-   "punteggio": -1.5,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -636,7 +949,7 @@
   {
    "id": "30653170046f3332",
    "titolo": "Real Estate Expert Pamela Z. Hill Explains Waterfront Homes, Shoreline Rules, and Flood Risk",
-   "punteggio": -2.2,
+   "punteggio": -2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -657,7 +970,7 @@
   {
    "id": "fdc7606b7e2b3cc6",
    "titolo": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
-   "punteggio": -2.6,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -669,27 +982,6 @@
     {
      "titolo": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
      "url": "https://www.prnewswire.com/news-releases/real-estate-professionals-bev-best-hannah-zachman--damien-zachman-break-down-how-buyers-choose-the-right-white-mountains-of-arizona-neighborhood-302958104.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b4b749b64afcfe4e",
-   "titolo": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-05T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes",
-     "url": "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-begins-december-15-property-owners-have-just-over-a-week-to-pay-their-late-taxes-302958186.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
