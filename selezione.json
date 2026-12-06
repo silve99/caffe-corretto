@@ -1,12 +1,59 @@
 {
- "aggiornato": "2026-12-05T21:59:15.297276+00:00",
+ "aggiornato": "2026-12-06T03:09:31.109611+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 125,
+ "notizie_considerate": 91,
  "gruppi": [
+  {
+   "id": "863ca893ee75cc74",
+   "titolo": "Rate hike respite on the cards as economic risks remain",
+   "punteggio": 12.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T03:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Rate hike respite on the cards as economic risks remain",
+     "url": "https://www.nynganobserver.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+     "fonte": "nynganobserver.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Rate hike respite on the cards as economic risks remain",
+     "url": "https://www.moreechampion.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+     "fonte": "moreechampion.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Rate hike respite on the cards as economic risks remain",
+     "url": "https://www.perthnow.com.au/news/politics/rate-hike-respite-on-the-cards-as-economic-risks-remain-c-23258513",
+     "fonte": "perthnow.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Rate hike respite on the cards as economic risks remain",
+     "url": "https://www.greatlakesadvocate.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+     "fonte": "greatlakesadvocate.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Rate hike respite on the cards as economic risks remain",
+     "url": "https://www.sconeadvocate.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+     "fonte": "sconeadvocate.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "27ef6d0c43837cab",
    "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-   "punteggio": 11.6,
+   "punteggio": 10.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,122 +98,19 @@
    ]
   },
   {
-   "id": "996e72450a706157",
-   "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
-   "punteggio": 10.4,
-   "verificata": true,
+   "id": "75545f1a1e4e11bb",
+   "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+   "punteggio": 8.9,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 11,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:00:00+00:00",
+   "ultima_ora": "2026-12-06T02:45:00+00:00",
    "link": [
     {
-     "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.parisguardian.com/news/279484337/2nd-ld-writethru-christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "parisguardian.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.china.org.cn/2026-12/05/content_118801582.shtml",
-     "fonte": "china.org.cn",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.greekherald.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.zimbabwestar.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "zimbabwestar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.europesun.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "europesun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.ohiostandard.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "ohiostandard.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.chinanationalnews.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "chinanationalnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.iranherald.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "iranherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.afghanistansun.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "afghanistansun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.austinglobe.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "austinglobe.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.sierraleonetimes.com/news/279484391/christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "sierraleonetimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8b5e9ed4819ffdeb",
-   "titolo": "Federal Reserve to update interest rate policy amid inflation reports",
-   "punteggio": 7.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve to update interest rate policy amid inflation reports",
-     "url": "https://www.dailypress.com/2026/12/04/business-week-ahead-federal-reserve-rates/",
-     "fonte": "dailypress.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve to update interest rate policy amid inflation reports",
-     "url": "https://www.timesherald.com/2026/12/04/business-week-ahead-federal-reserve-rates/",
-     "fonte": "timesherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve to update interest rate policy amid inflation reports",
-     "url": "https://www.orovillemr.com/2026/12/04/business-week-ahead-federal-reserve-rates/",
-     "fonte": "orovillemr.com",
+     "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+     "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
+     "fonte": "livemint.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -175,7 +119,7 @@
   {
    "id": "9e851648a1929cfb",
    "titolo": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-   "punteggio": 6.4,
+   "punteggio": 5.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -199,30 +143,9 @@
    ]
   },
   {
-   "id": "327c2133d1d7dbdb",
-   "titolo": "Federal Reserve Board announces approval of application by First Bancorp",
-   "punteggio": 6.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-04T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Board announces approval of application by First Bancorp",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "ea4ef574e97d3a4b",
    "titolo": "India hikes rates sharply as inflation risks mount",
-   "punteggio": 5.9,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,7 +164,7 @@
   {
    "id": "2ac9df381960a364",
    "titolo": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
-   "punteggio": 5.9,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +183,7 @@
   {
    "id": "5b0326e8e7a3fd07",
    "titolo": "നവംബറിൽ യു.എസിൽ 6,000 തൊഴിൽ നഷ്ടം: ഫെഡറൽ റിസർവ് പലിശ കൂട്ടുമോ? ഇന്ത്യയെ ഇതെങ്ങനെ ബാധിക്കും? | federal reserve interest rate hike",
-   "punteggio": 5.5,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -277,19 +200,19 @@
    ]
   },
   {
-   "id": "edc0ac9f54f5d8db",
-   "titolo": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "punteggio": 4.5,
+   "id": "e736fb081a21ab44",
+   "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
+   "ultima_ora": "2026-12-06T02:45:00+00:00",
    "link": [
     {
-     "titolo": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
-     "fonte": "aljazeera.com",
+     "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
+     "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06",
+     "fonte": "businesstoday.in",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -298,7 +221,7 @@
   {
    "id": "a15beba7fa04b649",
    "titolo": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls",
-   "punteggio": 4.4,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +240,7 @@
   {
    "id": "1db32a9e251a8dd8",
    "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
-   "punteggio": 4.4,
+   "punteggio": 3.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -343,7 +266,7 @@
   {
    "id": "16e8c9031bb7c3de",
    "titolo": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-   "punteggio": 3.9,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -362,7 +285,7 @@
   {
    "id": "c835a465a984b56b",
    "titolo": "Fed rate hike seen next week, with two on tap in 2027",
-   "punteggio": 3.5,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,7 +304,7 @@
   {
    "id": "c63b6b2d19504a58",
    "titolo": "Bitcoin faces a new reckoning: Quantum computing fears, $30 billion in ETF losses and nervous investors",
-   "punteggio": 3.4,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,7 +323,7 @@
   {
    "id": "7a0362ed56a4db25",
    "titolo": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-   "punteggio": 3.4,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -419,7 +342,7 @@
   {
    "id": "bdee3c7ef5d12582",
    "titolo": "Economists see more Fed rate hikes as inflation nears twice target",
-   "punteggio": 2.6,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -438,7 +361,7 @@
   {
    "id": "6232b71d6548aa4b",
    "titolo": "Fed to raise rates on December 9 and again early next year: poll",
-   "punteggio": 2.6,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -455,35 +378,9 @@
    ]
   },
   {
-   "id": "60c4be2c54b35984",
-   "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-   "punteggio": 2.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-     "url": "https://www.moneycontrol.com/news/business/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries-14096556.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0c864485fb34e9f4",
    "titolo": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
-   "punteggio": 2.5,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -500,9 +397,35 @@
    ]
   },
   {
+   "id": "996e72450a706157",
+   "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
+   "punteggio": 1.4,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
+     "url": "http://www.parisguardian.com/news/279484337/2nd-ld-writethru-christine-lagarde-elected-chair-of-world-economic-forum",
+     "fonte": "parisguardian.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Christine Lagarde elected chair of World Economic Forum",
+     "url": "http://www.china.org.cn/2026-12/05/content_118801582.shtml",
+     "fonte": "china.org.cn",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "81a27b0b7b6eaeba",
    "titolo": "RBI Repo Rate Hike 50 bps Impact on Banks Net Interest Margins",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -521,7 +444,7 @@
   {
    "id": "6e0a2199ea576b3f",
    "titolo": "Cheniere, Roivant to join the S&P 500 (ROIV:NASDAQ)",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -540,7 +463,7 @@
   {
    "id": "cd0bfcf3baa13035",
    "titolo": "Inflation Worries Driving BoC and Fed Interest Rate Hikes",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -559,7 +482,7 @@
   {
    "id": "0542a62269c7d8de",
    "titolo": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -578,7 +501,7 @@
   {
    "id": "36aff6739679bf57",
    "titolo": "I 'Racconti' a Spoleto. Mellone, al centro la narrazione orale e l'ascolto - Libri - Il libro in piazza",
-   "punteggio": 1.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -604,7 +527,7 @@
   {
    "id": "a2af180c020a2288",
    "titolo": "One Ocean Foundation, come le aziende possono essere davvero virtuose",
-   "punteggio": 1.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -623,7 +546,7 @@
   {
    "id": "097be109d3d79c99",
    "titolo": "Atreju, Meloni: \"Presto altri 2,5 miliardi contro il caro bollette. Ius soli? Non si dà coi punti\"",
-   "punteggio": 1.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -642,7 +565,7 @@
   {
    "id": "08f4e3e715ac5901",
    "titolo": "RBI sees limited growth impact from rate hike - News Today",
-   "punteggio": 1.7,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -661,7 +584,7 @@
   {
    "id": "419c9240eb1a2212",
    "titolo": "RBI 50 bps repo rate hike impact:  ₹50 lakh home loan — Should you make one-time  ₹1.76 lakh prepayment or increase EMI?",
-   "punteggio": 1.7,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -680,7 +603,7 @@
   {
    "id": "182e50788f3f736e",
    "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-   "punteggio": 1.5,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -706,7 +629,7 @@
   {
    "id": "39b6473f78addc95",
    "titolo": "Bitcoin, Ethereum & Co. in KW 49: Gewinner und Verlierer am Kryptomarkt",
-   "punteggio": 1.5,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -725,7 +648,7 @@
   {
    "id": "5f8d3119ce99f09a",
    "titolo": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
-   "punteggio": 1.4,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -742,19 +665,19 @@
    ]
   },
   {
-   "id": "c1b8021805e3c3e4",
-   "titolo": "What does the weak jobs report mean for interest rates? Experts weigh in",
-   "punteggio": 1.4,
+   "id": "ad773b22ec1cd276",
+   "titolo": "Dozens of areas in England could face tax rises in parish council surge",
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-04T23:00:00+00:00",
+   "ultima_ora": "2026-12-06T03:00:00+00:00",
    "link": [
     {
-     "titolo": "What does the weak jobs report mean for interest rates? Experts weigh in",
-     "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
-     "fonte": "abcnews.com",
+     "titolo": "Dozens of areas in England could face tax rises in parish council surge",
+     "url": "https://www.bbc.co.uk/news/articles/c52e81ydp3e0o",
+     "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -763,7 +686,7 @@
   {
    "id": "2be7825e2562fa9d",
    "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 5 December 2026",
-   "punteggio": 0.6,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -780,9 +703,28 @@
    ]
   },
   {
+   "id": "60c4be2c54b35984",
+   "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+   "punteggio": -0.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-05T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+     "url": "https://www.moneycontrol.com/news/business/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries-14096556.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5acde44aae38019a",
    "titolo": "El Foro Económico Mundial elige a Christine Lagarde",
-   "punteggio": 0.5,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -801,7 +743,7 @@
   {
    "id": "a54c7433d015f9b0",
    "titolo": "WEF elige a Lagarde como su próxima presidenta",
-   "punteggio": 0.5,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -818,35 +760,9 @@
    ]
   },
   {
-   "id": "0c5ca34f573aca5f",
-   "titolo": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next.",
-   "punteggio": 0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next.",
-     "url": "https://www.fool.com/investing/2026/12/04/bitcoin-is-now-62-below-its-record-high-history-says-this-is-what-happens-next/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next.",
-     "url": "https://www.fool.com/investing/2026/12/04/bitcoin-is-now-62-below-its-record-high-history-says-this-is-what-happens-next/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "30653170046f3332",
    "titolo": "Real Estate Expert Pamela Z. Hill Explains Waterfront Homes, Shoreline Rules, and Flood Risk",
-   "punteggio": 0.3,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -867,7 +783,7 @@
   {
    "id": "fdc7606b7e2b3cc6",
    "titolo": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
-   "punteggio": -0.1,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -886,104 +802,9 @@
    ]
   },
   {
-   "id": "f1335f496872b94d",
-   "titolo": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-     "url": "https://www.timesleader.com/business/1767155/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week",
-     "fonte": "timesleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d54f611b45223436",
-   "titolo": "Davos After Schwab: What Christine Lagarde Could Change",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Davos After Schwab: What Christine Lagarde Could Change",
-     "url": "https://finchannel.com/davos-after-schwab-what-christine-lagarde-could-change/144245/opinion/op-ed/2026/12/",
-     "fonte": "finchannel.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a1beef59fcd3a842",
-   "titolo": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-     "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-     "fonte": "siliconangle.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1bd3c2e9a0fe94d0",
-   "titolo": "Hincks Flags Eroding Crypto Trust, Says Tesla-SpaceX Merger May Take Time",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Hincks Flags Eroding Crypto Trust, Says Tesla-SpaceX Merger May Take Time",
-     "url": "https://econotimes.com/Hincks-Flags-Eroding-Crypto-Trust-Says-Tesla-SpaceX-Merger-May-Take-Time-1783541",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1624778a37772cf3",
-   "titolo": "Christine Lagarde Has Been Asked To Lead The World Economic Forum",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Christine Lagarde Has Been Asked To Lead The World Economic Forum",
-     "url": "https://charter97.org/en/news/2026/12/4/707884/",
-     "fonte": "charter97.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b88c8f966c9d20b8",
    "titolo": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
-   "punteggio": -1.5,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1002,7 +823,7 @@
   {
    "id": "b4b749b64afcfe4e",
    "titolo": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes",
-   "punteggio": -1.6,
+   "punteggio": -2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1021,108 +842,9 @@
    ]
   },
   {
-   "id": "1f3de202e78d76e7",
-   "titolo": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T22:59:00+00:00",
-   "link": [
-    {
-     "titolo": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
-     "url": "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6970970e245bdf61",
-   "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-   "punteggio": -2.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-     "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9899e6664c23c71d",
-   "titolo": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "683dc9bbca2a8763",
-   "titolo": "Jensen Huang House testimony transcript: Nvidia live updates",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Jensen Huang House testimony transcript: Nvidia live updates",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a73559878c889b7a",
-   "titolo": "Nvidia Delays Key Filing After Probe Showed 'Material Weaknesses'",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-04T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Delays Key Filing After Probe Showed 'Material Weaknesses'",
-     "url": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ed1ad63db97220e6",
    "titolo": "Pyramid Federal Credit Union Launches New Website to Expand Community Impact Across Pima County",
-   "punteggio": -2.7,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1141,30 +863,9 @@
    ]
   },
   {
-   "id": "9cb7ce95350d677e",
-   "titolo": "CenterPoint Energy Increases Dividend and Declares Regular Common Stock Dividend of $0.2500 per Share",
-   "punteggio": -3.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-05T00:58:00+00:00",
-   "link": [
-    {
-     "titolo": "CenterPoint Energy Increases Dividend and Declares Regular Common Stock Dividend of $0.2500 per Share",
-     "url": "https://www.prnewswire.com/news-releases/centerpoint-energy-increases-dividend-and-declares-regular-common-stock-dividend-of-0-2500-per-share-302958389.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "ee96f673135f52ee",
    "titolo": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "punteggio": -3.5,
+   "punteggio": -4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1181,30 +882,9 @@
    ]
   },
   {
-   "id": "1487458c74ddf0eb",
-   "titolo": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
-   "punteggio": -3.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T23:39:00+00:00",
-   "link": [
-    {
-     "titolo": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
-     "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302956545.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "58766309528e1357",
    "titolo": "South Africans voted for change in local elections - some are not happy the ANC is back",
-   "punteggio": -3.6,
+   "punteggio": -4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1217,111 +897,6 @@
      "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b2e9193b0500dc34",
-   "titolo": "Haivision to Announce Results for the Fourth Quarter and Full Year ended October 31, 2026",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T22:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Haivision to Announce Results for the Fourth Quarter and Full Year ended October 31, 2026",
-     "url": "https://www.prnewswire.com/news-releases/haivision-to-announce-results-for-the-fourth-quarter-and-full-year-ended-october-31-2026-302958296.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "50c88ceb857b5765",
-   "titolo": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. MONTHLY AND SPECIAL DISTRIBUTIONS",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T21:06:00+00:00",
-   "link": [
-    {
-     "titolo": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. MONTHLY AND SPECIAL DISTRIBUTIONS",
-     "url": "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "14b56a64ce8c3fe2",
-   "titolo": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T21:01:00+00:00",
-   "link": [
-    {
-     "titolo": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
-     "url": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b57fdf6a45d34f44",
-   "titolo": "Financial Expert José F. Echeverri Explains Indexed Universal Life Insurance in Retirement Planning in HelloNation",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T20:22:00+00:00",
-   "link": [
-    {
-     "titolo": "Financial Expert José F. Echeverri Explains Indexed Universal Life Insurance in Retirement Planning in HelloNation",
-     "url": "https://www.prnewswire.com/news-releases/financial-expert-jose-f-echeverri-explains-indexed-universal-life-insurance-in-retirement-planning-in-hellonation-302958267.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "da9b3908605c824e",
-   "titolo": "Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-04T20:16:00+00:00",
-   "link": [
-    {
-     "titolo": "Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.",
-     "url": "https://www.prnewswire.com/news-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-302958264.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
