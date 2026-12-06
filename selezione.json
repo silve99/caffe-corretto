@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-06T03:09:31.109611+00:00",
+ "aggiornato": "2026-12-06T10:32:12.505321+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 91,
+ "notizie_considerate": 76,
  "gruppi": [
   {
    "id": "863ca893ee75cc74",
    "titolo": "Rate hike respite on the cards as economic risks remain",
-   "punteggio": 12.0,
+   "punteggio": 10.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,47 +51,19 @@
    ]
   },
   {
-   "id": "27ef6d0c43837cab",
-   "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-   "punteggio": 10.5,
-   "verificata": true,
+   "id": "ae52ddd7bb7b6eb8",
+   "titolo": "Fed expected to raise rates as inflation bites",
+   "punteggio": 9.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 5,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:45:00+00:00",
+   "ultima_ora": "2026-12-06T10:30:00+00:00",
    "link": [
     {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "https://aninews.in/news/business/rbis-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy2720261205084409/",
-     "fonte": "aninews.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.shanghainews.net/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "shanghainews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.greekherald.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.utahindependent.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "utahindependent.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's aggressive rate hike signals inflation concerns; Union Bank expects pause at 6% repo rate through FY27",
-     "url": "http://www.zimbabwestar.com/news/279484705/rbi-aggressive-rate-hike-signals-inflation-concerns-union-bank-expects-pause-at-6-repo-rate-through-fy27",
-     "fonte": "zimbabwestar.com",
+     "titolo": "Fed expected to raise rates as inflation bites",
+     "url": "https://www.hurriyetdailynews.com/fed-expected-to-raise-rates-as-inflation-bites-230199",
+     "fonte": "hurriyetdailynews.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -100,7 +72,7 @@
   {
    "id": "75545f1a1e4e11bb",
    "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "punteggio": 8.9,
+   "punteggio": 7.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -117,9 +89,92 @@
    ]
   },
   {
+   "id": "54a259ccf35a283a",
+   "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+     "url": "https://www.aol.com/articles/spacex-tesla-closing-merger-buy-093502000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+     "url": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "da5490ba3a959030",
+   "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
+     "url": "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-us-fomc-meet-crude-oil-prices-among-10-key-factors-to-watch-14096666.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d1aaf5c3a910d552",
+   "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/dalal-street-outlook-feds-rate-decision-fii-flows-and-crude-oil-prices-to-shape-stock-market-this-week/articleshow/136497079.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "07608497e704a350",
+   "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
+     "url": "https://aninews.in/news/national/general-news/in-line-with-bjp-led-centres-directives-karnataka-congress8217-ramesh-babu-alleges-rbis-repo-rate-hike-to-hinder-economic-growth20261206134407/",
+     "fonte": "aninews.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9e851648a1929cfb",
    "titolo": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-   "punteggio": 5.4,
+   "punteggio": 3.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -145,7 +200,7 @@
   {
    "id": "ea4ef574e97d3a4b",
    "titolo": "India hikes rates sharply as inflation risks mount",
-   "punteggio": 4.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -164,7 +219,7 @@
   {
    "id": "2ac9df381960a364",
    "titolo": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
-   "punteggio": 4.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -181,28 +236,9 @@
    ]
   },
   {
-   "id": "5b0326e8e7a3fd07",
-   "titolo": "നവംബറിൽ യു.എസിൽ 6,000 തൊഴിൽ നഷ്ടം: ഫെഡറൽ റിസർവ് പലിശ കൂട്ടുമോ? ഇന്ത്യയെ ഇതെങ്ങനെ ബാധിക്കും? | federal reserve interest rate hike",
-   "punteggio": 4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "നവംബറിൽ യു.എസിൽ 6,000 തൊഴിൽ നഷ്ടം: ഫെഡറൽ റിസർവ് പലിശ കൂട്ടുമോ? ഇന്ത്യയെ ഇതെങ്ങനെ ബാധിക്കും? | federal reserve interest rate hike",
-     "url": "https://www.madhyamam.com/business/biz-news/federal-reserve-interest-rate-hike-1578773",
-     "fonte": "madhyamam.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "e736fb081a21ab44",
    "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -221,7 +257,7 @@
   {
    "id": "a15beba7fa04b649",
    "titolo": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls",
-   "punteggio": 3.4,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -240,7 +276,7 @@
   {
    "id": "1db32a9e251a8dd8",
    "titolo": "RBI Governor's policy tone softens despite 50 bps rate hike, signalling possible pause: SBI Research",
-   "punteggio": 3.3,
+   "punteggio": 1.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -266,7 +302,7 @@
   {
    "id": "16e8c9031bb7c3de",
    "titolo": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-   "punteggio": 2.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -283,28 +319,30 @@
    ]
   },
   {
-   "id": "c835a465a984b56b",
-   "titolo": "Fed rate hike seen next week, with two on tap in 2027",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "9d28958496ce82cc",
+   "titolo": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Fed rate hike seen next week, with two on tap in 2027",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
-     "fonte": "indiatimes.com",
+     "titolo": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
+     "url": "https://www.prnewswire.com/news-releases/nyse-hosts-event-in-hong-kong-to-celebrate-launch-of-extended-trading-hours-302958564.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "c63b6b2d19504a58",
    "titolo": "Bitcoin faces a new reckoning: Quantum computing fears, $30 billion in ETF losses and nervous investors",
-   "punteggio": 2.4,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -321,102 +359,76 @@
    ]
   },
   {
-   "id": "7a0362ed56a4db25",
-   "titolo": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-   "punteggio": 2.4,
+   "id": "7e5d2cc402b5ddb2",
+   "titolo": "'Mixed emotions' as Leeds bed poverty charity makes 20,000th delivery",
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:00:00+00:00",
+   "ultima_ora": "2026-12-06T10:30:00+00:00",
    "link": [
     {
-     "titolo": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-     "url": "https://www.asiaone.com/money/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost",
-     "fonte": "asiaone.com",
+     "titolo": "'Mixed emotions' as Leeds bed poverty charity makes 20,000th delivery",
+     "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
+     "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "bdee3c7ef5d12582",
-   "titolo": "Economists see more Fed rate hikes as inflation nears twice target",
-   "punteggio": 1.5,
+   "id": "2a2ed46f9a37ecf3",
+   "titolo": "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin | Culture",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:45:00+00:00",
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Economists see more Fed rate hikes as inflation nears twice target",
-     "url": "http://www.californiatelegraph.com/news/279479935/economists-see-more-fed-rate-hikes-as-inflation-nears-twice-target",
-     "fonte": "californiatelegraph.com",
+     "titolo": "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin | Culture",
+     "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "6232b71d6548aa4b",
-   "titolo": "Fed to raise rates on December 9 and again early next year: poll",
-   "punteggio": 1.5,
+   "id": "896ed2ad1904c01b",
+   "titolo": "After California's wealth tax fails, Sanders and Khanna push a 5% federal billionaire tax",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:45:00+00:00",
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Fed to raise rates on December 9 and again early next year: poll",
-     "url": "http://www.bignewsnetwork.com/news/279479935/fed-to-raise-rates-on-december-9-and-again-early-next-year-poll",
-     "fonte": "bignewsnetwork.com",
+     "titolo": "After California's wealth tax fails, Sanders and Khanna push a 5% federal billionaire tax",
+     "url": "https://fortune.com/2026/12/06/billionaire-wealth-tax-california-prop-40-sanders-khanna/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "0c864485fb34e9f4",
-   "titolo": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
-   "punteggio": 1.4,
+   "id": "bff40af15d70258c",
+   "titolo": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, 3x the CBO's estimate",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
-     "url": "https://www.aol.com/articles/trump-media-forced-cough-25-025044000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "996e72450a706157",
-   "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
-   "punteggio": 1.4,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "2nd LD Writethru: Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.parisguardian.com/news/279484337/2nd-ld-writethru-christine-lagarde-elected-chair-of-world-economic-forum",
-     "fonte": "parisguardian.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Christine Lagarde elected chair of World Economic Forum",
-     "url": "http://www.china.org.cn/2026-12/05/content_118801582.shtml",
-     "fonte": "china.org.cn",
+     "titolo": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, 3x the CBO's estimate",
+     "url": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -425,7 +437,7 @@
   {
    "id": "81a27b0b7b6eaeba",
    "titolo": "RBI Repo Rate Hike 50 bps Impact on Banks Net Interest Margins",
-   "punteggio": 1.3,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -444,7 +456,7 @@
   {
    "id": "6e0a2199ea576b3f",
    "titolo": "Cheniere, Roivant to join the S&P 500 (ROIV:NASDAQ)",
-   "punteggio": 1.3,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -461,28 +473,30 @@
    ]
   },
   {
-   "id": "cd0bfcf3baa13035",
-   "titolo": "Inflation Worries Driving BoC and Fed Interest Rate Hikes",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "41ef458937754e7c",
+   "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
+   "punteggio": -0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T03:45:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-06T03:37:00+00:00",
    "link": [
     {
-     "titolo": "Inflation Worries Driving BoC and Fed Interest Rate Hikes",
-     "url": "https://www.actionforex.com/contributors/fundamental-analysis/663174-inflation-worries-driving-boc-and-fed-interest-rate-hikes/",
-     "fonte": "actionforex.com",
+     "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
+     "url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "0542a62269c7d8de",
    "titolo": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "punteggio": 1.0,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -501,7 +515,7 @@
   {
    "id": "36aff6739679bf57",
    "titolo": "I 'Racconti' a Spoleto. Mellone, al centro la narrazione orale e l'ascolto - Libri - Il libro in piazza",
-   "punteggio": 0.9,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -527,7 +541,7 @@
   {
    "id": "a2af180c020a2288",
    "titolo": "One Ocean Foundation, come le aziende possono essere davvero virtuose",
-   "punteggio": 0.9,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -546,7 +560,7 @@
   {
    "id": "097be109d3d79c99",
    "titolo": "Atreju, Meloni: \"Presto altri 2,5 miliardi contro il caro bollette. Ius soli? Non si dà coi punti\"",
-   "punteggio": 0.9,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -565,7 +579,7 @@
   {
    "id": "08f4e3e715ac5901",
    "titolo": "RBI sees limited growth impact from rate hike - News Today",
-   "punteggio": 0.7,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -584,7 +598,7 @@
   {
    "id": "419c9240eb1a2212",
    "titolo": "RBI 50 bps repo rate hike impact:  ₹50 lakh home loan — Should you make one-time  ₹1.76 lakh prepayment or increase EMI?",
-   "punteggio": 0.7,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -601,73 +615,9 @@
    ]
   },
   {
-   "id": "182e50788f3f736e",
-   "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-   "punteggio": 0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-     "url": "https://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
-     "fonte": "zerohedge.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Crypto Cataclysm: Bitcoin Crashes Below $42K As Pharma Bro's P=BQP \"Scoop\" Unleashes Second-Biggest Liquidation On Record",
-     "url": "http://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
-     "fonte": "zerohedge.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "39b6473f78addc95",
-   "titolo": "Bitcoin, Ethereum & Co. in KW 49: Gewinner und Verlierer am Kryptomarkt",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin, Ethereum & Co. in KW 49: Gewinner und Verlierer am Kryptomarkt",
-     "url": "https://www.finanzen.net/nachricht/devisen/tops-flops-kw-49-am-kryptomarkt-so-haben-bitcoin-ether-co-in-der-vergangenen-woche-performt-16092986",
-     "fonte": "finanzen.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5f8d3119ce99f09a",
-   "titolo": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
-     "url": "https://www.businesstoday.in/crypto/story/crypto-fear-hits-record-extreme-after-bitcoin-crashes-below-42000-to-lowest-level-since-2024-571409-2026-12-05",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ad773b22ec1cd276",
    "titolo": "Dozens of areas in England could face tax rises in parish council surge",
-   "punteggio": -0.0,
+   "punteggio": -1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -684,85 +634,9 @@
    ]
   },
   {
-   "id": "2be7825e2562fa9d",
-   "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 5 December 2026",
-   "punteggio": -0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold rates in Pakistan today: Check per tola & 10-gram prices on 5 December 2026",
-     "url": "https://pakobserver.net/gold-rates-in-pakistan-today-check-per-tola-10-gram-prices-on-5-december-2026/",
-     "fonte": "pakobserver.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "60c4be2c54b35984",
-   "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-     "url": "https://www.moneycontrol.com/news/business/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries-14096556.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5acde44aae38019a",
-   "titolo": "El Foro Económico Mundial elige a Christine Lagarde",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "El Foro Económico Mundial elige a Christine Lagarde",
-     "url": "https://www.portafolio.co/internacional/el-foro-economico-mundial-elige-a-christine-lagarde-507782",
-     "fonte": "portafolio.co",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a54c7433d015f9b0",
-   "titolo": "WEF elige a Lagarde como su próxima presidenta",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "WEF elige a Lagarde como su próxima presidenta",
-     "url": "https://forbes.com.mx/wef-elige-a-lagarde-como-su-proxima-presidenta/",
-     "fonte": "forbes.com.mx",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "30653170046f3332",
    "titolo": "Real Estate Expert Pamela Z. Hill Explains Waterfront Homes, Shoreline Rules, and Flood Risk",
-   "punteggio": -0.7,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -783,7 +657,7 @@
   {
    "id": "fdc7606b7e2b3cc6",
    "titolo": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
-   "punteggio": -1.1,
+   "punteggio": -2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -802,28 +676,9 @@
    ]
   },
   {
-   "id": "b88c8f966c9d20b8",
-   "titolo": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing",
-     "url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b4b749b64afcfe4e",
    "titolo": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes",
-   "punteggio": -2.6,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -838,65 +693,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "ed1ad63db97220e6",
-   "titolo": "Pyramid Federal Credit Union Launches New Website to Expand Community Impact Across Pima County",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-05T03:21:00+00:00",
-   "link": [
-    {
-     "titolo": "Pyramid Federal Credit Union Launches New Website to Expand Community Impact Across Pima County",
-     "url": "https://www.prnewswire.com/news-releases/pyramid-federal-credit-union-launches-new-website-to-expand-community-impact-across-pima-county-302958418.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ee96f673135f52ee",
-   "titolo": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "punteggio": -4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Warren Buffett made billions - here's what you can learn from his approach to money",
-     "url": "https://www.bbc.com/news/articles/ck879lwz3xl9o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "58766309528e1357",
-   "titolo": "South Africans voted for change in local elections - some are not happy the ANC is back",
-   "punteggio": -4.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-05T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "South Africans voted for change in local elections - some are not happy the ANC is back",
-     "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
