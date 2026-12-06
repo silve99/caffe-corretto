@@ -96,29 +96,29 @@ Come si dichiarano le criptovalute · Mutuo e tassi BCE (richiesta di Daniele de
 Ethereum spiegato semplice (01/12/2026) · Oro: come si investe (02/12/2026) ·
 Recessione: cos'è e come si riconosce (03/12/2026) · Warren Buffett: chi era e le sue lezioni
 (richiesta di Daniele, 03/12/2026) · BOT: cosa sono e come si comprano (04/12/2026) ·
-BTP Italia e titoli legati all'inflazione (05/12/2026).
+BTP Italia e titoli legati all'inflazione (05/12/2026) ·
+Polizze vita di ramo I: come funzionano (06/12/2026).
 
-Prossime guide automatiche, in ordine. Dalla 11 in poi: domande molto cercate su Google in Italia
+Prossime guide automatiche, in ordine. Dalla 10 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
 
-1. Polizze vita di ramo I: come funzionano (risparmio)
-2. Cos'è il rating di uno Stato o di un'azienda (obbligazioni)
-3. Volatilità: cos'è e come si misura (basi)
-4. Cos'è l'S&P 500 e perché tutti ne parlano (azioni)
-5. ETF e ETP su Bitcoin: come funzionano (cripto)
-6. Wallet cripto: come custodire le criptovalute (cripto)
-7. Investimenti all'estero: quadro RW e IVAFE (tasse)
-8. Cos'è un'IPO, la quotazione in Borsa (azioni)
-9. Certificati di investimento: cosa sono e i rischi (azioni)
-10. Obbligazioni societarie: come funzionano (obbligazioni)
-11. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
-12. Giacenza media e ISEE: come si calcola (risparmio)
-13. Vendere oro usato: si pagano le tasse? (tasse)
-14. Patrimoniale: cos'è e come funziona nel mondo (basi)
-15. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
-16. BTP: come si calcola il rendimento netto (obbligazioni)
-17. Conto deposito: come funziona, libero o vincolato (risparmio)
-18. Contributi volontari INPS: come funzionano (risparmio)
+1. Cos'è il rating di uno Stato o di un'azienda (obbligazioni)
+2. Volatilità: cos'è e come si misura (basi)
+3. Cos'è l'S&P 500 e perché tutti ne parlano (azioni)
+4. ETF e ETP su Bitcoin: come funzionano (cripto)
+5. Wallet cripto: come custodire le criptovalute (cripto)
+6. Investimenti all'estero: quadro RW e IVAFE (tasse)
+7. Cos'è un'IPO, la quotazione in Borsa (azioni)
+8. Certificati di investimento: cosa sono e i rischi (azioni)
+9. Obbligazioni societarie: come funzionano (obbligazioni)
+10. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
+11. Giacenza media e ISEE: come si calcola (risparmio)
+12. Vendere oro usato: si pagano le tasse? (tasse)
+13. Patrimoniale: cos'è e come funziona nel mondo (basi)
+14. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
+15. BTP: come si calcola il rendimento netto (obbligazioni)
+16. Conto deposito: come funziona, libero o vincolato (risparmio)
+17. Contributi volontari INPS: come funzionano (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".

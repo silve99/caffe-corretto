@@ -649,6 +649,51 @@
       "id": "margin-call",
       "termine": "Margin call",
       "spiegazione": "Richiesta del broker di versare altri soldi quando un investimento fatto a debito perde valore. Se non paghi, la posizione viene chiusa in automatico."
+    },
+    {
+      "id": "premio-assicurativo",
+      "termine": "Premio (assicurazione)",
+      "spiegazione": "La somma che paghi alla compagnia di assicurazione per il contratto, in un'unica volta o a rate."
+    },
+    {
+      "id": "beneficiario",
+      "termine": "Beneficiario",
+      "spiegazione": "La persona indicata nel contratto che riceve la somma assicurata, per esempio in caso di morte dell'assicurato. Può anche non essere un erede."
+    },
+    {
+      "id": "ivass",
+      "termine": "IVASS",
+      "spiegazione": "Istituto per la vigilanza sulle assicurazioni: l'autorità pubblica italiana che controlla le compagnie di assicurazione e tutela gli assicurati."
+    },
+    {
+      "id": "gestione-separata",
+      "termine": "Gestione separata",
+      "spiegazione": "Portafoglio interno di una compagnia, tenuto distinto dal resto dei suoi conti, dove sono investiti i premi delle polizze vita di ramo I. Contiene soprattutto obbligazioni."
+    },
+    {
+      "id": "rendimento-minimo-garantito",
+      "termine": "Rendimento minimo garantito",
+      "spiegazione": "Il guadagno minimo che la compagnia si impegna per contratto a riconoscere su una polizza vita, qualunque sia il risultato degli investimenti. Può anche essere zero."
+    },
+    {
+      "id": "riscatto",
+      "termine": "Riscatto",
+      "spiegazione": "La chiusura anticipata di una polizza vita, totale o parziale: la compagnia restituisce il valore maturato, spesso con una penale."
+    },
+    {
+      "id": "caricamento",
+      "termine": "Caricamento",
+      "spiegazione": "La parte del premio di una polizza che non viene investita ma copre i costi commerciali e amministrativi della compagnia."
+    },
+    {
+      "id": "liquidazione-coatta",
+      "termine": "Liquidazione coatta amministrativa",
+      "spiegazione": "La procedura con cui le autorità chiudono una banca o una compagnia di assicurazione in crisi grave, vendendone i beni per pagare i creditori."
+    },
+    {
+      "id": "unit-linked",
+      "termine": "Unit linked",
+      "spiegazione": "Polizza vita di ramo III il cui valore segue quello di fondi d'investimento: niente garanzia sul capitale, il rischio è di chi investe."
     }
   ]
 }
