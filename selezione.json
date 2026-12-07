@@ -1,12 +1,59 @@
 {
- "aggiornato": "2026-12-07T04:22:43.860007+00:00",
+ "aggiornato": "2026-12-07T11:44:49.417206+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 99,
+ "notizie_considerate": 155,
  "gruppi": [
+  {
+   "id": "6538e96b06bc1f34",
+   "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+   "punteggio": 12.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+     "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+     "fonte": "bendigoadvertiser.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+     "url": "https://www.bordermail.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+     "fonte": "bordermail.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+     "url": "https://www.theadvocate.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+     "fonte": "theadvocate.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+     "url": "https://www.singletonargus.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+     "fonte": "singletonargus.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stocks ease as caution prevails before Nvidia earnings",
+     "url": "https://www.examiner.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+     "fonte": "examiner.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "7beb5efaf7ec18fb",
    "titolo": "US Federal Reserve Expected to Raise Rates as Inflation Bites",
-   "punteggio": 12.7,
+   "punteggio": 11.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -37,9 +84,42 @@
    ]
   },
   {
+   "id": "330cbac8f3b831d1",
+   "titolo": "Trump demands massive interest rate cut from FED",
+   "punteggio": 10.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump demands massive interest rate cut from FED",
+     "url": "https://www.azernews.az/region/268798.html",
+     "fonte": "azernews.az",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump calls for massive interest rate cut",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/trump-calls-for-massive-interest-rate-cut",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump calls for a 'giant' Fed rate cut this week",
+     "url": "https://seekingalpha.com/news/4679791-trump-calls-for-a-giant-fed-rate-cut-this-week",
+     "fonte": "seekingalpha.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "fe0f3829dbee3c1e",
    "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
-   "punteggio": 11.9,
+   "punteggio": 10.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -79,7 +159,7 @@
   {
    "id": "3ff51df0761ad353",
    "titolo": "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
-   "punteggio": 11.0,
+   "punteggio": 9.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -96,9 +176,54 @@
    ]
   },
   {
+   "id": "09e2214a34da4505",
+   "titolo": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+     "url": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "dbb32611686912e8",
+   "titolo": "India's foodgrain buffers may help cushion El Nino-driven inflation risks amid RBI rate hike",
+   "punteggio": 9.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "India's foodgrain buffers may help cushion El Nino-driven inflation risks amid RBI rate hike",
+     "url": "http://www.calcuttanews.net/news/279486815/india-foodgrain-buffers-may-help-cushion-el-nino-driven-inflation-risks-amid-rbi-rate-hike",
+     "fonte": "calcuttanews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
+     "url": "https://aninews.in/news/business/indias-foodgrain-buffers-may-help-cushion-el-ni241o-driven-inflation-risks-amid-rbi-rate-hike20261206172427/",
+     "fonte": "aninews.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ff9d070949a493dc",
    "titolo": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
-   "punteggio": 9.6,
+   "punteggio": 8.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -115,9 +240,42 @@
    ]
   },
   {
+   "id": "959f64759879add6",
+   "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected",
+   "punteggio": 8.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:30:00+00:00",
+   "link": [
+    {
+     "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected",
+     "url": "https://www.kelownadailycourier.ca/news/national_news/article_536770a0-56f1-5bbc-9ece-29a3854d7fa3.html",
+     "fonte": "kelownadailycourier.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected – Brandon Sun",
+     "url": "https://www.brandonsun.com/national/2026/12/07/in-the-news-today-byelection-day-carney-meets-premiers-rate-hike-expected",
+     "fonte": "brandonsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected",
+     "url": "https://www.pentictonherald.ca/news/national_news/article_0c8e8558-17b1-580b-be03-af48dfbc4eec.html",
+     "fonte": "pentictonherald.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "cd5a891b12a48443",
    "titolo": "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target",
-   "punteggio": 8.0,
+   "punteggio": 6.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -136,7 +294,7 @@
   {
    "id": "0318b001478863ca",
    "titolo": "Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings",
-   "punteggio": 7.6,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -153,9 +311,47 @@
    ]
   },
   {
+   "id": "458ea9ce03521d62",
+   "titolo": "Bitcoin nearing bottom? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin nearing bottom? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
+     "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-nearing-bottom-binance-co-ceo-richard-teng-dismisses-quantum-fears-says-market-sell-off-may-be-ending-11796640186976.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a0eaabd70a12f754",
+   "titolo": "RBA rates decision comes as domestic price pressures and imported goods raise community inflation expectations",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:30:00+00:00",
+   "link": [
+    {
+     "titolo": "RBA rates decision comes as domestic price pressures and imported goods raise community inflation expectations",
+     "url": "https://www.afr.com/policy/economy/local-inflation-share-hits-four-year-low-amid-economic-shocks-20261207-p61kc2",
+     "fonte": "afr.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ad37c492a922dd15",
    "titolo": "Household inflation expectations and the RBI's 50 bps rate hike",
-   "punteggio": 7.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -174,7 +370,7 @@
   {
    "id": "c249b797043d6b62",
    "titolo": "Gold, Silver Prices Today Live Updates: Gold declines as traders assess fed's appetite for rate hikes; Check city-wise rates",
-   "punteggio": 7.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -193,7 +389,7 @@
   {
    "id": "7efd5ea6a2451cfa",
    "titolo": "Trump blames Fed for 'dead' housing market, demands immediate major rate cut",
-   "punteggio": 7.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -210,56 +406,9 @@
    ]
   },
   {
-   "id": "863ca893ee75cc74",
-   "titolo": "Rate hike respite on the cards as economic risks remain",
-   "punteggio": 6.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 5,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Rate hike respite on the cards as economic risks remain",
-     "url": "https://www.nynganobserver.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-     "fonte": "nynganobserver.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Rate hike respite on the cards as economic risks remain",
-     "url": "https://www.moreechampion.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-     "fonte": "moreechampion.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Rate hike respite on the cards as economic risks remain",
-     "url": "https://www.perthnow.com.au/news/politics/rate-hike-respite-on-the-cards-as-economic-risks-remain-c-23258513",
-     "fonte": "perthnow.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Rate hike respite on the cards as economic risks remain",
-     "url": "https://www.greatlakesadvocate.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-     "fonte": "greatlakesadvocate.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Rate hike respite on the cards as economic risks remain",
-     "url": "https://www.sconeadvocate.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-     "fonte": "sconeadvocate.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9d9f1613f8d7a55a",
    "titolo": "Trump Says US Economy Needs 'A Giant Rate Cut' – But Markets See Another Fed Hike Coming This Week",
-   "punteggio": 6.6,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -278,7 +427,7 @@
   {
    "id": "39f18ba6a1708692",
    "titolo": "Trump Demands Fed Make 'Giant' Rate Cut Ahead of Expected Hike",
-   "punteggio": 6.6,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -295,9 +444,47 @@
    ]
   },
   {
+   "id": "6b400e9a0ee4e1d8",
+   "titolo": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:15:00+00:00",
+   "link": [
+    {
+     "titolo": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/french-bonds-rally-narrows-spread-over-german-debt-as-lisnard-hopes-lift-sentiment/articleshow/136524371.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1f78eeb85b0950c6",
+   "titolo": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+     "url": "https://www.fool.com/investing/2026/12/07/buckle-up-heres-how-many-federal-reserve-rate-hikes-are-forecast-for-2027/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "85b1418bb9875547",
    "titolo": "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 6.0,
+   "punteggio": 4.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -323,7 +510,7 @@
   {
    "id": "105b97308368c5f5",
    "titolo": "Nvidia (NASDAQ: NVDA) Flags Material Weakness In Financial Controls As SEC Filing Delayed Over CEO Scandal",
-   "punteggio": 5.9,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -342,7 +529,7 @@
   {
    "id": "dd8aaefc4eb1d3eb",
    "titolo": "Gold steadies as traders assess Fed's appetite for rate hikes",
-   "punteggio": 5.6,
+   "punteggio": 4.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -366,19 +553,76 @@
    ]
   },
   {
-   "id": "cd61d0bdd5ccc43c",
-   "titolo": "Trump calls for a 'giant' Fed rate cut this week",
-   "punteggio": 5.5,
+   "id": "84b021d579488b3c",
+   "titolo": "What does a 50 bps rate hike mean for your home loan?",
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-06T20:45:00+00:00",
+   "ultima_ora": "2026-12-07T11:45:00+00:00",
    "link": [
     {
-     "titolo": "Trump calls for a 'giant' Fed rate cut this week",
-     "url": "https://seekingalpha.com/news/4679791-trump-calls-for-a-giant-fed-rate-cut-this-week",
-     "fonte": "seekingalpha.com",
+     "titolo": "What does a 50 bps rate hike mean for your home loan?",
+     "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-home-loan-emi-interest-cost-impact-11796620706031.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1c2f201caf3edbfd",
+   "titolo": "Spot gold trades around $3,750 ahead of Fed policy decision",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Spot gold trades around $3,750 ahead of Fed policy decision",
+     "url": "https://aa.com.tr/en/economy/spot-gold-trades-around-3-750-ahead-of-fed-policy-decision/4150048",
+     "fonte": "aa.com.tr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bb5bb861a06bada9",
+   "titolo": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+     "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "74c6537bcf47b2e6",
+   "titolo": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:15:00+00:00",
+   "link": [
+    {
+     "titolo": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+     "url": "https://www.fool.com/investing/2026/12/07/if-invest-usd5000-vanguard-sp-500-etf-voo-2016-what-you-have-today/?source=iedfolrf0000001",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -387,7 +631,7 @@
   {
    "id": "39f25966383a7c43",
    "titolo": "Asian shares, US futures rebound after AI-led selloff; Nasdaq futures rise 0.7%, Bitcoin steadies",
-   "punteggio": 4.6,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -406,7 +650,7 @@
   {
    "id": "2cdfbd24dc897850",
    "titolo": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-   "punteggio": 4.6,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -423,9 +667,49 @@
    ]
   },
   {
+   "id": "b86cc43c6227169f",
+   "titolo": "THOR INDUSTRIES TO HOST CONFERENCE CALL ON STRATEGIC VISION AND EARNINGS IMPROVEMENT INITIATIVES ON DECEMBER 21",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T11:30:00+00:00",
+   "link": [
+    {
+     "titolo": "THOR INDUSTRIES TO HOST CONFERENCE CALL ON STRATEGIC VISION AND EARNINGS IMPROVEMENT INITIATIVES ON DECEMBER 21",
+     "url": "https://www.prnewswire.com/news-releases/thor-industries-to-host-conference-call-on-strategic-vision-and-earnings-improvement-initiatives-on-december-21-302958501.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5629ff4731d1e734",
+   "titolo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T11:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+     "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4ea70ce7c4ebe301",
    "titolo": "OPINION | The exchange rate shadow over RBI's 50 basis points rate hike",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -444,7 +728,7 @@
   {
    "id": "4d56a90c09f7a2aa",
    "titolo": "Gold Rates Today 7 December 2026: Are Gold Prices Rising In India? Check The Rates Of 18K and 22K Gold Across 20 Indian Cities",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -463,7 +747,7 @@
   {
    "id": "82806c0ad7fee4fd",
    "titolo": "Gold prices in Pakistan today: Latest opening rates on 7 December 2026",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -482,7 +766,7 @@
   {
    "id": "945aaf5cf3106ba8",
    "titolo": "RBI rate hike puts India's EMI-driven appliance market to the test",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -501,7 +785,7 @@
   {
    "id": "4f409558f24181df",
    "titolo": "It's official! Wall Street goes nearly round the clock as Nasdaq, NYSE Arca switch to 23-hour trading",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -518,28 +802,9 @@
    ]
   },
   {
-   "id": "0fc643c763ff5a0d",
-   "titolo": "Trump calls for massive interest rate cut",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump calls for massive interest rate cut",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/trump-calls-for-massive-interest-rate-cut",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d49409e9eb947ab3",
    "titolo": "The owl has landed: Europe's new bank chief is no Draghi or Lagarde – POLITICO",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -556,47 +821,9 @@
    ]
   },
   {
-   "id": "75545f1a1e4e11bb",
-   "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-     "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fd662d692f240964",
-   "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
-   "punteggio": 3.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
-     "url": "https://aninews.in/news/business/indias-foodgrain-buffers-may-help-cushion-el-ni241o-driven-inflation-risks-amid-rbi-rate-hike20261206172427/",
-     "fonte": "aninews.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "248f5de27c8280b9",
    "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Harte Hanks, Inc. (NASDAQ: HHS)",
-   "punteggio": 2.9,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -617,7 +844,7 @@
   {
    "id": "902a06474cd63d62",
    "titolo": "Fed-Zinsentscheid, Euro-Inflation, und US-Arbeitsmarkt im Fokus",
-   "punteggio": 2.7,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -636,7 +863,7 @@
   {
    "id": "60aea47d0469081d",
    "titolo": "World Economic Forum Votes to Offer Position of Chair to Christine Lagarde | Hellenic Shipping News Worldwide",
-   "punteggio": 2.5,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -655,7 +882,7 @@
   {
    "id": "54a259ccf35a283a",
    "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-   "punteggio": 2.4,
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -679,9 +906,51 @@
    ]
   },
   {
+   "id": "ec35984176a9975a",
+   "titolo": "2026 Housing Market's Early Promise Gives Way to a Fall Slowdown: Realtor.com® November Housing Report",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "2026 Housing Market's Early Promise Gives Way to a Fall Slowdown: Realtor.com® November Housing Report",
+     "url": "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "86ee4077346366bf",
+   "titolo": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
+     "url": "https://www.prnewswire.com/news-releases/coldstream-completes-strong-internally-focused-year-reaching-16-6-billion-in-assets-under-advisement-302958422.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "da5490ba3a959030",
    "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "punteggio": 2.3,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -698,9 +967,240 @@
    ]
   },
   {
+   "id": "9c1d15d7eaefe269",
+   "titolo": "Workday Expands in Saudi Arabia, Appoints Feras Nagadi to Lead Next Phase of Growth and Enterprise AI Adoption",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T10:50:00+00:00",
+   "link": [
+    {
+     "titolo": "Workday Expands in Saudi Arabia, Appoints Feras Nagadi to Lead Next Phase of Growth and Enterprise AI Adoption",
+     "url": "https://www.prnewswire.com/news-releases/workday-expands-in-saudi-arabia-appoints-feras-nagadi-to-lead-next-phase-of-growth-and-enterprise-ai-adoption-302959058.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "1a270d0dae0d476b",
+   "titolo": "Inspire Advisors Earns Five-Star Rating on Newsweek's America's Top Financial Advisory Firms 2027 List for Second Consecutive Year",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T10:17:00+00:00",
+   "link": [
+    {
+     "titolo": "Inspire Advisors Earns Five-Star Rating on Newsweek's America's Top Financial Advisory Firms 2027 List for Second Consecutive Year",
+     "url": "https://www.prnewswire.com/news-releases/inspire-advisors-earns-five-star-rating-on-newsweeks-americas-top-financial-advisory-firms-2027-list-for-second-consecutive-year-302958356.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "02b0ba9ffd07b80c",
+   "titolo": "Xinhua Silk Road: Dalad Banner targets 2026 economic growth above 5 pct as investment, consumption strengthened",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T09:33:00+00:00",
+   "link": [
+    {
+     "titolo": "Xinhua Silk Road: Dalad Banner targets 2026 economic growth above 5 pct as investment, consumption strengthened",
+     "url": "https://www.prnewswire.com/news-releases/xinhua-silk-road-dalad-banner-targets-2026-economic-growth-above-5-pct-as-investment-consumption-strengthened-302959009.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9b729f38c36bedd8",
+   "titolo": "Xinhua Silk Road: N China locality Dalad Banner fosters innovation to incubate new growth drivers",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T09:06:00+00:00",
+   "link": [
+    {
+     "titolo": "Xinhua Silk Road: N China locality Dalad Banner fosters innovation to incubate new growth drivers",
+     "url": "https://www.prnewswire.com/news-releases/xinhua-silk-road-n-china-locality-dalad-banner-fosters-innovation-to-incubate-new-growth-drivers-302958993.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "11819e972a6e085c",
+   "titolo": "Halfpricesoft.com Streamlines 2026 ACA Compliance with ez1095 Software and Full-Service E-Filing Options",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Halfpricesoft.com Streamlines 2026 ACA Compliance with ez1095 Software and Full-Service E-Filing Options",
+     "url": "https://www.prnewswire.com/news-releases/halfpricesoftcom-streamlines-2026-aca-compliance-with-ez1095-software-and-full-service-e-filing-options-302957306.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7619eeeefeabbe57",
+   "titolo": "RE BackOffice Launches REBOLeaseAI: Self-Serve AI Lease Abstraction Portal with Human Quality Checks, Backed by a 100% Financial Accuracy Guarantee",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:58:00+00:00",
+   "link": [
+    {
+     "titolo": "RE BackOffice Launches REBOLeaseAI: Self-Serve AI Lease Abstraction Portal with Human Quality Checks, Backed by a 100% Financial Accuracy Guarantee",
+     "url": "https://www.prnewswire.com/news-releases/re-backoffice-launches-reboleaseai-self-serve-ai-lease-abstraction-portal-with-human-quality-checks-backed-by-a-100-financial-accuracy-guarantee-302958989.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6dff8cce26230899",
+   "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-und-airpaz-schlieWen-sich-zusammen-um-das-angebot-an-chinesischen-fluggesellschaften-zu-erweitern-und-die-grenzuberschreitende-zahlungsabwicklung-in-sudostasien-zu-vereinfachen-302957925.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e2e66661ee5f2ce0",
+   "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-y-airpaz-se-asocian-para-ampliar-la-oferta-de-aerolineas-chinas-302957967.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b731843aedbfc56a",
+   "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-et-airpaz-sassocient-pour-etendre-leur-offre-de-compagnies-aeriennes-chinoises-et-simplifier-les-reglements-transfrontaliers-en-asie-du-sud-est-302957942.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "757eb01e95b92532",
+   "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
+     "url": "https://www.prnewswire.com/news-releases/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards-302957656.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "542a8e0db41c261d",
+   "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-and-airpaz-partner-to-expand-chinese-airline-inventory-and-streamline-cross-border-settlement-in-southeast-asia-302957904.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e4d8d031082d45de",
    "titolo": "Trump si dimette, la Cina conquista la Luna e i Btp volano: le 8 previsioni oltraggiose per il 2027",
-   "punteggio": 1.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -719,7 +1219,7 @@
   {
    "id": "0a0a2699349a7f14",
    "titolo": "Top-Kryptos: Bitcoin, Ripple, Bitcoin Cash, Ethereum – Kurs-Check am Mittag",
-   "punteggio": 1.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -738,7 +1238,7 @@
   {
    "id": "871119634f3d4282",
    "titolo": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
-   "punteggio": 1.7,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -757,7 +1257,7 @@
   {
    "id": "a148df616a5a5790",
    "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
-   "punteggio": 1.7,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -776,7 +1276,7 @@
   {
    "id": "9df3057e359c8834",
    "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
-   "punteggio": 1.7,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -787,451 +1287,6 @@
      "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
      "url": "https://www.ilsole24ore.com/art/mercati-settimana-banche-centrali-mercoledi-9-verdetto-fed-AJlk2jdC",
      "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ffd294bfd704f23e",
-   "titolo": "Bitcoin tenta il recupero sui 45mila dollari dopo l'allarme sicurezza",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin tenta il recupero sui 45mila dollari dopo l'allarme sicurezza",
-     "url": "https://www.ilsole24ore.com/art/bitcoin-tenta-recupero-45mila-dollari-l-allarme-sicurezza-AJkhhjdC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1e0ca1ac6c252a83",
-   "titolo": "Ethereum Foundation Warns BN254 Should Be Treated As Insecure",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Ethereum Foundation Warns BN254 Should Be Treated As Insecure",
-     "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b65242bc93ff50ba",
-   "titolo": "Engineer Gets 32 Months for Bitcoin Extortion Plot Against His Own Employer",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Engineer Gets 32 Months for Bitcoin Extortion Plot Against His Own Employer",
-     "url": "https://decrypt.co/380284/engineer-gets-32-months-for-bitcoin-extortion-plot-against-his-own-employer&t=engineer%20gets%2032%20months%20for%20bitcoin%20extortion%20plot%20against%20his%20own%20employer&fnp_t=1796587650.427fa6dd4977728c",
-     "fonte": "Decrypt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8702fdb97ee66e8d",
-   "titolo": "Hanwha Finance to Participate in ADFW for Second Consecutive Year",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T04:06:00+00:00",
-   "link": [
-    {
-     "titolo": "Hanwha Finance to Participate in ADFW for Second Consecutive Year",
-     "url": "https://www.prnewswire.com/news-releases/hanwha-finance-to-participate-in-adfw-for-second-consecutive-year-302958811.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a06b96757d8d796f",
-   "titolo": "Bond yields up on price concerns, rate hike bets - BusinessWorld Online",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bond yields up on price concerns, rate hike bets - BusinessWorld Online",
-     "url": "https://bworldonline.com/banking-finance/2026/12/06/799004/bond-yields-up-on-price-concerns-rate-hike-bets/",
-     "fonte": "bworldonline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fca7490804c87e4a",
-   "titolo": "Oro: un veloce rimbalzo tecnico | MilanoFinanza News",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Oro: un veloce rimbalzo tecnico | MilanoFinanza News",
-     "url": "https://www.milanofinanza.it/investimenti-trading/oro-un-veloce-rimbalzo-tecnico-202612060947231897",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "131394ce1c11368b",
-   "titolo": "Wall Street, gli investitori guardano già oltre le big tech: pronta la rotazione verso altri settori",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street, gli investitori guardano già oltre le big tech: pronta la rotazione verso altri settori",
-     "url": "https://www.milanofinanza.it/news/wall-street-gli-investitori-guardano-oltre-i-big-tech-possibile-rotazione-verso-il-resto-del-mercato-202612031110066063",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c8ef558f34b433d4",
-   "titolo": "Christine Lagarde a fost aleasă președinte al Forumului Economic Mondial (WEF) – Income Magazine",
-   "punteggio": 0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Christine Lagarde a fost aleasă președinte al Forumului Economic Mondial (WEF) – Income Magazine",
-     "url": "https://incomemagazine.ro/christine-lagarde-a-fost-aleasa-presedinte-al-forumului-economic-mondial-wef/",
-     "fonte": "incomemagazine.ro",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4dfc8f1ec26af341",
-   "titolo": "24X National Exchange Launches 23/5 Trading, Delivering on Its Vision for Around-the-Clock U.S. Equities",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "24X National Exchange Launches 23/5 Trading, Delivering on Its Vision for Around-the-Clock U.S. Equities",
-     "url": "https://www.prnewswire.com/news-releases/24x-national-exchange-launches-235-trading-delivering-on-its-vision-for-around-the-clock-us-equities-302958666.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a5e4e92c570403fa",
-   "titolo": "Developer Who Cloned Photoshop With AI Just Did the Same to Microsoft Office",
-   "punteggio": 0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Developer Who Cloned Photoshop With AI Just Did the Same to Microsoft Office",
-     "url": "https://decrypt.co/380991/developer-cloned-photoshop-ai-just-did-same-microsoft-office&t=Developer%20Who%20Cloned%20Photoshop%20With%20AI%20Just%20Did%20the%20Same%20to%20Microsoft%20Office&fnp_t=1796587650.427fa6dd4977728c",
-     "fonte": "Decrypt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "15142d27b6c16a8c",
-   "titolo": "Todd Blanche Says He Doesn't Have Evidence That Nvidia Broke the Law",
-   "punteggio": 0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Todd Blanche Says He Doesn't Have Evidence That Nvidia Broke the Law",
-     "url": "https://www.businessinsider.com/todd-blanche-doj-evidence-nvidia-jensen-huang-criminal-law-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c3514aa599fd66ea",
-   "titolo": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T20:30:00+00:00",
-   "link": [
-    {
-     "titolo": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
-     "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d1aaf5c3a910d552",
-   "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/dalal-street-outlook-feds-rate-decision-fii-flows-and-crude-oil-prices-to-shape-stock-market-this-week/articleshow/136497079.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "07608497e704a350",
-   "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
-     "url": "https://aninews.in/news/national/general-news/in-line-with-bjp-led-centres-directives-karnataka-congress8217-ramesh-babu-alleges-rbis-repo-rate-hike-to-hinder-economic-growth20261206134407/",
-     "fonte": "aninews.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "43f344a45f5725ba",
-   "titolo": "The W Group Real Estate Wins Platinum, Founder Micaela Wall Named Top Pick in 2026 CommunityVotes Winston-Salem Awards",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-06T23:39:00+00:00",
-   "link": [
-    {
-     "titolo": "The W Group Real Estate Wins Platinum, Founder Micaela Wall Named Top Pick in 2026 CommunityVotes Winston-Salem Awards",
-     "url": "https://www.prnewswire.com/news-releases/the-w-group-real-estate-wins-platinum-founder-micaela-wall-named-top-pick-in-2026-communityvotes-winston-salem-awards-302958688.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "69d4bcdb4d930290",
-   "titolo": "Veggie meatball orzo soup recipe",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Veggie meatball orzo soup recipe",
-     "url": "https://www.bbc.co.uk/food/recipes/veggie_meatball_orzo_08247",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3e426c3315e911c2",
-   "titolo": "Money Box - Water Bill Help and Warren Buffett",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Money Box - Water Bill Help and Warren Buffett",
-     "url": "https://www.bbc.co.uk/sounds/play/m003584k",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "82bfdcaa4b848fee",
-   "titolo": "British runner Mike Humphreys 'stable' after Colombia crash",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "British runner Mike Humphreys 'stable' after Colombia crash",
-     "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1a7c34d9a925cb85",
-   "titolo": "Crypto Fights Back! Did AI Find A Secret NSA Backdoor? Hodler's Digest",
-   "punteggio": -0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto Fights Back! Did AI Find A Secret NSA Backdoor? Hodler's Digest",
-     "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5ecb0ed8d0562bc8",
-   "titolo": "NSA Weighs Restrictions on AI Cryptography Research",
-   "punteggio": -0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "NSA Weighs Restrictions on AI Cryptography Research",
-     "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a9689dfad5b50ff8",
-   "titolo": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-06T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
-     "url": "https://www.prnewswire.com/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957859.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e736fb081a21ab44",
-   "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T02:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
-     "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2f9c2fc64e7785c4",
-   "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
-     "url": "https://www.corriere.it/economia/pensioni/26_dicembre_06/bonus-natale-per-pensionati-a-dicembre-fino-a-155-euro-in-piu-a-chi-spetta-e-quali-sono-i-requisiti-d6d06d21-f749-4f38-8add-19d37fe2cxlk.shtml",
-     "fonte": "Corriere della Sera",
      "solo_verifica": false,
      "via": "GDELT"
     }
