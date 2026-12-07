@@ -694,6 +694,46 @@
       "id": "unit-linked",
       "termine": "Unit linked",
       "spiegazione": "Polizza vita di ramo III il cui valore segue quello di fondi d'investimento: niente garanzia sul capitale, il rischio è di chi investe."
+    },
+    {
+      "id": "future",
+      "termine": "Future",
+      "spiegazione": "Contratto che impegna a comprare o vendere un bene o un indice a un prezzo fissato oggi, per una data futura. Si usa per proteggersi o per speculare."
+    },
+    {
+      "id": "merito-di-credito",
+      "termine": "Merito di credito",
+      "spiegazione": "Quanto un debitore è affidabile, cioè quanto è probabile che restituisca puntualmente i soldi ricevuti in prestito."
+    },
+    {
+      "id": "esma",
+      "termine": "ESMA",
+      "spiegazione": "L'Autorità europea degli strumenti finanziari e dei mercati: vigila sui mercati dell'Unione e, tra l'altro, registra e sorveglia le agenzie di rating."
+    },
+    {
+      "id": "conflitto-di-interessi",
+      "termine": "Conflitto di interessi",
+      "spiegazione": "Situazione in cui chi deve giudicare o consigliare ha anche un proprio interesse che potrebbe spingerlo a non essere imparziale."
+    },
+    {
+      "id": "investment-grade",
+      "termine": "Investment grade",
+      "spiegazione": "Fascia dei rating considerati più affidabili: da BBB- in su per S&P e Fitch, da Baa3 in su per Moody's."
+    },
+    {
+      "id": "high-yield",
+      "termine": "High yield",
+      "spiegazione": "Obbligazioni con rating sotto BBB- (o Baa3): pagano interessi più alti perché il rischio che l'emittente non paghi è maggiore."
+    },
+    {
+      "id": "outlook",
+      "termine": "Outlook",
+      "spiegazione": "L'indicazione di un'agenzia sulla direzione in cui potrebbe muoversi un rating nei mesi successivi: positivo, stabile o negativo."
+    },
+    {
+      "id": "downgrade",
+      "termine": "Downgrade",
+      "spiegazione": "Il taglio di un rating da parte di un'agenzia: l'emittente è giudicato meno affidabile di prima. Il contrario è l'upgrade."
     }
   ]
 }
