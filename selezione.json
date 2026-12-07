@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-07T02:26:38.434978+00:00",
+ "aggiornato": "2026-12-07T04:17:49.209638+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 77,
+ "notizie_considerate": 99,
  "gruppi": [
   {
    "id": "7beb5efaf7ec18fb",
    "titolo": "US Federal Reserve Expected to Raise Rates as Inflation Bites",
-   "punteggio": 13.1,
+   "punteggio": 12.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -37,9 +37,68 @@
    ]
   },
   {
+   "id": "fe0f3829dbee3c1e",
+   "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
+   "punteggio": 11.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
+     "url": "https://www.fox35orlando.com/news/no-real-inflation-trump-says-prices-going-down-calls-fed-lower-interest-rate",
+     "fonte": "fox35orlando.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
+     "url": "https://www.ktvu.com/news/no-real-inflation-trump-says-prices-going-down-calls-fed-lower-interest-rate",
+     "fonte": "ktvu.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
+     "url": "https://www.fox9.com/news/no-real-inflation-trump-says-prices-going-down-calls-fed-lower-interest-rate",
+     "fonte": "fox9.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
+     "url": "https://www.fox6now.com/news/no-real-inflation-trump-says-prices-going-down-calls-fed-lower-interest-rate",
+     "fonte": "fox6now.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3ff51df0761ad353",
+   "titolo": "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
+   "punteggio": 11.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
+     "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ff9d070949a493dc",
    "titolo": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
-   "punteggio": 10.0,
+   "punteggio": 9.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -56,9 +115,28 @@
    ]
   },
   {
+   "id": "cd5a891b12a48443",
+   "titolo": "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target",
+     "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-price-rebounds-7-5-to-47-000-after-sharp-sell-off-still-down-37-in-one-month-will-rally-continue-target-11796611093339.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0318b001478863ca",
    "titolo": "Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings",
-   "punteggio": 8.0,
+   "punteggio": 7.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -75,9 +153,66 @@
    ]
   },
   {
+   "id": "ad37c492a922dd15",
+   "titolo": "Household inflation expectations and the RBI's 50 bps rate hike",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Household inflation expectations and the RBI's 50 bps rate hike",
+     "url": "https://www.moneycontrol.com/news/opinion/household-inflation-expectations-and-the-rbi-s-50-bps-rate-hike-14097373.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c249b797043d6b62",
+   "titolo": "Gold, Silver Prices Today Live Updates: Gold declines as traders assess fed's appetite for rate hikes; Check city-wise rates",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, Silver Prices Today Live Updates: Gold declines as traders assess fed's appetite for rate hikes; Check city-wise rates",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14097360.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7efd5ea6a2451cfa",
+   "titolo": "Trump blames Fed for 'dead' housing market, demands immediate major rate cut",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump blames Fed for 'dead' housing market, demands immediate major rate cut",
+     "url": "https://www.aol.com/articles/trump-blames-fed-dead-housing-003338000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "863ca893ee75cc74",
    "titolo": "Rate hike respite on the cards as economic risks remain",
-   "punteggio": 7.3,
+   "punteggio": 6.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -124,7 +259,7 @@
   {
    "id": "9d9f1613f8d7a55a",
    "titolo": "Trump Says US Economy Needs 'A Giant Rate Cut' – But Markets See Another Fed Hike Coming This Week",
-   "punteggio": 7.0,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -143,7 +278,7 @@
   {
    "id": "39f18ba6a1708692",
    "titolo": "Trump Demands Fed Make 'Giant' Rate Cut Ahead of Expected Hike",
-   "punteggio": 7.0,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -160,9 +295,54 @@
    ]
   },
   {
+   "id": "85b1418bb9875547",
+   "titolo": "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-7-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796614302868.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold and silver price today, December 7: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-7-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14097393.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "105b97308368c5f5",
+   "titolo": "Nvidia (NASDAQ: NVDA) Flags Material Weakness In Financial Controls As SEC Filing Delayed Over CEO Scandal",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia (NASDAQ: NVDA) Flags Material Weakness In Financial Controls As SEC Filing Delayed Over CEO Scandal",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/06/nvidia-nasdaq-nvda-flags-material-weakness-in-financial-controls-as-sec-filing-delayed-over-ceo-scandal/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "dd8aaefc4eb1d3eb",
    "titolo": "Gold steadies as traders assess Fed's appetite for rate hikes",
-   "punteggio": 6.0,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -186,28 +366,9 @@
    ]
   },
   {
-   "id": "df3af92b40fce478",
-   "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
-   "punteggio": 6.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:30:00+00:00",
-   "link": [
-    {
-     "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
-     "url": "https://www.fox6now.com/news/no-real-inflation-trump-says-prices-going-down-calls-fed-lower-interest-rate",
-     "fonte": "fox6now.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "cd61d0bdd5ccc43c",
    "titolo": "Trump calls for a 'giant' Fed rate cut this week",
-   "punteggio": 5.9,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -226,7 +387,7 @@
   {
    "id": "39f25966383a7c43",
    "titolo": "Asian shares, US futures rebound after AI-led selloff; Nasdaq futures rise 0.7%, Bitcoin steadies",
-   "punteggio": 5.0,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -245,7 +406,7 @@
   {
    "id": "2cdfbd24dc897850",
    "titolo": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-   "punteggio": 5.0,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -262,9 +423,142 @@
    ]
   },
   {
+   "id": "4ea70ce7c4ebe301",
+   "titolo": "OPINION | The exchange rate shadow over RBI's 50 basis points rate hike",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "OPINION | The exchange rate shadow over RBI's 50 basis points rate hike",
+     "url": "https://www.moneycontrol.com/news/opinion/the-exchange-rate-shadow-over-rbi-s-50-basis-points-rate-hike-14097372.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4d56a90c09f7a2aa",
+   "titolo": "Gold Rates Today 7 December 2026: Are Gold Prices Rising In India? Check The Rates Of 18K and 22K Gold Across 20 Indian Cities",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Rates Today 7 December 2026: Are Gold Prices Rising In India? Check The Rates Of 18K and 22K Gold Across 20 Indian Cities",
+     "url": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-7-december-2026-are-gold-prices-rising-in-india-check-the-rates-of-24k-18k-and-22k-gold-across-20-indian-cities-1820014508-1",
+     "fonte": "jagranjosh.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "82806c0ad7fee4fd",
+   "titolo": "Gold prices in Pakistan today: Latest opening rates on 7 December 2026",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold prices in Pakistan today: Latest opening rates on 7 December 2026",
+     "url": "https://pakobserver.net/gold-prices-in-pakistan-today-latest-opening-rates-on-7-december-2026/",
+     "fonte": "pakobserver.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "945aaf5cf3106ba8",
+   "titolo": "RBI rate hike puts India's EMI-driven appliance market to the test",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI rate hike puts India's EMI-driven appliance market to the test",
+     "url": "https://www.moneycontrol.com/news/business/rbi-rate-hike-puts-india-s-emi-driven-appliance-market-to-the-test-14097358.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4f409558f24181df",
+   "titolo": "It's official! Wall Street goes nearly round the clock as Nasdaq, NYSE Arca switch to 23-hour trading",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "It's official! Wall Street goes nearly round the clock as Nasdaq, NYSE Arca switch to 23-hour trading",
+     "url": "https://www.moneycontrol.com/news/business/markets/it-s-official-wall-street-goes-nearly-round-the-clock-as-nasdaq-nyse-arca-switch-to-23-hour-trading-14097385.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0fc643c763ff5a0d",
+   "titolo": "Trump calls for massive interest rate cut",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump calls for massive interest rate cut",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/trump-calls-for-massive-interest-rate-cut",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d49409e9eb947ab3",
+   "titolo": "The owl has landed: Europe's new bank chief is no Draghi or Lagarde – POLITICO",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The owl has landed: Europe's new bank chief is no Draghi or Lagarde – POLITICO",
+     "url": "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/",
+     "fonte": "politico.eu",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "75545f1a1e4e11bb",
    "titolo": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "punteggio": 4.3,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -283,7 +577,7 @@
   {
    "id": "fd662d692f240964",
    "titolo": "India's foodgrain buffers may help cushion El Niño-driven inflation risks amid RBI rate hike",
-   "punteggio": 4.2,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -300,9 +594,30 @@
    ]
   },
   {
+   "id": "248f5de27c8280b9",
+   "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Harte Hanks, Inc. (NASDAQ: HHS)",
+   "punteggio": 2.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Harte Hanks, Inc. (NASDAQ: HHS)",
+     "url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-harte-hanks-inc-nasdaq-hhs-302958561.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "902a06474cd63d62",
    "titolo": "Fed-Zinsentscheid, Euro-Inflation, und US-Arbeitsmarkt im Fokus",
-   "punteggio": 3.1,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -321,7 +636,7 @@
   {
    "id": "60aea47d0469081d",
    "titolo": "World Economic Forum Votes to Offer Position of Chair to Christine Lagarde | Hellenic Shipping News Worldwide",
-   "punteggio": 2.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -340,7 +655,7 @@
   {
    "id": "54a259ccf35a283a",
    "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-   "punteggio": 2.8,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -366,7 +681,7 @@
   {
    "id": "da5490ba3a959030",
    "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "punteggio": 2.7,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -385,7 +700,7 @@
   {
    "id": "e4d8d031082d45de",
    "titolo": "Trump si dimette, la Cina conquista la Luna e i Btp volano: le 8 previsioni oltraggiose per il 2027",
-   "punteggio": 2.2,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -404,7 +719,7 @@
   {
    "id": "0a0a2699349a7f14",
    "titolo": "Top-Kryptos: Bitcoin, Ripple, Bitcoin Cash, Ethereum – Kurs-Check am Mittag",
-   "punteggio": 2.2,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -423,7 +738,7 @@
   {
    "id": "871119634f3d4282",
    "titolo": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
-   "punteggio": 2.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -442,7 +757,7 @@
   {
    "id": "a148df616a5a5790",
    "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
-   "punteggio": 2.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -461,7 +776,7 @@
   {
    "id": "9df3057e359c8834",
    "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
-   "punteggio": 2.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -480,7 +795,7 @@
   {
    "id": "ffd294bfd704f23e",
    "titolo": "Bitcoin tenta il recupero sui 45mila dollari dopo l'allarme sicurezza",
-   "punteggio": 2.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -499,7 +814,7 @@
   {
    "id": "1e0ca1ac6c252a83",
    "titolo": "Ethereum Foundation Warns BN254 Should Be Treated As Insecure",
-   "punteggio": 2.0,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -518,7 +833,7 @@
   {
    "id": "b65242bc93ff50ba",
    "titolo": "Engineer Gets 32 Months for Bitcoin Extortion Plot Against His Own Employer",
-   "punteggio": 1.9,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -535,9 +850,30 @@
    ]
   },
   {
+   "id": "8702fdb97ee66e8d",
+   "titolo": "Hanwha Finance to Participate in ADFW for Second Consecutive Year",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T04:06:00+00:00",
+   "link": [
+    {
+     "titolo": "Hanwha Finance to Participate in ADFW for Second Consecutive Year",
+     "url": "https://www.prnewswire.com/news-releases/hanwha-finance-to-participate-in-adfw-for-second-consecutive-year-302958811.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a06b96757d8d796f",
    "titolo": "Bond yields up on price concerns, rate hike bets - BusinessWorld Online",
-   "punteggio": 1.2,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -556,7 +892,7 @@
   {
    "id": "fca7490804c87e4a",
    "titolo": "Oro: un veloce rimbalzo tecnico | MilanoFinanza News",
-   "punteggio": 1.2,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -575,7 +911,7 @@
   {
    "id": "131394ce1c11368b",
    "titolo": "Wall Street, gli investitori guardano già oltre le big tech: pronta la rotazione verso altri settori",
-   "punteggio": 1.2,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -594,7 +930,7 @@
   {
    "id": "c8ef558f34b433d4",
    "titolo": "Christine Lagarde a fost aleasă președinte al Forumului Economic Mondial (WEF) – Income Magazine",
-   "punteggio": 1.1,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -613,7 +949,7 @@
   {
    "id": "4dfc8f1ec26af341",
    "titolo": "24X National Exchange Launches 23/5 Trading, Delivering on Its Vision for Around-the-Clock U.S. Equities",
-   "punteggio": 0.9,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -634,7 +970,7 @@
   {
    "id": "a5e4e92c570403fa",
    "titolo": "Developer Who Cloned Photoshop With AI Just Did the Same to Microsoft Office",
-   "punteggio": 0.9,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -653,7 +989,7 @@
   {
    "id": "15142d27b6c16a8c",
    "titolo": "Todd Blanche Says He Doesn't Have Evidence That Nvidia Broke the Law",
-   "punteggio": 0.9,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -672,7 +1008,7 @@
   {
    "id": "c3514aa599fd66ea",
    "titolo": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
-   "punteggio": 0.8,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -691,7 +1027,7 @@
   {
    "id": "d1aaf5c3a910d552",
    "titolo": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-   "punteggio": 0.8,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -710,7 +1046,7 @@
   {
    "id": "07608497e704a350",
    "titolo": "\"In line with BJP-led Centre's directives\": Karnataka Congress' Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth'",
-   "punteggio": 0.7,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -729,7 +1065,7 @@
   {
    "id": "43f344a45f5725ba",
    "titolo": "The W Group Real Estate Wins Platinum, Founder Micaela Wall Named Top Pick in 2026 CommunityVotes Winston-Salem Awards",
-   "punteggio": 0.4,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -748,9 +1084,47 @@
    ]
   },
   {
+   "id": "69d4bcdb4d930290",
+   "titolo": "Veggie meatball orzo soup recipe",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Veggie meatball orzo soup recipe",
+     "url": "https://www.bbc.co.uk/food/recipes/veggie_meatball_orzo_08247",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3e426c3315e911c2",
+   "titolo": "Money Box - Water Bill Help and Warren Buffett",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-07T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Money Box - Water Bill Help and Warren Buffett",
+     "url": "https://www.bbc.co.uk/sounds/play/m003584k",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "82bfdcaa4b848fee",
    "titolo": "British runner Mike Humphreys 'stable' after Colombia crash",
-   "punteggio": 0.2,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -769,7 +1143,7 @@
   {
    "id": "1a7c34d9a925cb85",
    "titolo": "Crypto Fights Back! Did AI Find A Secret NSA Backdoor? Hodler's Digest",
-   "punteggio": -0.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -788,7 +1162,7 @@
   {
    "id": "5ecb0ed8d0562bc8",
    "titolo": "NSA Weighs Restrictions on AI Cryptography Research",
-   "punteggio": -0.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -807,7 +1181,7 @@
   {
    "id": "a9689dfad5b50ff8",
    "titolo": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
-   "punteggio": -0.1,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -828,7 +1202,7 @@
   {
    "id": "e736fb081a21ab44",
    "titolo": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key",
-   "punteggio": -0.7,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -847,7 +1221,7 @@
   {
    "id": "2f9c2fc64e7785c4",
    "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
-   "punteggio": -0.8,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -858,247 +1232,6 @@
      "titolo": "Bonus Natale per pensionati, a dicembre fino a 155 euro in più: a chi spetta e quali sono i requisiti",
      "url": "https://www.corriere.it/economia/pensioni/26_dicembre_06/bonus-natale-per-pensionati-a-dicembre-fino-a-155-euro-in-piu-a-chi-spetta-e-quali-sono-i-requisiti-d6d06d21-f749-4f38-8add-19d37fe2cxlk.shtml",
      "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bf0909ff17928216",
-   "titolo": "Perché l'Europa paga l'energia il doppio degli Usa e cosa c'entra la Cina",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Perché l'Europa paga l'energia il doppio degli Usa e cosa c'entra la Cina",
-     "url": "https://www.milanofinanza.it/news/ue-sull-indipendenza-energetica-la-rete-elettrica-e-il-vero-collo-di-bottiglia-202612021501554891",
-     "fonte": "Milano Finanza",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "85425356ba085959",
-   "titolo": "OpenAI Chief Scientist Warns AI Labs May Need to Slow Down",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "OpenAI Chief Scientist Warns AI Labs May Need to Slow Down",
-     "url": "https://decrypt.co/377635/openai-chief-scientist-warns-ai-slow-down&t=OpenAI%20Chief%20Scientist%20Warns%20AI%20Labs%20May%20Need%20to%20Slow%20Down&fnp_t=1796587650.427fa6dd4977728c",
-     "fonte": "Decrypt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "OpenAI Chief Scientist Warns AI Labs May Need to Slow Down",
-     "url": "https://decrypt.co/377635/openai-chief-scientist-warns-ai-slow-down&t=OpenAI%20Chief%20Scientist%20Warns%20AI%20Labs%20May%20Need%20to%20Slow%20Down&fnp_t=1796556994.b740e251abae6c98",
-     "fonte": "Decrypt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f01ed348e42bf1c8",
-   "titolo": "Kraken Lets xStocks Holders Earn Yield Through DeFi",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Kraken Lets xStocks Holders Earn Yield Through DeFi",
-     "url": "https://cointelegraph.com/news/kraken-brings-defi-yield-to-tokenized-stocks-and-etfs?t=Kraken%20brings%20DeFi%20yield%20to%20tokenized%20stocks%20and%20ETFs&fnp_t=1796587650.427fa6dd4977728c",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0547ce2b3957f04c",
-   "titolo": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
-   "punteggio": -2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-06T10:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
-     "url": "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9d28958496ce82cc",
-   "titolo": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
-   "punteggio": -2.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
-     "url": "https://www.prnewswire.com/news-releases/nyse-hosts-event-in-hong-kong-to-celebrate-launch-of-extended-trading-hours-302958564.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1cbedf87b380d470",
-   "titolo": "Columbia study: Americans can thank an economic crisis from 45 years ago for today's wage gap",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Columbia study: Americans can thank an economic crisis from 45 years ago for today's wage gap",
-     "url": "https://fortune.com/2026/12/06/paul-volcker-tamed-inflation-1980s-recession-caused-lasting-wage-gap-columbia-study/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7e5d2cc402b5ddb2",
-   "titolo": "'Mixed emotions' as Leeds bed poverty charity makes 20,000th delivery",
-   "punteggio": -3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "'Mixed emotions' as Leeds bed poverty charity makes 20,000th delivery",
-     "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2a2ed46f9a37ecf3",
-   "titolo": "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin | Culture",
-   "punteggio": -3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Madrid's Palacio del Capricho opens to public for first time after rescue from ruin | Culture",
-     "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "896ed2ad1904c01b",
-   "titolo": "After California's wealth tax fails, Sanders and Khanna push a 5% federal billionaire tax",
-   "punteggio": -3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "After California's wealth tax fails, Sanders and Khanna push a 5% federal billionaire tax",
-     "url": "https://fortune.com/2026/12/06/billionaire-wealth-tax-california-prop-40-sanders-khanna/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bff40af15d70258c",
-   "titolo": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, 3x the CBO's estimate",
-   "punteggio": -3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "'It's already in our taxes': GLP-1 drugs could cost Medicare $107 billion, 3x the CBO's estimate",
-     "url": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "41ef458937754e7c",
-   "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-06T03:37:00+00:00",
-   "link": [
-    {
-     "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
-     "url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ad773b22ec1cd276",
-   "titolo": "Dozens of areas in England could face tax rises in parish council surge",
-   "punteggio": -4.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dozens of areas in England could face tax rises in parish council surge",
-     "url": "https://www.bbc.co.uk/news/articles/c52e81ydp3e0o",
-     "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
