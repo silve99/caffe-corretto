@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-07T11:44:49.417206+00:00",
+ "aggiornato": "2026-12-07T11:59:59.317854+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 155,
+ "notizie_considerate": 156,
  "gruppi": [
   {
    "id": "6538e96b06bc1f34",
@@ -53,7 +53,7 @@
   {
    "id": "7beb5efaf7ec18fb",
    "titolo": "US Federal Reserve Expected to Raise Rates as Inflation Bites",
-   "punteggio": 11.3,
+   "punteggio": 11.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -119,7 +119,7 @@
   {
    "id": "fe0f3829dbee3c1e",
    "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
-   "punteggio": 10.5,
+   "punteggio": 10.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -223,7 +223,7 @@
   {
    "id": "ff9d070949a493dc",
    "titolo": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
-   "punteggio": 8.2,
+   "punteggio": 8.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -242,7 +242,7 @@
   {
    "id": "959f64759879add6",
    "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected",
-   "punteggio": 8.0,
+   "punteggio": 7.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -294,7 +294,7 @@
   {
    "id": "0318b001478863ca",
    "titolo": "Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings",
-   "punteggio": 6.2,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -332,7 +332,7 @@
   {
    "id": "a0eaabd70a12f754",
    "titolo": "RBA rates decision comes as domestic price pressures and imported goods raise community inflation expectations",
-   "punteggio": 6.0,
+   "punteggio": 5.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -408,7 +408,7 @@
   {
    "id": "9d9f1613f8d7a55a",
    "titolo": "Trump Says US Economy Needs 'A Giant Rate Cut' – But Markets See Another Fed Hike Coming This Week",
-   "punteggio": 5.2,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -427,7 +427,7 @@
   {
    "id": "39f18ba6a1708692",
    "titolo": "Trump Demands Fed Make 'Giant' Rate Cut Ahead of Expected Hike",
-   "punteggio": 5.2,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -529,7 +529,7 @@
   {
    "id": "dd8aaefc4eb1d3eb",
    "titolo": "Gold steadies as traders assess Fed's appetite for rate hikes",
-   "punteggio": 4.2,
+   "punteggio": 4.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -574,7 +574,7 @@
   {
    "id": "1c2f201caf3edbfd",
    "titolo": "Spot gold trades around $3,750 ahead of Fed policy decision",
-   "punteggio": 4.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -631,7 +631,7 @@
   {
    "id": "39f25966383a7c43",
    "titolo": "Asian shares, US futures rebound after AI-led selloff; Nasdaq futures rise 0.7%, Bitcoin steadies",
-   "punteggio": 3.2,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -650,7 +650,7 @@
   {
    "id": "2cdfbd24dc897850",
    "titolo": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-   "punteggio": 3.2,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -669,7 +669,7 @@
   {
    "id": "b86cc43c6227169f",
    "titolo": "THOR INDUSTRIES TO HOST CONFERENCE CALL ON STRATEGIC VISION AND EARNINGS IMPROVEMENT INITIATIVES ON DECEMBER 21",
-   "punteggio": 3.0,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -690,7 +690,7 @@
   {
    "id": "5629ff4731d1e734",
    "titolo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-   "punteggio": 3.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -823,7 +823,7 @@
   {
    "id": "248f5de27c8280b9",
    "titolo": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Harte Hanks, Inc. (NASDAQ: HHS)",
-   "punteggio": 1.5,
+   "punteggio": 1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -844,7 +844,7 @@
   {
    "id": "902a06474cd63d62",
    "titolo": "Fed-Zinsentscheid, Euro-Inflation, und US-Arbeitsmarkt im Fokus",
-   "punteggio": 1.3,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -857,6 +857,27 @@
      "fonte": "finanznachrichten.de",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "789e74fb67f62a34",
+   "titolo": "ChinaAMC and iFAST Forge Long-Term Strategic Partnership to Advance China Tech's Global Reach and Connect ASEAN Capital",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T11:57:00+00:00",
+   "link": [
+    {
+     "titolo": "ChinaAMC and iFAST Forge Long-Term Strategic Partnership to Advance China Tech's Global Reach and Connect ASEAN Capital",
+     "url": "https://www.prnewswire.com/news-releases/chinaamc-and-ifast-forge-long-term-strategic-partnership-to-advance-china-techs-global-reach-and-connect-asean-capital-302958974.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
@@ -882,7 +903,7 @@
   {
    "id": "54a259ccf35a283a",
    "titolo": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
-   "punteggio": 1.0,
+   "punteggio": 0.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -908,7 +929,7 @@
   {
    "id": "ec35984176a9975a",
    "titolo": "2026 Housing Market's Early Promise Gives Way to a Fall Slowdown: Realtor.com® November Housing Report",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -929,7 +950,7 @@
   {
    "id": "86ee4077346366bf",
    "titolo": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -944,25 +965,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "da5490ba3a959030",
-   "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-     "url": "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-us-fomc-meet-crude-oil-prices-among-10-key-factors-to-watch-14096666.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
@@ -984,6 +986,25 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "da5490ba3a959030",
+   "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
+   "punteggio": 0.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-06T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
+     "url": "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-us-fomc-meet-crude-oil-prices-among-10-key-factors-to-watch-14096666.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
@@ -1011,7 +1032,7 @@
   {
    "id": "02b0ba9ffd07b80c",
    "titolo": "Xinhua Silk Road: Dalad Banner targets 2026 economic growth above 5 pct as investment, consumption strengthened",
-   "punteggio": 0.6,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1032,7 +1053,7 @@
   {
    "id": "9b729f38c36bedd8",
    "titolo": "Xinhua Silk Road: N China locality Dalad Banner fosters innovation to incubate new growth drivers",
-   "punteggio": 0.5,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1053,7 +1074,7 @@
   {
    "id": "11819e972a6e085c",
    "titolo": "Halfpricesoft.com Streamlines 2026 ACA Compliance with ez1095 Software and Full-Service E-Filing Options",
-   "punteggio": 0.5,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1086,111 +1107,6 @@
     {
      "titolo": "RE BackOffice Launches REBOLeaseAI: Self-Serve AI Lease Abstraction Portal with Human Quality Checks, Backed by a 100% Financial Accuracy Guarantee",
      "url": "https://www.prnewswire.com/news-releases/re-backoffice-launches-reboleaseai-self-serve-ai-lease-abstraction-portal-with-human-quality-checks-backed-by-a-100-financial-accuracy-guarantee-302958989.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6dff8cce26230899",
-   "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
-     "url": "https://www.prnewswire.com/news-releases/yeepay-und-airpaz-schlieWen-sich-zusammen-um-das-angebot-an-chinesischen-fluggesellschaften-zu-erweitern-und-die-grenzuberschreitende-zahlungsabwicklung-in-sudostasien-zu-vereinfachen-302957925.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e2e66661ee5f2ce0",
-   "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
-     "url": "https://www.prnewswire.com/news-releases/yeepay-y-airpaz-se-asocian-para-ampliar-la-oferta-de-aerolineas-chinas-302957967.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b731843aedbfc56a",
-   "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
-     "url": "https://www.prnewswire.com/news-releases/yeepay-et-airpaz-sassocient-pour-etendre-leur-offre-de-compagnies-aeriennes-chinoises-et-simplifier-les-reglements-transfrontaliers-en-asie-du-sud-est-302957942.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "757eb01e95b92532",
-   "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
-     "url": "https://www.prnewswire.com/news-releases/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards-302957656.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "542a8e0db41c261d",
-   "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
-     "url": "https://www.prnewswire.com/news-releases/yeepay-and-airpaz-partner-to-expand-chinese-airline-inventory-and-streamline-cross-border-settlement-in-southeast-asia-302957904.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1236,9 +1152,114 @@
    ]
   },
   {
+   "id": "6dff8cce26230899",
+   "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay und Airpaz schließen sich zusammen, um das Angebot an chinesischen Fluggesellschaften zu erweitern und die grenzüberschreitende Zahlungsabwicklung in Südostasien zu vereinfachen.",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-und-airpaz-schlieWen-sich-zusammen-um-das-angebot-an-chinesischen-fluggesellschaften-zu-erweitern-und-die-grenzuberschreitende-zahlungsabwicklung-in-sudostasien-zu-vereinfachen-302957925.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e2e66661ee5f2ce0",
+   "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-y-airpaz-se-asocian-para-ampliar-la-oferta-de-aerolineas-chinas-302957967.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b731843aedbfc56a",
+   "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay et Airpaz s'associent pour étendre leur offre de compagnies aériennes chinoises et simplifier les règlements transfrontaliers en Asie du Sud-Est.",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-et-airpaz-sassocient-pour-etendre-leur-offre-de-compagnies-aeriennes-chinoises-et-simplifier-les-reglements-transfrontaliers-en-asie-du-sud-est-302957942.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "757eb01e95b92532",
+   "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P Global Ratings Wins Rating Agency of the Year at the 2026 DealCatalyst Specialist Lender Finance European Awards",
+     "url": "https://www.prnewswire.com/news-releases/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards-302957656.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "542a8e0db41c261d",
+   "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-07T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "YeePay and Airpaz Partner to Expand Chinese Airline Inventory and Streamline Cross-Border Settlement in Southeast Asia",
+     "url": "https://www.prnewswire.com/news-releases/yeepay-and-airpaz-partner-to-expand-chinese-airline-inventory-and-streamline-cross-border-settlement-in-southeast-asia-302957904.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "871119634f3d4282",
    "titolo": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
-   "punteggio": 0.3,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1257,7 +1278,7 @@
   {
    "id": "a148df616a5a5790",
    "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
-   "punteggio": 0.3,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1268,25 +1289,6 @@
      "titolo": "Deaton Says Bitcoin, Futures and ETF Traders May Have Claims Over Dec. 2–3 Losses",
      "url": "https://econotimes.com/Deaton-Says-Bitcoin-Futures-and-ETF-Traders-May-Have-Claims-Over-Dec-2-3-Losses-1783878",
      "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9df3057e359c8834",
-   "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-06T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Mercati: verso settimana delle banche centrali, mercoledì 9 il verdetto Fed",
-     "url": "https://www.ilsole24ore.com/art/mercati-settimana-banche-centrali-mercoledi-9-verdetto-fed-AJlk2jdC",
-     "fonte": "Il Sole 24 Ore",
      "solo_verifica": false,
      "via": "GDELT"
     }
