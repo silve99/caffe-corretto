@@ -1,18 +1,39 @@
 {
- "aggiornato": "2026-12-08T01:49:17.358954+00:00",
+ "aggiornato": "2026-12-08T04:17:56.276023+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 187,
+ "notizie_considerate": 198,
  "gruppi": [
   {
-   "id": "e63b8795cf189df9",
+   "id": "9d4105fa7ed1fb5e",
    "titolo": "President Trump wants the Fed to cut interest rates",
-   "punteggio": 13.9,
+   "punteggio": 16.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 5,
+   "fonti_distinte": 8,
    "categorie": [],
-   "ultima_ora": "2026-12-08T01:30:00+00:00",
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
    "link": [
+    {
+     "titolo": "President Trump wants the Fed to cut interest rates",
+     "url": "https://www.wxii12.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
+     "fonte": "wxii12.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Trump wants the Fed to cut interest rates",
+     "url": "https://www.koat.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
+     "fonte": "koat.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Trump wants the Fed to cut interest rates",
+     "url": "https://www.wapt.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
+     "fonte": "wapt.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "President Trump wants the Fed to cut interest rates",
      "url": "https://www.ketv.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
@@ -53,7 +74,7 @@
   {
    "id": "cd99f8e730c2eaee",
    "titolo": "Gold Steadies as Focus Turns to Federal Reserve's Rate-Hike Path",
-   "punteggio": 9.9,
+   "punteggio": 9.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -72,7 +93,7 @@
   {
    "id": "6538e96b06bc1f34",
    "titolo": "Stocks ease as caution prevails before Nvidia earnings",
-   "punteggio": 9.2,
+   "punteggio": 8.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -119,7 +140,7 @@
   {
    "id": "e715cea17cb77d77",
    "titolo": "ECB's Lagarde picked to head World Economic Forum",
-   "punteggio": 8.9,
+   "punteggio": 8.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -138,7 +159,7 @@
   {
    "id": "299da8d6748fac1b",
    "titolo": "Elon Musk's Tesla-SpaceX merger called off",
-   "punteggio": 8.0,
+   "punteggio": 7.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -171,7 +192,7 @@
   {
    "id": "8141518b788aa389",
    "titolo": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-   "punteggio": 8.0,
+   "punteggio": 7.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -197,7 +218,7 @@
   {
    "id": "fe0f3829dbee3c1e",
    "titolo": "'No real inflation': Trump says prices going down, calls for Fed to lower interest rate",
-   "punteggio": 7.6,
+   "punteggio": 7.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -237,7 +258,7 @@
   {
    "id": "3ff51df0761ad353",
    "titolo": "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
-   "punteggio": 6.7,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -254,9 +275,113 @@
    ]
   },
   {
+   "id": "c27bce78c790c7e0",
+   "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+     "url": "https://www.aol.com/articles/tesla-stock-plunged-spacex-merger-025702000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+     "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0f3e080d38d14a44",
+   "titolo": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
+     "url": "https://www.asiaone.com/money/tesla-and-spacex-call-potentially-biggest-merger-ever-after-failing-agree-price",
+     "fonte": "asiaone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Tesla And SpaceX Call Off Potentially Biggest Merger Ever After Failing To Agree On A Price – 710am KURV",
+     "url": "https://www.kurv.com/tesla-and-spacex-call-off-potentially-biggest-merger-ever-after-failing-to-agree-on-a-price/",
+     "fonte": "kurv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "53771cb61bcf57d3",
+   "titolo": "International Business: Tesla and SpaceX call off mega-merger talks",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "International Business: Tesla and SpaceX call off mega-merger talks",
+     "url": "https://www.gdnonline.com:443/Details/1415181/Tesla-and-SpaceX-call-off-mega-merger-talks",
+     "fonte": "gdnonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "International Business: Tesla and SpaceX call off mega-merger talks",
+     "url": "https://www.gdnonline.com:443/Details/1415181",
+     "fonte": "gdnonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "SpaceX, Tesla call off merger talks after valuation clash",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/spacex-tesla-call-off-merger-talks-after-valuation-clash/articleshow/136545250.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3326fa63ccd831a6",
+   "titolo": "Trump warns Fed of 'unhappy' response if it raises interest rates",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump warns Fed of 'unhappy' response if it raises interest rates",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-warns-fed-of-unhappy-response-if-it-raises-interest-rates/articleshow/136546294.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "09e2214a34da4505",
    "titolo": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
-   "punteggio": 6.2,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -275,7 +400,7 @@
   {
    "id": "330cbac8f3b831d1",
    "titolo": "Trump demands massive interest rate cut from FED",
-   "punteggio": 6.1,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -301,7 +426,7 @@
   {
    "id": "a15b77d5e47e4591",
    "titolo": "World Economic Forum names Christine Lagarde as next chair",
-   "punteggio": 6.0,
+   "punteggio": 5.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -325,35 +450,9 @@
    ]
   },
   {
-   "id": "5d94025c4df389e5",
-   "titolo": "International Business: Tesla and SpaceX call off mega-merger talks",
-   "punteggio": 6.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "International Business: Tesla and SpaceX call off mega-merger talks",
-     "url": "https://www.gdnonline.com:443/Details/1415181",
-     "fonte": "gdnonline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "SpaceX, Tesla call off merger talks after valuation clash",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/spacex-tesla-call-off-merger-talks-after-valuation-clash/articleshow/136545250.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ff9d070949a493dc",
    "titolo": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
-   "punteggio": 5.3,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -372,7 +471,7 @@
   {
    "id": "959f64759879add6",
    "titolo": "In the news today: byelection day, Carney meets premiers, rate hike expected",
-   "punteggio": 5.1,
+   "punteggio": 4.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -405,7 +504,7 @@
   {
    "id": "47fd05958fb9f0a9",
    "titolo": "Attorney John Deaton Says Bitcoin ETF Investors Could Sue Over Crypto FUD As Encryption Rumors Trigger Unprecedented Market Turmoil And Fear",
-   "punteggio": 4.9,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -424,7 +523,7 @@
   {
    "id": "e123a3c4288a6780",
    "titolo": "Indian firms' ECB fundraising falls 60% to $2.84 billion in October",
-   "punteggio": 4.9,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -441,9 +540,111 @@
    ]
   },
   {
+   "id": "4fdf7e566090489e",
+   "titolo": "Gold prices in Pakistan today: Latest opening rates on 8 December 2026",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold prices in Pakistan today: Latest opening rates on 8 December 2026",
+     "url": "https://pakobserver.net/gold-prices-in-pakistan-today-latest-opening-rates-on-8-december-2026/",
+     "fonte": "pakobserver.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold prices in Pakistan today: Latest opening rates on 7 December 2026",
+     "url": "https://pakobserver.net/gold-prices-in-pakistan-today-latest-opening-rates-on-7-december-2026/",
+     "fonte": "pakobserver.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d6afe17f477f9eba",
+   "titolo": "Why one Nvidia bull keeps less tech than the S&P 500",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Why one Nvidia bull keeps less tech than the S&P 500",
+     "url": "https://www.aol.com/articles/why-one-nvidia-bull-keeps-235757000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0cbf135fbbd4f784",
+   "titolo": "India's Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "India's Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
+     "url": "https://www.livemint.com/market/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike-11796694716180.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b2bb924ce26ef547",
+   "titolo": "Indian shares seen higher as oil slides; Fed in focus",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Indian shares seen higher as oil slides; Fed in focus",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-shares-seen-higher-as-oil-slides-fed-in-focus-11796697090196.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fef2b2dd257f8854",
+   "titolo": "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX. Details here",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX. Details here",
+     "url": "https://www.livemint.com/market/stock-market-news/tesla-stock-registers-biggest-monthly-loss-of-10-as-elon-musk-terminates-merger-talks-with-spacex-details-here-11796697038379.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "dbb32611686912e8",
    "titolo": "India's foodgrain buffers may help cushion El Nino-driven inflation risks amid RBI rate hike",
-   "punteggio": 4.2,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -462,7 +663,7 @@
   {
    "id": "29b559170ad3c546",
    "titolo": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -479,28 +680,9 @@
    ]
   },
   {
-   "id": "c733a990c7b6aff4",
-   "titolo": "Tesla And SpaceX Call Off Potentially Biggest Merger Ever After Failing To Agree On A Price – 710am KURV",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla And SpaceX Call Off Potentially Biggest Merger Ever After Failing To Agree On A Price – 710am KURV",
-     "url": "https://www.kurv.com/tesla-and-spacex-call-off-potentially-biggest-merger-ever-after-failing-to-agree-on-a-price/",
-     "fonte": "kurv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "c47e4ff6835f823e",
    "titolo": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -519,7 +701,7 @@
   {
    "id": "cd5a891b12a48443",
    "titolo": "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -536,9 +718,28 @@
    ]
   },
   {
+   "id": "10c0078bfa37632a",
+   "titolo": "Pre-Christmas relief for mortgage holders as RBA leaves interest rates on hold | Interest rates",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Pre-Christmas relief for mortgage holders as RBA leaves interest rates on hold | Interest rates",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0318b001478863ca",
    "titolo": "Fed Rate Decision Leads U.S. Week of CPI Data and Tech Earnings",
-   "punteggio": 3.3,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -557,7 +758,7 @@
   {
    "id": "458ea9ce03521d62",
    "titolo": "Bitcoin nearing bottom? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
-   "punteggio": 3.2,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -576,7 +777,7 @@
   {
    "id": "a0eaabd70a12f754",
    "titolo": "RBA rates decision comes as domestic price pressures and imported goods raise community inflation expectations",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -595,7 +796,7 @@
   {
    "id": "ad37c492a922dd15",
    "titolo": "Household inflation expectations and the RBI's 50 bps rate hike",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -614,7 +815,7 @@
   {
    "id": "c249b797043d6b62",
    "titolo": "Gold, Silver Prices Today Live Updates: Gold declines as traders assess fed's appetite for rate hikes; Check city-wise rates",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -633,7 +834,7 @@
   {
    "id": "7efd5ea6a2451cfa",
    "titolo": "Trump blames Fed for 'dead' housing market, demands immediate major rate cut",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -652,7 +853,7 @@
   {
    "id": "9d9f1613f8d7a55a",
    "titolo": "Trump Says US Economy Needs 'A Giant Rate Cut' – But Markets See Another Fed Hike Coming This Week",
-   "punteggio": 2.3,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -671,7 +872,7 @@
   {
    "id": "39f18ba6a1708692",
    "titolo": "Trump Demands Fed Make 'Giant' Rate Cut Ahead of Expected Hike",
-   "punteggio": 2.3,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -690,7 +891,7 @@
   {
    "id": "6b400e9a0ee4e1d8",
    "titolo": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -709,7 +910,7 @@
   {
    "id": "1f78eeb85b0950c6",
    "titolo": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -728,7 +929,7 @@
   {
    "id": "85b1418bb9875547",
    "titolo": "Gold, silver prices today, 7 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 1.7,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -754,7 +955,7 @@
   {
    "id": "105b97308368c5f5",
    "titolo": "Nvidia (NASDAQ: NVDA) Flags Material Weakness In Financial Controls As SEC Filing Delayed Over CEO Scandal",
-   "punteggio": 1.6,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -771,9 +972,30 @@
    ]
   },
   {
+   "id": "53dca5d5caa2ba07",
+   "titolo": "Anduin and Steward partner to bring AI-powered AML compliance into the investor lifecycle",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Anduin and Steward partner to bring AI-powered AML compliance into the investor lifecycle",
+     "url": "https://www.prnewswire.com/news-releases/anduin-and-steward-partner-to-bring-ai-powered-aml-compliance-into-the-investor-lifecycle-302959877.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "dd8aaefc4eb1d3eb",
    "titolo": "Gold steadies as traders assess Fed's appetite for rate hikes",
-   "punteggio": 1.3,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -799,7 +1021,7 @@
   {
    "id": "84b021d579488b3c",
    "titolo": "What does a 50 bps rate hike mean for your home loan?",
-   "punteggio": 1.2,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -818,7 +1040,7 @@
   {
    "id": "1c2f201caf3edbfd",
    "titolo": "Spot gold trades around $3,750 ahead of Fed policy decision",
-   "punteggio": 1.1,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -837,7 +1059,7 @@
   {
    "id": "bb5bb861a06bada9",
    "titolo": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-   "punteggio": 1.1,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -856,7 +1078,7 @@
   {
    "id": "74c6537bcf47b2e6",
    "titolo": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
-   "punteggio": 1.1,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -875,7 +1097,7 @@
   {
    "id": "ae7023a6efaf74ed",
    "titolo": "Griffin Partners and Stockbridge Secure 2+ Million Square Foot Industrial Lease at Earhart Industrial Park",
-   "punteggio": 0.7,
+   "punteggio": 0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -894,9 +1116,47 @@
    ]
   },
   {
+   "id": "e9ad1d12aa977dc0",
+   "titolo": "Australia pauses rate hikes at 18-year high as economy cools",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Australia pauses rate hikes at 18-year high as economy cools",
+     "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c302a54d7e301521",
+   "titolo": "China's imports surge most in over five years as export slow for second month",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "China's imports surge most in over five years as export slow for second month",
+     "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7a6e9723b54be22c",
    "titolo": "Fire survivors asked why damage vanished from their insurance estimates. A whistleblower came forward. Now Sen. Pérez is reviving two reforms to hold insurers accountable, Says Consumer Watchdog",
-   "punteggio": 0.5,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -917,7 +1177,7 @@
   {
    "id": "09c64894dc6b3fe4",
    "titolo": "Korn Ferry eröffnet Abu Dhabi Headquarters im ADGM und bekräftigt damit sein Engagement für den Aufstieg des Emirats zu einem globalen Zentrum für Wirtschaft und Talente",
-   "punteggio": 0.4,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -938,7 +1198,7 @@
   {
    "id": "3d3fdb2cc7adacc4",
    "titolo": "Korn Ferry inaugure son Abu Dhabi Headquarters à Abou Dhabi, dans l'ADGM, renforçant ainsi son engagement envers l'essor de l'émirat en tant que pôle mondial des affaires et des talents",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -959,7 +1219,7 @@
   {
    "id": "04f9379c09b7ecff",
    "titolo": "Die ADFW 2026 eröffnet mit einem Fokus auf Abu Dhabis wirtschaftliche Dynamik und Einfluss",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -980,7 +1240,7 @@
   {
    "id": "0e8a177b93d22b88",
    "titolo": "ADGM baut seine Führungsposition als größtes internationales Finanzzentrum der Region gemessen an der Anzahl aktiver Lizenzen aus und verzeichnet im dritten Quartal 2026 ein starkes Wachstum",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1001,7 +1261,7 @@
   {
    "id": "b48fbb2f2cdd2cb0",
    "titolo": "GUGGENHEIM BROTHERS MEDIA ERRICHTET GLOBALEN HAUPTSITZ IN ADGM MIT UNTERSTÜTZUNG DER GUGGENHEIM FAMILY, EIH UND YAS HOLDING",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1022,7 +1282,7 @@
   {
    "id": "37b866a3ea5f868b",
    "titolo": "RTW Investments erweitert internationale Präsenz mit neuem Büro in Abu Dhabi",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1043,7 +1303,7 @@
   {
    "id": "dc44d5c39fee0ac2",
    "titolo": "The Inner Circle acknowledges Janet Miller, as a Pinnacle Professional of The Year",
-   "punteggio": 0.3,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1064,7 +1324,7 @@
   {
    "id": "f11d29d90b9071e4",
    "titolo": "AIMCo and Ardian partner to invest in EWE, one of Germany's leading integrated energy utilities",
-   "punteggio": 0.3,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1092,7 +1352,7 @@
   {
    "id": "dc95f766ddfa067b",
    "titolo": "Erebor Bank to Provide $125 Million Credit Facility to Positron AI",
-   "punteggio": 0.3,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1107,231 +1367,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "fa4ba1b718cdf665",
-   "titolo": "Gramercy Funds Management LLC stärkt ihre Präsenz im Nahen Osten mit einer grundsätzlichen Genehmigung in Abu Dhabi",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:26:00+00:00",
-   "link": [
-    {
-     "titolo": "Gramercy Funds Management LLC stärkt ihre Präsenz im Nahen Osten mit einer grundsätzlichen Genehmigung in Abu Dhabi",
-     "url": "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-starkt-ihre-prasenz-im-nahen-osten-mit-einer-grundsatzlichen-genehmigung-in-abu-dhabi-302959665.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e0bf4bd6adcd9885",
-   "titolo": "Gramercy Funds Management LLC renforce sa présence au Moyen-Orient grâce à une approbation de principe à Abou Dabi",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:24:00+00:00",
-   "link": [
-    {
-     "titolo": "Gramercy Funds Management LLC renforce sa présence au Moyen-Orient grâce à une approbation de principe à Abou Dabi",
-     "url": "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-renforce-sa-presence-au-moyen-orient-grace-a-une-approbation-de-principe-a-abou-dabi-302959663.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4fd3aa4071cfb34f",
-   "titolo": "HouseCanary Completes Reorganization and Emerges From Chapter 11",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:09:00+00:00",
-   "link": [
-    {
-     "titolo": "HouseCanary Completes Reorganization and Emerges From Chapter 11",
-     "url": "https://www.prnewswire.com/news-releases/housecanary-completes-reorganization-and-emerges-from-chapter-11-302959651.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "39f25966383a7c43",
-   "titolo": "Asian shares, US futures rebound after AI-led selloff; Nasdaq futures rise 0.7%, Bitcoin steadies",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Asian shares, US futures rebound after AI-led selloff; Nasdaq futures rise 0.7%, Bitcoin steadies",
-     "url": "https://www.moneycontrol.com/news/business/markets/asian-shares-us-futures-rebound-after-ai-led-selloff-nasdaq-futures-rise-0-7-bitcoin-steadies-14097281.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2cdfbd24dc897850",
-   "titolo": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T02:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-     "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-extends-losing-streak-gold-slips-0-5-ahead-of-fed-meeting-14097299.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "509e02a849690a46",
-   "titolo": "Pearl Diver Credit Company Inc. Declares Monthly Dividends",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:01:00+00:00",
-   "link": [
-    {
-     "titolo": "Pearl Diver Credit Company Inc. Declares Monthly Dividends",
-     "url": "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e719cf2a13caedb7",
-   "titolo": "Justin Delaney to become CEO of Farmers Insurance®; Raul Vargas to become CEO of Europe and Head of Global Retail at Zurich",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Justin Delaney to become CEO of Farmers Insurance®; Raul Vargas to become CEO of Europe and Head of Global Retail at Zurich",
-     "url": "https://www.prnewswire.com/news-releases/justin-delaney-to-become-ceo-of-farmers-insurance-raul-vargas-to-become-ceo-of-europe-and-head-of-global-retail-at-zurich-302959577.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f9ba28b17bad145b",
-   "titolo": "Real Estate Doesn't Appreciate -- and That's Exactly Why You Need More of It",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Real Estate Doesn't Appreciate -- and That's Exactly Why You Need More of It",
-     "url": "https://www.prnewswire.com/news-releases/real-estate-doesnt-appreciate--and-thats-exactly-why-you-need-more-of-it-302959585.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "686f818fe41bdedc",
-   "titolo": "HelloNation Article Examines Midland, TX, New Construction Homes Featuring Expert Home Builder Chilton McKnight",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T21:48:00+00:00",
-   "link": [
-    {
-     "titolo": "HelloNation Article Examines Midland, TX, New Construction Homes Featuring Expert Home Builder Chilton McKnight",
-     "url": "https://www.prnewswire.com/news-releases/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight-302922553.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b86cc43c6227169f",
-   "titolo": "THOR INDUSTRIES TO HOST CONFERENCE CALL ON STRATEGIC VISION AND EARNINGS IMPROVEMENT INITIATIVES ON DECEMBER 21",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-07T11:30:00+00:00",
-   "link": [
-    {
-     "titolo": "THOR INDUSTRIES TO HOST CONFERENCE CALL ON STRATEGIC VISION AND EARNINGS IMPROVEMENT INITIATIVES ON DECEMBER 21",
-     "url": "https://www.prnewswire.com/news-releases/thor-industries-to-host-conference-call-on-strategic-vision-and-earnings-improvement-initiatives-on-december-21-302958501.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5629ff4731d1e734",
-   "titolo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-07T11:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-     "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
