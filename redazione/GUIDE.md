@@ -15,7 +15,7 @@ Le guide escono in automatico **ogni giorno** verso le 10:00 (decisione di Danie
    `src/content/guide/` che non esista già una guida sullo stesso argomento.
 2. Se nelle notizie della settimana (`src/content/articoli/`) c'è un tema caldo che manca nel piano
    (es. "cos'è lo spread" quando lo spread è in prima pagina), puoi anticiparlo.
-3. Pensa a cosa scrive la gente su Google: "cos'è…", "come funziona…", "come si compra…",
+3. Pensa a cosa scrive la gente su Google (metodo con Google Trends e suggerimenti di ricerca: vedi il lotto dell'08/12/2026; titolo con le parole esatte della ricerca): "cos'è…", "come funziona…", "come si compra…",
    "conviene…?" (senza mai rispondere con un consiglio).
 
 ## 2. Regole sui fatti (non si derogano)
@@ -99,26 +99,25 @@ Recessione: cos'è e come si riconosce (03/12/2026) · Warren Buffett: chi era e
 BTP Italia e titoli legati all'inflazione (05/12/2026) ·
 Polizze vita di ramo I: come funzionano (06/12/2026) ·
 Rating: cos'è e come si legge (07/12/2026) ·
-Volatilità: cos'è e come si misura (08/12/2026).
+Volatilità: cos'è e come si misura (08/12/2026) ·
+Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
+BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
+Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
 
-Prossime guide automatiche, in ordine. Dalla 8 in poi: domande molto cercate su Google in Italia
+Prossime guide automatiche, in ordine. Dalla 7 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
 
-1. Cos'è l'S&P 500 e perché tutti ne parlano (azioni)
-2. ETF e ETP su Bitcoin: come funzionano (cripto)
-3. Wallet cripto: come custodire le criptovalute (cripto)
-4. Investimenti all'estero: quadro RW e IVAFE (tasse)
-5. Cos'è un'IPO, la quotazione in Borsa (azioni)
-6. Certificati di investimento: cosa sono e i rischi (azioni)
-7. Obbligazioni societarie: come funzionano (obbligazioni)
-8. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
-9. Giacenza media e ISEE: come si calcola (risparmio)
-10. Vendere oro usato: si pagano le tasse? (tasse)
-11. Patrimoniale: cos'è e come funziona nel mondo (basi)
-12. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
-13. BTP: come si calcola il rendimento netto (obbligazioni)
-14. Conto deposito: come funziona, libero o vincolato (risparmio)
-15. Contributi volontari INPS: come funzionano (risparmio)
+1. ETF e ETP su Bitcoin: come funzionano (cripto)
+2. Wallet cripto: come custodire le criptovalute (cripto)
+3. Investimenti all'estero: quadro RW e IVAFE (tasse)
+4. Cos'è un'IPO, la quotazione in Borsa (azioni)
+5. Certificati di investimento: cosa sono e i rischi (azioni)
+6. Obbligazioni societarie: come funzionano (obbligazioni)
+7. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
+8. Patrimoniale: cos'è e come funziona nel mondo (basi)
+9. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
+10. Conto deposito: come funziona, libero o vincolato (risparmio)
+11. Contributi volontari INPS: come funzionano (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".

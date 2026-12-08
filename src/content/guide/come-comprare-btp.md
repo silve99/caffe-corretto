@@ -41,7 +41,7 @@ Il BTP classico ha diversi parenti. I principali:
 | **BTP** | Cedola fissa ogni sei mesi, durata lunga |
 | **BTP Italia** | Il capitale si adegua all'[inflazione](/glossario/inflazione/) italiana |
 | **BTP€i** | Si adegua all'inflazione dell'area euro |
-| **BTP Valore e simili** | Riservati ai piccoli risparmiatori, con un premio se li tieni fino alla fine |
+| **[BTP Valore](/guide/btp-valore-cos-e-come-funziona/) e simili** | Riservati ai piccoli risparmiatori, con un premio se li tieni fino alla fine |
 | **[BOT](/glossario/bot/)** | Durata breve (fino a un anno), senza cedola: guadagni la differenza di prezzo |
 | **[CCT](/glossario/cct/)** | Cedola variabile, legata ai tassi di mercato |
 

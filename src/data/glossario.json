@@ -779,6 +779,41 @@
       "id": "rapporto-di-cambio",
       "termine": "Rapporto di cambio",
       "spiegazione": "In una fusione, quante azioni della nuova società o di quella che incorpora ricevi per ogni azione che possiedi della società incorporata."
+    },
+    {
+      "id": "carati",
+      "termine": "Carati (oro)",
+      "spiegazione": "Misura della purezza dell'oro in 24 parti: 24 carati è oro quasi puro, 18 carati contiene il 75% di oro, cioè 750 millesimi."
+    },
+    {
+      "id": "coefficiente-di-trasformazione",
+      "termine": "Coefficiente di trasformazione",
+      "spiegazione": "Percentuale che trasforma i contributi accumulati in pensione annua: cresce con l'età di uscita e si aggiorna ogni due anni con la speranza di vita."
+    },
+    {
+      "id": "montante-contributivo",
+      "termine": "Montante contributivo",
+      "spiegazione": "Somma di tutti i contributi versati per la pensione, rivalutati ogni anno: moltiplicata per il coefficiente di trasformazione dà la pensione."
+    },
+    {
+      "id": "perequazione",
+      "termine": "Perequazione (pensioni)",
+      "spiegazione": "Aumento annuale delle pensioni per recuperare l'inflazione dell'anno prima: si applica da gennaio, prima in via provvisoria e poi con conguaglio."
+    },
+    {
+      "id": "scala-di-equivalenza",
+      "termine": "Scala di equivalenza",
+      "spiegazione": "Numero che tiene conto di quante persone ci sono in famiglia nel calcolo dell'ISEE: più componenti, più alto il numero, più basso l'indicatore."
+    },
+    {
+      "id": "step-up",
+      "termine": "Step-up",
+      "spiegazione": "Cedola che sale a gradini nel tempo secondo un calendario fissato all'emissione: per esempio più bassa nei primi anni e più alta negli ultimi."
+    },
+    {
+      "id": "trattamento-minimo",
+      "termine": "Trattamento minimo",
+      "spiegazione": "Importo mensile di riferimento delle pensioni INPS, aggiornato ogni anno: serve a integrare le pensioni più basse e a fissare le fasce di rivalutazione."
     }
   ]
 }
