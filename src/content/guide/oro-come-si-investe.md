@@ -111,6 +111,6 @@ In genere i pezzi grandi hanno un ricarico più basso per grammo, quelli piccoli
 Su periodi molto lunghi spesso ha conservato il potere d'acquisto, ma non anno per anno. Ci sono stati lunghi periodi con inflazione alta e oro in calo.
 
 **Posso vendere l'oro della nonna in un compro oro?**
-Sì, ma i gioielli vengono di solito pagati solo per il metallo, meno della quotazione di mercato. Chiedi più preventivi e verifica che l'operatore sia in regola.
+Sì, ma i gioielli vengono di solito pagati solo per il metallo, meno della quotazione di mercato. Chiedi più preventivi e verifica che l'operatore sia in regola. Come si calcola il valore al grammo lo spieghiamo nella guida sull'[oro usato](/guide/oro-usato-quanto-vale-al-grammo/).
 
 Per seguire ogni mattina come si muovono oro, Borse e cripto, c'è [il caffè delle 06:30](/articoli/). E se vuoi capire meglio l'altro grande "rifugio" degli italiani, leggi la guida sui [BTP](/guide/come-comprare-btp/).
