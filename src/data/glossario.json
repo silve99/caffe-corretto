@@ -734,6 +734,51 @@
       "id": "downgrade",
       "termine": "Downgrade",
       "spiegazione": "Il taglio di un rating da parte di un'agenzia: l'emittente è giudicato meno affidabile di prima. Il contrario è l'upgrade."
+    },
+    {
+      "id": "deviazione-standard",
+      "termine": "Deviazione standard",
+      "spiegazione": "Misura statistica di quanto i valori si allontanano in media dalla loro media. In finanza è il modo classico di calcolare la volatilità."
+    },
+    {
+      "id": "volatilita-storica",
+      "termine": "Volatilità storica",
+      "spiegazione": "La volatilità calcolata sui prezzi passati di un titolo o di un fondo: dice quanto ha oscillato finora, non quanto oscillerà."
+    },
+    {
+      "id": "volatilita-implicita",
+      "termine": "Volatilità implicita",
+      "spiegazione": "La volatilità futura che il mercato si aspetta, ricavata dai prezzi delle opzioni. Sale quando cresce la paura di grandi movimenti."
+    },
+    {
+      "id": "opzione",
+      "termine": "Opzione",
+      "spiegazione": "Contratto che dà il diritto, non l'obbligo, di comprare (call) o vendere (put) un'attività a un prezzo fissato entro una certa data, pagando un premio."
+    },
+    {
+      "id": "vix",
+      "termine": "VIX",
+      "spiegazione": "Indice calcolato dalla Cboe con le opzioni sull'S&P 500: misura la volatilità attesa dal mercato nei 30 giorni successivi. È detto \"indice della paura\"."
+    },
+    {
+      "id": "euro-stoxx-50",
+      "termine": "EURO STOXX 50",
+      "spiegazione": "Indice di Borsa che raccoglie 50 tra le maggiori società quotate dei Paesi dell'area euro."
+    },
+    {
+      "id": "sri",
+      "termine": "Indicatore sintetico di rischio",
+      "spiegazione": "La scala da 1 (rischio più basso) a 7 (più alto) del KID: unisce il rischio di mercato, misurato con la volatilità, e il rischio di credito."
+    },
+    {
+      "id": "asta-di-volatilita",
+      "termine": "Asta di volatilità",
+      "spiegazione": "Asta che parte quando un titolo viene sospeso per un movimento di prezzo troppo brusco: gli scambi si concludono poi tutti insieme a un unico prezzo."
+    },
+    {
+      "id": "rapporto-di-cambio",
+      "termine": "Rapporto di cambio",
+      "spiegazione": "In una fusione, quante azioni della nuova società o di quella che incorpora ricevi per ogni azione che possiedi della società incorporata."
     }
   ]
 }
