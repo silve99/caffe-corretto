@@ -1,12 +1,242 @@
 {
- "aggiornato": "2026-12-09T04:22:54.208391+00:00",
+ "aggiornato": "2026-12-09T11:03:03.912409+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 176,
+ "notizie_considerate": 226,
  "gruppi": [
+  {
+   "id": "75de87594426c0d0",
+   "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+   "punteggio": 16.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 12,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.africaleader.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "africaleader.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.shanghainews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.mainemirror.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "mainemirror.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.oklahomacitysun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "oklahomacitysun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.calcuttanews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "calcuttanews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.europesun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "europesun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.indiagazette.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "indiagazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.thailandnews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "thailandnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.greekherald.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "greekherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.taiwansun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "taiwansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.haitisun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "haitisun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
+     "url": "http://www.iraqsun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
+     "fonte": "iraqsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1b092f683dda4965",
+   "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+   "punteggio": 15.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 10,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.oklahomacitysun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "oklahomacitysun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.shanghainews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.africaleader.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "africaleader.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.mainemirror.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "mainemirror.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.calcuttanews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "calcuttanews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.thailandnews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "thailandnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.europesun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "europesun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.indiagazette.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "indiagazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.iraqsun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "iraqsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
+     "url": "http://www.taiwansun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
+     "fonte": "taiwansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4be173dbe9349611",
+   "titolo": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+   "punteggio": 13.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+     "fonte": "abcnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve Expected to Raise Interest Rates at Year's Final Meeting",
+     "url": "https://www.theepochtimes.com/business/federal-reserve-expected-to-raise-interest-rates-at-years-final-meeting-6134341",
+     "fonte": "theepochtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "faa78f1b4e237b3c",
+   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+   "punteggio": 10.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:45:00+00:00",
+   "link": [
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
+     "fonte": "channelnewsasia.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "68fc0b619f336d89",
    "titolo": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "punteggio": 11.9,
+   "punteggio": 10.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -30,19 +260,76 @@
    ]
   },
   {
-   "id": "f04dba0989adc0db",
-   "titolo": "Bitcoin bounces off its lowest level since early 2024, but a Fed hike and fleeing ETF money loom   – NaturalNews.com",
-   "punteggio": 7.1,
+   "id": "37dca16b6ea53004",
+   "titolo": "Donald Trump Reportedly Emails Federal Reserve Governors Urging Interest Rate Cuts Ahead Of Expected US Rate Hike",
+   "punteggio": 8.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-08T23:45:00+00:00",
+   "ultima_ora": "2026-12-09T10:45:00+00:00",
    "link": [
     {
-     "titolo": "Bitcoin bounces off its lowest level since early 2024, but a Fed hike and fleeing ETF money loom   – NaturalNews.com",
-     "url": "https://www.naturalnews.com/2026-12-08-bitcoin-lowest-level-fed-hike.html",
-     "fonte": "naturalnews.com",
+     "titolo": "Donald Trump Reportedly Emails Federal Reserve Governors Urging Interest Rate Cuts Ahead Of Expected US Rate Hike",
+     "url": "https://www.freepressjournal.in/world/donald-trump-reportedly-emails-federal-reserve-governors-urging-interest-rate-cuts-ahead-of-expected-us-rate-hike",
+     "fonte": "freepressjournal.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "35ed872dc6805f9f",
+   "titolo": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
+     "url": "https://www.moneycontrol.com/news/business/banks/ecb-s-lagarde-says-digital-euro-accounts-will-be-capped-at-3-000-14099894.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9fc944ed8ddbfb9a",
+   "titolo": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+     "url": "https://www.kxl.com/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/",
+     "fonte": "kxl.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "78e6c423c1ec2474",
+   "titolo": "'Very Unfair!': Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:45:00+00:00",
+   "link": [
+    {
+     "titolo": "'Very Unfair!': Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+     "url": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
+     "fonte": "time.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -51,7 +338,7 @@
   {
    "id": "a431a95b0718206e",
    "titolo": "Trump Renews Rate-Cut Push as Markets Price 97.9% Fed Hike",
-   "punteggio": 7.0,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -68,9 +355,28 @@
    ]
   },
   {
+   "id": "f04dba0989adc0db",
+   "titolo": "Bitcoin bounces off its lowest level since early 2024, but a Fed hike and fleeing ETF money loom   – NaturalNews.com",
+   "punteggio": 5.7,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-08T23:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin bounces off its lowest level since early 2024, but a Fed hike and fleeing ETF money loom   – NaturalNews.com",
+     "url": "https://www.naturalnews.com/2026-12-08-bitcoin-lowest-level-fed-hike.html",
+     "fonte": "naturalnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6db220218f175a6e",
    "titolo": "Gold, silver rates today, 9 December: Can MCX gold price hit  ₹1.50 lakh, silver price  ₹2 lakh after US Fed meeting?",
-   "punteggio": 7.0,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -87,9 +393,28 @@
    ]
   },
   {
+   "id": "d4197eedec69a0e1",
+   "titolo": "artificial intelligence: Only half of euro zone workers find AI useful, ECB poll shows",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:45:00+00:00",
+   "link": [
+    {
+     "titolo": "artificial intelligence: Only half of euro zone workers find AI useful, ECB poll shows",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/only-half-of-euro-zone-workers-find-ai-useful-ecb-poll-shows/articleshow/136587853.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7517f9bca09fa911",
    "titolo": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
-   "punteggio": 6.2,
+   "punteggio": 4.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -110,7 +435,7 @@
   {
    "id": "496112e2d85a12dd",
    "titolo": "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorrow. Here's What Volcker's Hikes Did to a 66-Year-Old With $500,000 in Stocks",
-   "punteggio": 6.0,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,33 +452,59 @@
    ]
   },
   {
-   "id": "9d4105fa7ed1fb5e",
-   "titolo": "President Trump wants the Fed to cut interest rates",
-   "punteggio": 5.2,
+   "id": "55af23ad7165729c",
+   "titolo": "Venezuela Debt Sustainability Analysis Estimates 40.3% Debt-to-GDP Threshold for End-2027 Restructuring Close",
+   "punteggio": 4.0,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T04:15:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
    "link": [
     {
-     "titolo": "President Trump wants the Fed to cut interest rates",
-     "url": "https://www.wxii12.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
-     "fonte": "wxii12.com",
+     "titolo": "Venezuela Debt Sustainability Analysis Estimates 40.3% Debt-to-GDP Threshold for End-2027 Restructuring Close",
+     "url": "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f65116af7a2d9991",
+   "titolo": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla, SpaceX call off merger over disagreements on valuation",
+     "url": "http://www.businessghana.com/site/news/technology/361133/Tesla,-SpaceX-call-off-merger-over-disagreements-on-valuation",
+     "fonte": "businessghana.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
+    }
+   ]
+  },
+  {
+   "id": "9c8bb2c014c46df3",
+   "titolo": "Eversource rate hike: Here's how Connecticut customers can weigh in on the proposed increase",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:45:00+00:00",
+   "link": [
     {
-     "titolo": "President Trump wants the Fed to cut interest rates",
-     "url": "https://www.koat.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
-     "fonte": "koat.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "President Trump wants the Fed to cut interest rates",
-     "url": "https://www.wapt.com/article/president-trump-wants-the-fed-to-cut-interest-rates-heres-why-mortgage-rates-could-rise-instead/74633841",
-     "fonte": "wapt.com",
+     "titolo": "Eversource rate hike: Here's how Connecticut customers can weigh in on the proposed increase",
+     "url": "https://www.nbcconnecticut.com/news/local/eversource-rate-hike-heres-how-connecticut-customers-can-weigh-in-on-the-proposed-increase/3803810/",
+     "fonte": "nbcconnecticut.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -162,7 +513,7 @@
   {
    "id": "52907e0b6c2033dc",
    "titolo": "Tesla-SpaceX Collapse, Nvidia Filing Delay Rattle Wall Street",
-   "punteggio": 5.1,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -181,7 +532,7 @@
   {
    "id": "d411da495d20b2d0",
    "titolo": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-   "punteggio": 5.1,
+   "punteggio": 3.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -207,7 +558,7 @@
   {
    "id": "945704d5c64a4b42",
    "titolo": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-   "punteggio": 5.1,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -224,9 +575,28 @@
    ]
   },
   {
+   "id": "b7a587d62be59b40",
+   "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+   "punteggio": 3.7,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+     "url": "https://coast1009.com/uncategorized/wall-street-follows-global-markets-higher-early-tuesday-after-two-day-ai-sell-off/",
+     "fonte": "coast1009.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "824c99e9b0d3844a",
    "titolo": "Nasdaq Composite climbs 200 points in Tuesday relief-rally",
-   "punteggio": 5.1,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -252,7 +622,7 @@
   {
    "id": "e6be0f29a270acaa",
    "titolo": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
-   "punteggio": 5.1,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -269,28 +639,9 @@
    ]
   },
   {
-   "id": "b7a587d62be59b40",
-   "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
-   "punteggio": 5.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
-     "url": "https://coast1009.com/uncategorized/wall-street-follows-global-markets-higher-early-tuesday-after-two-day-ai-sell-off/",
-     "fonte": "coast1009.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "78fa8fa35091018d",
    "titolo": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "punteggio": 4.9,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +660,7 @@
   {
    "id": "2c027415faea0b3d",
    "titolo": "Stocks rebound as tech sell-off pauses ahead of Fed",
-   "punteggio": 4.8,
+   "punteggio": 3.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -333,9 +684,49 @@
    ]
   },
   {
+   "id": "8f6b477dd7389bbf",
+   "titolo": "Bitcoin ETFs Draw $632M After $7.8B Outflow Streak",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin ETFs Draw $632M After $7.8B Outflow Streak",
+     "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3a74a0b2bc4ee52c",
+   "titolo": "Eightco Holdings (NASDAQ: ORBS) gibt erweiterte strategische Zusammenarbeit mit ARK Capital Investments bekannt",
+   "punteggio": 2.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T09:59:00+00:00",
+   "link": [
+    {
+     "titolo": "Eightco Holdings (NASDAQ: ORBS) gibt erweiterte strategische Zusammenarbeit mit ARK Capital Investments bekannt",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-gibt-erweiterte-strategische-zusammenarbeit-mit-ark-capital-investments-bekannt-302961858.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "c4dee9cf32c67754",
    "titolo": "US major indices gained in two-way trade and the curve flattened on the eve of the FOMC - Newsquawk Daily Asia-Pac Market Open",
-   "punteggio": 4.1,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -354,7 +745,7 @@
   {
    "id": "084540d44dbe6f6e",
    "titolo": "Stocks gain and bonds flatten ahead of FOMC  - Newsquawk US Market Wrap",
-   "punteggio": 4.1,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -373,7 +764,7 @@
   {
    "id": "7fd16baf86016491",
    "titolo": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
-   "punteggio": 4.1,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -397,9 +788,30 @@
    ]
   },
   {
+   "id": "97d4a87db5b0c7d7",
+   "titolo": "Eightco Holdings (NASDAQ: ORBS) anuncia una colaboración estratégica ampliada con ARK Capital Investments",
+   "punteggio": 2.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T08:52:00+00:00",
+   "link": [
+    {
+     "titolo": "Eightco Holdings (NASDAQ: ORBS) anuncia una colaboración estratégica ampliada con ARK Capital Investments",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-anuncia-una-colaboracion-estrategica-ampliada-con-ark-capital-investments-302961789.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "52e11dcd03cc296b",
    "titolo": "Gold, silver prices today, 9 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,7 +830,7 @@
   {
    "id": "8f52849c093256dd",
    "titolo": "Gold prices in Pakistan today: Latest per tola, 10-gram rates on 9 December 2026",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,20 +843,13 @@
      "fonte": "pakobserver.net",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Gold prices in Pakistan today: Latest opening rates on 8 December 2026",
-     "url": "https://pakobserver.net/gold-prices-in-pakistan-today-latest-opening-rates-on-8-december-2026/",
-     "fonte": "pakobserver.net",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "c06b6aec34091212",
    "titolo": "Gold flat as markets await Fed - Shafaqna English | International Shia News & Fatwas",
-   "punteggio": 3.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -463,7 +868,7 @@
   {
    "id": "52755c80363c902a",
    "titolo": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-   "punteggio": 3.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -489,7 +894,7 @@
   {
    "id": "e098225b47487110",
    "titolo": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here's How Many Shares You'd Need to Earn $1,000 a Year in Dividends.",
-   "punteggio": 3.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -508,7 +913,7 @@
   {
    "id": "b0a870c95e44cdd8",
    "titolo": "Weak US jobs, stubborn inflation: Could the Fed's policy dilemma offer gold a lifeline?",
-   "punteggio": 3.8,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -525,9 +930,66 @@
    ]
   },
   {
+   "id": "5242ec73b0a92004",
+   "titolo": "Ethereum Foundation Declares War Mode on Quantum Threats",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Ethereum Foundation Declares War Mode on Quantum Threats",
+     "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4ee8b9770d6959dd",
+   "titolo": "Carbon emissions hit record high last year, new data shows",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Carbon emissions hit record high last year, new data shows",
+     "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a6fc7b6ec7e783e8",
+   "titolo": "Amazon's Warehouse Robots Create New Jobs, but Not for Everyone",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T10:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Amazon's Warehouse Robots Create New Jobs, but Not for Everyone",
+     "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
+     "fonte": "Business Insider",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e6f53bc21efb57f2",
    "titolo": "Dow Gains 318, Nasdaq Adds 200, S&P 500 Rises 35",
-   "punteggio": 3.1,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -546,7 +1008,7 @@
   {
    "id": "7ce4c578c45eff67",
    "titolo": "Tesla's stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "punteggio": 3.1,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -565,7 +1027,7 @@
   {
    "id": "68e40d5c03702214",
    "titolo": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus",
-   "punteggio": 3.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -582,28 +1044,9 @@
    ]
   },
   {
-   "id": "d36a6c25f9632309",
-   "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
-     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ed008d9299010499",
    "titolo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-   "punteggio": 3.0,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -620,9 +1063,28 @@
    ]
   },
   {
+   "id": "d36a6c25f9632309",
+   "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
+   "punteggio": 1.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
+     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e30f147131d91e21",
    "titolo": "Can AI Break Bitcoin? What the Sell-Off Below $50,000 Tells Us",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -641,7 +1103,7 @@
   {
    "id": "77bff9e81cf98a02",
    "titolo": "All Eyes On Interest Rates As The Fed Begins Its December Meetings",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -660,7 +1122,7 @@
   {
    "id": "bd962445431d2019",
    "titolo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -677,67 +1139,132 @@
    ]
   },
   {
-   "id": "c818f29d9386a6c5",
-   "titolo": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price – KTBB News, Weather, Talk",
-   "punteggio": 2.8,
+   "id": "fcd93e7dc83782eb",
+   "titolo": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
+   "punteggio": 1.0,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
    "link": [
     {
-     "titolo": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price – KTBB News, Weather, Talk",
-     "url": "https://ktbb.com/post/?p=1567538",
-     "fonte": "ktbb.com",
+     "titolo": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
+     "url": "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "05510f39753cd0f1",
+   "titolo": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
+     "url": "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b53bdc9ca5e7e5ba",
+   "titolo": "Realtor.com® Reveals the Top Housing Markets for 2027",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Realtor.com® Reveals the Top Housing Markets for 2027",
+     "url": "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f0d97940288dfa49",
+   "titolo": "In a tough year for housing, Americans opened their doors to each other",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "In a tough year for housing, Americans opened their doors to each other",
+     "url": "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "50802d9be833b837",
+   "titolo": "Start einer Tranche in Höhe von 250 Millionen Euro im Rahmen des Aktienrückkaufprogramms",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T10:08:00+00:00",
+   "link": [
+    {
+     "titolo": "Start einer Tranche in Höhe von 250 Millionen Euro im Rahmen des Aktienrückkaufprogramms",
+     "url": "https://www.prnewswire.com/news-releases/start-einer-tranche-in-hohe-von-250-millionen-euro-im-rahmen-des-aktienruckkaufprogramms-302961866.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b59fdc6bc12779ef",
+   "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
+     "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960711.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     },
     {
-     "titolo": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-     "url": "https://www.asiaone.com/money/tesla-and-spacex-call-potentially-biggest-merger-ever-after-failing-agree-price",
-     "fonte": "asiaone.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4c57d8da3c0a2e6e",
-   "titolo": "Philip R. Lane: Interview with Le Monde",
-   "punteggio": 1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-08T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Philip R. Lane: Interview with Le Monde",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-     "fonte": "Banca Centrale Europea",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "46f5efc741fbd3f2",
-   "titolo": "KB HOME TO RELEASE 2026 FOURTH QUARTER AND FULL YEAR EARNINGS ON DECEMBER 22, 2026",
-   "punteggio": 1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "KB HOME TO RELEASE 2026 FOURTH QUARTER AND FULL YEAR EARNINGS ON DECEMBER 22, 2026",
-     "url": "https://www.prnewswire.com/news-releases/kb-home-to-release-2026-fourth-quarter-and-full-year-earnings-on-december-22-2026-302961013.html",
+     "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
+     "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960695.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -745,167 +1272,41 @@
    ]
   },
   {
-   "id": "7368f2b7a61763a6",
-   "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-   "punteggio": 1.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-     "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-     "url": "https://www.aol.com/articles/tesla-stock-plunged-spacex-merger-025702000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-     "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "81e73fdcdf3dea57",
-   "titolo": "Fed Expected to Raise Rates by 25 Basis Points Wednesday: What It Means for Borrowers",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed Expected to Raise Rates by 25 Basis Points Wednesday: What It Means for Borrowers",
-     "url": "https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361",
-     "fonte": "latintimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a3ce23a1e897c11b",
-   "titolo": "Lululemon (LULU) Q3 2026 earnings",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T23:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Lululemon (LULU) Q3 2026 earnings",
-     "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3326fa63ccd831a6",
-   "titolo": "Trump warns Fed of 'unhappy' response if it raises interest rates",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump warns Fed of 'unhappy' response if it raises interest rates",
-     "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-warns-fed-of-unhappy-response-if-it-raises-interest-rates/articleshow/136546294.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fcdc93b4c954cca9",
-   "titolo": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market in 2026",
+   "id": "903fb8baacd056e8",
+   "titolo": "Da Unternehmen in Europa und den USA grenzüberschreitend Mitarbeiter einstellen, um Qualifikationslücken zu schließen, startet Remotepass mit einem einzigen Versprechen neu",
    "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Repo Rate Hike: How Will Changing Borrowing Costs Shape India's Real Estate Market in 2026",
-     "url": "http://www.cambodiantimes.com/news/279490436/repo-rate-hike-how-will-changing-borrowing-costs-shape-india-real-estate-market-in-2026",
-     "fonte": "cambodiantimes.com",
+     "titolo": "Da Unternehmen in Europa und den USA grenzüberschreitend Mitarbeiter einstellen, um Qualifikationslücken zu schließen, startet Remotepass mit einem einzigen Versprechen neu",
+     "url": "https://www.prnewswire.com/news-releases/da-unternehmen-in-europa-und-den-usa-grenzuberschreitend-mitarbeiter-einstellen-um-qualifikationslucken-zu-schlieWen-startet-remotepass-mit-einem-einzigen-versprechen-neu-302961113.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
-   "id": "44caa991a00473ed",
-   "titolo": "RBI's 50 bps Rate Hike: What It Means for India's Residential and Commercial Real Estate Markets",
+   "id": "e89478683ba79edf",
+   "titolo": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
    "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI's 50 bps Rate Hike: What It Means for India's Residential and Commercial Real Estate Markets",
-     "url": "http://www.cambodiantimes.com/news/279490396/rbi-50-bps-rate-hike-what-it-means-for-india-residential-and-commercial-real-estate-markets",
-     "fonte": "cambodiantimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d4641be798ad4f8e",
-   "titolo": "Global stocks rise but Wall Street reels from Nvidia-led AI selloff",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Global stocks rise but Wall Street reels from Nvidia-led AI selloff",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/global-stocks-rise-but-wall-street-reels-from-nvidia-led-ai-selloff/articleshow/136557491.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ac8809f541064929",
-   "titolo": "Controller Malia M. Cohen Launches California Chief Financial Officer Public Finance Academy (CFO Academy)",
-   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-09T02:07:00+00:00",
+   "ultima_ora": "2026-12-09T09:58:00+00:00",
    "link": [
     {
-     "titolo": "Controller Malia M. Cohen Launches California Chief Financial Officer Public Finance Academy (CFO Academy)",
-     "url": "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-launches-california-chief-financial-officer-public-finance-academy-cfo-academy-302961286.html",
+     "titolo": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
+     "url": "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -913,20 +1314,20 @@
    ]
   },
   {
-   "id": "bad3e9ca979cd888",
-   "titolo": "Minara partners with SMU on AI trading research, introduces news-trading decision model Kairos",
-   "punteggio": 0.3,
+   "id": "17ef5eae45119a77",
+   "titolo": "MEDDICC Launches New Masterclass: Takes MEDDPICC Past the Close, Into Onboarding, Renewal and Expansion",
+   "punteggio": 0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-09T00:46:00+00:00",
+   "ultima_ora": "2026-12-09T09:47:00+00:00",
    "link": [
     {
-     "titolo": "Minara partners with SMU on AI trading research, introduces news-trading decision model Kairos",
-     "url": "https://www.prnewswire.com/news-releases/minara-partners-with-smu-on-ai-trading-research-introduces-news-trading-decision-model-kairos-302961233.html",
+     "titolo": "MEDDICC Launches New Masterclass: Takes MEDDPICC Past the Close, Into Onboarding, Renewal and Expansion",
+     "url": "https://www.prnewswire.com/news-releases/meddicc-launches-new-masterclass-takes-meddpicc-past-the-close-into-onboarding-renewal-and-expansion-302961844.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -934,20 +1335,20 @@
    ]
   },
   {
-   "id": "d49526b9718c2671",
-   "titolo": "CPA Site Solutions Introduces AI Receptionist and Prospect Builder to Help Accounting Firms Better Connect with Clients",
-   "punteggio": 0.2,
+   "id": "cfea6bdfe6de0fca",
+   "titolo": "Jordan Kuwait Bank Group Publishes Its First Climate Report for 2025, Strengthening Its Climate Action",
+   "punteggio": 0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-09T00:30:00+00:00",
+   "ultima_ora": "2026-12-09T09:32:00+00:00",
    "link": [
     {
-     "titolo": "CPA Site Solutions Introduces AI Receptionist and Prospect Builder to Help Accounting Firms Better Connect with Clients",
-     "url": "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html",
+     "titolo": "Jordan Kuwait Bank Group Publishes Its First Climate Report for 2025, Strengthening Its Climate Action",
+     "url": "https://www.prnewswire.com/news-releases/jordan-kuwait-bank-group-publishes-its-first-climate-report-for-2025-strengthening-its-climate-action-302961828.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -955,310 +1356,20 @@
    ]
   },
   {
-   "id": "041bb9a608f681be",
-   "titolo": "ECB examines bank plans against AI cyber risks - Shafaqna English | International Shia News & Fatwas",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB examines bank plans against AI cyber risks - Shafaqna English | International Shia News & Fatwas",
-     "url": "https://en.shafaqna.com/497923/ecb-examines-bank-plans-against-ai-cyber-risks/",
-     "fonte": "shafaqna.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "474a7caffd34253b",
-   "titolo": "Residents in Sacramento and Los Angeles Counties to Gain New Opportunities for Community Support and Connection",
-   "punteggio": 0.1,
+   "id": "60b70b2a34eceada",
+   "titolo": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-08T23:45:00+00:00",
+   "ultima_ora": "2026-12-09T09:00:00+00:00",
    "link": [
     {
-     "titolo": "Residents in Sacramento and Los Angeles Counties to Gain New Opportunities for Community Support and Connection",
-     "url": "https://www.prnewswire.com/news-releases/residents-in-sacramento-and-los-angeles-counties-to-gain-new-opportunities-for-community-support-and-connection-302961195.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "29fcbd99e6ec4ad5",
-   "titolo": "Life and Business Partners Jenn Kessel-White and Lauren Lucas Bring Central Ohio to National Television in Closing Columbus",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T23:19:00+00:00",
-   "link": [
-    {
-     "titolo": "Life and Business Partners Jenn Kessel-White and Lauren Lucas Bring Central Ohio to National Television in Closing Columbus",
-     "url": "https://www.prnewswire.com/news-releases/life-and-business-partners-jenn-kessel-white-and-lauren-lucas-bring-central-ohio-to-national-television-in-closing-columbus-302961179.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e2d8d7a956ddef29",
-   "titolo": "Canton Strategic Holdings Issues Statement on Post-Quantum Cryptographic Signing on the Canton Network",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T23:13:00+00:00",
-   "link": [
-    {
-     "titolo": "Canton Strategic Holdings Issues Statement on Post-Quantum Cryptographic Signing on the Canton Network",
-     "url": "https://www.prnewswire.com/news-releases/canton-strategic-holdings-issues-statement-on-post-quantum-cryptographic-signing-on-the-canton-network-302961174.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "804235fc1a104c47",
-   "titolo": "Storelocal Storage® Adds Nine Self Storage Facilities Across Five States",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T22:53:00+00:00",
-   "link": [
-    {
-     "titolo": "Storelocal Storage® Adds Nine Self Storage Facilities Across Five States",
-     "url": "https://www.prnewswire.com/news-releases/storelocal-storage-adds-nine-self-storage-facilities-across-five-states-302961161.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7de439314652e336",
-   "titolo": "Korn Ferry abre su sede en Abu Dabi en ADGM",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T22:44:00+00:00",
-   "link": [
-    {
-     "titolo": "Korn Ferry abre su sede en Abu Dabi en ADGM",
-     "url": "https://www.prnewswire.com/news-releases/korn-ferry-abre-su-sede-en-abu-dabi-en-adgm-302961157.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f59f8590b4a11943",
-   "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T13:05:00+00:00",
-   "link": [
-    {
-     "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
-     "url": "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "abe73a3a3e420539",
-   "titolo": "ODNB Financial Corporation Completes Merger and Rebrands as National Capital Bancorp, Inc.",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T13:02:00+00:00",
-   "link": [
-    {
-     "titolo": "ODNB Financial Corporation Completes Merger and Rebrands as National Capital Bancorp, Inc.",
-     "url": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0ba37dd9fa3a6ed2",
-   "titolo": "Zelle is the Top Digital Payment Method for Contractors in 2026",
-   "punteggio": -0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T22:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Zelle is the Top Digital Payment Method for Contractors in 2026",
-     "url": "https://www.prnewswire.com/news-releases/zelle-is-the-top-digital-payment-method-for-contractors-in-2026-302961150.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c860e1f837bf43e2",
-   "titolo": "Why Bitcoin's Price Keeps Falling and What It Needs to Find Its Footing",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Why Bitcoin's Price Keeps Falling and What It Needs to Find Its Footing",
-     "url": "https://www.businessinsider.com/bitcoin-price-crash-crypto-selloff-investors-outlook-etfs-interest-rates-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c9acba264edd2b22",
-   "titolo": "Brookdale Reports November 2026 Occupancy",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Brookdale Reports November 2026 Occupancy",
-     "url": "https://www.prnewswire.com/news-releases/brookdale-reports-november-2026-occupancy-302961120.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "dca1715f876630be",
-   "titolo": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:31:00+00:00",
-   "link": [
-    {
-     "titolo": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
-     "url": "https://www.prnewswire.com/news-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-resort-and-casino-302960102.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "de0fb2ac546eba69",
-   "titolo": "Cohen & Steers Announces Preliminary Assets Under Management and Net Flows for November 2026",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:19:00+00:00",
-   "link": [
-    {
-     "titolo": "Cohen & Steers Announces Preliminary Assets Under Management and Net Flows for November 2026",
-     "url": "https://www.prnewswire.com/news-releases/cohen--steers-announces-preliminary-assets-under-management-and-net-flows-for-november-2026-302961094.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d293e0cc7237cf0c",
-   "titolo": "MAA Announces Increase to Quarterly Common Dividend",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "MAA Announces Increase to Quarterly Common Dividend",
-     "url": "https://www.prnewswire.com/news-releases/maa-announces-increase-to-quarterly-common-dividend-302961071.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bd7dc1cbca447c94",
-   "titolo": "IRG Mexico Acquires 258,406-Square-Foot Manufacturing Facility in Chihuahua",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:08:00+00:00",
-   "link": [
-    {
-     "titolo": "IRG Mexico Acquires 258,406-Square-Foot Manufacturing Facility in Chihuahua",
-     "url": "https://www.prnewswire.com/news-releases/irg-mexico-acquires-258-406-square-foot-manufacturing-facility-in-chihuahua-302961087.html",
+     "titolo": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
+     "url": "https://www.prnewswire.com/news-releases/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector-302961690.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
