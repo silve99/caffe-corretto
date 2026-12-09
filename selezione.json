@@ -1,12 +1,162 @@
 {
- "aggiornato": "2026-12-09T11:03:03.912409+00:00",
+ "aggiornato": "2026-12-09T15:02:49.254442+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 226,
+ "notizie_considerate": 275,
  "gruppi": [
+  {
+   "id": "f385f3157407835e",
+   "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+   "punteggio": 18.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 6,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.orlandosentinel.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "orlandosentinel.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.dailyherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "dailyherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.thenewsherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "thenewsherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.thereporteronline.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "thereporteronline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump Pressures The Federal Reserve To Lower Interest Rates Ahead Of Its Meeting – 710am KURV",
+     "url": "https://www.kurv.com/trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting/",
+     "fonte": "kurv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.thetimes-tribune.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "thetimes-tribune.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "61c84ab8eef558f2",
+   "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+   "punteggio": 16.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 14,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://talkradio1059.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://1061fmtalk.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates | Newstalk 1400, 104.5, and 105.9 WJMX",
+     "url": "https://newstalk1400online.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://newsradio1290wtks.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://kfab.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://800wvhu.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://wgiram.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://720thevoice.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://woc1420.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://wwnc.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://talkradio1080.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
+     "url": "https://wiba.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+     "fonte": "iheart.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "75de87594426c0d0",
    "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-   "punteggio": 16.0,
+   "punteggio": 15.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 12,
@@ -102,7 +252,7 @@
   {
    "id": "1b092f683dda4965",
    "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-   "punteggio": 15.0,
+   "punteggio": 14.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 10,
@@ -182,9 +332,82 @@
    ]
   },
   {
+   "id": "810a4897ae523438",
+   "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
+   "punteggio": 12.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
+     "url": "https://www.thereporteronline.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
+     "fonte": "thereporteronline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike from the Fed",
+     "url": "https://www.sandiegouniontribune.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
+     "fonte": "sandiegouniontribune.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
+     "url": "https://www.reporterherald.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
+     "fonte": "reporterherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
+     "url": "https://www.thetimes-tribune.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
+     "fonte": "thetimes-tribune.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5c34ca3a06e88125",
+   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+   "punteggio": 12.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://thefrontierpost.com/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation/",
+     "fonte": "thefrontierpost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
+     "fonte": "channelnewsasia.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4be173dbe9349611",
    "titolo": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-   "punteggio": 13.0,
+   "punteggio": 12.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -208,26 +431,71 @@
    ]
   },
   {
-   "id": "faa78f1b4e237b3c",
-   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-   "punteggio": 10.9,
+   "id": "51d70332f6df5223",
+   "titolo": "Fed poised to unveil rate hike, updated policymakers' projections",
+   "punteggio": 11.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 2,
+   "fonti_distinte": 3,
    "categorie": [],
-   "ultima_ora": "2026-12-09T10:45:00+00:00",
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
    "link": [
     {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
-     "fonte": "channelnewsasia.com",
+     "titolo": "Fed poised to unveil rate hike, updated policymakers' projections",
+     "url": "https://www.taylorvilledailynews.com/fed-poised-to-unveil-rate-hike-updated-policymakers-projections/",
+     "fonte": "taylorvilledailynews.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation",
-     "fonte": "freemalaysiatoday.com",
+     "titolo": "Fed poised to unveil rate hike, updated policymaker projections",
+     "url": "https://www.bemidjipioneer.com/news/national/fed-poised-to-unveil-rate-hike-updated-policymaker-projections",
+     "fonte": "bemidjipioneer.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed poised to unveil rate hike, updated policymaker projections",
+     "url": "https://www.omanobserver.om/article/1200900/business/markets/fed-poised-to-unveil-rate-hike-updated-policymaker-projections",
+     "fonte": "omanobserver.om",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "18eb63a9b7dfc04b",
+   "titolo": "Bitcoin Rockets Nearly 5% Toward $50,000 as ETF Cash Returns, Wiping Out Most of Weekend Crash Before Fed Call",
+   "punteggio": 10.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Rockets Nearly 5% Toward $50,000 as ETF Cash Returns, Wiping Out Most of Weekend Crash Before Fed Call",
+     "url": "https://www.ibtimes.com.au/bitcoin-nears-50000-etf-inflows-fuel-recovery-1880147",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "52fdc12fc4765678",
+   "titolo": "Gold Edges Up to $3,781 as Traders Brace for Fed Rate Hike, but Metal Still Sits Far Below January Record High",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Edges Up to $3,781 as Traders Brace for Fed Rate Hike, but Metal Still Sits Far Below January Record High",
+     "url": "https://www.ibtimes.com.au/gold-prices-fed-rate-decision-treasury-yields-dollar-1880145",
+     "fonte": "ibtimes.com.au",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -236,7 +504,7 @@
   {
    "id": "68fc0b619f336d89",
    "titolo": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "punteggio": 10.6,
+   "punteggio": 9.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -260,9 +528,28 @@
    ]
   },
   {
+   "id": "16f7a203992b094a",
+   "titolo": "ECB's Lagarde Expresses Confidence in Measured Tightening Response",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB's Lagarde Expresses Confidence in Measured Tightening Response",
+     "url": "https://www.actionforex.com/live-comments/663610-ecbs-lagarde-expresses-confidence-in-measured-tightening-response/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "37dca16b6ea53004",
    "titolo": "Donald Trump Reportedly Emails Federal Reserve Governors Urging Interest Rate Cuts Ahead Of Expected US Rate Hike",
-   "punteggio": 8.9,
+   "punteggio": 8.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -281,7 +568,7 @@
   {
    "id": "35ed872dc6805f9f",
    "titolo": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
-   "punteggio": 8.9,
+   "punteggio": 8.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,9 +585,104 @@
    ]
   },
   {
+   "id": "3df5aeb8b8f31cec",
+   "titolo": "Trump pushes U.S. Federal Reserve to cut rates ahead of decision - National",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump pushes U.S. Federal Reserve to cut rates ahead of decision - National",
+     "url": "https://globalnews.ca/news/12185523/trump-federal-reserve-rate-cut/",
+     "fonte": "globalnews.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "28ecf5f03bde48cd",
+   "titolo": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
+     "url": "https://www.news-gazette.com/news/nation-world/us-stocks-dip-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates/article_c3454009-6f7e-53ce-b0ee-0bfd50ac7327.html",
+     "fonte": "news-gazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "199dfe907f8452cd",
+   "titolo": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
+     "url": "https://www.fool.com/investing/2026/12/09/the-fed-is-expected-to-raise-interest-rates-today-but-theres-even-worse-news-for-wall-street/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d1124367fdc732f8",
+   "titolo": "Gold rate forecast: Will prices cross $4000: Gold price today: Will the gold rate near $3,800 break $3,823 after the Fed rate hike decision, or will the Fed's 2027 signal push gold and silver lower?",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold rate forecast: Will prices cross $4000: Gold price today: Will the gold rate near $3,800 break $3,823 after the Fed rate hike decision, or will the Fed's 2027 signal push gold and silver lower?",
+     "url": "https://economictimes.indiatimes.com/world/us/gold-price-today-will-the-gold-rate-near-3800-break-3823-after-the-fed-rate-hike-decision-or-will-the-feds-2027-signal-push-gold-and-silver-lower/articleshow/136593567.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "db9f7465620fac11",
+   "titolo": "All eyes on US Federal Reserve rate decision: Will Kevin Warsh signal more hikes as inflation persists?",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "All eyes on US Federal Reserve rate decision: Will Kevin Warsh signal more hikes as inflation persists?",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/all-eyes-on-us-federal-reserve-rate-decision-will-kevin-warsh-signal-more-hikes-as-inflation-persists/articleshow/136595072.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9fc944ed8ddbfb9a",
    "titolo": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
-   "punteggio": 7.9,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,9 +699,47 @@
    ]
   },
   {
+   "id": "d64fccb302a97425",
+   "titolo": "Trump urges Fed to cut borrowing costs as rate hike looms",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump urges Fed to cut borrowing costs as rate hike looms",
+     "url": "https://www.aol.com/articles/trump-urges-fed-cut-borrowing-141559000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a77463c1a580b05e",
+   "titolo": "Trump's devoted blonde aide Natalie Harp secretly emailed Fed bosses demanding rate cut... as they gear up to hike",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump's devoted blonde aide Natalie Harp secretly emailed Fed bosses demanding rate cut... as they gear up to hike",
+     "url": "https://www.dailymail.com/news/article-16356939/trump-natalie-harp-fed-rate-cut.html",
+     "fonte": "dailymail.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "78e6c423c1ec2474",
    "titolo": "'Very Unfair!': Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
-   "punteggio": 6.9,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -336,9 +756,85 @@
    ]
   },
   {
+   "id": "93a6629b4fd7a16d",
+   "titolo": "Trump emailed Fed officials for lower rates",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump emailed Fed officials for lower rates",
+     "url": "https://www.bostonglobe.com/2026/12/09/business/trump-emails-fed-officials/",
+     "fonte": "bostonglobe.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e912f4ed6d4adda6",
+   "titolo": "Oil remains rangebound amid lack of new major developments; the FOMC decision could extend losses",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Oil remains rangebound amid lack of new major developments; the FOMC decision could extend losses",
+     "url": "https://investinglive.com/commodities/oil-remains-rangebound-amid-lack-of-new-major-developments-the-fomc-decision-could-extend-losses/",
+     "fonte": "investinglive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "39db32dc5fcd0506",
+   "titolo": "'Out of Business': Donald Trump Warns Countries With Lower Interest Rates Than the US Ahead of Fed Decision",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "'Out of Business': Donald Trump Warns Countries With Lower Interest Rates Than the US Ahead of Fed Decision",
+     "url": "https://www.ibtimes.co.uk/trump-pressures-fed-over-interest-rates-1837750",
+     "fonte": "ibtimes.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "34dd4ed5be0e5a0a",
+   "titolo": "UAE Business: ADX, Grayscale launch Abu Dhabi's first Bitcoin and Ethereum ETFs",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "UAE Business: ADX, Grayscale launch Abu Dhabi's first Bitcoin and Ethereum ETFs",
+     "url": "https://www.gdnonline.com:443/Details/1415366/ADX,-Grayscale-launch-Abu-Dhabi%E2%80%99s-first-Bitcoin-and-Ethereum-ETFs",
+     "fonte": "gdnonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a431a95b0718206e",
    "titolo": "Trump Renews Rate-Cut Push as Markets Price 97.9% Fed Hike",
-   "punteggio": 5.7,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -357,7 +853,7 @@
   {
    "id": "f04dba0989adc0db",
    "titolo": "Bitcoin bounces off its lowest level since early 2024, but a Fed hike and fleeing ETF money loom   – NaturalNews.com",
-   "punteggio": 5.7,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -376,7 +872,7 @@
   {
    "id": "6db220218f175a6e",
    "titolo": "Gold, silver rates today, 9 December: Can MCX gold price hit  ₹1.50 lakh, silver price  ₹2 lakh after US Fed meeting?",
-   "punteggio": 5.6,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -395,7 +891,7 @@
   {
    "id": "d4197eedec69a0e1",
    "titolo": "artificial intelligence: Only half of euro zone workers find AI useful, ECB poll shows",
-   "punteggio": 4.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -412,9 +908,66 @@
    ]
   },
   {
+   "id": "ec9558a7d5c6e817",
+   "titolo": "\"Rising cultivation costs, higher oil prices, and unfavourable exchange rates are driving up banana prices\"",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "\"Rising cultivation costs, higher oil prices, and unfavourable exchange rates are driving up banana prices\"",
+     "url": "https://www.freshplaza.com/north-america/article/9900656/rising-cultivation-costs-higher-oil-prices-and-unfavourable-exchange-rates-are-driving-up-banana-prices/",
+     "fonte": "freshplaza.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2cd41314f0331d62",
+   "titolo": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
+     "url": "https://www.fool.com/investing/2026/12/09/the-spacex-tesla-merger-is-off-is-that-good-or-bad-news-for-tesla-investors/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0c73ab03a665d2d9",
+   "titolo": "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
+     "url": "https://investinglive.com/education/gold-futures-have-recovered-ahead-of-the-fed-should-prop-traders-be-buying/",
+     "fonte": "investinglive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7517f9bca09fa911",
    "titolo": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
-   "punteggio": 4.8,
+   "punteggio": 4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -433,9 +986,47 @@
    ]
   },
   {
+   "id": "43803152f1b6b2ad",
+   "titolo": "Gold Price Forecast Tests $3,750 Support as December Fed Decision Nears",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Price Forecast Tests $3,750 Support as December Fed Decision Nears",
+     "url": "https://bravenewcoin.com/insights/gold-price-forecast-tests-3750-support-as-december-fed-decision-nears",
+     "fonte": "bravenewcoin.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "db7d23fd9cb16745",
+   "titolo": "Gold Prices Steady At ₹1.34 Lakh Per 10 Grams In Delhi Ahead Of Fed Decision; Silver Falls ₹1,900 Per Kg",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Prices Steady At ₹1.34 Lakh Per 10 Grams In Delhi Ahead Of Fed Decision; Silver Falls ₹1,900 Per Kg",
+     "url": "https://www.freepressjournal.in/business/gold-prices-steady-at-134-lakh-per-10-grams-in-delhi-ahead-of-fed-decision-silver-falls-1900-per-kg",
+     "fonte": "freepressjournal.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "496112e2d85a12dd",
    "titolo": "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorrow. Here's What Volcker's Hikes Did to a 66-Year-Old With $500,000 in Stocks",
-   "punteggio": 4.7,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,7 +1045,7 @@
   {
    "id": "55af23ad7165729c",
    "titolo": "Venezuela Debt Sustainability Analysis Estimates 40.3% Debt-to-GDP Threshold for End-2027 Restructuring Close",
-   "punteggio": 4.0,
+   "punteggio": 3.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -475,7 +1066,7 @@
   {
    "id": "f65116af7a2d9991",
    "titolo": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "punteggio": 4.0,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -494,7 +1085,7 @@
   {
    "id": "9c8bb2c014c46df3",
    "titolo": "Eversource rate hike: Here's how Connecticut customers can weigh in on the proposed increase",
-   "punteggio": 3.9,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -513,7 +1104,7 @@
   {
    "id": "52907e0b6c2033dc",
    "titolo": "Tesla-SpaceX Collapse, Nvidia Filing Delay Rattle Wall Street",
-   "punteggio": 3.8,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -532,7 +1123,7 @@
   {
    "id": "d411da495d20b2d0",
    "titolo": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-   "punteggio": 3.8,
+   "punteggio": 3.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -558,7 +1149,7 @@
   {
    "id": "945704d5c64a4b42",
    "titolo": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-   "punteggio": 3.8,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -575,9 +1166,49 @@
    ]
   },
   {
+   "id": "006b21c208dc7c33",
+   "titolo": "Roundhill Investments Launches Quantum Computing ETF (QC)",
+   "punteggio": 2.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T14:47:00+00:00",
+   "link": [
+    {
+     "titolo": "Roundhill Investments Launches Quantum Computing ETF (QC)",
+     "url": "https://www.prnewswire.com/news-releases/roundhill-investments-launches-quantum-computing-etf-qc-302961994.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6aade23dea61c1c7",
+   "titolo": "Runner Mike Humphreys gives first statement after Colombia crash",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Runner Mike Humphreys gives first statement after Colombia crash",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b7a587d62be59b40",
    "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -596,7 +1227,7 @@
   {
    "id": "824c99e9b0d3844a",
    "titolo": "Nasdaq Composite climbs 200 points in Tuesday relief-rally",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -622,7 +1253,7 @@
   {
    "id": "e6be0f29a270acaa",
    "titolo": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -639,9 +1270,30 @@
    ]
   },
   {
+   "id": "52f48db554ee1228",
+   "titolo": "Study Links Local Political Leanings to Chinese Acquisition Outcomes in the U.S.",
+   "punteggio": 2.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-09T14:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Study Links Local Political Leanings to Chinese Acquisition Outcomes in the U.S.",
+     "url": "https://www.prnewswire.com/news-releases/study-links-local-political-leanings-to-chinese-acquisition-outcomes-in-the-us-302962117.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "78fa8fa35091018d",
    "titolo": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "punteggio": 3.5,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -658,35 +1310,9 @@
    ]
   },
   {
-   "id": "2c027415faea0b3d",
-   "titolo": "Stocks rebound as tech sell-off pauses ahead of Fed",
-   "punteggio": 3.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Stocks rebound as tech sell-off pauses ahead of Fed",
-     "url": "https://www.standard.net.au/story/9405318/stocks-rebound-as-tech-sell-off-pauses-ahead-of-fed/",
-     "fonte": "standard.net.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Stocks rebound as tech sell-off pauses ahead of Fed",
-     "url": "https://www.juneesoutherncross.com.au/story/9405318/stocks-rebound-as-tech-sell-off-pauses-ahead-of-fed/",
-     "fonte": "juneesoutherncross.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "8f6b477dd7389bbf",
    "titolo": "Bitcoin ETFs Draw $632M After $7.8B Outflow Streak",
-   "punteggio": 3.0,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -705,7 +1331,7 @@
   {
    "id": "3a74a0b2bc4ee52c",
    "titolo": "Eightco Holdings (NASDAQ: ORBS) gibt erweiterte strategische Zusammenarbeit mit ARK Capital Investments bekannt",
-   "punteggio": 2.8,
+   "punteggio": 2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -726,7 +1352,7 @@
   {
    "id": "c4dee9cf32c67754",
    "titolo": "US major indices gained in two-way trade and the curve flattened on the eve of the FOMC - Newsquawk Daily Asia-Pac Market Open",
-   "punteggio": 2.8,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -745,7 +1371,7 @@
   {
    "id": "084540d44dbe6f6e",
    "titolo": "Stocks gain and bonds flatten ahead of FOMC  - Newsquawk US Market Wrap",
-   "punteggio": 2.8,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -764,7 +1390,7 @@
   {
    "id": "7fd16baf86016491",
    "titolo": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal",
-   "punteggio": 2.8,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -788,9 +1414,28 @@
    ]
   },
   {
+   "id": "77cb2c69af0df3e7",
+   "titolo": "Rivian releasing Tesla-like hands-free driving capabilities",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Rivian releasing Tesla-like hands-free driving capabilities",
+     "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "97d4a87db5b0c7d7",
    "titolo": "Eightco Holdings (NASDAQ: ORBS) anuncia una colaboración estratégica ampliada con ARK Capital Investments",
-   "punteggio": 2.6,
+   "punteggio": 1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -811,7 +1456,7 @@
   {
    "id": "52e11dcd03cc296b",
    "titolo": "Gold, silver prices today, 9 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 2.6,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -830,7 +1475,7 @@
   {
    "id": "8f52849c093256dd",
    "titolo": "Gold prices in Pakistan today: Latest per tola, 10-gram rates on 9 December 2026",
-   "punteggio": 2.6,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -843,536 +1488,6 @@
      "fonte": "pakobserver.net",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c06b6aec34091212",
-   "titolo": "Gold flat as markets await Fed - Shafaqna English | International Shia News & Fatwas",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold flat as markets await Fed - Shafaqna English | International Shia News & Fatwas",
-     "url": "https://en.shafaqna.com/498177/gold-flat-as-markets-await-fed/",
-     "fonte": "shafaqna.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "52755c80363c902a",
-   "titolo": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e098225b47487110",
-   "titolo": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here's How Many Shares You'd Need to Earn $1,000 a Year in Dividends.",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here's How Many Shares You'd Need to Earn $1,000 a Year in Dividends.",
-     "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b0a870c95e44cdd8",
-   "titolo": "Weak US jobs, stubborn inflation: Could the Fed's policy dilemma offer gold a lifeline?",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Weak US jobs, stubborn inflation: Could the Fed's policy dilemma offer gold a lifeline?",
-     "url": "https://www.businesstoday.in/personal-finance/story/weak-us-jobs-stubborn-inflation-could-the-feds-policy-dilemma-offer-gold-a-lifeline-571964-2026-12-08",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5242ec73b0a92004",
-   "titolo": "Ethereum Foundation Declares War Mode on Quantum Threats",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Ethereum Foundation Declares War Mode on Quantum Threats",
-     "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4ee8b9770d6959dd",
-   "titolo": "Carbon emissions hit record high last year, new data shows",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Carbon emissions hit record high last year, new data shows",
-     "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a6fc7b6ec7e783e8",
-   "titolo": "Amazon's Warehouse Robots Create New Jobs, but Not for Everyone",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Amazon's Warehouse Robots Create New Jobs, but Not for Everyone",
-     "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e6f53bc21efb57f2",
-   "titolo": "Dow Gains 318, Nasdaq Adds 200, S&P 500 Rises 35",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Dow Gains 318, Nasdaq Adds 200, S&P 500 Rises 35",
-     "url": "https://tvnewscheck.com/business/article/dow-gains-318-nasdaq-adds-200-sp-500-rises-35/",
-     "fonte": "tvnewscheck.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7ce4c578c45eff67",
-   "titolo": "Tesla's stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla's stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-     "url": "https://www.morningstar.com/news/marketwatch/20261208329/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says",
-     "fonte": "morningstar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "68e40d5c03702214",
-   "titolo": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T23:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus",
-     "url": "http://www.kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ed008d9299010499",
-   "titolo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d36a6c25f9632309",
-   "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump aide emailed Fed board members demand for interest-rate cuts",
-     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e30f147131d91e21",
-   "titolo": "Can AI Break Bitcoin? What the Sell-Off Below $50,000 Tells Us",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Can AI Break Bitcoin? What the Sell-Off Below $50,000 Tells Us",
-     "url": "https://www.markets.com/education-centre/can-ai-break-bitcoin",
-     "fonte": "markets.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "77bff9e81cf98a02",
-   "titolo": "All Eyes On Interest Rates As The Fed Begins Its December Meetings",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "All Eyes On Interest Rates As The Fed Begins Its December Meetings",
-     "url": "https://1190talkradio.iheart.com/content/2026-12-07-all-eyes-on-interest-rates-as-the-fed-begins-its-december-meetings/",
-     "fonte": "iheart.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bd962445431d2019",
-   "titolo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-08T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-     "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fcd93e7dc83782eb",
-   "titolo": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
-     "url": "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "05510f39753cd0f1",
-   "titolo": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
-     "url": "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b53bdc9ca5e7e5ba",
-   "titolo": "Realtor.com® Reveals the Top Housing Markets for 2027",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Realtor.com® Reveals the Top Housing Markets for 2027",
-     "url": "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f0d97940288dfa49",
-   "titolo": "In a tough year for housing, Americans opened their doors to each other",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "In a tough year for housing, Americans opened their doors to each other",
-     "url": "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "50802d9be833b837",
-   "titolo": "Start einer Tranche in Höhe von 250 Millionen Euro im Rahmen des Aktienrückkaufprogramms",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T10:08:00+00:00",
-   "link": [
-    {
-     "titolo": "Start einer Tranche in Höhe von 250 Millionen Euro im Rahmen des Aktienrückkaufprogramms",
-     "url": "https://www.prnewswire.com/news-releases/start-einer-tranche-in-hohe-von-250-millionen-euro-im-rahmen-des-aktienruckkaufprogramms-302961866.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b59fdc6bc12779ef",
-   "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
-     "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960711.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
-     "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960695.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "903fb8baacd056e8",
-   "titolo": "Da Unternehmen in Europa und den USA grenzüberschreitend Mitarbeiter einstellen, um Qualifikationslücken zu schließen, startet Remotepass mit einem einzigen Versprechen neu",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Da Unternehmen in Europa und den USA grenzüberschreitend Mitarbeiter einstellen, um Qualifikationslücken zu schließen, startet Remotepass mit einem einzigen Versprechen neu",
-     "url": "https://www.prnewswire.com/news-releases/da-unternehmen-in-europa-und-den-usa-grenzuberschreitend-mitarbeiter-einstellen-um-qualifikationslucken-zu-schlieWen-startet-remotepass-mit-einem-einzigen-versprechen-neu-302961113.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e89478683ba79edf",
-   "titolo": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T09:58:00+00:00",
-   "link": [
-    {
-     "titolo": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
-     "url": "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "17ef5eae45119a77",
-   "titolo": "MEDDICC Launches New Masterclass: Takes MEDDPICC Past the Close, Into Onboarding, Renewal and Expansion",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T09:47:00+00:00",
-   "link": [
-    {
-     "titolo": "MEDDICC Launches New Masterclass: Takes MEDDPICC Past the Close, Into Onboarding, Renewal and Expansion",
-     "url": "https://www.prnewswire.com/news-releases/meddicc-launches-new-masterclass-takes-meddpicc-past-the-close-into-onboarding-renewal-and-expansion-302961844.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "cfea6bdfe6de0fca",
-   "titolo": "Jordan Kuwait Bank Group Publishes Its First Climate Report for 2025, Strengthening Its Climate Action",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T09:32:00+00:00",
-   "link": [
-    {
-     "titolo": "Jordan Kuwait Bank Group Publishes Its First Climate Report for 2025, Strengthening Its Climate Action",
-     "url": "https://www.prnewswire.com/news-releases/jordan-kuwait-bank-group-publishes-its-first-climate-report-for-2025-strengthening-its-climate-action-302961828.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "60b70b2a34eceada",
-   "titolo": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-09T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "FARMMI Subsidiary Signs Construction Materials Delivery Cooperation Agreement, Expanding Its Logistics Services into the Construction Materials Sector",
-     "url": "https://www.prnewswire.com/news-releases/farmmi-subsidiary-signs-construction-materials-delivery-cooperation-agreement-expanding-its-logistics-services-into-the-construction-materials-sector-302961690.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
