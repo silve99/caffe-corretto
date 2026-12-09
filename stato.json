@@ -1,5 +1,5 @@
 {
- "eseguito": "2026-12-08T13:24:58.829728+00:00",
+ "eseguito": "2026-12-09T00:01:35.385907+00:00",
  "fonti": {
   "fed": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "ansa": {
    "ok": true,
-   "voci": 40
+   "voci": 28
   },
   "sole24ore": {
    "ok": true,
@@ -27,13 +27,15 @@
   },
   "gdelt": {
    "ok": true,
-   "voci": 0
+   "voci": 19
   },
   "gdelt-traduzioni": {
    "ok": true,
    "voci": 0
   }
  },
- "nuove_notizie": 6,
- "errori_mercati": []
+ "nuove_notizie": 136,
+ "errori_mercati": [
+  "bce: HTTP Error 503: Service Temporarily Unavailable"
+ ]
 }
