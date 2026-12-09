@@ -814,6 +814,31 @@
       "id": "trattamento-minimo",
       "termine": "Trattamento minimo",
       "spiegazione": "Importo mensile di riferimento delle pensioni INPS, aggiornato ogni anno: serve a integrare le pensioni più basse e a fissare le fasce di rivalutazione."
+    },
+    {
+      "id": "sec",
+      "termine": "SEC",
+      "spiegazione": "Securities and Exchange Commission: l'autorità degli Stati Uniti che vigila sulla Borsa e sui prodotti finanziari, simile alla Consob italiana."
+    },
+    {
+      "id": "priips",
+      "termine": "PRIIPs",
+      "spiegazione": "Regole europee sui prodotti d'investimento venduti ai piccoli risparmiatori: tra l'altro obbligano a consegnare il KID, il documento informativo standard."
+    },
+    {
+      "id": "custode",
+      "termine": "Custode",
+      "spiegazione": "Società specializzata che conserva i beni di un fondo o di un ETP, per esempio titoli, oro o criptovalute, tenendoli separati dai propri."
+    },
+    {
+      "id": "mifid",
+      "termine": "MiFID",
+      "spiegazione": "Le regole europee sui servizi d'investimento: stabiliscono come banche e broker devono informare e tutelare chi investe."
+    },
+    {
+      "id": "opas",
+      "termine": "OPAS",
+      "spiegazione": "Offerta pubblica di acquisto e scambio: chi vuole comprare una società quotata offre agli azionisti in parte contanti e in parte azioni proprie."
     }
   ]
 }
