@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-09T04:17:46.784015+00:00",
+ "aggiornato": "2026-12-09T04:22:54.208391+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 173,
+ "notizie_considerate": 176,
  "gruppi": [
   {
    "id": "68fc0b619f336d89",
@@ -49,6 +49,25 @@
    ]
   },
   {
+   "id": "a431a95b0718206e",
+   "titolo": "Trump Renews Rate-Cut Push as Markets Price 97.9% Fed Hike",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump Renews Rate-Cut Push as Markets Price 97.9% Fed Hike",
+     "url": "https://econotimes.com/Trump-Renews-Rate-Cut-Push-as-Markets-Price-97-9-Fed-Hike-1784778",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6db220218f175a6e",
    "titolo": "Gold, silver rates today, 9 December: Can MCX gold price hit  ₹1.50 lakh, silver price  ₹2 lakh after US Fed meeting?",
    "punteggio": 7.0,
@@ -85,6 +104,25 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "496112e2d85a12dd",
+   "titolo": "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorrow. Here's What Volcker's Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorrow. Here's What Volcker's Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+     "url": "https://247wallst.com/investing/2026/12/08/kevin-warshs-longtime-partner-stanley-druckenmiller-said-paul-volckers-rate-hikes-gave-america-20-years-of-prosperity-the-fed-is-set-to-raise-rates-tomorrow-heres-what-volckers-hikes-did/",
+     "fonte": "247wallst.com",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
@@ -225,6 +263,25 @@
      "titolo": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
      "url": "http://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
      "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b7a587d62be59b40",
+   "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+     "url": "https://coast1009.com/uncategorized/wall-street-follows-global-markets-higher-early-tuesday-after-two-day-ai-sell-off/",
+     "fonte": "coast1009.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -837,7 +894,7 @@
   {
    "id": "ac8809f541064929",
    "titolo": "Controller Malia M. Cohen Launches California Chief Financial Officer Public Finance Academy (CFO Academy)",
-   "punteggio": 0.6,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -940,7 +997,7 @@
   {
    "id": "29fcbd99e6ec4ad5",
    "titolo": "Life and Business Partners Jenn Kessel-White and Lauren Lucas Bring Central Ohio to National Television in Closing Columbus",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -973,27 +1030,6 @@
     {
      "titolo": "Canton Strategic Holdings Issues Statement on Post-Quantum Cryptographic Signing on the Canton Network",
      "url": "https://www.prnewswire.com/news-releases/canton-strategic-holdings-issues-statement-on-post-quantum-cryptographic-signing-on-the-canton-network-302961174.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f59f8590b4a11943",
-   "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T13:05:00+00:00",
-   "link": [
-    {
-     "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
-     "url": "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1036,6 +1072,27 @@
     {
      "titolo": "Korn Ferry abre su sede en Abu Dabi en ADGM",
      "url": "https://www.prnewswire.com/news-releases/korn-ferry-abre-su-sede-en-abu-dabi-en-adgm-302961157.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f59f8590b4a11943",
+   "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-08T13:05:00+00:00",
+   "link": [
+    {
+     "titolo": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
+     "url": "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1202,69 +1259,6 @@
     {
      "titolo": "IRG Mexico Acquires 258,406-Square-Foot Manufacturing Facility in Chihuahua",
      "url": "https://www.prnewswire.com/news-releases/irg-mexico-acquires-258-406-square-foot-manufacturing-facility-in-chihuahua-302961087.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c8007208d8aa20b3",
-   "titolo": "Runway Growth Capital Welcomes Anna Williamson as Vice President of Investor Relations",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Runway Growth Capital Welcomes Anna Williamson as Vice President of Investor Relations",
-     "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-welcomes-anna-williamson-as-vice-president-of-investor-relations-302960875.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0dee49a9e5e95464",
-   "titolo": "138th Common Stock Monthly Dividend Increase Declared by Realty Income",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "138th Common Stock Monthly Dividend Increase Declared by Realty Income",
-     "url": "https://www.prnewswire.com/news-releases/138th-common-stock-monthly-dividend-increase-declared-by-realty-income-302961057.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3f82202e27fa7ce2",
-   "titolo": "SEI Declares Dividend of $0.56 per Share",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-08T21:01:00+00:00",
-   "link": [
-    {
-     "titolo": "SEI Declares Dividend of $0.56 per Share",
-     "url": "https://www.prnewswire.com/news-releases/sei-declares-dividend-of-0-56-per-share-302961061.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
