@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-10T15:57:41.461561+00:00",
+ "aggiornato": "2026-12-10T16:58:07.000642+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 369,
+ "notizie_considerate": 350,
  "gruppi": [
   {
    "id": "0ff6c452eeb2efc6",
    "titolo": "US Fed raises interest rates by 25 bps to 4-4.25 per cent, says inflation remains elevated",
-   "punteggio": 16.1,
+   "punteggio": 15.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -60,7 +60,7 @@
   {
    "id": "c4a7788c61a9c1aa",
    "titolo": "Trump slams Fed rate hike, says",
-   "punteggio": 14.7,
+   "punteggio": 14.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -154,9 +154,56 @@
    ]
   },
   {
+   "id": "807e63483034920d",
+   "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+   "punteggio": 14.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "https://www.journalgazette.net/business/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/article_26267610-4526-5b94-8ab0-f6af1044271c.html",
+     "fonte": "journalgazette.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Inflation Stayed High Last Month Even As Gas Prices Fell, Presenting A Challenge For Fed – 710am KURV",
+     "url": "https://www.kurv.com/inflation-stayed-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/",
+     "fonte": "kurv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "https://www.ksat.com/business/2026/12/10/inflation-likely-stayed-high-last-month-even-as-gas-prices-fell/",
+     "fonte": "ksat.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "https://www.telegraphherald.com/news/national_world/article_32a5cbb5-8ec8-551c-82d2-9cd6cd2fd266.html",
+     "fonte": "telegraphherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "http://www.reflector.com/news/national/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/article_e11a5c8a-c69d-55bc-afd6-492c6aff79da.html",
+     "fonte": "reflector.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8b635013bc31b7a0",
    "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-   "punteggio": 13.7,
+   "punteggio": 13.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 18,
@@ -250,9 +297,56 @@
    ]
   },
   {
+   "id": "7c3e2e6551b25005",
+   "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "punteggio": 13.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+     "url": "https://www.mtpr.org/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+     "fonte": "mtpr.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+     "url": "https://www.wshu.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+     "fonte": "wshu.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
+     "fonte": "laist.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
+     "fonte": "asiaone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://www.eldoradonews.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals/",
+     "fonte": "eldoradonews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9d23cd2ab8be6936",
    "titolo": "U.S. stocks volatile but end flat to slightly higher on FOMC interest rates move",
-   "punteggio": 13.1,
+   "punteggio": 12.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -299,7 +393,7 @@
   {
    "id": "34b17aaf7e368061",
    "titolo": "Update: U.S. Fed hikes interest rate to tame persistent inflation",
-   "punteggio": 13.1,
+   "punteggio": 12.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -367,7 +461,7 @@
   {
    "id": "2ad2573798681a18",
    "titolo": "Fed Raises Rates to 4.25%: What It Means for Your Money",
-   "punteggio": 13.1,
+   "punteggio": 12.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -419,54 +513,19 @@
    ]
   },
   {
-   "id": "f385f3157407835e",
-   "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-   "punteggio": 13.0,
-   "verificata": true,
+   "id": "56b2d24038bd5b52",
+   "titolo": "Kevin Warsh pushes back against Donald Trump's rate-cut demands as the Federal Reserve warns \"inflation is too high\" and signals further increases",
+   "punteggio": 12.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 6,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
    "link": [
     {
-     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-     "url": "https://www.orlandosentinel.com/2026/12/09/trump-federal-reserve-interest-rates/",
-     "fonte": "orlandosentinel.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-     "url": "https://www.dailyherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
-     "fonte": "dailyherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-     "url": "https://www.thenewsherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
-     "fonte": "thenewsherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-     "url": "https://www.thereporteronline.com/2026/12/09/trump-federal-reserve-interest-rates/",
-     "fonte": "thereporteronline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump Pressures The Federal Reserve To Lower Interest Rates Ahead Of Its Meeting – 710am KURV",
-     "url": "https://www.kurv.com/trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting/",
-     "fonte": "kurv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-     "url": "https://www.thetimes-tribune.com/2026/12/09/trump-federal-reserve-interest-rates/",
-     "fonte": "thetimes-tribune.com",
+     "titolo": "Kevin Warsh pushes back against Donald Trump's rate-cut demands as the Federal Reserve warns \"inflation is too high\" and signals further increases",
+     "url": "https://www.aol.com/articles/kevin-warsh-pushes-back-against-155544000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -475,7 +534,7 @@
   {
    "id": "5a24bb5ec95cc75d",
    "titolo": "Fed Chair Warsh says he didn't get Trump email, but his colleagues did",
-   "punteggio": 12.0,
+   "punteggio": 11.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -522,7 +581,7 @@
   {
    "id": "57dfa2d1384664c5",
    "titolo": "Federal Reserve issues FOMC statement",
-   "punteggio": 11.8,
+   "punteggio": 11.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -543,7 +602,7 @@
   {
    "id": "6602629b277204a4",
    "titolo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "punteggio": 11.8,
+   "punteggio": 11.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -562,40 +621,19 @@
    ]
   },
   {
-   "id": "76ce809c86de77fb",
-   "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "id": "14ec0857c339516a",
+   "titolo": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
    "punteggio": 11.0,
-   "verificata": true,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 4,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
    "link": [
     {
-     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-     "url": "https://www.wshu.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-     "fonte": "wshu.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
-     "fonte": "laist.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
-     "fonte": "asiaone.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://www.eldoradonews.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals/",
-     "fonte": "eldoradonews.com",
+     "titolo": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
+     "url": "https://www.fool.com/investing/2026/12/10/the-fed-just-hiked-rates-again-here-s-the-potential-impact-of-higher-interest-rates-on-bitcoin-ethereum-and-solana/?source=iedfolrf0000001",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -604,7 +642,7 @@
   {
    "id": "bf2fef6e904d8f2a",
    "titolo": "Fed rate hike will hit those with credit card debt hardest",
-   "punteggio": 11.0,
+   "punteggio": 10.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -637,10 +675,10 @@
   {
    "id": "61c84ab8eef558f2",
    "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-   "punteggio": 11.0,
+   "punteggio": 10.8,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 14,
+   "fonti_distinte": 8,
    "categorie": [],
    "ultima_ora": "2026-12-09T15:00:00+00:00",
    "link": [
@@ -699,74 +737,13 @@
      "fonte": "iheart.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-     "url": "https://woc1420.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-     "fonte": "iheart.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-     "url": "https://wwnc.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-     "fonte": "iheart.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-     "url": "https://talkradio1080.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-     "fonte": "iheart.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-     "url": "https://wiba.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-     "fonte": "iheart.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fc568531201bb5ae",
-   "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-   "punteggio": 10.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T15:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-     "url": "https://www.ksat.com/business/2026/12/10/inflation-likely-stayed-high-last-month-even-as-gas-prices-fell/",
-     "fonte": "ksat.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-     "url": "https://www.telegraphherald.com/news/national_world/article_32a5cbb5-8ec8-551c-82d2-9cd6cd2fd266.html",
-     "fonte": "telegraphherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-     "url": "http://www.reflector.com/news/national/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/article_e11a5c8a-c69d-55bc-afd6-492c6aff79da.html",
-     "fonte": "reflector.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "b0233ac15b7b8535",
    "titolo": "What's Next for Mortgage Rates in 2027 After Latest Fed Hike? | National",
-   "punteggio": 9.7,
+   "punteggio": 9.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -804,9 +781,28 @@
    ]
   },
   {
+   "id": "a3b072db111ef430",
+   "titolo": "The Fed Tackles Inflation With Higher Interest Rates",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The Fed Tackles Inflation With Higher Interest Rates",
+     "url": "https://patriotpost.us/articles/1003457-the-fed-tackles-inflation-with-higher-interest-rates",
+     "fonte": "patriotpost.us",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "680ad4d13d617ab6",
    "titolo": "Why are Dow S&P 500 and Nasdaq falling today: Why US stock market crashes today? Dow drops 502 points as Fed signals two more rate hikes, while S&P 500 slips and Nasdaq climbs on Broadcom's big earnings surge",
-   "punteggio": 9.0,
+   "punteggio": 8.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -823,40 +819,116 @@
    ]
   },
   {
-   "id": "810a4897ae523438",
-   "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
+   "id": "5e7aa5e9d89ee968",
+   "titolo": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+     "url": "https://www.wthitv.com:443/2026/12/10/inflation-stayed-high-last-month-even-gas-prices-eased-keeping-federal-reserve-alert/",
+     "fonte": "wthitv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f2d2d1a24182a119",
+   "titolo": "US futures sink and global stocks are mixed after the Fed hikes rates",
    "punteggio": 8.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 4,
+   "fonti_distinte": 2,
    "categorie": [],
-   "ultima_ora": "2026-12-09T14:45:00+00:00",
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
    "link": [
     {
-     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
-     "url": "https://www.thereporteronline.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
-     "fonte": "thereporteronline.com",
+     "titolo": "US futures sink and global stocks are mixed after the Fed hikes rates",
+     "url": "https://krmg.com/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/",
+     "fonte": "krmg.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike from the Fed",
-     "url": "https://www.sandiegouniontribune.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
-     "fonte": "sandiegouniontribune.com",
+     "titolo": "U.S. stocks close mixed as Fed hikes rates-Xinhua",
+     "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html",
+     "fonte": "english.news.cn",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "15d53e70d8d84d95",
+   "titolo": "S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street",
+     "url": "https://www.moneycontrol.com/news/markets/global-markets/us-stocks-fall-as-fed-bets-ai-jitters-rattle-trading-14101201.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b3e71ac7b5c3ba64",
+   "titolo": "Fed Interest Rate Hike: 7 Surprising Revelations About the Decision",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed Interest Rate Hike: 7 Surprising Revelations About the Decision",
+     "url": "https://www.oyetimes.com/business/economy/415576-fed-interest-rate-hike",
+     "fonte": "oyetimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f385f3157407835e",
+   "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+   "punteggio": 6.8,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.orlandosentinel.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "orlandosentinel.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
-     "url": "https://www.reporterherald.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
-     "fonte": "reporterherald.com",
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.dailyherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "dailyherald.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
-     "url": "https://www.thetimes-tribune.com/2026/12/09/financial-markets-interest-rates-tech-stocks/",
-     "fonte": "thetimes-tribune.com",
+     "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
+     "url": "https://www.thenewsherald.com/2026/12/09/trump-federal-reserve-interest-rates/",
+     "fonte": "thenewsherald.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -865,7 +937,7 @@
   {
    "id": "1751ee9e3a2150cf",
    "titolo": "GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below $90",
-   "punteggio": 6.6,
+   "punteggio": 6.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -882,9 +954,49 @@
    ]
   },
   {
+   "id": "4f2b8cf511b0abe6",
+   "titolo": "US Markets Subdued After Fed Signals More Aggressive Stance On Rates – 710am KURV",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "US Markets Subdued After Fed Signals More Aggressive Stance On Rates – 710am KURV",
+     "url": "https://www.kurv.com/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/",
+     "fonte": "kurv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bf080fe1dfcc52d1",
+   "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "774867be4202a7ec",
    "titolo": "Rebound on Wall Street dampened by Fed rate hike",
-   "punteggio": 6.1,
+   "punteggio": 5.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -903,7 +1015,7 @@
   {
    "id": "124375d9b75b3312",
    "titolo": "Fed closes out year with quarter-point rate hike, projects further increases",
-   "punteggio": 6.1,
+   "punteggio": 5.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -929,7 +1041,7 @@
   {
    "id": "be65dc75aa78d7bc",
    "titolo": "US inflation remains elevated at 3.7% in November, keeping Fed under pressure as food, rent costs rise",
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -948,7 +1060,7 @@
   {
    "id": "eaecf2431ce1c930",
    "titolo": "New Inflation Numbers Give Trump Fresh Ammunition in His Battle With the Fed",
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -967,7 +1079,7 @@
   {
    "id": "872f5dfd744b7d0a",
    "titolo": "Fed Raises Rates Amid Inflation Concerns",
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -984,61 +1096,9 @@
    ]
   },
   {
-   "id": "51d70332f6df5223",
-   "titolo": "Fed poised to unveil rate hike, updated policymakers' projections",
-   "punteggio": 6.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed poised to unveil rate hike, updated policymakers' projections",
-     "url": "https://www.taylorvilledailynews.com/fed-poised-to-unveil-rate-hike-updated-policymakers-projections/",
-     "fonte": "taylorvilledailynews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed poised to unveil rate hike, updated policymaker projections",
-     "url": "https://www.bemidjipioneer.com/news/national/fed-poised-to-unveil-rate-hike-updated-policymaker-projections",
-     "fonte": "bemidjipioneer.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed poised to unveil rate hike, updated policymaker projections",
-     "url": "https://www.omanobserver.om/article/1200900/business/markets/fed-poised-to-unveil-rate-hike-updated-policymaker-projections",
-     "fonte": "omanobserver.om",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "18eb63a9b7dfc04b",
-   "titolo": "Bitcoin Rockets Nearly 5% Toward $50,000 as ETF Cash Returns, Wiping Out Most of Weekend Crash Before Fed Call",
-   "punteggio": 6.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin Rockets Nearly 5% Toward $50,000 as ETF Cash Returns, Wiping Out Most of Weekend Crash Before Fed Call",
-     "url": "https://www.ibtimes.com.au/bitcoin-nears-50000-etf-inflows-fuel-recovery-1880147",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "003c235f92c7d01b",
    "titolo": "Federal Reserve Increases Interest Rates, Trump Airs his Frustrations",
-   "punteggio": 5.6,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1057,7 +1117,7 @@
   {
    "id": "01917b93c97afe6d",
    "titolo": "Stock Market Today Live Updates: Sensex, Nifty eye muted start after Fed rate hike; crude oil, rupee in focus",
-   "punteggio": 5.6,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1076,7 +1136,7 @@
   {
    "id": "c57a633522893fcd",
    "titolo": "Federal Reserve raises interest rates for 2nd time in 2026, signals further hikes next year",
-   "punteggio": 5.6,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1093,9 +1153,28 @@
    ]
   },
   {
+   "id": "1d479d888eb82f32",
+   "titolo": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
+     "url": "https://fortune.com/2026/12/10/kevin-warsh-housing-market-american-dream-wrong-direction/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6877ec67d5fa6f1c",
    "titolo": "Fed alza i tassi e prevede altre strette, Warsh minimizza su Casa Bianca",
-   "punteggio": 5.0,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1112,28 +1191,9 @@
    ]
   },
   {
-   "id": "52fdc12fc4765678",
-   "titolo": "Gold Edges Up to $3,781 as Traders Brace for Fed Rate Hike, but Metal Still Sits Far Below January Record High",
-   "punteggio": 5.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Edges Up to $3,781 as Traders Brace for Fed Rate Hike, but Metal Still Sits Far Below January Record High",
-     "url": "https://www.ibtimes.com.au/gold-prices-fed-rate-decision-treasury-yields-dollar-1880145",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d0b7fabc54262fd8",
    "titolo": "Gold and silver rally despite rate hike",
-   "punteggio": 4.7,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1152,7 +1212,7 @@
   {
    "id": "e918cf3c82f005dc",
    "titolo": "Gold, Silver Prices Today Live Updates: Gold slips 2% on Fed rate outlook;Check city-wise rates",
-   "punteggio": 4.6,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1171,7 +1231,7 @@
   {
    "id": "a4bfd86e0c843aa6",
    "titolo": "Gold turns negative as Fed hikes rates, signals more increases in 2027",
-   "punteggio": 4.6,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1190,7 +1250,7 @@
   {
    "id": "173bacfdd580434d",
    "titolo": "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-   "punteggio": 4.6,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1209,7 +1269,7 @@
   {
    "id": "e445c3f9b52f633e",
    "titolo": "Indian shares may open marginally lower after Fed rate hike",
-   "punteggio": 4.6,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1228,7 +1288,7 @@
   {
    "id": "2eaaa42202576ecc",
    "titolo": "Explained: What US Fed's latest rate hike and two more in 2027 mean for Indian stock markets",
-   "punteggio": 4.6,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1245,9 +1305,28 @@
    ]
   },
   {
+   "id": "fad0d96c8d0351c1",
+   "titolo": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027?",
+     "url": "https://www.fool.com/investing/2026/12/10/with-spacex-merger-talks-over-is-tesla-stock-more-likely-to-hit-usd500-or-usd300-in-2027/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e9748943de1c5514",
    "titolo": "Frank Elderson: Interview with Milano Finanza",
-   "punteggio": 4.2,
+   "punteggio": 4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1268,7 +1347,7 @@
   {
    "id": "59358d3ff03cb3da",
    "titolo": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
-   "punteggio": 4.1,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1287,7 +1366,7 @@
   {
    "id": "3fb4a6c5418b4d7c",
    "titolo": "How the Fed's rate hike could affect your credit card bill",
-   "punteggio": 4.1,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1306,7 +1385,7 @@
   {
    "id": "b41da4a15df79820",
    "titolo": "Gold Silver Rate Today Live: Gold steady ahead of Fed decision as investors await rate outlook, US inflation data",
-   "punteggio": 4.1,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1325,7 +1404,7 @@
   {
    "id": "3ac343e27438bfe7",
    "titolo": "Gold falls Rs 1,500 per 10 grams in Delhi; silver drops Rs 2,400 as investors assess US Fed rate outlook",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1344,7 +1423,7 @@
   {
    "id": "13f1bb5a94e5ea64",
    "titolo": "A Fed rate hike will impact credit card users, but you can get proactive about it",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1363,7 +1442,7 @@
   {
    "id": "16f7a203992b094a",
    "titolo": "ECB's Lagarde Expresses Confidence in Measured Tightening Response",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1380,28 +1459,9 @@
    ]
   },
   {
-   "id": "5c34ca3a06e88125",
-   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://thefrontierpost.com/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation/",
-     "fonte": "thefrontierpost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "392993dc65f3c3d9",
    "titolo": "'LOWER INTEREST RATES': Trump bashes Fed. Reserve for raising interest rates",
-   "punteggio": 3.7,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1420,7 +1480,7 @@
   {
    "id": "75d476b0270a25ab",
    "titolo": "Butterfield Adjusts Rates Following Fed Increase",
-   "punteggio": 3.6,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1439,7 +1499,7 @@
   {
    "id": "7bb5e278a09cb04b",
    "titolo": "US Fed hikes interest rates by 25 bps to 4-4.25% despite Trump's calls for cuts; signals more hikes in 2027",
-   "punteggio": 3.6,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1458,7 +1518,7 @@
   {
    "id": "0d75ded0c35154fe",
    "titolo": "Fed Raises Rates to 4% to 4.25% as Warsh Keeps Hawkish Stance",
-   "punteggio": 3.6,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1477,7 +1537,7 @@
   {
    "id": "c492b46e7be1200a",
    "titolo": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -1503,7 +1563,7 @@
   {
    "id": "f7e8a22ac228d24f",
    "titolo": "Fed's Warsh Stays Hawkish as Inflation Outlook Improves",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1522,7 +1582,7 @@
   {
    "id": "7f28e4ef1ef27709",
    "titolo": "US Fed raises interest rates by a quarter-point - The Business Times",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1541,7 +1601,7 @@
   {
    "id": "eb4d3124870d288c",
    "titolo": "Trump fumes after failed pressure campaign on Fed interest rates",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1558,28 +1618,9 @@
    ]
   },
   {
-   "id": "0c5405d892f488fc",
-   "titolo": "U.S. stocks close mixed as Fed hikes rates-Xinhua",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T01:00:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. stocks close mixed as Fed hikes rates-Xinhua",
-     "url": "https://english.news.cn/northamerica/20261210/94cc23840b5c4d21b2bbb9d92e6a2346/c.html",
-     "fonte": "english.news.cn",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "5969c83c2336b91d",
    "titolo": "अमेरिका ने इस साल दूसरी बार बढ़ाईं ब्याज दरें: 0.25% बढ़ाकर 4.1% पहुंची, शेयर बाजार में गिरावट आई; 2027 में भी बढ़ाई जा सकती - US Fed Interest Rates Hike",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1598,7 +1639,7 @@
   {
    "id": "3df5aeb8b8f31cec",
    "titolo": "Trump pushes U.S. Federal Reserve to cut rates ahead of decision - National",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1609,101 +1650,6 @@
      "titolo": "Trump pushes U.S. Federal Reserve to cut rates ahead of decision - National",
      "url": "https://globalnews.ca/news/12185523/trump-federal-reserve-rate-cut/",
      "fonte": "globalnews.ca",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "28ecf5f03bde48cd",
-   "titolo": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-     "url": "https://www.news-gazette.com/news/nation-world/us-stocks-dip-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates/article_c3454009-6f7e-53ce-b0ee-0bfd50ac7327.html",
-     "fonte": "news-gazette.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "199dfe907f8452cd",
-   "titolo": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-     "url": "https://www.fool.com/investing/2026/12/09/the-fed-is-expected-to-raise-interest-rates-today-but-theres-even-worse-news-for-wall-street/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d1124367fdc732f8",
-   "titolo": "Gold rate forecast: Will prices cross $4000: Gold price today: Will the gold rate near $3,800 break $3,823 after the Fed rate hike decision, or will the Fed's 2027 signal push gold and silver lower?",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold rate forecast: Will prices cross $4000: Gold price today: Will the gold rate near $3,800 break $3,823 after the Fed rate hike decision, or will the Fed's 2027 signal push gold and silver lower?",
-     "url": "https://economictimes.indiatimes.com/world/us/gold-price-today-will-the-gold-rate-near-3800-break-3823-after-the-fed-rate-hike-decision-or-will-the-feds-2027-signal-push-gold-and-silver-lower/articleshow/136593567.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "db9f7465620fac11",
-   "titolo": "All eyes on US Federal Reserve rate decision: Will Kevin Warsh signal more hikes as inflation persists?",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "All eyes on US Federal Reserve rate decision: Will Kevin Warsh signal more hikes as inflation persists?",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/all-eyes-on-us-federal-reserve-rate-decision-will-kevin-warsh-signal-more-hikes-as-inflation-persists/articleshow/136595072.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f906ccb9f304d6dd",
-   "titolo": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-     "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-losses-on-supply-outlook-gold-gains-as-treasury-yields-retreat-14099279.html",
-     "fonte": "moneycontrol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
