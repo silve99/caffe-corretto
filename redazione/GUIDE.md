@@ -101,6 +101,7 @@ Polizze vita di ramo I: come funzionano (06/12/2026) ·
 Rating: cos'è e come si legge (07/12/2026) ·
 Volatilità: cos'è e come si misura (08/12/2026) ·
 ETF ed ETP su Bitcoin: come funzionano (09/12/2026) ·
+Wallet cripto: come si custodiscono le criptovalute (10/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -108,16 +109,15 @@ Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendim
 Prossime guide automatiche, in ordine. Dalla 7 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
 
-1. Wallet cripto: come custodire le criptovalute (cripto)
-2. Investimenti all'estero: quadro RW e IVAFE (tasse)
-3. Cos'è un'IPO, la quotazione in Borsa (azioni)
-4. Certificati di investimento: cosa sono e i rischi (azioni)
-5. Obbligazioni societarie: come funzionano (obbligazioni)
-6. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
-7. Patrimoniale: cos'è e come funziona nel mondo (basi)
-8. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
-9. Conto deposito: come funziona, libero o vincolato (risparmio)
-10. Contributi volontari INPS: come funzionano (risparmio)
+1. Investimenti all'estero: quadro RW e IVAFE (tasse)
+2. Cos'è un'IPO, la quotazione in Borsa (azioni)
+3. Certificati di investimento: cosa sono e i rischi (azioni)
+4. Obbligazioni societarie: come funzionano (obbligazioni)
+5. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
+6. Patrimoniale: cos'è e come funziona nel mondo (basi)
+7. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
+8. Conto deposito: come funziona, libero o vincolato (risparmio)
+9. Contributi volontari INPS: come funzionano (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".

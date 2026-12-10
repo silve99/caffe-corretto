@@ -839,6 +839,51 @@
       "id": "opas",
       "termine": "OPAS",
       "spiegazione": "Offerta pubblica di acquisto e scambio: chi vuole comprare una società quotata offre agli azionisti in parte contanti e in parte azioni proprie."
+    },
+    {
+      "id": "chiave-pubblica",
+      "termine": "Chiave pubblica",
+      "spiegazione": "Il codice, collegato alla chiave privata, da cui nasce l'indirizzo di un wallet. Si può mostrare a tutti: serve per ricevere criptovalute."
+    },
+    {
+      "id": "indirizzo-cripto",
+      "termine": "Indirizzo cripto",
+      "spiegazione": "La sequenza di lettere e numeri a cui si inviano le criptovalute, un po' come un IBAN. Un errore di un carattere può far perdere i fondi."
+    },
+    {
+      "id": "hot-wallet",
+      "termine": "Hot wallet",
+      "spiegazione": "Wallet collegato a internet, come un'app sul telefono o un'estensione del browser: comodo per l'uso quotidiano, ma più esposto agli attacchi."
+    },
+    {
+      "id": "cold-wallet",
+      "termine": "Cold wallet",
+      "spiegazione": "Wallet che tiene le chiavi private lontano da internet, per esempio su un dispositivo dedicato o su carta: più scomodo, ma più protetto."
+    },
+    {
+      "id": "hardware-wallet",
+      "termine": "Hardware wallet",
+      "spiegazione": "Piccolo dispositivo, simile a una chiavetta USB, che conserva le chiavi private e fa confermare le operazioni sul dispositivo stesso."
+    },
+    {
+      "id": "frase-di-recupero",
+      "termine": "Frase di recupero",
+      "spiegazione": "Sequenza di parole, di solito 12 o 24, che permette di ricostruire un wallet. Chi la conosce controlla le cripto: non va mai data a nessuno."
+    },
+    {
+      "id": "casp",
+      "termine": "CASP",
+      "spiegazione": "Prestatore di servizi per le cripto-attività: l'operatore autorizzato secondo il regolamento europeo MiCA a custodire, scambiare o vendere cripto."
+    },
+    {
+      "id": "phishing",
+      "termine": "Phishing",
+      "spiegazione": "Truffa con email, SMS o siti falsi che imitano banche o piattaforme note per rubare password, codici o dati della carta."
+    },
+    {
+      "id": "autenticazione-a-due-fattori",
+      "termine": "Autenticazione a due fattori",
+      "spiegazione": "Accesso che chiede, oltre alla password, un secondo codice, per esempio da un'app o via SMS: rende più difficile rubare un account."
     }
   ]
 }
