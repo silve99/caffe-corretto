@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-10T04:21:36.629657+00:00",
+ "aggiornato": "2026-12-10T15:57:41.461561+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 387,
+ "notizie_considerate": 369,
  "gruppi": [
   {
    "id": "0ff6c452eeb2efc6",
    "titolo": "US Fed raises interest rates by 25 bps to 4-4.25 per cent, says inflation remains elevated",
-   "punteggio": 18.4,
+   "punteggio": 16.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -60,7 +60,7 @@
   {
    "id": "c4a7788c61a9c1aa",
    "titolo": "Trump slams Fed rate hike, says",
-   "punteggio": 17.0,
+   "punteggio": 14.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -156,7 +156,7 @@
   {
    "id": "8b635013bc31b7a0",
    "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-   "punteggio": 16.0,
+   "punteggio": 13.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 18,
@@ -252,7 +252,7 @@
   {
    "id": "9d23cd2ab8be6936",
    "titolo": "U.S. stocks volatile but end flat to slightly higher on FOMC interest rates move",
-   "punteggio": 15.4,
+   "punteggio": 13.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -299,7 +299,7 @@
   {
    "id": "34b17aaf7e368061",
    "titolo": "Update: U.S. Fed hikes interest rate to tame persistent inflation",
-   "punteggio": 15.4,
+   "punteggio": 13.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -367,7 +367,7 @@
   {
    "id": "2ad2573798681a18",
    "titolo": "Fed Raises Rates to 4.25%: What It Means for Your Money",
-   "punteggio": 15.4,
+   "punteggio": 13.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -421,7 +421,7 @@
   {
    "id": "f385f3157407835e",
    "titolo": "Trump pressures Federal Reserve to lower interest rates before meeting",
-   "punteggio": 15.3,
+   "punteggio": 13.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -475,7 +475,7 @@
   {
    "id": "5a24bb5ec95cc75d",
    "titolo": "Fed Chair Warsh says he didn't get Trump email, but his colleagues did",
-   "punteggio": 14.3,
+   "punteggio": 12.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -522,7 +522,7 @@
   {
    "id": "57dfa2d1384664c5",
    "titolo": "Federal Reserve issues FOMC statement",
-   "punteggio": 14.1,
+   "punteggio": 11.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -543,7 +543,7 @@
   {
    "id": "6602629b277204a4",
    "titolo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "punteggio": 14.1,
+   "punteggio": 11.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -562,9 +562,82 @@
    ]
   },
   {
+   "id": "76ce809c86de77fb",
+   "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "punteggio": 11.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+     "url": "https://www.wshu.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+     "fonte": "wshu.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
+     "fonte": "laist.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
+     "fonte": "asiaone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+     "url": "https://www.eldoradonews.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals/",
+     "fonte": "eldoradonews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bf2fef6e904d8f2a",
+   "titolo": "Fed rate hike will hit those with credit card debt hardest",
+   "punteggio": 11.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed rate hike will hit those with credit card debt hardest",
+     "url": "https://www.kwqc.com:443/2026/12/10/fed-rate-hike-could-make-your-credit-card-debt-more-expensive-heres-what-you-can-do/",
+     "fonte": "kwqc.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed rate hike will hit those with credit card debt hardest",
+     "url": "https://www.manilatimes.net/2026/12/10/business/foreign-business/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/2487335",
+     "fonte": "manilatimes.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed rate hike will hit those with credit card debt hardest – NBC Connecticut",
+     "url": "https://www.nbcconnecticut.com/news/national-international/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/3804222/",
+     "fonte": "nbcconnecticut.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "61c84ab8eef558f2",
    "titolo": "President Reportedly Pressures Fed Over Interest Rates",
-   "punteggio": 13.3,
+   "punteggio": 11.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 14,
@@ -658,96 +731,33 @@
    ]
   },
   {
-   "id": "75de87594426c0d0",
-   "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-   "punteggio": 12.5,
+   "id": "fc568531201bb5ae",
+   "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+   "punteggio": 10.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 12,
+   "fonti_distinte": 3,
    "categorie": [],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
    "link": [
     {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.africaleader.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "africaleader.com",
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "https://www.ksat.com/business/2026/12/10/inflation-likely-stayed-high-last-month-even-as-gas-prices-fell/",
+     "fonte": "ksat.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.shanghainews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "shanghainews.net",
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "https://www.telegraphherald.com/news/national_world/article_32a5cbb5-8ec8-551c-82d2-9cd6cd2fd266.html",
+     "fonte": "telegraphherald.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.mainemirror.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "mainemirror.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.oklahomacitysun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "oklahomacitysun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.calcuttanews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "calcuttanews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.europesun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "europesun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.indiagazette.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "indiagazette.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.thailandnews.net/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "thailandnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.greekherald.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.taiwansun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "taiwansun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.haitisun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "haitisun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "India's GDP growth estimated at 7.4% in FY27, inflation remains a concern: Report",
-     "url": "http://www.iraqsun.com/news/279492694/india-gdp-growth-estimated-at-74-in-fy27-inflation-remains-a-concern-report",
-     "fonte": "iraqsun.com",
+     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
+     "url": "http://www.reflector.com/news/national/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/article_e11a5c8a-c69d-55bc-afd6-492c6aff79da.html",
+     "fonte": "reflector.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -756,7 +766,7 @@
   {
    "id": "b0233ac15b7b8535",
    "titolo": "What's Next for Mortgage Rates in 2027 After Latest Fed Hike? | National",
-   "punteggio": 12.0,
+   "punteggio": 9.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -794,82 +804,19 @@
    ]
   },
   {
-   "id": "1b092f683dda4965",
-   "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-   "punteggio": 11.5,
-   "verificata": true,
+   "id": "680ad4d13d617ab6",
+   "titolo": "Why are Dow S&P 500 and Nasdaq falling today: Why US stock market crashes today? Dow drops 502 points as Fed signals two more rate hikes, while S&P 500 slips and Nasdaq climbs on Broadcom's big earnings surge",
+   "punteggio": 9.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 10,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
    "link": [
     {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.oklahomacitysun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "oklahomacitysun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.shanghainews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "shanghainews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.africaleader.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.mainemirror.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "mainemirror.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.calcuttanews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "calcuttanews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.thailandnews.net/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "thailandnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.europesun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "europesun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.indiagazette.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "indiagazette.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.iraqsun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "iraqsun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB move to accept tokenised bonds as collateral may boost bank demand, but impact to remain limited: Fitch",
-     "url": "http://www.taiwansun.com/news/279492697/ecb-move-to-accept-tokenised-bonds-as-collateral-may-boost-bank-demand-but-impact-to-remain-limited-fitch",
-     "fonte": "taiwansun.com",
+     "titolo": "Why are Dow S&P 500 and Nasdaq falling today: Why US stock market crashes today? Dow drops 502 points as Fed signals two more rate hikes, while S&P 500 slips and Nasdaq climbs on Broadcom's big earnings surge",
+     "url": "https://economictimes.indiatimes.com/world/us/why-us-stock-market-crashes-today-dow-drops-502-points-as-fed-signals-two-more-rate-hikes-while-sp-500-slips-and-nasdaq-climbs-on-broadcoms-big-earnings-surge/articleshow/136628608.cms",
+     "fonte": "indiatimes.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -878,7 +825,7 @@
   {
    "id": "810a4897ae523438",
    "titolo": "Tech stocks under pressure again ahead of likely interest-rate hike",
-   "punteggio": 10.3,
+   "punteggio": 8.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -916,101 +863,9 @@
    ]
   },
   {
-   "id": "5c34ca3a06e88125",
-   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-   "punteggio": 10.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://thefrontierpost.com/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation/",
-     "fonte": "thefrontierpost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966",
-     "fonte": "channelnewsasia.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4be173dbe9349611",
-   "titolo": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-   "punteggio": 9.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T11:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
-     "fonte": "abcnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve Expected to Raise Interest Rates at Year's Final Meeting",
-     "url": "https://www.theepochtimes.com/business/federal-reserve-expected-to-raise-interest-rates-at-years-final-meeting-6134341",
-     "fonte": "theepochtimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "01943a1da8df1155",
-   "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-   "punteggio": 8.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
-     "fonte": "laist.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
-     "fonte": "asiaone.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://www.eldoradonews.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals/",
-     "fonte": "eldoradonews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1751ee9e3a2150cf",
    "titolo": "GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below $90",
-   "punteggio": 8.9,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1027,35 +882,9 @@
    ]
   },
   {
-   "id": "e78606c1d9989e78",
-   "titolo": "Fed rate hike will hit those with credit card debt hardest",
-   "punteggio": 8.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed rate hike will hit those with credit card debt hardest",
-     "url": "https://www.manilatimes.net/2026/12/10/business/foreign-business/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/2487335",
-     "fonte": "manilatimes.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed rate hike will hit those with credit card debt hardest – NBC Connecticut",
-     "url": "https://www.nbcconnecticut.com/news/national-international/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/3804222/",
-     "fonte": "nbcconnecticut.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "774867be4202a7ec",
    "titolo": "Rebound on Wall Street dampened by Fed rate hike",
-   "punteggio": 8.4,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1074,7 +903,7 @@
   {
    "id": "124375d9b75b3312",
    "titolo": "Fed closes out year with quarter-point rate hike, projects further increases",
-   "punteggio": 8.4,
+   "punteggio": 6.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -1098,9 +927,47 @@
    ]
   },
   {
+   "id": "be65dc75aa78d7bc",
+   "titolo": "US inflation remains elevated at 3.7% in November, keeping Fed under pressure as food, rent costs rise",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "US inflation remains elevated at 3.7% in November, keeping Fed under pressure as food, rent costs rise",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/us-inflation-holds-steady-at-37-in-november-as-housing-and-food-costs-rise-pushing-fed-towards-more-rate-hikes/articleshow/136628788.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "eaecf2431ce1c930",
+   "titolo": "New Inflation Numbers Give Trump Fresh Ammunition in His Battle With the Fed",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "New Inflation Numbers Give Trump Fresh Ammunition in His Battle With the Fed",
+     "url": "https://redstate.com/terichristoph/2026/12/10/november-inflation-report-delivers-some-good-news-for-consumers-but-theres-a-catch-n2210335",
+     "fonte": "redstate.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "872f5dfd744b7d0a",
    "titolo": "Fed Raises Rates Amid Inflation Concerns",
-   "punteggio": 8.3,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1119,7 +986,7 @@
   {
    "id": "51d70332f6df5223",
    "titolo": "Fed poised to unveil rate hike, updated policymakers' projections",
-   "punteggio": 8.3,
+   "punteggio": 6.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -1152,7 +1019,7 @@
   {
    "id": "18eb63a9b7dfc04b",
    "titolo": "Bitcoin Rockets Nearly 5% Toward $50,000 as ETF Cash Returns, Wiping Out Most of Weekend Crash Before Fed Call",
-   "punteggio": 8.3,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1171,7 +1038,7 @@
   {
    "id": "003c235f92c7d01b",
    "titolo": "Federal Reserve Increases Interest Rates, Trump Airs his Frustrations",
-   "punteggio": 7.9,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1190,7 +1057,7 @@
   {
    "id": "01917b93c97afe6d",
    "titolo": "Stock Market Today Live Updates: Sensex, Nifty eye muted start after Fed rate hike; crude oil, rupee in focus",
-   "punteggio": 7.9,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1209,7 +1076,7 @@
   {
    "id": "c57a633522893fcd",
    "titolo": "Federal Reserve raises interest rates for 2nd time in 2026, signals further hikes next year",
-   "punteggio": 7.9,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1228,7 +1095,7 @@
   {
    "id": "6877ec67d5fa6f1c",
    "titolo": "Fed alza i tassi e prevede altre strette, Warsh minimizza su Casa Bianca",
-   "punteggio": 7.3,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1247,7 +1114,7 @@
   {
    "id": "52fdc12fc4765678",
    "titolo": "Gold Edges Up to $3,781 as Traders Brace for Fed Rate Hike, but Metal Still Sits Far Below January Record High",
-   "punteggio": 7.3,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1266,7 +1133,7 @@
   {
    "id": "d0b7fabc54262fd8",
    "titolo": "Gold and silver rally despite rate hike",
-   "punteggio": 7.0,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1285,7 +1152,7 @@
   {
    "id": "e918cf3c82f005dc",
    "titolo": "Gold, Silver Prices Today Live Updates: Gold slips 2% on Fed rate outlook;Check city-wise rates",
-   "punteggio": 6.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1304,7 +1171,7 @@
   {
    "id": "a4bfd86e0c843aa6",
    "titolo": "Gold turns negative as Fed hikes rates, signals more increases in 2027",
-   "punteggio": 6.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1323,7 +1190,7 @@
   {
    "id": "173bacfdd580434d",
    "titolo": "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-   "punteggio": 6.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1342,7 +1209,7 @@
   {
    "id": "e445c3f9b52f633e",
    "titolo": "Indian shares may open marginally lower after Fed rate hike",
-   "punteggio": 6.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1361,7 +1228,7 @@
   {
    "id": "2eaaa42202576ecc",
    "titolo": "Explained: What US Fed's latest rate hike and two more in 2027 mean for Indian stock markets",
-   "punteggio": 6.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1378,9 +1245,30 @@
    ]
   },
   {
+   "id": "e9748943de1c5514",
+   "titolo": "Frank Elderson: Interview with Milano Finanza",
+   "punteggio": 4.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-10T07:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Frank Elderson: Interview with Milano Finanza",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "59358d3ff03cb3da",
    "titolo": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
-   "punteggio": 6.4,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1399,7 +1287,7 @@
   {
    "id": "3fb4a6c5418b4d7c",
    "titolo": "How the Fed's rate hike could affect your credit card bill",
-   "punteggio": 6.4,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1418,7 +1306,7 @@
   {
    "id": "b41da4a15df79820",
    "titolo": "Gold Silver Rate Today Live: Gold steady ahead of Fed decision as investors await rate outlook, US inflation data",
-   "punteggio": 6.4,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1435,9 +1323,28 @@
    ]
   },
   {
+   "id": "3ac343e27438bfe7",
+   "titolo": "Gold falls Rs 1,500 per 10 grams in Delhi; silver drops Rs 2,400 as investors assess US Fed rate outlook",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold falls Rs 1,500 per 10 grams in Delhi; silver drops Rs 2,400 as investors assess US Fed rate outlook",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-falls-rs-1-500-per-10-grams-in-delhi-silver-drops-rs-2-400-as-investors-assess-us-fed-rate-outlook-14101153.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "13f1bb5a94e5ea64",
    "titolo": "A Fed rate hike will impact credit card users, but you can get proactive about it",
-   "punteggio": 6.3,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1456,7 +1363,7 @@
   {
    "id": "16f7a203992b094a",
    "titolo": "ECB's Lagarde Expresses Confidence in Measured Tightening Response",
-   "punteggio": 6.3,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1473,9 +1380,28 @@
    ]
   },
   {
+   "id": "5c34ca3a06e88125",
+   "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-09T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US Fed expected to raise rates in battle against sustained inflation",
+     "url": "https://thefrontierpost.com/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation/",
+     "fonte": "thefrontierpost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "392993dc65f3c3d9",
    "titolo": "'LOWER INTEREST RATES': Trump bashes Fed. Reserve for raising interest rates",
-   "punteggio": 6.0,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1494,7 +1420,7 @@
   {
    "id": "75d476b0270a25ab",
    "titolo": "Butterfield Adjusts Rates Following Fed Increase",
-   "punteggio": 5.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1513,7 +1439,7 @@
   {
    "id": "7bb5e278a09cb04b",
    "titolo": "US Fed hikes interest rates by 25 bps to 4-4.25% despite Trump's calls for cuts; signals more hikes in 2027",
-   "punteggio": 5.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1532,7 +1458,7 @@
   {
    "id": "0d75ded0c35154fe",
    "titolo": "Fed Raises Rates to 4% to 4.25% as Warsh Keeps Hawkish Stance",
-   "punteggio": 5.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1549,28 +1475,9 @@
    ]
   },
   {
-   "id": "37dca16b6ea53004",
-   "titolo": "Donald Trump Reportedly Emails Federal Reserve Governors Urging Interest Rate Cuts Ahead Of Expected US Rate Hike",
-   "punteggio": 5.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Donald Trump Reportedly Emails Federal Reserve Governors Urging Interest Rate Cuts Ahead Of Expected US Rate Hike",
-     "url": "https://www.freepressjournal.in/world/donald-trump-reportedly-emails-federal-reserve-governors-urging-interest-rate-cuts-ahead-of-expected-us-rate-hike",
-     "fonte": "freepressjournal.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "c492b46e7be1200a",
    "titolo": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday",
-   "punteggio": 5.4,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -1596,7 +1503,7 @@
   {
    "id": "f7e8a22ac228d24f",
    "titolo": "Fed's Warsh Stays Hawkish as Inflation Outlook Improves",
-   "punteggio": 5.4,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1615,7 +1522,7 @@
   {
    "id": "7f28e4ef1ef27709",
    "titolo": "US Fed raises interest rates by a quarter-point - The Business Times",
-   "punteggio": 5.4,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1634,7 +1541,7 @@
   {
    "id": "eb4d3124870d288c",
    "titolo": "Trump fumes after failed pressure campaign on Fed interest rates",
-   "punteggio": 5.4,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1651,28 +1558,9 @@
    ]
   },
   {
-   "id": "35ed872dc6805f9f",
-   "titolo": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
-   "punteggio": 5.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
-     "url": "https://www.moneycontrol.com/news/business/banks/ecb-s-lagarde-says-digital-euro-accounts-will-be-capped-at-3-000-14099894.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0c5405d892f488fc",
    "titolo": "U.S. stocks close mixed as Fed hikes rates-Xinhua",
-   "punteggio": 5.3,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1691,7 +1579,7 @@
   {
    "id": "5969c83c2336b91d",
    "titolo": "अमेरिका ने इस साल दूसरी बार बढ़ाईं ब्याज दरें: 0.25% बढ़ाकर 4.1% पहुंची, शेयर बाजार में गिरावट आई; 2027 में भी बढ़ाई जा सकती - US Fed Interest Rates Hike",
-   "punteggio": 5.3,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1710,7 +1598,7 @@
   {
    "id": "3df5aeb8b8f31cec",
    "titolo": "Trump pushes U.S. Federal Reserve to cut rates ahead of decision - National",
-   "punteggio": 5.3,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1729,7 +1617,7 @@
   {
    "id": "28ecf5f03bde48cd",
    "titolo": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "punteggio": 5.3,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1748,7 +1636,7 @@
   {
    "id": "199dfe907f8452cd",
    "titolo": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-   "punteggio": 5.3,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1767,7 +1655,7 @@
   {
    "id": "d1124367fdc732f8",
    "titolo": "Gold rate forecast: Will prices cross $4000: Gold price today: Will the gold rate near $3,800 break $3,823 after the Fed rate hike decision, or will the Fed's 2027 signal push gold and silver lower?",
-   "punteggio": 5.2,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1786,7 +1674,7 @@
   {
    "id": "db9f7465620fac11",
    "titolo": "All eyes on US Federal Reserve rate decision: Will Kevin Warsh signal more hikes as inflation persists?",
-   "punteggio": 5.2,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1803,28 +1691,9 @@
    ]
   },
   {
-   "id": "68fc0b619f336d89",
-   "titolo": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "punteggio": 5.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-09T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-     "url": "https://www.timesleader.com/news/1769975/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent",
-     "fonte": "timesleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f906ccb9f304d6dd",
    "titolo": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-   "punteggio": 4.9,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
