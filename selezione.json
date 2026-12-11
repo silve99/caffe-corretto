@@ -1,101 +1,12 @@
 {
- "aggiornato": "2026-12-11T04:22:25.573726+00:00",
+ "aggiornato": "2026-12-11T08:00:09.808659+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 230,
+ "notizie_considerate": 204,
  "gruppi": [
-  {
-   "id": "c4a7788c61a9c1aa",
-   "titolo": "Trump slams Fed rate hike, says",
-   "punteggio": 12.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 11,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.tucsonpost.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "tucsonpost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.sierraleonetimes.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "sierraleonetimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.northkoreatimes.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "northkoreatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.coloradostar.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "coloradostar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.greekherald.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.britainnews.net/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "britainnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.azerbaijannews.net/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "azerbaijannews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.heraldglobe.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "heraldglobe.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.israelherald.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "israelherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.africaleader.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Trump slams Fed rate hike, says",
-     "url": "http://www.neworleanssun.com/news/279493961/trump-slams-fed-rate-hike-says-stupidity-causes-inflation-calls-for-lower-interest-rates",
-     "fonte": "neworleanssun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
   {
    "id": "31ede905209129f0",
    "titolo": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-   "punteggio": 12.0,
+   "punteggio": 11.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -114,7 +25,7 @@
   {
    "id": "807e63483034920d",
    "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-   "punteggio": 11.7,
+   "punteggio": 11.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -159,91 +70,9 @@
    ]
   },
   {
-   "id": "8b635013bc31b7a0",
-   "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-   "punteggio": 11.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 10,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.sierraleonetimes.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "sierraleonetimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.tucsonpost.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "tucsonpost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.northkoreatimes.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "northkoreatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.coloradostar.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "coloradostar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.azerbaijannews.net/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "azerbaijannews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.greekherald.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.britainnews.net/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "britainnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.africaleader.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.israelherald.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "israelherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "\"Committee will deliver price stability\": Kevin Warsh-led Fed hikes rates to 4%-4.25%; What it means for India",
-     "url": "http://www.neworleanssun.com/news/279493951/committee-will-deliver-price-stability-kevin-warsh-led-fed-hikes-rates-to-4-425-what-it-means-for-india",
-     "fonte": "neworleanssun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9d141a798c1c3a16",
    "titolo": "Wall Street fears markets' rally will be collateral damage in Fed inflation fight",
-   "punteggio": 10.0,
+   "punteggio": 9.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -262,7 +91,7 @@
   {
    "id": "56b2d24038bd5b52",
    "titolo": "Kevin Warsh pushes back against Donald Trump's rate-cut demands as the Federal Reserve warns \"inflation is too high\" and signals further increases",
-   "punteggio": 9.7,
+   "punteggio": 9.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,9 +108,28 @@
    ]
   },
   {
+   "id": "d8cdb6167660cd40",
+   "titolo": "Inflation Remains Entrenched As The Fed Raises Rates",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Inflation Remains Entrenched As The Fed Raises Rates",
+     "url": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
+     "fonte": "armstrongeconomics.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "14ec0857c339516a",
    "titolo": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-   "punteggio": 8.7,
+   "punteggio": 8.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,49 +146,9 @@
    ]
   },
   {
-   "id": "7c3e2e6551b25005",
-   "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-   "punteggio": 8.7,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 4,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-     "url": "https://www.mtpr.org/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-     "fonte": "mtpr.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-     "url": "https://www.wshu.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-     "fonte": "wshu.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
-     "fonte": "laist.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
-     "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
-     "fonte": "asiaone.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a3625b679a5c0940",
    "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-   "punteggio": 7.0,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -359,7 +167,7 @@
   {
    "id": "a3b072db111ef430",
    "titolo": "The Fed Tackles Inflation With Higher Interest Rates",
-   "punteggio": 6.7,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -378,7 +186,7 @@
   {
    "id": "680ad4d13d617ab6",
    "titolo": "Why are Dow S&P 500 and Nasdaq falling today: Why US stock market crashes today? Dow drops 502 points as Fed signals two more rate hikes, while S&P 500 slips and Nasdaq climbs on Broadcom's big earnings surge",
-   "punteggio": 6.5,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -395,35 +203,9 @@
    ]
   },
   {
-   "id": "bf2fef6e904d8f2a",
-   "titolo": "Fed rate hike will hit those with credit card debt hardest",
-   "punteggio": 6.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T15:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed rate hike will hit those with credit card debt hardest",
-     "url": "https://www.kwqc.com:443/2026/12/10/fed-rate-hike-could-make-your-credit-card-debt-more-expensive-heres-what-you-can-do/",
-     "fonte": "kwqc.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed rate hike will hit those with credit card debt hardest",
-     "url": "https://www.manilatimes.net/2026/12/10/business/foreign-business/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/2487335",
-     "fonte": "manilatimes.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "284ab0049a48f3f4",
    "titolo": "Gold and silver price today, December 11: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 6.0,
+   "punteggio": 5.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -449,7 +231,7 @@
   {
    "id": "5231ad7a48934e04",
    "titolo": "Seoul stocks sharply down amid woes over AI funding, Fed rates",
-   "punteggio": 5.9,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -466,9 +248,47 @@
    ]
   },
   {
+   "id": "1ea44e174d7404d1",
+   "titolo": "Bitcoin UTXO Consolidation Volume Reaches Record 175,000 BTC",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin UTXO Consolidation Volume Reaches Record 175,000 BTC",
+     "url": "https://econotimes.com/Bitcoin-UTXO-Consolidation-Volume-Reaches-Record-175-000-BTC-1785631",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3482a11639d1bf68",
+   "titolo": "Goldman Sachs ETF Trust Withdraws Registration Amendments for Bitcoin Income ETF",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Goldman Sachs ETF Trust Withdraws Registration Amendments for Bitcoin Income ETF",
+     "url": "https://econotimes.com/Goldman-Sachs-ETF-Trust-Withdraws-Registration-Amendments-for-Bitcoin-Income-ETF-1785623",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5e7aa5e9d89ee968",
    "titolo": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-   "punteggio": 5.7,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -487,7 +307,7 @@
   {
    "id": "15d53e70d8d84d95",
    "titolo": "S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street",
-   "punteggio": 4.7,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -504,9 +324,47 @@
    ]
   },
   {
+   "id": "d41451b3cf85c72d",
+   "titolo": "Gold Prices Plunge as Strong Dollar and Fed Rate Hikes Loom, ETRetail",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Prices Plunge as Strong Dollar and Fed Rate Hikes Loom, ETRetail",
+     "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/136642085",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5d8a3bbf2cc8e74c",
+   "titolo": "Spot gold slips to $3,650 on Fed rate expectations",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Spot gold slips to $3,650 on Fed rate expectations",
+     "url": "https://aa.com.tr/en/economy/spot-gold-slips-to-3-650-on-fed-rate-expectations/4155289",
+     "fonte": "aa.com.tr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b3e71ac7b5c3ba64",
    "titolo": "Fed Interest Rate Hike: 7 Surprising Revelations About the Decision",
-   "punteggio": 4.7,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -523,19 +381,45 @@
    ]
   },
   {
-   "id": "1751ee9e3a2150cf",
-   "titolo": "GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below $90",
-   "punteggio": 4.1,
+   "id": "7c3e2e6551b25005",
+   "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "punteggio": 3.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+     "url": "https://www.mtpr.org/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+     "fonte": "mtpr.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+     "url": "https://www.wshu.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+     "fonte": "wshu.org",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bf2fef6e904d8f2a",
+   "titolo": "Fed rate hike will hit those with credit card debt hardest",
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
+   "ultima_ora": "2026-12-10T15:45:00+00:00",
    "link": [
     {
-     "titolo": "GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below $90",
-     "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-signals-weak-start-for-sensex-nifty-after-us-fed-rate-hike-asian-markets-rally-brent-below-90-14100282.html",
-     "fonte": "moneycontrol.com",
+     "titolo": "Fed rate hike will hit those with credit card debt hardest",
+     "url": "https://www.kwqc.com:443/2026/12/10/fed-rate-hike-could-make-your-credit-card-debt-more-expensive-heres-what-you-can-do/",
+     "fonte": "kwqc.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -544,7 +428,7 @@
   {
    "id": "b68ace32d5adb3a9",
    "titolo": "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down?",
-   "punteggio": 4.0,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -563,7 +447,7 @@
   {
    "id": "0156f931fa5a3446",
    "titolo": "Asia markets routed on AI fears and rate hike worries",
-   "punteggio": 4.0,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -582,7 +466,7 @@
   {
    "id": "4f2b8cf511b0abe6",
    "titolo": "US Markets Subdued After Fed Signals More Aggressive Stance On Rates – 710am KURV",
-   "punteggio": 3.7,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -601,7 +485,7 @@
   {
    "id": "bf080fe1dfcc52d1",
    "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -622,7 +506,7 @@
   {
    "id": "f2d2d1a24182a119",
    "titolo": "US futures sink and global stocks are mixed after the Fed hikes rates",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -641,7 +525,7 @@
   {
    "id": "be65dc75aa78d7bc",
    "titolo": "US inflation remains elevated at 3.7% in November, keeping Fed under pressure as food, rent costs rise",
-   "punteggio": 3.5,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -660,7 +544,7 @@
   {
    "id": "eaecf2431ce1c930",
    "titolo": "New Inflation Numbers Give Trump Fresh Ammunition in His Battle With the Fed",
-   "punteggio": 3.5,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -677,66 +561,9 @@
    ]
   },
   {
-   "id": "003c235f92c7d01b",
-   "titolo": "Federal Reserve Increases Interest Rates, Trump Airs his Frustrations",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Increases Interest Rates, Trump Airs his Frustrations",
-     "url": "https://www.erienewsnow.com/news/washington-dc/federal-reserve-increases-interest-rates-trump-airs-his-frustrations/article_8cb01468-f201-5b95-ba79-5b31aef6fe19.html",
-     "fonte": "erienewsnow.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "01917b93c97afe6d",
-   "titolo": "Stock Market Today Live Updates: Sensex, Nifty eye muted start after Fed rate hike; crude oil, rupee in focus",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Stock Market Today Live Updates: Sensex, Nifty eye muted start after Fed rate hike; crude oil, rupee in focus",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-10-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136609603.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c57a633522893fcd",
-   "titolo": "Federal Reserve raises interest rates for 2nd time in 2026, signals further hikes next year",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve raises interest rates for 2nd time in 2026, signals further hikes next year",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/09/782769/federal-reserve-raises-interest-rates-for-2nd-time-in-2026-signals-further-hikes-next-year",
-     "fonte": "presstv.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1d479d888eb82f32",
    "titolo": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
-   "punteggio": 2.7,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -753,123 +580,9 @@
    ]
   },
   {
-   "id": "d0b7fabc54262fd8",
-   "titolo": "Gold and silver rally despite rate hike",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and silver rally despite rate hike",
-     "url": "http://www.kitco.com/opinion/2026-12-09/gold-and-silver-rally-despite-rate-hike",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e918cf3c82f005dc",
-   "titolo": "Gold, Silver Prices Today Live Updates: Gold slips 2% on Fed rate outlook;Check city-wise rates",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, Silver Prices Today Live Updates: Gold slips 2% on Fed rate outlook;Check city-wise rates",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14100303.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a4bfd86e0c843aa6",
-   "titolo": "Gold turns negative as Fed hikes rates, signals more increases in 2027",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold turns negative as Fed hikes rates, signals more increases in 2027",
-     "url": "https://www.moneycontrol.com/news/business/commodities/gold-turns-negative-as-fed-hikes-rates-signals-more-increases-in-2027-14100217.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "173bacfdd580434d",
-   "titolo": "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-     "url": "https://www.livemint.com/market/stock-market-news/fed-rate-hike-impact-on-indian-stock-market-how-will-nifty-and-bank-nifty-react-check-support-resistance-levels-11796870868097.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e445c3f9b52f633e",
-   "titolo": "Indian shares may open marginally lower after Fed rate hike",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Indian shares may open marginally lower after Fed rate hike",
-     "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-marginally-lower-after-fed-rate-hike-11796869460532.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2eaaa42202576ecc",
-   "titolo": "Explained: What US Fed's latest rate hike and two more in 2027 mean for Indian stock markets",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Explained: What US Fed's latest rate hike and two more in 2027 mean for Indian stock markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/explained-what-us-feds-latest-rate-hike-and-two-more-in-2027-mean-for-indian-stock-markets/articleshow/136609541.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4ad8ec1cfe314722",
    "titolo": "Manulife John Hancock Investments Announces Updates to ETF Platform",
-   "punteggio": 1.7,
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -890,7 +603,7 @@
   {
    "id": "fad0d96c8d0351c1",
    "titolo": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027?",
-   "punteggio": 1.7,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -909,7 +622,7 @@
   {
    "id": "e9748943de1c5514",
    "titolo": "Frank Elderson: Interview with Milano Finanza",
-   "punteggio": 1.7,
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -928,9 +641,30 @@
    ]
   },
   {
+   "id": "2d39f18fc8d20bff",
+   "titolo": "Tetragon Financial Group Limited Annual General Meeting",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T06:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Tetragon Financial Group Limited Annual General Meeting",
+     "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-annual-general-meeting-302963657.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "29bd783a9ae30f94",
    "titolo": "EastGroup Properties Announces Fourth Quarter 2026 Earnings Conference Call and Webcast",
-   "punteggio": 1.6,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -951,7 +685,7 @@
   {
    "id": "177da5feb337a2ad",
    "titolo": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
-   "punteggio": 1.6,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -970,9 +704,30 @@
    ]
   },
   {
+   "id": "477302f80b1fca6f",
+   "titolo": "Global Times: China holds Central Economic Work Conference to map out 2027 priorities",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T06:44:00+00:00",
+   "link": [
+    {
+     "titolo": "Global Times: China holds Central Economic Work Conference to map out 2027 priorities",
+     "url": "https://www.prnewswire.com/news-releases/global-times-china-holds-central-economic-work-conference-to-map-out-2027-priorities-302964239.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "3ac343e27438bfe7",
    "titolo": "Gold falls Rs 1,500 per 10 grams in Delhi; silver drops Rs 2,400 as investors assess US Fed rate outlook",
-   "punteggio": 1.5,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -989,104 +744,9 @@
    ]
   },
   {
-   "id": "392993dc65f3c3d9",
-   "titolo": "'LOWER INTEREST RATES': Trump bashes Fed. Reserve for raising interest rates",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "'LOWER INTEREST RATES': Trump bashes Fed. Reserve for raising interest rates",
-     "url": "https://www.oann.com/newsroom/lower-interest-rates-trump-bashes-fed-reserve-for-raising-interest-rates/",
-     "fonte": "oann.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b0233ac15b7b8535",
-   "titolo": "What's Next for Mortgage Rates in 2027 After Latest Fed Hike? | National",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "What's Next for Mortgage Rates in 2027 After Latest Fed Hike? | National",
-     "url": "https://www.the-messenger.com/news/national/article_1d8126f5-2be0-56d7-a31a-5b6b5f080f17.html",
-     "fonte": "the-messenger.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "75d476b0270a25ab",
-   "titolo": "Butterfield Adjusts Rates Following Fed Increase",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Butterfield Adjusts Rates Following Fed Increase",
-     "url": "https://bernews.com/2026/12/butterfield-adjusts-rates-following-fed-increase-5/",
-     "fonte": "bernews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7bb5e278a09cb04b",
-   "titolo": "US Fed hikes interest rates by 25 bps to 4-4.25% despite Trump's calls for cuts; signals more hikes in 2027",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "US Fed hikes interest rates by 25 bps to 4-4.25% despite Trump's calls for cuts; signals more hikes in 2027",
-     "url": "https://www.moneycontrol.com/news/business/markets/us-fed-hikes-interest-rates-by-25-bps-to-4-4-25-despite-trump-s-calls-for-cuts-signals-more-hikes-in-2027-14100215.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0d75ded0c35154fe",
-   "titolo": "Fed Raises Rates to 4% to 4.25% as Warsh Keeps Hawkish Stance",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed Raises Rates to 4% to 4.25% as Warsh Keeps Hawkish Stance",
-     "url": "https://econotimes.com/Fed-Raises-Rates-to-4-to-4-25-as-Warsh-Keeps-Hawkish-Stance-1785009",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "948df2bfaccf46d7",
    "titolo": "Global Asset Management Group Releases 2026 Year-to-Date Corporate and Shareholder Recap Highlighting Asset Growth, Strategic Acquisitions and OTCQB Uplisting",
-   "punteggio": 0.9,
+   "punteggio": 0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1105,9 +765,104 @@
    ]
   },
   {
+   "id": "f660086486e543a9",
+   "titolo": "Mice destroy £10k of donated toys before Christmas",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Mice destroy £10k of donated toys before Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "51885a36e9d3e799",
+   "titolo": "Indian investors pull out from domestic market as foreign capital return",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Indian investors pull out from domestic market as foreign capital return",
+     "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b3c53b3fdde57a7b",
+   "titolo": "UK economy stalled in October as consumers faced higher energy costs",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "UK economy stalled in October as consumers faced higher energy costs",
+     "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4bad4f4cd300dfbb",
+   "titolo": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+     "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9aa0207a0a8cb19d",
+   "titolo": "UK economy stagnated in October as services sector contracted – business live",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "UK economy stagnated in October as services sector contracted – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "56dbe5d6c1cdbe85",
    "titolo": "GAMG Announces Definitive Agreements for 25-Project Distributed-Energy Portfolio",
-   "punteggio": 0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1126,47 +881,9 @@
    ]
   },
   {
-   "id": "f906ccb9f304d6dd",
-   "titolo": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-     "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-losses-on-supply-outlook-gold-gains-as-treasury-yields-retreat-14099279.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2a2068110970042e",
-   "titolo": "Asian markets stage relief rally after Fed hike",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Asian markets stage relief rally after Fed hike",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a9b68c9f62c44d9b",
    "titolo": "Myefo was never going to break Australia's cost-of-living crisis – but does that mean Jim Chalmers has failed? | Australian economy",
-   "punteggio": -0.0,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1185,7 +902,7 @@
   {
    "id": "c1f6a55730c2e50d",
    "titolo": "COMUNICADO:FP Markets recibe el premio al Mejor servicio de atención al cliente en los FxScouts Forex Awards 2026",
-   "punteggio": -0.2,
+   "punteggio": -0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1206,7 +923,7 @@
   {
    "id": "fba79625db67f942",
    "titolo": "Lument Finance Trust Declares Preferred Stock Dividend",
-   "punteggio": -0.2,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1227,7 +944,7 @@
   {
    "id": "5b8fb135c96dfffa",
    "titolo": "ADSFF 2026 stellt Wasser, finanzielle Inklusion und Geschlechtergleichstellung in den Mittelpunkt nachhaltiger Investitionen",
-   "punteggio": -0.2,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1248,7 +965,7 @@
   {
    "id": "fb6a5b7cfcfaffbf",
    "titolo": "Vadovaujama „Left Lane Capital\", „Beebop\" pritraukia 20 mln. USD, kad paspartintų prisijungimą elektros tinklo ir sumažintų energijos sąskaitas",
-   "punteggio": -0.3,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1269,7 +986,7 @@
   {
    "id": "177925a7e0e204e8",
    "titolo": "OCEAN Joins the Stratum V2 Working Group and Brings SV2 Support to DATUM",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1290,7 +1007,7 @@
   {
    "id": "cc98509c4ef99546",
    "titolo": "Saul Centers Declares Quarterly Dividends",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1311,7 +1028,7 @@
   {
    "id": "376f0fd2af1cdde3",
    "titolo": "TriNet Announces Quarterly Dividend",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1332,7 +1049,7 @@
   {
    "id": "1266fef6952d4dc3",
    "titolo": "W. P. Carey Increases Quarterly Dividend to $0.960 per Share",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1353,7 +1070,7 @@
   {
    "id": "9e7f4dcfe61932a5",
    "titolo": "NYCM Insurance CEO takes Polar Plunge in Support of Special Olympics New York",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1365,6 +1082,167 @@
     {
      "titolo": "NYCM Insurance CEO takes Polar Plunge in Support of Special Olympics New York",
      "url": "https://www.prnewswire.com/news-releases/nycm-insurance-ceo-takes-polar-plunge-in-support-of-special-olympics-new-york-302963922.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "88f8bf304c8252ca",
+   "titolo": "ADGT fördert die Zahlungstechnologie eines Unternehmens aus den VAE mit Expansions- und Produktionsplänen in Abu Dhabi",
+   "punteggio": -1.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:22:00+00:00",
+   "link": [
+    {
+     "titolo": "ADGT fördert die Zahlungstechnologie eines Unternehmens aus den VAE mit Expansions- und Produktionsplänen in Abu Dhabi",
+     "url": "https://www.prnewswire.com/news-releases/adgt-fordert-die-zahlungstechnologie-eines-unternehmens-aus-den-vae-mit-expansions--und-produktionsplanen-in-abu-dhabi-302963920.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "bc7c51f548468897",
+   "titolo": "ADSFF 2026 Puts Water, Financial Inclusion and Gender Equality at the Heart of Sustainable Investment",
+   "punteggio": -1.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:18:00+00:00",
+   "link": [
+    {
+     "titolo": "ADSFF 2026 Puts Water, Financial Inclusion and Gender Equality at the Heart of Sustainable Investment",
+     "url": "https://www.prnewswire.com/news-releases/adsff-2026-puts-water-financial-inclusion-and-gender-equality-at-the-heart-of-sustainable-investment-302963919.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b28ea58ef7d76c33",
+   "titolo": "First Horizon Corporation to Announce Fourth Quarter and Full Year Financial Results on January 20, 2027",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "First Horizon Corporation to Announce Fourth Quarter and Full Year Financial Results on January 20, 2027",
+     "url": "https://www.prnewswire.com/news-releases/first-horizon-corporation-to-announce-fourth-quarter-and-full-year-financial-results-on-january-20-2027-302963769.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9078c8e0c261bfa6",
+   "titolo": "Lam Research, UC Berkeley Engineering Expand Partnership to Support Semiconductor Innovation and Develop Future Workforce",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Lam Research, UC Berkeley Engineering Expand Partnership to Support Semiconductor Innovation and Develop Future Workforce",
+     "url": "https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "93d2ce0a2ee81512",
+   "titolo": "SEEBURGER Named a Leader in Two 2026-2027 IDC MarketScape Vendor Assessments for Managed File Transfer",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:14:00+00:00",
+   "link": [
+    {
+     "titolo": "SEEBURGER Named a Leader in Two 2026-2027 IDC MarketScape Vendor Assessments for Managed File Transfer",
+     "url": "https://www.prnewswire.com/news-releases/seeburger-named-a-leader-in-two-20262027-idc-marketscape-vendor-assessments-for-managed-file-transfer-302963866.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b37a3023ffdc6bf5",
+   "titolo": "John Hancock Financial Opportunities Fund Announces Amendment to Managed Distribution Plan and Declares an Increased Quarterly Distribution",
+   "punteggio": -1.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T21:10:00+00:00",
+   "link": [
+    {
+     "titolo": "John Hancock Financial Opportunities Fund Announces Amendment to Managed Distribution Plan and Declares an Increased Quarterly Distribution",
+     "url": "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-announces-amendment-to-managed-distribution-plan-and-declares-an-increased-quarterly-distribution-302963691.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4e63de2f5bf6d090",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cytokinetics, Incorporated - CYTK",
+   "punteggio": -1.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-10T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cytokinetics, Incorporated - CYTK",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cytokinetics-incorporated---cytk-302963004.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Seabridge Gold Inc. - SA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-seabridge-gold-inc---sa-302961790.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UiPath, Inc. - PATH",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-uipath-inc---path-302963035.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
