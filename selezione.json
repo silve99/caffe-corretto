@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-11T04:18:02.443751+00:00",
+ "aggiornato": "2026-12-11T04:22:25.573726+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 229,
+ "notizie_considerate": 230,
  "gruppi": [
   {
    "id": "c4a7788c61a9c1aa",
@@ -332,6 +332,25 @@
      "titolo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
      "url": "https://www.asiaone.com/money/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come-despite-trumps-pressure",
      "fonte": "asiaone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a3625b679a5c0940",
+   "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+     "url": "https://www.whio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
+     "fonte": "whio.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -1067,7 +1086,7 @@
   {
    "id": "948df2bfaccf46d7",
    "titolo": "Global Asset Management Group Releases 2026 Year-to-Date Corporate and Shareholder Recap Highlighting Asset Growth, Strategic Acquisitions and OTCQB Uplisting",
-   "punteggio": 1.0,
+   "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1250,7 +1269,7 @@
   {
    "id": "177925a7e0e204e8",
    "titolo": "OCEAN Joins the Stratum V2 Working Group and Brings SV2 Support to DATUM",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1346,27 +1365,6 @@
     {
      "titolo": "NYCM Insurance CEO takes Polar Plunge in Support of Special Olympics New York",
      "url": "https://www.prnewswire.com/news-releases/nycm-insurance-ceo-takes-polar-plunge-in-support-of-special-olympics-new-york-302963922.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "88f8bf304c8252ca",
-   "titolo": "ADGT fördert die Zahlungstechnologie eines Unternehmens aus den VAE mit Expansions- und Produktionsplänen in Abu Dhabi",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-10T21:22:00+00:00",
-   "link": [
-    {
-     "titolo": "ADGT fördert die Zahlungstechnologie eines Unternehmens aus den VAE mit Expansions- und Produktionsplänen in Abu Dhabi",
-     "url": "https://www.prnewswire.com/news-releases/adgt-fordert-die-zahlungstechnologie-eines-unternehmens-aus-den-vae-mit-expansions--und-produktionsplanen-in-abu-dhabi-302963920.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
