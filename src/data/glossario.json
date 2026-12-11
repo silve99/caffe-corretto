@@ -884,6 +884,41 @@
       "id": "autenticazione-a-due-fattori",
       "termine": "Autenticazione a due fattori",
       "spiegazione": "Accesso che chiede, oltre alla password, un secondo codice, per esempio da un'app o via SMS: rende più difficile rubare un account."
+    },
+    {
+      "id": "quadro-rw",
+      "termine": "Quadro RW",
+      "spiegazione": "Sezione della dichiarazione dei redditi in cui chi vive in Italia indica conti, investimenti e immobili all'estero e calcola IVAFE e IVIE."
+    },
+    {
+      "id": "monitoraggio-fiscale",
+      "termine": "Monitoraggio fiscale",
+      "spiegazione": "Obbligo di segnalare ogni anno al fisco italiano i soldi e i beni posseduti all'estero, anche se non hanno prodotto guadagni."
+    },
+    {
+      "id": "residenza-fiscale",
+      "termine": "Residenza fiscale",
+      "spiegazione": "Il Paese in cui una persona paga le tasse su tutti i suoi redditi. In Italia conta soprattutto dove si vive e si hanno gli interessi per la maggior parte dell'anno."
+    },
+    {
+      "id": "ivie",
+      "termine": "IVIE",
+      "spiegazione": "Imposta sul valore degli immobili situati all'estero, posseduti da chi ha la residenza fiscale in Italia. Si calcola nella dichiarazione dei redditi."
+    },
+    {
+      "id": "paradiso-fiscale",
+      "termine": "Paradiso fiscale",
+      "spiegazione": "Stato o territorio con tasse molto basse e scarsa trasparenza, inserito dal fisco italiano in una lista di Paesi a fiscalità privilegiata."
+    },
+    {
+      "id": "credito-d-imposta",
+      "termine": "Credito d'imposta",
+      "spiegazione": "Somma che si può sottrarre dalle tasse da pagare in Italia, per esempio perché un'imposta sullo stesso bene è già stata pagata all'estero."
+    },
+    {
+      "id": "scambio-automatico-informazioni",
+      "termine": "Scambio automatico di informazioni",
+      "spiegazione": "Accordo tra Stati (standard OCSE chiamato CRS) per cui le banche comunicano ogni anno al fisco i conti dei clienti residenti in altri Paesi."
     }
   ]
 }
