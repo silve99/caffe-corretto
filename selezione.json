@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-12T04:21:22.220521+00:00",
+ "aggiornato": "2026-12-12T16:02:10.907186+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 187,
+ "notizie_considerate": 147,
  "gruppi": [
   {
    "id": "3fb5cd076d93885b",
    "titolo": "Persistent US inflation may prompt 50 bps Fed rate hikes in H1 2027: ICICI Bank report",
-   "punteggio": 14.0,
+   "punteggio": 11.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -60,7 +60,7 @@
   {
    "id": "fe6dca2d10ee4887",
    "titolo": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-   "punteggio": 13.0,
+   "punteggio": 10.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -126,9 +126,28 @@
    ]
   },
   {
+   "id": "6c645a480513fb68",
+   "titolo": "Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026",
+     "url": "https://memeburn.com/bitcoin-fed-rate-hike-december/",
+     "fonte": "memeburn.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ac6060b34fb090dd",
    "titolo": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-   "punteggio": 12.0,
+   "punteggio": 9.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -168,7 +187,7 @@
   {
    "id": "6efe71e57c5a7909",
    "titolo": "Persistent Inflation And A Hawkish Fed Expose Strategy's (NASDAQ: MSTR) Bitcoin Cost-Basis Trap",
-   "punteggio": 10.9,
+   "punteggio": 8.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -187,7 +206,7 @@
   {
    "id": "ec8066f46d970b69",
    "titolo": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing",
-   "punteggio": 10.9,
+   "punteggio": 8.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -206,7 +225,7 @@
   {
    "id": "cfa7706f992bd57e",
    "titolo": "Fed Raises Interest Rates as Inflation Persists. Wall Street Tumbles and the US Dollar Strengthens",
-   "punteggio": 10.4,
+   "punteggio": 8.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -223,9 +242,28 @@
    ]
   },
   {
+   "id": "7e82a6091f81f73a",
+   "titolo": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages",
+     "url": "https://www.aol.com/articles/concerned-fed-chair-kevin-warsh-150000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "01294de554e8be0c",
    "titolo": "Trump prescribes 'courage,' lower rates to globalist Fed; Open housing market, reduce inflation – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
-   "punteggio": 8.9,
+   "punteggio": 6.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -244,7 +282,7 @@
   {
    "id": "a8a6aa6f630d2bec",
    "titolo": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "punteggio": 8.5,
+   "punteggio": 6.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -263,19 +301,76 @@
    ]
   },
   {
-   "id": "31ede905209129f0",
-   "titolo": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-   "punteggio": 7.2,
+   "id": "d5af115e586462fc",
+   "titolo": "Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-11T04:15:00+00:00",
+   "ultima_ora": "2026-12-12T16:00:00+00:00",
    "link": [
     {
-     "titolo": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-     "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
-     "fonte": "livemint.com",
+     "titolo": "Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
+     "url": "https://247wallst.com/investing/2026/12/12/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-billion-13f-portfolio-led-by-nvidia-apple-and-microsoft/",
+     "fonte": "247wallst.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2032223a3db913a4",
+   "titolo": "GameStop Bitcoin Sell-Off: What Went Wrong?",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "GameStop Bitcoin Sell-Off: What Went Wrong?",
+     "url": "https://memeburn.com/gamestop-bitcoin-sell-off-what-went-wrong/",
+     "fonte": "memeburn.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6dabe9ec96af6615",
+   "titolo": "Wall Street's great money machine cracks as Fed turns the screws",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street's great money machine cracks as Fed turns the screws",
+     "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/wall-streets-great-money-machine-cracks-as-fed-turns-the-screws/article71808164.ece",
+     "fonte": "thehindubusinessline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a381fbabe45eee2e",
+   "titolo": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+     "url": "https://www.aol.com/articles/buy-ishares-semiconductor-etf-38-135502000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -284,7 +379,7 @@
   {
    "id": "a7535742e73e61b9",
    "titolo": "Federal Reserve's Cook says she won't attend White House hearing",
-   "punteggio": 7.0,
+   "punteggio": 4.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -308,52 +403,19 @@
    ]
   },
   {
-   "id": "a5c33c63dc0204e0",
-   "titolo": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 6.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold and silver price today, December 11: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-11-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14101326.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold, silver prices today, 11 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
-     "url": "https://www.livemint.com/money/gold-silver-prices-today-11-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi-11796957668337.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9d141a798c1c3a16",
-   "titolo": "Wall Street fears markets' rally will be collateral damage in Fed inflation fight",
-   "punteggio": 5.2,
+   "id": "f952446cf2ee7e27",
+   "titolo": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-11T04:15:00+00:00",
+   "ultima_ora": "2026-12-12T15:30:00+00:00",
    "link": [
     {
-     "titolo": "Wall Street fears markets' rally will be collateral damage in Fed inflation fight",
-     "url": "https://www.livemint.com/market/stock-market-news/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-11796952457206.html",
-     "fonte": "livemint.com",
+     "titolo": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
+     "url": "https://www.aol.com/articles/unstoppable-cybersecurity-etf-obliterated-p-142601000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -362,7 +424,7 @@
   {
    "id": "9c3a87f855ada0f1",
    "titolo": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
-   "punteggio": 5.0,
+   "punteggio": 2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -383,7 +445,7 @@
   {
    "id": "a282ae414e8e98c5",
    "titolo": "Rate Hike And 3.7% Inflation Reading Expose Valuation Risk Across Pre-Revenue Nuclear Stocks Including Oklo (NYSE: OKLO)",
-   "punteggio": 4.9,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,28 +462,9 @@
    ]
   },
   {
-   "id": "d8cdb6167660cd40",
-   "titolo": "Inflation Remains Entrenched As The Fed Raises Rates",
-   "punteggio": 4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Inflation Remains Entrenched As The Fed Raises Rates",
-     "url": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
-     "fonte": "armstrongeconomics.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "25eea120d1c1e094",
    "titolo": "US: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "punteggio": 4.4,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -438,38 +481,19 @@
    ]
   },
   {
-   "id": "4b1e20c53337f644",
-   "titolo": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
-   "punteggio": 4.0,
+   "id": "b79d26b41efb888e",
+   "titolo": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-12T04:15:00+00:00",
+   "ultima_ora": "2026-12-12T15:45:00+00:00",
    "link": [
     {
-     "titolo": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
-     "url": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-about-44-below-its-record-here-s-what-a-usd1-000-stake-could-be-worth-in-10-years/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "81a0fb68479bbe8d",
-   "titolo": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-   "punteggio": 4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-     "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
-     "fonte": "fool.com",
+     "titolo": "Death Valley gleams as an ancient lake reappears after record rainfall",
+     "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -478,7 +502,7 @@
   {
    "id": "a70c5c84fb96d196",
    "titolo": "Chicago Fed Goolsbee warns sticky services inflation may prompt more aggressive rate-hikes",
-   "punteggio": 4.0,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -497,7 +521,7 @@
   {
    "id": "f83d7ffd1ae66de7",
    "titolo": "Fed policymakers express concerns about inflation path",
-   "punteggio": 4.0,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -514,19 +538,57 @@
    ]
   },
   {
-   "id": "068ca30f1cf10c1b",
-   "titolo": "Venezuela's inflation drop hinges on oil sales - Shafaqna English | International Shia News & Fatwas",
-   "punteggio": 3.9,
+   "id": "4b1e20c53337f644",
+   "titolo": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-12T03:45:00+00:00",
+   "ultima_ora": "2026-12-12T04:15:00+00:00",
    "link": [
     {
-     "titolo": "Venezuela's inflation drop hinges on oil sales - Shafaqna English | International Shia News & Fatwas",
-     "url": "https://en.shafaqna.com/498892/venezuelas-inflation-drop-hinges-on-oil-sales/",
-     "fonte": "shafaqna.com",
+     "titolo": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
+     "url": "https://www.fool.com/investing/2026/12/11/nvidia-stock-is-about-44-below-its-record-here-s-what-a-usd1-000-stake-could-be-worth-in-10-years/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "81a0fb68479bbe8d",
+   "titolo": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+   "punteggio": 1.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+     "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a5c33c63dc0204e0",
+   "titolo": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+   "punteggio": 1.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html",
+     "fonte": "livemint.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -535,7 +597,7 @@
   {
    "id": "11ae638de3a12b0d",
    "titolo": "Tesla (NASDAQ: TSLA) Trades At 168x Earnings While Its Optimus Robot Hand Remains Unfinished",
-   "punteggio": 3.9,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -554,7 +616,7 @@
   {
    "id": "1d0eb8134abdc2f5",
    "titolo": "Bitcoin Quantum Computing Sell-Off: Can BTC Recover?",
-   "punteggio": 3.9,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -571,9 +633,28 @@
    ]
   },
   {
+   "id": "068ca30f1cf10c1b",
+   "titolo": "Venezuela's inflation drop hinges on oil sales - Shafaqna English | International Shia News & Fatwas",
+   "punteggio": 1.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Venezuela's inflation drop hinges on oil sales - Shafaqna English | International Shia News & Fatwas",
+     "url": "https://en.shafaqna.com/498892/venezuelas-inflation-drop-hinges-on-oil-sales/",
+     "fonte": "shafaqna.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a8f730f952721edf",
    "titolo": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
-   "punteggio": 3.4,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -592,7 +673,7 @@
   {
    "id": "637525b415c73eda",
    "titolo": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
-   "punteggio": 3.0,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -611,7 +692,7 @@
   {
    "id": "37593952af9ec89f",
    "titolo": "Bitcoin Needs an 88% Rally. Is Its 4-Year Cycle Broken?",
-   "punteggio": 2.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -628,28 +709,9 @@
    ]
   },
   {
-   "id": "a3625b679a5c0940",
-   "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-     "url": "https://www.whio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
-     "fonte": "whio.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a60f8926ae8eb317",
    "titolo": "Here's what interest rate hike means for Wisconsin households | KUWS / Wisconsin Public Radio",
-   "punteggio": 2.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -668,7 +730,7 @@
   {
    "id": "153d2742ba865f56",
    "titolo": "15% interim rate hike for Minnesota Power customers  | Press Releases",
-   "punteggio": 2.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -687,7 +749,7 @@
   {
    "id": "bb268cac13abc0ef",
    "titolo": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
-   "punteggio": 2.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -706,7 +768,7 @@
   {
    "id": "f93672ca28689362",
    "titolo": "Markets log weekly gains amid inflation concerns as oil prices decline",
-   "punteggio": 2.0,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -725,7 +787,7 @@
   {
    "id": "aafab0190b65ae96",
    "titolo": "Inflation expected to ease as gas prices fall, but risks from oil shock persist",
-   "punteggio": 1.9,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -744,7 +806,7 @@
   {
    "id": "c66fc51349aacdc8",
    "titolo": "Bitcoin Miners Look to Salomon Brothers for Capital and Restructuring Solutions as They Pivot Business",
-   "punteggio": 1.5,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -763,28 +825,9 @@
    ]
   },
   {
-   "id": "5231ad7a48934e04",
-   "titolo": "Seoul stocks sharply down amid woes over AI funding, Fed rates",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Seoul stocks sharply down amid woes over AI funding, Fed rates",
-     "url": "https://www.prokerala.com/news/articles/a1847447.html",
-     "fonte": "prokerala.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4c7cb2cfb4955318",
    "titolo": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznámili zámer zlúčiť sa",
-   "punteggio": 1.0,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -812,7 +855,7 @@
   {
    "id": "b0f77783eb6134ea",
    "titolo": "Hogan Lovells Cadwalader und Cahill Gordon & Reindel geben ihre Absicht bekannt, sich zusammenzuschließen",
-   "punteggio": 1.0,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -833,7 +876,7 @@
   {
    "id": "ada44ad5292dd2e2",
    "titolo": "What the 10-year Treasury yield is telling us about interest rates in 2027",
-   "punteggio": 0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -852,7 +895,7 @@
   {
    "id": "5ad2a45f3a28eb35",
    "titolo": "What Are VA Loan Rates Today, Dec. 11, 2026 — and the Best Lenders",
-   "punteggio": 0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -871,7 +914,7 @@
   {
    "id": "29e68677ae638b5e",
    "titolo": "University of Toledo offensive lineman Matt Hofer receives 2026 Allstate Wuerffel Trophy for leadership in community service",
-   "punteggio": 0.8,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -890,47 +933,9 @@
    ]
   },
   {
-   "id": "1ea44e174d7404d1",
-   "titolo": "Bitcoin UTXO Consolidation Volume Reaches Record 175,000 BTC",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin UTXO Consolidation Volume Reaches Record 175,000 BTC",
-     "url": "https://econotimes.com/Bitcoin-UTXO-Consolidation-Volume-Reaches-Record-175-000-BTC-1785631",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3482a11639d1bf68",
-   "titolo": "Goldman Sachs ETF Trust Withdraws Registration Amendments for Bitcoin Income ETF",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Goldman Sachs ETF Trust Withdraws Registration Amendments for Bitcoin Income ETF",
-     "url": "https://econotimes.com/Goldman-Sachs-ETF-Trust-Withdraws-Registration-Amendments-for-Bitcoin-Income-ETF-1785623",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a15f261e7616004d",
    "titolo": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
-   "punteggio": 0.6,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -949,9 +954,28 @@
    ]
   },
   {
+   "id": "da5bf0b3555aa1a8",
+   "titolo": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+   "punteggio": -2.3,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-11T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5504971df1067149",
    "titolo": "Perimeter Group Set to Join S&P SmallCap 600",
-   "punteggio": -0.0,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -970,47 +994,9 @@
    ]
   },
   {
-   "id": "da5bf0b3555aa1a8",
-   "titolo": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "punteggio": 0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-     "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fe2772d0b9dcbdbb",
-   "titolo": "Chalmers' mid-year budget update: some good, but mostly bad and ugly | Nicki Hutley",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Chalmers' mid-year budget update: some good, but mostly bad and ugly | Nicki Hutley",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/11/chalmers-mid-year-budget-update-is-a-case-of-some-of-the-good-but-mostly-the-bad-and-the-ugly",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0ee25880b4eae91f",
    "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
-   "punteggio": -0.1,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1029,9 +1015,28 @@
    ]
   },
   {
+   "id": "fe2772d0b9dcbdbb",
+   "titolo": "Chalmers' mid-year budget update: some good, but mostly bad and ugly | Nicki Hutley",
+   "punteggio": -2.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Chalmers' mid-year budget update: some good, but mostly bad and ugly | Nicki Hutley",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/11/chalmers-mid-year-budget-update-is-a-case-of-some-of-the-good-but-mostly-the-bad-and-the-ugly",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "615d468e6f45077b",
    "titolo": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
-   "punteggio": -0.2,
+   "punteggio": -2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1059,7 +1064,7 @@
   {
    "id": "4f892130427516d1",
    "titolo": "Local Veteran Gifted New Home in Cookeville's River Ranch Neighborhood",
-   "punteggio": -0.2,
+   "punteggio": -2.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1078,47 +1083,9 @@
    ]
   },
   {
-   "id": "d41451b3cf85c72d",
-   "titolo": "Gold Prices Plunge as Strong Dollar and Fed Rate Hikes Loom, ETRetail",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Prices Plunge as Strong Dollar and Fed Rate Hikes Loom, ETRetail",
-     "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/136642085",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5d8a3bbf2cc8e74c",
-   "titolo": "Spot gold slips to $3,650 on Fed rate expectations",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Spot gold slips to $3,650 on Fed rate expectations",
-     "url": "https://aa.com.tr/en/economy/spot-gold-slips-to-3-650-on-fed-rate-expectations/4155289",
-     "fonte": "aa.com.tr",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "34b845aeb8a192f9",
    "titolo": "CNA Appoints Lance Lonergan to its Board of Directors",
-   "punteggio": -0.4,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1139,7 +1106,7 @@
   {
    "id": "8bfcc092447716c7",
    "titolo": "Greenberg Traurig Advises SL Green on 350 Madison Joint Venture and $500M Loan for 750 Third Avenue Conversion",
-   "punteggio": -0.4,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1160,7 +1127,7 @@
   {
    "id": "000e607b60fe7d49",
    "titolo": "MCAP Inc. Announces $0.10 Quarterly Dividend Per Share",
-   "punteggio": -0.4,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1181,7 +1148,7 @@
   {
    "id": "26c78a22456bcab5",
    "titolo": "University Credit Union Supports Children's Hospitals Through Giving Campaigns at UCLA and UC Davis",
-   "punteggio": -0.5,
+   "punteggio": -2.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1202,7 +1169,7 @@
   {
    "id": "8d53a2beab3e01b1",
    "titolo": "Curi Responds to AM Best's Rating Decision",
-   "punteggio": -0.6,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1223,7 +1190,7 @@
   {
    "id": "2a31184c8a33e4eb",
    "titolo": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
-   "punteggio": -0.6,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1244,7 +1211,7 @@
   {
    "id": "9ee4f033bf78cd20",
    "titolo": "IP Atlas Media Unveils Reality IP Gamechangers™ Founding 100, Measuring the Economic Power of Reality Television",
-   "punteggio": -0.6,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1265,7 +1232,7 @@
   {
    "id": "a9311d1a34d02090",
    "titolo": "$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & Company",
-   "punteggio": -0.6,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1286,7 +1253,7 @@
   {
    "id": "f5131a16b952f8fb",
    "titolo": "Civitas Repays in Full $550 Million Senior Loan on 200 Liberty Street",
-   "punteggio": -0.6,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1307,7 +1274,7 @@
   {
    "id": "ad30db26ab616b7f",
    "titolo": "F.N.B. Corporation Adds Mari Oishi to Board of Directors",
-   "punteggio": -0.7,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1319,6 +1286,27 @@
     {
      "titolo": "F.N.B. Corporation Adds Mari Oishi to Board of Directors",
      "url": "https://www.prnewswire.com/news-releases/fnb-corporation-adds-mari-oishi-to-board-of-directors-302964825.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3237bbc20d1fc25e",
+   "titolo": "The Inner Circle Acknowledges Billie Shively for Her Work in Northern Indiana Real Estate",
+   "punteggio": -3.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T19:40:00+00:00",
+   "link": [
+    {
+     "titolo": "The Inner Circle Acknowledges Billie Shively for Her Work in Northern Indiana Real Estate",
+     "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
