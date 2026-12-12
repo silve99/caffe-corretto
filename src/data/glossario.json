@@ -919,6 +919,61 @@
       "id": "scambio-automatico-informazioni",
       "termine": "Scambio automatico di informazioni",
       "spiegazione": "Accordo tra Stati (standard OCSE chiamato CRS) per cui le banche comunicano ogni anno al fisco i conti dei clienti residenti in altri Paesi."
+    },
+    {
+      "id": "matricola",
+      "termine": "Matricola",
+      "spiegazione": "Nel gergo di Borsa, una società appena quotata: ha da poco fatto la sua IPO e ha ancora una breve storia di prezzi."
+    },
+    {
+      "id": "aumento-di-capitale",
+      "termine": "Aumento di capitale",
+      "spiegazione": "Operazione con cui una società crea nuove azioni e le offre a soci o investitori per raccogliere denaro."
+    },
+    {
+      "id": "euronext-growth-milan",
+      "termine": "Euronext Growth Milan",
+      "spiegazione": "Mercato di Borsa Italiana dedicato alle piccole e medie imprese in crescita, con requisiti di ingresso più leggeri del listino principale."
+    },
+    {
+      "id": "global-coordinator",
+      "termine": "Global coordinator",
+      "spiegazione": "La banca, o il gruppo di banche, che organizza e guida il collocamento delle azioni in una quotazione."
+    },
+    {
+      "id": "flottante",
+      "termine": "Flottante",
+      "spiegazione": "La parte delle azioni di una società quotata che è in mano al mercato, cioè non posseduta dai soci di controllo."
+    },
+    {
+      "id": "prospetto-informativo",
+      "termine": "Prospetto informativo",
+      "spiegazione": "Documento ufficiale che descrive una società e un'offerta di titoli al pubblico, con conti e fattori di rischio. In Italia lo approva la Consob."
+    },
+    {
+      "id": "bookbuilding",
+      "termine": "Bookbuilding",
+      "spiegazione": "La raccolta degli ordini dei grandi investitori durante una quotazione: serve a misurare la domanda e a fissare il prezzo finale."
+    },
+    {
+      "id": "greenshoe",
+      "termine": "Greenshoe",
+      "spiegazione": "Opzione che permette alle banche di un collocamento di assegnare una quota di azioni in più rispetto all'offerta iniziale se la domanda è alta."
+    },
+    {
+      "id": "lock-up",
+      "termine": "Lock-up",
+      "spiegazione": "Impegno dei soci di una società a non vendere le proprie azioni per un periodo stabilito dopo la quotazione."
+    },
+    {
+      "id": "investitori-istituzionali",
+      "termine": "Investitori istituzionali",
+      "spiegazione": "Fondi, assicurazioni, banche e casse previdenziali che investono grandi somme per conto dei loro clienti o iscritti."
+    },
+    {
+      "id": "riparto",
+      "termine": "Riparto",
+      "spiegazione": "Quando le richieste superano i titoli offerti, ognuno ne riceve solo una parte secondo criteri fissati in anticipo."
     }
   ]
 }
