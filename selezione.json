@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-11T18:22:11.760147+00:00",
+ "aggiornato": "2026-12-12T01:24:30.467261+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 215,
+ "notizie_considerate": 175,
  "gruppi": [
   {
    "id": "3fb5cd076d93885b",
    "titolo": "Persistent US inflation may prompt 50 bps Fed rate hikes in H1 2027: ICICI Bank report",
-   "punteggio": 16.0,
+   "punteggio": 14.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -60,7 +60,7 @@
   {
    "id": "fe6dca2d10ee4887",
    "titolo": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
-   "punteggio": 15.0,
+   "punteggio": 13.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -126,9 +126,61 @@
    ]
   },
   {
+   "id": "cfa7706f992bd57e",
+   "titolo": "Fed Raises Interest Rates as Inflation Persists. Wall Street Tumbles and the US Dollar Strengthens",
+   "punteggio": 11.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed Raises Interest Rates as Inflation Persists. Wall Street Tumbles and the US Dollar Strengthens",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/663882-fed-raises-interest-rates-as-inflation-persists-wall-street-tumbles-and-the-us-dollar-strengthens/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "50b9f8a88bffb4e7",
+   "titolo": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "punteggio": 10.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "url": "https://www.timesleader.com/news/1771235/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize-at-least-for-now",
+     "fonte": "timesleader.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Markets today: Wall Street halts a global sell-off, oil prices ease",
+     "url": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+     "fonte": "cp24.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
+     "url": "https://www.news-gazette.com/news/nation-world/wall-street-halts-a-global-sell-off-after-oil-prices-ease-and-ai-stocks-stabilize/article_c4c0206a-95f2-59e3-8153-ff748bc61d9c.html",
+     "fonte": "news-gazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a8a6aa6f630d2bec",
    "titolo": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "punteggio": 10.5,
+   "punteggio": 9.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -149,7 +201,7 @@
   {
    "id": "31ede905209129f0",
    "titolo": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-   "punteggio": 9.2,
+   "punteggio": 7.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -166,35 +218,9 @@
    ]
   },
   {
-   "id": "ea4d40310767f6cd",
-   "titolo": "Markets today: Wall Street halts a global sell-off, oil prices ease",
-   "punteggio": 8.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-11T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Markets today: Wall Street halts a global sell-off, oil prices ease",
-     "url": "https://www.cp24.com/news/money/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-     "fonte": "cp24.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now",
-     "url": "https://www.news-gazette.com/news/nation-world/wall-street-halts-a-global-sell-off-after-oil-prices-ease-and-ai-stocks-stabilize/article_c4c0206a-95f2-59e3-8153-ff748bc61d9c.html",
-     "fonte": "news-gazette.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9d141a798c1c3a16",
    "titolo": "Wall Street fears markets' rally will be collateral damage in Fed inflation fight",
-   "punteggio": 7.2,
+   "punteggio": 5.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -211,9 +237,30 @@
    ]
   },
   {
+   "id": "9c3a87f855ada0f1",
+   "titolo": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
+   "punteggio": 5.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T18:29:00+00:00",
+   "link": [
+    {
+     "titolo": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
+     "url": "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a282ae414e8e98c5",
    "titolo": "Rate Hike And 3.7% Inflation Reading Expose Valuation Risk Across Pre-Revenue Nuclear Stocks Including Oklo (NYSE: OKLO)",
-   "punteggio": 6.9,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -230,28 +277,9 @@
    ]
   },
   {
-   "id": "56b2d24038bd5b52",
-   "titolo": "Kevin Warsh pushes back against Donald Trump's rate-cut demands as the Federal Reserve warns \"inflation is too high\" and signals further increases",
-   "punteggio": 6.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Kevin Warsh pushes back against Donald Trump's rate-cut demands as the Federal Reserve warns \"inflation is too high\" and signals further increases",
-     "url": "https://www.aol.com/articles/kevin-warsh-pushes-back-against-155544000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d8cdb6167660cd40",
    "titolo": "Inflation Remains Entrenched As The Fed Raises Rates",
-   "punteggio": 6.8,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -268,9 +296,28 @@
    ]
   },
   {
+   "id": "25eea120d1c1e094",
+   "titolo": "US: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-12T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a70c5c84fb96d196",
    "titolo": "Chicago Fed Goolsbee warns sticky services inflation may prompt more aggressive rate-hikes",
-   "punteggio": 6.0,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -289,7 +336,7 @@
   {
    "id": "f83d7ffd1ae66de7",
    "titolo": "Fed policymakers express concerns about inflation path",
-   "punteggio": 6.0,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -308,7 +355,7 @@
   {
    "id": "11ae638de3a12b0d",
    "titolo": "Tesla (NASDAQ: TSLA) Trades At 168x Earnings While Its Optimus Robot Hand Remains Unfinished",
-   "punteggio": 5.9,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -327,7 +374,7 @@
   {
    "id": "1d0eb8134abdc2f5",
    "titolo": "Bitcoin Quantum Computing Sell-Off: Can BTC Recover?",
-   "punteggio": 5.9,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -344,19 +391,19 @@
    ]
   },
   {
-   "id": "14ec0857c339516a",
-   "titolo": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-   "punteggio": 5.9,
+   "id": "a8f730f952721edf",
+   "titolo": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "ultima_ora": "2026-12-12T01:15:00+00:00",
    "link": [
     {
-     "titolo": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
-     "url": "https://www.fool.com/investing/2026/12/10/the-fed-just-hiked-rates-again-here-s-the-potential-impact-of-higher-interest-rates-on-bitcoin-ethereum-and-solana/?source=iedfolrf0000001",
-     "fonte": "fool.com",
+     "titolo": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+     "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/",
+     "fonte": "247wallst.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -365,7 +412,7 @@
   {
    "id": "637525b415c73eda",
    "titolo": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
-   "punteggio": 5.0,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -384,7 +431,7 @@
   {
    "id": "37593952af9ec89f",
    "titolo": "Bitcoin Needs an 88% Rally. Is Its 4-Year Cycle Broken?",
-   "punteggio": 4.9,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -403,7 +450,7 @@
   {
    "id": "a3625b679a5c0940",
    "titolo": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-   "punteggio": 4.2,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -422,7 +469,7 @@
   {
    "id": "a60f8926ae8eb317",
    "titolo": "Here's what interest rate hike means for Wisconsin households | KUWS / Wisconsin Public Radio",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -441,7 +488,7 @@
   {
    "id": "153d2742ba865f56",
    "titolo": "15% interim rate hike for Minnesota Power customers  | Press Releases",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -460,7 +507,7 @@
   {
    "id": "bb268cac13abc0ef",
    "titolo": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -479,7 +526,7 @@
   {
    "id": "f93672ca28689362",
    "titolo": "Markets log weekly gains amid inflation concerns as oil prices decline",
-   "punteggio": 4.0,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -498,7 +545,7 @@
   {
    "id": "aafab0190b65ae96",
    "titolo": "Inflation expected to ease as gas prices fall, but risks from oil shock persist",
-   "punteggio": 3.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -515,28 +562,9 @@
    ]
   },
   {
-   "id": "a3b072db111ef430",
-   "titolo": "The Fed Tackles Inflation With Higher Interest Rates",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The Fed Tackles Inflation With Higher Interest Rates",
-     "url": "https://patriotpost.us/articles/1003457-the-fed-tackles-inflation-with-higher-interest-rates",
-     "fonte": "patriotpost.us",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "c66fc51349aacdc8",
    "titolo": "Bitcoin Miners Look to Salomon Brothers for Capital and Restructuring Solutions as They Pivot Business",
-   "punteggio": 3.5,
+   "punteggio": 2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -557,7 +585,7 @@
   {
    "id": "284ab0049a48f3f4",
    "titolo": "Gold and silver price today, December 11: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.2,
+   "punteggio": 1.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -583,7 +611,7 @@
   {
    "id": "5231ad7a48934e04",
    "titolo": "Seoul stocks sharply down amid woes over AI funding, Fed rates",
-   "punteggio": 3.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -602,7 +630,7 @@
   {
    "id": "ada44ad5292dd2e2",
    "titolo": "What the 10-year Treasury yield is telling us about interest rates in 2027",
-   "punteggio": 2.9,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -621,7 +649,7 @@
   {
    "id": "5ad2a45f3a28eb35",
    "titolo": "What Are VA Loan Rates Today, Dec. 11, 2026 — and the Best Lenders",
-   "punteggio": 2.9,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -638,54 +666,9 @@
    ]
   },
   {
-   "id": "807e63483034920d",
-   "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-   "punteggio": 2.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
-     "url": "https://www.journalgazette.net/business/inflation-remained-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/article_26267610-4526-5b94-8ab0-f6af1044271c.html",
-     "fonte": "journalgazette.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Inflation Stayed High Last Month Even As Gas Prices Fell, Presenting A Challenge For Fed – 710am KURV",
-     "url": "https://www.kurv.com/inflation-stayed-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/",
-     "fonte": "kurv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5e7aa5e9d89ee968",
-   "titolo": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-     "url": "https://www.wthitv.com:443/2026/12/10/inflation-stayed-high-last-month-even-gas-prices-eased-keeping-federal-reserve-alert/",
-     "fonte": "wthitv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1ea44e174d7404d1",
    "titolo": "Bitcoin UTXO Consolidation Volume Reaches Record 175,000 BTC",
-   "punteggio": 2.8,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -704,7 +687,7 @@
   {
    "id": "3482a11639d1bf68",
    "titolo": "Goldman Sachs ETF Trust Withdraws Registration Amendments for Bitcoin Income ETF",
-   "punteggio": 2.8,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -723,7 +706,7 @@
   {
    "id": "a15f261e7616004d",
    "titolo": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
-   "punteggio": 2.6,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -742,9 +725,58 @@
    ]
   },
   {
+   "id": "2fc0c11b103f2051",
+   "titolo": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T23:27:00+00:00",
+   "link": [
+    {
+     "titolo": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
+     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-et-cahill-gordon--reindel-annoncent-leur-intention-de-regrouper-leurs-activites-302964715.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5504971df1067149",
+   "titolo": "Perimeter Group Set to Join S&P SmallCap 600",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T23:13:00+00:00",
+   "link": [
+    {
+     "titolo": "Perimeter Group Set to Join S&P SmallCap 600",
+     "url": "https://www.prnewswire.com/news-releases/perimeter-group-set-to-join-sp-smallcap-600-302964927.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "da5bf0b3555aa1a8",
    "titolo": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "punteggio": 2.0,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -763,7 +795,7 @@
   {
    "id": "0ee25880b4eae91f",
    "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
-   "punteggio": 1.9,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -782,47 +814,58 @@
    ]
   },
   {
-   "id": "15d53e70d8d84d95",
-   "titolo": "S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "615d468e6f45077b",
+   "titolo": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T22:36:00+00:00",
    "link": [
     {
-     "titolo": "S&P falls 1.5%, Nvidia slips 4% as Fed bets, AI jitters rattle Wall Street",
-     "url": "https://www.moneycontrol.com/news/markets/global-markets/us-stocks-fall-as-fed-bets-ai-jitters-rattle-trading-14101201.html",
-     "fonte": "moneycontrol.com",
+     "titolo": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+     "url": "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-856822362.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    },
+    {
+     "titolo": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+     "url": "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-302964917.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
-   "id": "b3e71ac7b5c3ba64",
-   "titolo": "Fed Interest Rate Hike: 7 Surprising Revelations About the Decision",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "4f892130427516d1",
+   "titolo": "Local Veteran Gifted New Home in Cookeville's River Ranch Neighborhood",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T16:45:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T22:10:00+00:00",
    "link": [
     {
-     "titolo": "Fed Interest Rate Hike: 7 Surprising Revelations About the Decision",
-     "url": "https://www.oyetimes.com/business/economy/415576-fed-interest-rate-hike",
-     "fonte": "oyetimes.com",
+     "titolo": "Local Veteran Gifted New Home in Cookeville's River Ranch Neighborhood",
+     "url": "https://www.prnewswire.com/news-releases/local-veteran-gifted-new-home-in-cookevilles-river-ranch-neighborhood-302964906.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "d41451b3cf85c72d",
    "titolo": "Gold Prices Plunge as Strong Dollar and Fed Rate Hikes Loom, ETRetail",
-   "punteggio": 1.8,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -841,7 +884,7 @@
   {
    "id": "5d8a3bbf2cc8e74c",
    "titolo": "Spot gold slips to $3,650 on Fed rate expectations",
-   "punteggio": 1.8,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -858,9 +901,240 @@
    ]
   },
   {
+   "id": "34b845aeb8a192f9",
+   "titolo": "CNA Appoints Lance Lonergan to its Board of Directors",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "CNA Appoints Lance Lonergan to its Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/cna-appoints-lance-lonergan-to-its-board-of-directors-302964842.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8bfcc092447716c7",
+   "titolo": "Greenberg Traurig Advises SL Green on 350 Madison Joint Venture and $500M Loan for 750 Third Avenue Conversion",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Greenberg Traurig Advises SL Green on 350 Madison Joint Venture and $500M Loan for 750 Third Avenue Conversion",
+     "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-sl-green-on-350-madison-joint-venture-and-500m-loan-for-750-third-avenue-conversion-302964817.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "000e607b60fe7d49",
+   "titolo": "MCAP Inc. Announces $0.10 Quarterly Dividend Per Share",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "MCAP Inc. Announces $0.10 Quarterly Dividend Per Share",
+     "url": "https://www.prnewswire.com/news-releases/mcap-inc-announces-0-10-quarterly-dividend-per-share-302964878.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "26c78a22456bcab5",
+   "titolo": "University Credit Union Supports Children's Hospitals Through Giving Campaigns at UCLA and UC Davis",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:48:00+00:00",
+   "link": [
+    {
+     "titolo": "University Credit Union Supports Children's Hospitals Through Giving Campaigns at UCLA and UC Davis",
+     "url": "https://www.prnewswire.com/news-releases/university-credit-union-supports-childrens-hospitals-through-giving-campaigns-at-ucla-and-uc-davis-302964866.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8d53a2beab3e01b1",
+   "titolo": "Curi Responds to AM Best's Rating Decision",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:35:00+00:00",
+   "link": [
+    {
+     "titolo": "Curi Responds to AM Best's Rating Decision",
+     "url": "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2a31184c8a33e4eb",
+   "titolo": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:35:00+00:00",
+   "link": [
+    {
+     "titolo": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
+     "url": "https://www.prnewswire.com/news-releases/first-horizon-operations-earns-2026-achievement-award-from-tncpe-302964856.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9ee4f033bf78cd20",
+   "titolo": "IP Atlas Media Unveils Reality IP Gamechangers™ Founding 100, Measuring the Economic Power of Reality Television",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:28:00+00:00",
+   "link": [
+    {
+     "titolo": "IP Atlas Media Unveils Reality IP Gamechangers™ Founding 100, Measuring the Economic Power of Reality Television",
+     "url": "https://www.prnewswire.com/news-releases/ip-atlas-media-unveils-reality-ip-gamechangers-founding-100-measuring-the-economic-power-of-reality-television-302964850.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "a9311d1a34d02090",
+   "titolo": "$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & Company",
+   "punteggio": -0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:15:00+00:00",
+   "link": [
+    {
+     "titolo": "$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & Company",
+     "url": "https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f5131a16b952f8fb",
+   "titolo": "Civitas Repays in Full $550 Million Senior Loan on 200 Liberty Street",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:07:00+00:00",
+   "link": [
+    {
+     "titolo": "Civitas Repays in Full $550 Million Senior Loan on 200 Liberty Street",
+     "url": "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ad30db26ab616b7f",
+   "titolo": "F.N.B. Corporation Adds Mari Oishi to Board of Directors",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T20:00:00+00:00",
+   "link": [
+    {
+     "titolo": "F.N.B. Corporation Adds Mari Oishi to Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/fnb-corporation-adds-mari-oishi-to-board-of-directors-302964825.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3237bbc20d1fc25e",
+   "titolo": "The Inner Circle Acknowledges Billie Shively for Her Work in Northern Indiana Real Estate",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T19:40:00+00:00",
+   "link": [
+    {
+     "titolo": "The Inner Circle Acknowledges Billie Shively for Her Work in Northern Indiana Real Estate",
+     "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "b68ace32d5adb3a9",
    "titolo": "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down?",
-   "punteggio": 1.2,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -879,7 +1153,7 @@
   {
    "id": "0156f931fa5a3446",
    "titolo": "Asia markets routed on AI fears and rate hike worries",
-   "punteggio": 1.2,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -898,7 +1172,7 @@
   {
    "id": "bee0798a6415bac8",
    "titolo": "Achieve named to Phoenix Business Journal's Best Places to Work list for 16th time",
-   "punteggio": 1.0,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -919,7 +1193,7 @@
   {
    "id": "4c6de85dd1858382",
    "titolo": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
-   "punteggio": 1.0,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -940,7 +1214,7 @@
   {
    "id": "9837e4ddd5f82140",
    "titolo": "Energy Producers Are Selling, Buying and Budgeting Their Way Into 2027",
-   "punteggio": 0.9,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -961,7 +1235,7 @@
   {
    "id": "2b0422cfb6337a00",
    "titolo": "Egan-Jones Credit Summary Finds Wider Spreads, Steady Coverage",
-   "punteggio": 0.9,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -982,7 +1256,7 @@
   {
    "id": "a059b47e7372e1b6",
    "titolo": "The Price of Gold Today, Dec. 11, 2026 — and the Best Places to Buy",
-   "punteggio": 0.9,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1001,7 +1275,7 @@
   {
    "id": "200214656a2ab6d7",
    "titolo": "Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday",
-   "punteggio": 0.9,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1022,7 +1296,7 @@
   {
    "id": "da76f68b3cf6dbb6",
    "titolo": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
-   "punteggio": 0.9,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1034,261 +1308,6 @@
     {
      "titolo": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
      "url": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4f2b8cf511b0abe6",
-   "titolo": "US Markets Subdued After Fed Signals More Aggressive Stance On Rates – 710am KURV",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "US Markets Subdued After Fed Signals More Aggressive Stance On Rates – 710am KURV",
-     "url": "https://www.kurv.com/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/",
-     "fonte": "kurv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bf080fe1dfcc52d1",
-   "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-10T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f2d2d1a24182a119",
-   "titolo": "US futures sink and global stocks are mixed after the Fed hikes rates",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-10T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "US futures sink and global stocks are mixed after the Fed hikes rates",
-     "url": "https://krmg.com/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/",
-     "fonte": "krmg.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "281651ab2a4d32e1",
-   "titolo": "CME Group sets Single-Day Volume Records in FX Spot+ and EUR/USD Futures",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "CME Group sets Single-Day Volume Records in FX Spot+ and EUR/USD Futures",
-     "url": "https://www.prnewswire.com/news-releases/cme-group-sets-single-day-volume-records-in-fx-spot-and-eurusd-futures-302964729.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8d6f8f9f22b32bbd",
-   "titolo": "L'ADSFF 2026 place l'eau, l'inclusion financière et l'égalité des sexes au cœur de l'investissement durable",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T16:41:00+00:00",
-   "link": [
-    {
-     "titolo": "L'ADSFF 2026 place l'eau, l'inclusion financière et l'égalité des sexes au cœur de l'investissement durable",
-     "url": "https://www.prnewswire.com/news-releases/ladsff-2026-place-leau-linclusion-financiere-et-legalite-des-sexes-au-cur-de-linvestissement-durable-302964725.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5c46544b6349d0ed",
-   "titolo": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T16:29:00+00:00",
-   "link": [
-    {
-     "titolo": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
-     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-et-cahill-gordon--reindel-annoncent-leur-intention-de-regrouper-leurs-activites-302964715.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7ea84c46c6b39164",
-   "titolo": "New Study Reveals 85% of Americans Bank Digitally, Yet 57% Say Their Last Branch Visit Was Necessary for In-Person Insights",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T16:21:00+00:00",
-   "link": [
-    {
-     "titolo": "New Study Reveals 85% of Americans Bank Digitally, Yet 57% Say Their Last Branch Visit Was Necessary for In-Person Insights",
-     "url": "https://www.prnewswire.com/news-releases/new-study-reveals-85-of-americans-bank-digitally-yet-57-say-their-last-branch-visit-was-necessary-for-in-person-insights-302964706.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3bf219d1d716a3ec",
-   "titolo": "Financial Trust Asset Management named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T16:20:00+00:00",
-   "link": [
-    {
-     "titolo": "Financial Trust Asset Management named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
-     "url": "https://www.prnewswire.com/news-releases/financial-trust-asset-management-named-to-psn-top-guns-list-of-best-performing-strategies-for-q3-2026-302964697.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "07479432f97240c0",
-   "titolo": "In HelloNation, Real Estate Expert Riz Gilani Explains What Drives Chicago Home Values by Neighborhood",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T15:56:00+00:00",
-   "link": [
-    {
-     "titolo": "In HelloNation, Real Estate Expert Riz Gilani Explains What Drives Chicago Home Values by Neighborhood",
-     "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-riz-gilani-explains-what-drives-chicago-home-values-by-neighborhood-302964125.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "57de1bd165406a49",
-   "titolo": "75 Years Strong: OMNI Community Credit Union Celebrates Legacy of Service",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T15:45:00+00:00",
-   "link": [
-    {
-     "titolo": "75 Years Strong: OMNI Community Credit Union Celebrates Legacy of Service",
-     "url": "https://www.prnewswire.com/news-releases/75-years-strong-omni-community-credit-union-celebrates-legacy-of-service-302964675.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ecd9a7ab2743ad8b",
-   "titolo": "Benzinga Names Accredited Debt Relief Best Debt Relief Solution at 2026 Benzinga Awards",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T15:38:00+00:00",
-   "link": [
-    {
-     "titolo": "Benzinga Names Accredited Debt Relief Best Debt Relief Solution at 2026 Benzinga Awards",
-     "url": "https://www.prnewswire.com/news-releases/benzinga-names-accredited-debt-relief-best-debt-relief-solution-at-2026-benzinga-awards-302964664.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "85d96af39dadab54",
-   "titolo": "LinqAlpha Wins Best AI Technology Provider - Research at the 2026 American Financial Technology Awards",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T15:35:00+00:00",
-   "link": [
-    {
-     "titolo": "LinqAlpha Wins Best AI Technology Provider - Research at the 2026 American Financial Technology Awards",
-     "url": "https://www.prnewswire.com/news-releases/linqalpha-wins-best-ai-technology-provider--research-at-the-2026-american-financial-technology-awards-302964057.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "LinqAlpha Wins Best AI Technology Provider - Research at the 2026 American Financial Technology Awards",
-     "url": "https://www.prnewswire.com/news-releases/linqalpha-wins-best-ai-technology-provider--research-at-the-2026-american-financial-technology-awards-302964039.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
