@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-12T04:17:48.822821+00:00",
+ "aggiornato": "2026-12-12T04:21:22.220521+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 186,
+ "notizie_considerate": 187,
  "gruppi": [
   {
    "id": "3fb5cd076d93885b",
@@ -782,6 +782,34 @@
    ]
   },
   {
+   "id": "4c7cb2cfb4955318",
+   "titolo": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznámili zámer zlúčiť sa",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-12T04:17:00+00:00",
+   "link": [
+    {
+     "titolo": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznámili zámer zlúčiť sa",
+     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamili-zamer-zlui-sa-302965985.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "b0f77783eb6134ea",
    "titolo": "Hogan Lovells Cadwalader und Cahill Gordon & Reindel geben ihre Absicht bekannt, sich zusammenzuschließen",
    "punteggio": 1.0,
@@ -921,34 +949,6 @@
    ]
   },
   {
-   "id": "2fc0c11b103f2051",
-   "titolo": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
-   "punteggio": 0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T23:27:00+00:00",
-   "link": [
-    {
-     "titolo": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
-     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
-     "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-et-cahill-gordon--reindel-annoncent-leur-intention-de-regrouper-leurs-activites-302964715.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "5504971df1067149",
    "titolo": "Perimeter Group Set to Join S&P SmallCap 600",
    "punteggio": -0.0,
@@ -989,27 +989,6 @@
    ]
   },
   {
-   "id": "0ee25880b4eae91f",
-   "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-11T18:04:00+00:00",
-   "link": [
-    {
-     "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
-     "url": "https://www.prnewswire.com/news-releases/oil-slides-more-than-5-as-airlines-and-cruise-lines-line-up-fresh-routes-and-sales-302964769.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "fe2772d0b9dcbdbb",
    "titolo": "Chalmers' mid-year budget update: some good, but mostly bad and ugly | Nicki Hutley",
    "punteggio": -0.1,
@@ -1029,9 +1008,30 @@
    ]
   },
   {
+   "id": "0ee25880b4eae91f",
+   "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-11T18:04:00+00:00",
+   "link": [
+    {
+     "titolo": "Oil Slides More Than 5% as Airlines and Cruise Lines Line Up Fresh Routes and Sales",
+     "url": "https://www.prnewswire.com/news-releases/oil-slides-more-than-5-as-airlines-and-cruise-lines-line-up-fresh-routes-and-sales-302964769.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "615d468e6f45077b",
    "titolo": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
-   "punteggio": -0.1,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1202,7 +1202,7 @@
   {
    "id": "8d53a2beab3e01b1",
    "titolo": "Curi Responds to AM Best's Rating Decision",
-   "punteggio": -0.5,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1223,7 +1223,7 @@
   {
    "id": "2a31184c8a33e4eb",
    "titolo": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
-   "punteggio": -0.5,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,

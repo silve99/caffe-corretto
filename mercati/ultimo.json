@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-12T04:17:51.663696+00:00",
- "aggiornato_roma": "12/12/2026 05:17",
+ "aggiornato": "2026-12-12T04:21:25.439378+00:00",
+ "aggiornato_roma": "12/12/2026 05:21",
  "errori": [],
  "cambi_bce": {
   "fonte": "Banca Centrale Europea",
@@ -37,45 +37,45 @@
   "dati": {
    "BTC": {
     "nome": "Bitcoin",
-    "prezzo_eur": 44008,
-    "variazione_24h_pct": 0.91,
-    "capitalizzazione_eur": 885674832004
+    "prezzo_eur": 43995,
+    "variazione_24h_pct": 0.99,
+    "capitalizzazione_eur": 885367711684
    },
    "ETH": {
     "nome": "Ethereum",
-    "prezzo_eur": 1352.45,
-    "variazione_24h_pct": -0.1,
-    "capitalizzazione_eur": 165398799537
+    "prezzo_eur": 1352.2,
+    "variazione_24h_pct": -0.01,
+    "capitalizzazione_eur": 165369343983
    },
    "BNB": {
     "nome": "BNB",
-    "prezzo_eur": 415.47,
-    "variazione_24h_pct": 0.83,
-    "capitalizzazione_eur": 54639706947
+    "prezzo_eur": 415.32,
+    "variazione_24h_pct": 0.86,
+    "capitalizzazione_eur": 54617732960
    },
    "XRP": {
     "nome": "XRP",
-    "prezzo_eur": 0.722128,
-    "variazione_24h_pct": -0.93,
-    "capitalizzazione_eur": 46035721612
+    "prezzo_eur": 0.722041,
+    "variazione_24h_pct": -0.81,
+    "capitalizzazione_eur": 46027657183
    },
    "SOL": {
     "nome": "Solana",
-    "prezzo_eur": 53.59,
-    "variazione_24h_pct": -1.02,
-    "capitalizzazione_eur": 31847514002
+    "prezzo_eur": 53.58,
+    "variazione_24h_pct": -0.91,
+    "capitalizzazione_eur": 31839136099
    },
    "DOGE": {
     "nome": "Dogecoin",
-    "prezzo_eur": 0.04422324,
-    "variazione_24h_pct": -0.06,
-    "capitalizzazione_eur": 6948774121
+    "prezzo_eur": 0.04420731,
+    "variazione_24h_pct": 0.03,
+    "capitalizzazione_eur": 6945832387
    },
    "ADA": {
     "nome": "Cardano",
-    "prezzo_eur": 0.116677,
-    "variazione_24h_pct": -0.1,
-    "capitalizzazione_eur": 4387808123
+    "prezzo_eur": 0.116551,
+    "variazione_24h_pct": -0.08,
+    "capitalizzazione_eur": 4382697980
    }
   }
  },
