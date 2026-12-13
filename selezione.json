@@ -1,12 +1,133 @@
 {
- "aggiornato": "2026-12-13T06:22:03.217518+00:00",
+ "aggiornato": "2026-12-13T16:10:56.704132+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 31,
+ "notizie_considerate": 51,
  "gruppi": [
+  {
+   "id": "0d6490afecff47a9",
+   "titolo": "Fed chair says inflation erodes consumers' 'sense of well-being' as central bank moves to curb price growth",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed chair says inflation erodes consumers' 'sense of well-being' as central bank moves to curb price growth",
+     "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+     "fonte": "foxbusiness.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ba198a1059917b1e",
+   "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+     "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+     "fonte": "business-standard.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "66911523a8fc5bc9",
+   "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
+     "url": "https://www.fool.com/investing/2026/12/13/prediction-alphabet-will-pass-apple-as-the-worlds-most-valuable-company-by-this-date/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
+     "url": "https://www.aol.com/articles/prediction-alphabet-pass-apple-worlds-142602000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f4a12301ff179b0e",
+   "titolo": "Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year",
+     "url": "https://www.aol.com/articles/trump-accuses-fed-attempting-kill-143000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3c5635cc7da891dc",
+   "titolo": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
+     "url": "https://www.aol.com/articles/fed-raised-rates-december-history-132002000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2991b952a0b6e66d",
+   "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
+     "url": "https://www.aol.com/articles/always-comes-back-bitcoin-crash-140000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "6c645a480513fb68",
    "titolo": "Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026",
-   "punteggio": 7.1,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +144,161 @@
    ]
   },
   {
+   "id": "affb75458c2e3a94",
+   "titolo": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
+     "url": "https://www.aol.com/articles/im-not-worried-nasdaq-sell-132701000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "53777f26ad2df364",
+   "titolo": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
+     "url": "https://www.aol.com/articles/bank-nvidia-unwinds-meta-amazon-140000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "89563962e04c2d85",
+   "titolo": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
+     "url": "https://www.fool.com/investing/2026/12/13/should-you-buy-tesla-stock-after-failed-merger-spacex/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e086d58b0e991676",
+   "titolo": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+     "url": "https://www.fool.com/investing/2026/12/13/why-1-wall-street-analyst-calls-amazon-a-top-pick-heading-into-2027/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8e26790300ed3de8",
+   "titolo": "Is a Tesla/SpaceX Mega-Merger Imminent?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Is a Tesla/SpaceX Mega-Merger Imminent?",
+     "url": "https://www.fool.com/investing/2026/12/13/is-a-teslaspacex-mega-merger-imminent/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e72769bf96d1e4b0",
+   "titolo": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
+     "url": "https://www.fool.com/investing/2026/12/13/apple-stock-price-end-2027-wall-street-hint-it-may-shock-you/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d8218f146b027035",
+   "titolo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
+     "url": "https://seekingalpha.com/news/4681883-global-top-stories-this-week-broadcoms-ai-boom-rate-hike-avgo-in-focus",
+     "fonte": "seekingalpha.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "68e1f1254693e70d",
+   "titolo": "Bank of England expected to raise interest rates for second month in row",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bank of England expected to raise interest rates for second month in row",
+     "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7e82a6091f81f73a",
    "titolo": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages",
-   "punteggio": 4.0,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +315,28 @@
    ]
   },
   {
+   "id": "f3210ef49dc52236",
+   "titolo": "What is neuralese? Microsoft's warning about AI-invented language",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "What is neuralese? Microsoft's warning about AI-invented language",
+     "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "d5af115e586462fc",
    "titolo": "Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
-   "punteggio": 3.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +355,7 @@
   {
    "id": "2032223a3db913a4",
    "titolo": "GameStop Bitcoin Sell-Off: What Went Wrong?",
-   "punteggio": 3.1,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +374,7 @@
   {
    "id": "6dabe9ec96af6615",
    "titolo": "Wall Street's great money machine cracks as Fed turns the screws",
-   "punteggio": 2.1,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,7 +393,7 @@
   {
    "id": "a381fbabe45eee2e",
    "titolo": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-   "punteggio": 2.0,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -118,9 +410,66 @@
    ]
   },
   {
+   "id": "1076768063abe52c",
+   "titolo": "4 big things we're watching in the stock market this week",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "4 big things we're watching in the stock market this week",
+     "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3f29cc6d76762713",
+   "titolo": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8aa3c0efffc92f25",
+   "titolo": "BBC chief signals he does not support household levy through council tax",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-13T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "BBC chief signals he does not support household levy through council tax",
+     "url": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f952446cf2ee7e27",
    "titolo": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-   "punteggio": 1.0,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -139,13 +488,11 @@
   {
    "id": "4c25c25b0c8f3a9e",
    "titolo": "Le Borse si avviano a chiudere l'anno fra le turbolenze, a Milano il segno è positivo - Notizie",
-   "punteggio": -0.7,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
+   "categorie": [],
    "ultima_ora": "2026-12-12T16:45:00+00:00",
    "link": [
     {
@@ -154,20 +501,13 @@
      "fonte": "ANSA",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Le Borse si avviano a chiudere l'anno fra le turbolenze, a Milano il segno è positivo",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/le-borse-si-avviano-a-chiudere-lanno-fra-le-turbolenze-a-milano-il-segno-e-positivo_080da735-3b16-4012-bcbe-73db76cf663f.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
     }
    ]
   },
   {
    "id": "2bcec5a96a053c6f",
    "titolo": "Vino, l'export italiano recupera terreno: +6% nel terzo trimestre. Gli Usa a +16%",
-   "punteggio": -0.7,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,7 +526,7 @@
   {
    "id": "b79d26b41efb888e",
    "titolo": "Death Valley gleams as an ancient lake reappears after record rainfall",
-   "punteggio": -0.9,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -205,7 +545,7 @@
   {
    "id": "ff00138fc5cbbdc4",
    "titolo": "Roche Bobois St. Pete Tower Unveils Sky Penthouse LUXE, a Two-Level Residence on the Tower's Top Two Floors",
-   "punteggio": -1.4,
+   "punteggio": -3.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
