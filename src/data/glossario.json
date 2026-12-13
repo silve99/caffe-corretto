@@ -974,6 +974,61 @@
       "id": "riparto",
       "termine": "Riparto",
       "spiegazione": "Quando le richieste superano i titoli offerti, ognuno ne riceve solo una parte secondo criteri fissati in anticipo."
+    },
+    {
+      "id": "certificato",
+      "termine": "Certificato",
+      "spiegazione": "Titolo emesso da una banca il cui valore dipende da un altro strumento, come un'azione o un indice, secondo regole fissate all'emissione."
+    },
+    {
+      "id": "derivato",
+      "termine": "Derivato",
+      "spiegazione": "Strumento finanziario il cui valore dipende da quello di un altro bene, detto sottostante: un'azione, un indice, una valuta, una materia prima."
+    },
+    {
+      "id": "sottostante",
+      "termine": "Sottostante",
+      "spiegazione": "Lo strumento (azione, indice, materia prima) dal cui prezzo dipende il valore di un derivato o di un certificato."
+    },
+    {
+      "id": "barriera",
+      "termine": "Barriera",
+      "spiegazione": "Livello di prezzo del sottostante, fissato all'emissione, sotto il quale un certificato perde la protezione del capitale o i premi."
+    },
+    {
+      "id": "leva-finanziaria",
+      "termine": "Leva finanziaria",
+      "spiegazione": "Meccanismo che moltiplica i guadagni e le perdite di un investimento rispetto ai movimenti del suo sottostante."
+    },
+    {
+      "id": "autocallable",
+      "termine": "Autocallable",
+      "spiegazione": "Certificato che si chiude in anticipo e rimborsa il capitale se in una data di controllo il sottostante è sopra un livello fissato."
+    },
+    {
+      "id": "effetto-memoria",
+      "termine": "Effetto memoria",
+      "spiegazione": "Regola di alcuni certificati: i premi non pagati perché il sottostante era sotto la soglia vengono recuperati quando torna sopra."
+    },
+    {
+      "id": "worst-of",
+      "termine": "Worst of",
+      "spiegazione": "Certificato legato a più sottostanti in cui conta solo quello andato peggio: basta che uno scenda sotto la barriera."
+    },
+    {
+      "id": "sedex",
+      "termine": "SeDeX",
+      "spiegazione": "Mercato di Borsa Italiana dove si comprano e vendono certificati e covered warrant."
+    },
+    {
+      "id": "liquidity-provider",
+      "termine": "Liquidity provider",
+      "spiegazione": "Operatore obbligato a esporre sempre prezzi in acquisto e in vendita su un titolo, perché chi investe possa comprarlo e venderlo."
+    },
+    {
+      "id": "bail-in",
+      "termine": "Bail-in",
+      "spiegazione": "Regola europea sulle crisi bancarie: le perdite ricadono su azionisti e creditori della banca, esclusi i depositi fino a 100.000 euro."
     }
   ]
 }
