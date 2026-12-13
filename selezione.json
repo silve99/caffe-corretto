@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-13T16:10:56.704132+00:00",
+ "aggiornato": "2026-12-13T22:09:40.147096+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 51,
+ "notizie_considerate": 32,
  "gruppi": [
   {
    "id": "0d6490afecff47a9",
    "titolo": "Fed chair says inflation erodes consumers' 'sense of well-being' as central bank moves to curb price growth",
-   "punteggio": 9.9,
+   "punteggio": 8.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +25,7 @@
   {
    "id": "ba198a1059917b1e",
    "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-   "punteggio": 9.0,
+   "punteggio": 7.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +44,7 @@
   {
    "id": "66911523a8fc5bc9",
    "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
-   "punteggio": 6.0,
+   "punteggio": 4.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -70,7 +70,7 @@
   {
    "id": "f4a12301ff179b0e",
    "titolo": "Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +89,7 @@
   {
    "id": "3c5635cc7da891dc",
    "titolo": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,7 +108,7 @@
   {
    "id": "2991b952a0b6e66d",
    "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -125,19 +125,19 @@
    ]
   },
   {
-   "id": "6c645a480513fb68",
-   "titolo": "Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026",
-   "punteggio": 5.1,
+   "id": "98419d40bda5f020",
+   "titolo": "Itasca-based FG Imperii Acquisition Corp. files Form 425 communication on a proposed merger",
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-12T15:45:00+00:00",
+   "ultima_ora": "2026-12-13T22:00:00+00:00",
    "link": [
     {
-     "titolo": "Bitcoin Fed Rate Hike: Why $50K Slipped on Dec. 9, 2026",
-     "url": "https://memeburn.com/bitcoin-fed-rate-hike-december/",
-     "fonte": "memeburn.com",
+     "titolo": "Itasca-based FG Imperii Acquisition Corp. files Form 425 communication on a proposed merger",
+     "url": "https://dupagepolicyjournal.com/itasca-based-fg-imperii-acquisition-corp-files-form-425-communication-on-a-proposed-merger",
+     "fonte": "dupagepolicyjournal.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -146,7 +146,7 @@
   {
    "id": "affb75458c2e3a94",
    "titolo": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,7 +165,7 @@
   {
    "id": "53777f26ad2df364",
    "titolo": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -184,7 +184,7 @@
   {
    "id": "89563962e04c2d85",
    "titolo": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -203,7 +203,7 @@
   {
    "id": "e086d58b0e991676",
    "titolo": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -222,7 +222,7 @@
   {
    "id": "8e26790300ed3de8",
    "titolo": "Is a Tesla/SpaceX Mega-Merger Imminent?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,7 +241,7 @@
   {
    "id": "e72769bf96d1e4b0",
    "titolo": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +260,7 @@
   {
    "id": "d8218f146b027035",
    "titolo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +279,7 @@
   {
    "id": "68e1f1254693e70d",
    "titolo": "Bank of England expected to raise interest rates for second month in row",
-   "punteggio": 2.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -296,28 +296,9 @@
    ]
   },
   {
-   "id": "7e82a6091f81f73a",
-   "titolo": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "'We are right to be concerned': Fed chair Kevin Warsh warns of AI's ability to 'disrupt' the financial system after string of outages",
-     "url": "https://www.aol.com/articles/concerned-fed-chair-kevin-warsh-150000000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f3210ef49dc52236",
    "titolo": "What is neuralese? Microsoft's warning about AI-invented language",
-   "punteggio": 2.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -334,85 +315,9 @@
    ]
   },
   {
-   "id": "d5af115e586462fc",
-   "titolo": "Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Billionaire David Booth's Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
-     "url": "https://247wallst.com/investing/2026/12/12/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-billion-13f-portfolio-led-by-nvidia-apple-and-microsoft/",
-     "fonte": "247wallst.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2032223a3db913a4",
-   "titolo": "GameStop Bitcoin Sell-Off: What Went Wrong?",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T15:45:00+00:00",
-   "link": [
-    {
-     "titolo": "GameStop Bitcoin Sell-Off: What Went Wrong?",
-     "url": "https://memeburn.com/gamestop-bitcoin-sell-off-what-went-wrong/",
-     "fonte": "memeburn.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6dabe9ec96af6615",
-   "titolo": "Wall Street's great money machine cracks as Fed turns the screws",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street's great money machine cracks as Fed turns the screws",
-     "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/wall-streets-great-money-machine-cracks-as-fed-turns-the-screws/article71808164.ece",
-     "fonte": "thehindubusinessline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a381fbabe45eee2e",
-   "titolo": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-     "url": "https://www.aol.com/articles/buy-ishares-semiconductor-etf-38-135502000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1076768063abe52c",
    "titolo": "4 big things we're watching in the stock market this week",
-   "punteggio": -0.0,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,7 +336,7 @@
   {
    "id": "3f29cc6d76762713",
    "titolo": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
-   "punteggio": -0.1,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -450,7 +355,7 @@
   {
    "id": "8aa3c0efffc92f25",
    "titolo": "BBC chief signals he does not support household levy through council tax",
-   "punteggio": -0.1,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -463,103 +368,6 @@
      "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f952446cf2ee7e27",
-   "titolo": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-     "url": "https://www.aol.com/articles/unstoppable-cybersecurity-etf-obliterated-p-142601000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4c25c25b0c8f3a9e",
-   "titolo": "Le Borse si avviano a chiudere l'anno fra le turbolenze, a Milano il segno è positivo - Notizie",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Le Borse si avviano a chiudere l'anno fra le turbolenze, a Milano il segno è positivo - Notizie",
-     "url": "https://www.ansa.it/lombardia/notizie/2026/12/12/le-borse-si-avviano-a-chiudere-lanno-fra-le-turbolenze-a-milano-il-segno-e-positivo_a538b9ba-5c21-46ce-ba89-3c4a381cdb00.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2bcec5a96a053c6f",
-   "titolo": "Vino, l'export italiano recupera terreno: +6% nel terzo trimestre. Gli Usa a +16%",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T16:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Vino, l'export italiano recupera terreno: +6% nel terzo trimestre. Gli Usa a +16%",
-     "url": "https://www.lastampa.it/sapore/2026/12/12/news/vino_export_dazi_usa_dati_uiv-15825874/",
-     "fonte": "La Stampa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b79d26b41efb888e",
-   "titolo": "Death Valley gleams as an ancient lake reappears after record rainfall",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-12T15:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Death Valley gleams as an ancient lake reappears after record rainfall",
-     "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ff00138fc5cbbdc4",
-   "titolo": "Roche Bobois St. Pete Tower Unveils Sky Penthouse LUXE, a Two-Level Residence on the Tower's Top Two Floors",
-   "punteggio": -3.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-12T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Roche Bobois St. Pete Tower Unveils Sky Penthouse LUXE, a Two-Level Residence on the Tower's Top Two Floors",
-     "url": "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-unveils-sky-penthouse-luxe-a-two-level-residence-on-the-towers-top-two-floors-302966054.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
