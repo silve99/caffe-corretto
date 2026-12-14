@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-14T04:18:17.975422+00:00",
+ "aggiornato": "2026-12-14T04:22:28.309878+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 41,
+ "notizie_considerate": 49,
  "gruppi": [
   {
    "id": "0d6490afecff47a9",
@@ -36,6 +36,25 @@
      "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
      "fonte": "business-standard.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "55e33c80130be798",
+   "titolo": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
+     "url": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
+     "fonte": "investinglive.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -80,6 +99,25 @@
    ]
   },
   {
+   "id": "07dc00570c4abd24",
+   "titolo": "Strategy (NASDAQ: MSTR) Sells Stock To Rescue Preferred Shares As Bitcoin Bet Sits 37% Underwater",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Strategy (NASDAQ: MSTR) Sells Stock To Rescue Preferred Shares As Bitcoin Bet Sits 37% Underwater",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/13/strategy-nasdaq-mstr-sells-stock-to-rescue-preferred-shares-as-bitcoin-bet-sits-37-underwater/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3991fdac74a8b603",
    "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
    "punteggio": 4.9,
@@ -112,6 +150,25 @@
      "titolo": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
      "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-december-14-2026-24k-gold-falls-to-129-lakh-again-check-24k-22k-18k-rates-in-mumbai-chennai-delhi-and-bengaluru-1820014763-1",
      "fonte": "jagranjosh.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "60049999468a10b2",
+   "titolo": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+     "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -214,6 +271,63 @@
      "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
      "url": "https://www.aol.com/articles/always-comes-back-bitcoin-crash-140000000.html",
      "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "da12c284c6d7d142",
+   "titolo": "Bitcoin Ends Nine-Week Losing Streak After 46% Slide",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Ends Nine-Week Losing Streak After 46% Slide",
+     "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4c79cc6fefca5478",
+   "titolo": "Vitalik 'Not Selling,' OG Bitcoin Devs Back Urgent Fork And P-521: Hodler's Digest",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Vitalik 'Not Selling,' OG Bitcoin Devs Back Urgent Fork And P-521: Hodler's Digest",
+     "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7c9e635c4d01465f",
+   "titolo": "Bitcoin Holders Move $30B Out of Quantum-Vulnerable Addresses",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Holders Move $30B Out of Quantum-Vulnerable Addresses",
+     "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+     "fonte": "Cointelegraph",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -457,6 +571,44 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "929ec3f29aa609b6",
+   "titolo": "BP exits its historic UK North Sea operations after more than 60 years",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "BP exits its historic UK North Sea operations after more than 60 years",
+     "url": "https://fortune.com/2026/12/13/bp-exits-historic-uk-north-sea-60-years/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "11c35028b9e4cf55",
+   "titolo": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans",
+     "url": "https://fortune.com/2026/12/13/russia-budget-spending-prosthetics-medical-equipment-ukraine-war-veterans-casualties/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
