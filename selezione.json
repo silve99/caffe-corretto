@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-14T04:22:28.309878+00:00",
+ "aggiornato": "2026-12-14T10:10:28.413488+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 49,
+ "notizie_considerate": 77,
  "gruppi": [
   {
    "id": "0d6490afecff47a9",
    "titolo": "Fed chair says inflation erodes consumers' 'sense of well-being' as central bank moves to curb price growth",
-   "punteggio": 7.5,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +25,7 @@
   {
    "id": "ba198a1059917b1e",
    "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-   "punteggio": 6.6,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +42,28 @@
    ]
   },
   {
+   "id": "da375cdb9f131640",
+   "titolo": "Asian shares mostly gain after Wall Street halts a global sell-off",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Asian shares mostly gain after Wall Street halts a global sell-off",
+     "url": "https://www.ksat.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
+     "fonte": "ksat.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "55e33c80130be798",
    "titolo": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
-   "punteggio": 6.0,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +82,7 @@
   {
    "id": "02f56d3b697c1593",
    "titolo": "ESR | Fed hikes interest rates! But is it enough? Or is it too much?",
-   "punteggio": 6.0,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +101,7 @@
   {
    "id": "36c31afb74866004",
    "titolo": "Fed's Neel Kashkari Says Officials Will Work to Bring Down Inflation",
-   "punteggio": 6.0,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -99,9 +118,47 @@
    ]
   },
   {
+   "id": "722cfe410b39912b",
+   "titolo": "Oil Prices Bring Wholesale Inflation Down, But Non-Food Prices Rise 13.85%",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Oil Prices Bring Wholesale Inflation Down, But Non-Food Prices Rise 13.85%",
+     "url": "https://www.businessworld.in/article/oil-prices-bring-wholesale-inflation-down-but-non-food-prices-rise-13-85-638139",
+     "fonte": "businessworld.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c7d1a8d4647e5cee",
+   "titolo": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
+     "fonte": "oilprice.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "07dc00570c4abd24",
    "titolo": "Strategy (NASDAQ: MSTR) Sells Stock To Rescue Preferred Shares As Bitcoin Bet Sits 37% Underwater",
-   "punteggio": 4.9,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -120,7 +177,7 @@
   {
    "id": "3991fdac74a8b603",
    "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -137,9 +194,28 @@
    ]
   },
   {
+   "id": "8085e4f2b86310e3",
+   "titolo": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/14/horrible-new-flu-season-vaccination-rates-low",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b564c524de2d852b",
    "titolo": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -158,7 +234,7 @@
   {
    "id": "60049999468a10b2",
    "titolo": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
-   "punteggio": 3.9,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -177,7 +253,7 @@
   {
    "id": "20fde9cb3ee1c907",
    "titolo": "Gold and silver price today, December 14: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -196,7 +272,7 @@
   {
    "id": "66911523a8fc5bc9",
    "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
-   "punteggio": 3.5,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -222,7 +298,7 @@
   {
    "id": "f4a12301ff179b0e",
    "titolo": "Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year",
-   "punteggio": 3.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,7 +317,7 @@
   {
    "id": "3c5635cc7da891dc",
    "titolo": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
-   "punteggio": 3.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +336,7 @@
   {
    "id": "2991b952a0b6e66d",
    "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-   "punteggio": 3.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -277,9 +353,28 @@
    ]
   },
   {
+   "id": "868a5dc3f7d45caa",
+   "titolo": "IndiGo: More than 200 flights cancelled after global Microsoft Azure outage",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "IndiGo: More than 200 flights cancelled after global Microsoft Azure outage",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "da12c284c6d7d142",
    "titolo": "Bitcoin Ends Nine-Week Losing Streak After 46% Slide",
-   "punteggio": 2.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +393,7 @@
   {
    "id": "4c79cc6fefca5478",
    "titolo": "Vitalik 'Not Selling,' OG Bitcoin Devs Back Urgent Fork And P-521: Hodler's Digest",
-   "punteggio": 2.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +412,7 @@
   {
    "id": "7c9e635c4d01465f",
    "titolo": "Bitcoin Holders Move $30B Out of Quantum-Vulnerable Addresses",
-   "punteggio": 2.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -336,7 +431,7 @@
   {
    "id": "98419d40bda5f020",
    "titolo": "Itasca-based FG Imperii Acquisition Corp. files Form 425 communication on a proposed merger",
-   "punteggio": 2.7,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,7 +450,7 @@
   {
    "id": "affb75458c2e3a94",
    "titolo": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
-   "punteggio": 2.5,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -374,7 +469,7 @@
   {
    "id": "53777f26ad2df364",
    "titolo": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
-   "punteggio": 2.5,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -391,9 +486,91 @@
    ]
   },
   {
+   "id": "3601b164b1ac8757",
+   "titolo": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "punteggio": 1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b74810f1e6ae9a1c",
+   "titolo": "Elron Ventures Announces the Appointment of Ran Tal as Chief Financial Officer",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T09:56:00+00:00",
+   "link": [
+    {
+     "titolo": "Elron Ventures Announces the Appointment of Ran Tal as Chief Financial Officer",
+     "url": "https://www.prnewswire.com/news-releases/elron-ventures-announces-the-appointment-of-ran-tal-as-chief-financial-officer-302966489.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d744dd898c51b849",
+   "titolo": "DAR GLOBAL APPOINTS MAIN CONTRACTORS FOR TRUMP PLAZA JEDDAH",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T08:14:00+00:00",
+   "link": [
+    {
+     "titolo": "DAR GLOBAL APPOINTS MAIN CONTRACTORS FOR TRUMP PLAZA JEDDAH",
+     "url": "https://www.prnewswire.com/news-releases/dar-global-appoints-main-contractors-for-trump-plaza-jeddah-302966417.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7af9fc91e2f11294",
+   "titolo": "Vantage and Verichains Sign Strategic Partnership Agreement to Strengthen Trading Platform Security",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T07:26:00+00:00",
+   "link": [
+    {
+     "titolo": "Vantage and Verichains Sign Strategic Partnership Agreement to Strengthen Trading Platform Security",
+     "url": "https://www.prnewswire.com/news-releases/vantage-and-verichains-sign-strategic-partnership-agreement-to-strengthen-trading-platform-security-302966395.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "89563962e04c2d85",
    "titolo": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
-   "punteggio": 1.5,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -412,7 +589,7 @@
   {
    "id": "e086d58b0e991676",
    "titolo": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
-   "punteggio": 1.5,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,7 +608,7 @@
   {
    "id": "8e26790300ed3de8",
    "titolo": "Is a Tesla/SpaceX Mega-Merger Imminent?",
-   "punteggio": 1.5,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -450,7 +627,7 @@
   {
    "id": "e72769bf96d1e4b0",
    "titolo": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
-   "punteggio": 1.5,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -469,7 +646,7 @@
   {
    "id": "d8218f146b027035",
    "titolo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
-   "punteggio": 1.5,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -486,9 +663,47 @@
    ]
   },
   {
+   "id": "03e4b6795bcb9d3f",
+   "titolo": "Britain won't be ready for war by 2030, parliamentarians warn – UK politics live | Politics",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Britain won't be ready for war by 2030, parliamentarians warn – UK politics live | Politics",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3b31a827ed309958",
+   "titolo": "Vance says 'era of globalism is over' as Trump reshapes the G20 summit",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T10:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Vance says 'era of globalism is over' as Trump reshapes the G20 summit",
+     "url": "https://fortune.com/2026/12/14/trump-g20-summit-jd-vance-era-of-globalism-over/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "610f22d0606d64d3",
    "titolo": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
-   "punteggio": 0.5,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -516,7 +731,7 @@
   {
    "id": "68e1f1254693e70d",
    "titolo": "Bank of England expected to raise interest rates for second month in row",
-   "punteggio": 0.5,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -535,7 +750,7 @@
   {
    "id": "810c0931999d16cf",
    "titolo": "G20 should drive growth, enhance global governance by promoting cooperation: China Daily editorial",
-   "punteggio": 0.2,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -556,7 +771,7 @@
   {
    "id": "49ce108942eb7666",
    "titolo": "Huntington Issues Statement Regarding Recent Cybersecurity Reports",
-   "punteggio": 0.1,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -577,7 +792,7 @@
   {
    "id": "929ec3f29aa609b6",
    "titolo": "BP exits its historic UK North Sea operations after more than 60 years",
-   "punteggio": -0.1,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -596,7 +811,7 @@
   {
    "id": "11c35028b9e4cf55",
    "titolo": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans",
-   "punteggio": -0.1,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -615,7 +830,7 @@
   {
    "id": "f3210ef49dc52236",
    "titolo": "What is neuralese? Microsoft's warning about AI-invented language",
-   "punteggio": -0.5,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -634,7 +849,7 @@
   {
    "id": "1076768063abe52c",
    "titolo": "4 big things we're watching in the stock market this week",
-   "punteggio": -2.5,
+   "punteggio": -3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -653,7 +868,7 @@
   {
    "id": "3f29cc6d76762713",
    "titolo": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
-   "punteggio": -2.5,
+   "punteggio": -3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -672,7 +887,7 @@
   {
    "id": "8aa3c0efffc92f25",
    "titolo": "BBC chief signals he does not support household levy through council tax",
-   "punteggio": -2.5,
+   "punteggio": -3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,

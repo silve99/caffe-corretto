@@ -1,9 +1,9 @@
 {
- "eseguito": "2026-12-14T04:22:28.309878+00:00",
+ "eseguito": "2026-12-14T10:10:28.413488+00:00",
  "fonti": {
   "fed": {
-   "ok": false,
-   "errore": "HTTP Error 404: Not Found"
+   "ok": true,
+   "voci": 20
   },
   "bce": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "ansa": {
    "ok": true,
-   "voci": 6
+   "voci": 18
   },
   "sole24ore": {
    "ok": true,
@@ -27,13 +27,13 @@
   },
   "gdelt": {
    "ok": true,
-   "voci": 11
+   "voci": 8
   },
   "gdelt-traduzioni": {
    "ok": true,
    "voci": 0
   }
  },
- "nuove_notizie": 8,
+ "nuove_notizie": 29,
  "errori_mercati": []
 }
