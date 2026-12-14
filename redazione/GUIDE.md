@@ -105,6 +105,7 @@ Wallet cripto: come si custodiscono le criptovalute (10/12/2026) ·
 Quadro RW e IVAFE: investimenti all'estero (11/12/2026) ·
 IPO: cos'è e come funziona la quotazione in Borsa (12/12/2026) ·
 Certificati di investimento: cosa sono e i rischi (13/12/2026) ·
+Obbligazioni societarie: come funzionano e i rischi (14/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -112,19 +113,18 @@ Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendim
 Prossime guide automatiche, in ordine. Dalla 5 in poi: domande molto cercate su Google in Italia
 (dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
 
-1. Obbligazioni societarie: come funzionano (obbligazioni)
-2. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
-3. Patrimoniale: cos'è e come funziona nel mondo (basi)
-4. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
-5. Conto deposito: come funziona, libero o vincolato (risparmio)
-6. Contributi volontari INPS: come funzionano (risparmio)
-7. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
-8. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
-9. Riscatto della laurea: come funziona e quanto costa (risparmio)
-10. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
-11. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-12. Come si legge il bilancio di un'azienda quotata (azioni)
-13. Successione: cosa succede a titoli e conto titoli (risparmio)
+1. Investire per i figli: libretto per minori, buoni e PAC (risparmio)
+2. Patrimoniale: cos'è e come funziona nel mondo (basi)
+3. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
+4. Conto deposito: come funziona, libero o vincolato (risparmio)
+5. Contributi volontari INPS: come funzionano (risparmio)
+6. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
+7. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
+8. Riscatto della laurea: come funziona e quanto costa (risparmio)
+9. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
+10. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
+11. Come si legge il bilancio di un'azienda quotata (azioni)
+12. Successione: cosa succede a titoli e conto titoli (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
