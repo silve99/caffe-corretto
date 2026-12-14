@@ -1029,6 +1029,36 @@
       "id": "bail-in",
       "termine": "Bail-in",
       "spiegazione": "Regola europea sulle crisi bancarie: le perdite ricadono su azionisti e creditori della banca, esclusi i depositi fino a 100.000 euro."
+    },
+    {
+      "id": "spread-di-credito",
+      "termine": "Spread di credito",
+      "spiegazione": "Differenza di rendimento tra un'obbligazione di un'azienda e un titolo di Stato con la stessa durata: misura quanto il mercato considera rischioso quel debitore."
+    },
+    {
+      "id": "obbligazione-senior",
+      "termine": "Obbligazione senior",
+      "spiegazione": "Obbligazione ordinaria: in caso di crisi dell'emittente viene rimborsata prima delle obbligazioni subordinate e dopo i creditori privilegiati."
+    },
+    {
+      "id": "obbligazione-subordinata",
+      "termine": "Obbligazione subordinata",
+      "spiegazione": "Obbligazione rimborsata solo dopo i creditori ordinari: rende di più perché, se l'emittente va in crisi, è tra le prime a subire perdite."
+    },
+    {
+      "id": "callable",
+      "termine": "Callable",
+      "spiegazione": "Obbligazione che l'emittente può rimborsare in anticipo, a date e prezzi fissati nel prospetto, prima della scadenza naturale."
+    },
+    {
+      "id": "obbligazione-convertibile",
+      "termine": "Obbligazione convertibile",
+      "spiegazione": "Obbligazione che, a condizioni fissate all'emissione, può essere trasformata in azioni della società che l'ha emessa."
+    },
+    {
+      "id": "default",
+      "termine": "Default",
+      "spiegazione": "Insolvenza: quando un debitore non paga interessi o capitale alle scadenze previste. Chi gli ha prestato soldi rischia di perderne una parte o tutti."
     }
   ]
 }
