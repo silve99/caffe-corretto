@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-13T22:09:40.147096+00:00",
+ "aggiornato": "2026-12-14T04:18:17.975422+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 32,
+ "notizie_considerate": 41,
  "gruppi": [
   {
    "id": "0d6490afecff47a9",
    "titolo": "Fed chair says inflation erodes consumers' 'sense of well-being' as central bank moves to curb price growth",
-   "punteggio": 8.7,
+   "punteggio": 7.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +25,7 @@
   {
    "id": "ba198a1059917b1e",
    "titolo": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-   "punteggio": 7.8,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +42,104 @@
    ]
   },
   {
+   "id": "02f56d3b697c1593",
+   "titolo": "ESR | Fed hikes interest rates! But is it enough? Or is it too much?",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "ESR | Fed hikes interest rates! But is it enough? Or is it too much?",
+     "url": "http://www.enterstageright.com/archive/articles/1226/fedratehikes.html",
+     "fonte": "enterstageright.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "36c31afb74866004",
+   "titolo": "Fed's Neel Kashkari Says Officials Will Work to Bring Down Inflation",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed's Neel Kashkari Says Officials Will Work to Bring Down Inflation",
+     "url": "https://newsindiatimes.com/feds-neel-kashkari-says-officials-will-work-to-bring-down-inflation/",
+     "fonte": "newsindiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3991fdac74a8b603",
+   "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
+     "url": "https://www.moneycontrol.com/news/business/markets/commodity-corner-oil-edges-higher-gold-steady-ahead-of-us-inflation-data-14102144.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b564c524de2d852b",
+   "titolo": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
+     "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-december-14-2026-24k-gold-falls-to-129-lakh-again-check-24k-22k-18k-rates-in-mumbai-chennai-delhi-and-bengaluru-1820014763-1",
+     "fonte": "jagranjosh.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "20fde9cb3ee1c907",
+   "titolo": "Gold and silver price today, December 14: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-14T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and silver price today, December 14: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-14-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14102922.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "66911523a8fc5bc9",
    "titolo": "Prediction: Alphabet Will Pass Apple as the World's Most Valuable Company by This Date",
-   "punteggio": 4.8,
+   "punteggio": 3.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -70,7 +165,7 @@
   {
    "id": "f4a12301ff179b0e",
    "titolo": "Trump accuses the Fed of attempting to 'kill' the US economy after it raised rates for the second time this year",
-   "punteggio": 4.7,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +184,7 @@
   {
    "id": "3c5635cc7da891dc",
    "titolo": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
-   "punteggio": 4.7,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,7 +203,7 @@
   {
    "id": "2991b952a0b6e66d",
    "titolo": "'It always comes back': Bitcoin's crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-   "punteggio": 4.7,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,7 +222,7 @@
   {
    "id": "98419d40bda5f020",
    "titolo": "Itasca-based FG Imperii Acquisition Corp. files Form 425 communication on a proposed merger",
-   "punteggio": 4.0,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,7 +241,7 @@
   {
    "id": "affb75458c2e3a94",
    "titolo": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
-   "punteggio": 3.7,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,7 +260,7 @@
   {
    "id": "53777f26ad2df364",
    "titolo": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
-   "punteggio": 3.7,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -184,7 +279,7 @@
   {
    "id": "89563962e04c2d85",
    "titolo": "Should You Buy Tesla Stock After the Failed Merger With SpaceX?",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -203,7 +298,7 @@
   {
    "id": "e086d58b0e991676",
    "titolo": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -222,7 +317,7 @@
   {
    "id": "8e26790300ed3de8",
    "titolo": "Is a Tesla/SpaceX Mega-Merger Imminent?",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,7 +336,7 @@
   {
    "id": "e72769bf96d1e4b0",
    "titolo": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
-   "punteggio": 2.8,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +355,7 @@
   {
    "id": "d8218f146b027035",
    "titolo": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
-   "punteggio": 2.7,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -277,9 +372,37 @@
    ]
   },
   {
+   "id": "610f22d0606d64d3",
+   "titolo": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
+     "url": "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961640.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
+     "url": "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "68e1f1254693e70d",
    "titolo": "Bank of England expected to raise interest rates for second month in row",
-   "punteggio": 1.7,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -296,9 +419,51 @@
    ]
   },
   {
+   "id": "810c0931999d16cf",
+   "titolo": "G20 should drive growth, enhance global governance by promoting cooperation: China Daily editorial",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T00:11:00+00:00",
+   "link": [
+    {
+     "titolo": "G20 should drive growth, enhance global governance by promoting cooperation: China Daily editorial",
+     "url": "https://www.prnewswire.com/news-releases/g20-should-drive-growth-enhance-global-governance-by-promoting-cooperation-china-daily-editorial-302966182.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "49ce108942eb7666",
+   "titolo": "Huntington Issues Statement Regarding Recent Cybersecurity Reports",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-14T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Huntington Issues Statement Regarding Recent Cybersecurity Reports",
+     "url": "https://www.prnewswire.com/news-releases/huntington-issues-statement-regarding-recent-cybersecurity-reports-302966173.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f3210ef49dc52236",
    "titolo": "What is neuralese? Microsoft's warning about AI-invented language",
-   "punteggio": 0.8,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +482,7 @@
   {
    "id": "1076768063abe52c",
    "titolo": "4 big things we're watching in the stock market this week",
-   "punteggio": -1.2,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -336,7 +501,7 @@
   {
    "id": "3f29cc6d76762713",
    "titolo": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
-   "punteggio": -1.3,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,7 +520,7 @@
   {
    "id": "8aa3c0efffc92f25",
    "titolo": "BBC chief signals he does not support household levy through council tax",
-   "punteggio": -1.3,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
