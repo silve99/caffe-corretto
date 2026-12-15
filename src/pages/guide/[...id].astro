@@ -8,6 +8,7 @@ import { formatoData, articoliPubblicati, type Articolo } from '../../lib/artico
 import SchedaArticolo from '../../components/SchedaArticolo.astro';
 import { testoPiano, punteggioArgomenti } from '../../lib/vicinanza';
 import { SITO, editore } from '../../config';
+import { calcolatoriPerGuida } from '../../lib/calcolatori';
 
 export async function getStaticPaths() {
   const tutte = await guidePubblicate();
@@ -20,6 +21,7 @@ const { Content } = await render(guida);
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const ultimaModifica = aggiornato ?? data;
 const copertina = `/immagini/guide/${guida.id}.png`;
+const calcolatori = calcolatoriPerGuida(guida.id);
 // "Leggi anche": prima le guide sullo stesso argomento (i loro `argomenti` compaiono nel titolo o
 // nella descrizione di questa, e viceversa) e dello stesso tema, poi le altre. Non solo le più
 // recenti: così ogni guida, anche la più vecchia, continua a ricevere collegamenti dalle altre.
@@ -77,6 +79,12 @@ const jsonLd = {
       <time datetime={ultimaModifica.toISOString()}>{formatoData(ultimaModifica)}</time>{' · '}Redazione {SITO.nome}
     </p>
     <Content />
+    {calcolatori.length > 0 && (
+      <aside class="riquadro-calcolatore">
+        <strong>Fai il conto con le tue cifre</strong>
+        <ul>{calcolatori.map((c) => <li><a href={c.href}><strong>{c.titolo}</strong></a><br />{c.descrizione}</li>)}</ul>
+      </aside>
+    )}
     {fonti.length > 0 && (
       <section class="fonti">
         <strong>Per approfondire (fonti ufficiali)</strong>

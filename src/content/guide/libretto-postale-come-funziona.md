@@ -1,7 +1,7 @@
 ---
 titolo: "Libretto postale: interessi, come funziona, costi e tasse"
 descrizione: "Interessi del libretto postale: come si calcolano, quando arrivano e quanto resta dopo tasse e bollo. Poi tipi di libretto, garanzia, ISEE e dormienti."
-aggiornato: 2026-12-03T17:30:00+01:00
+aggiornato: 2026-12-15T20:30:00+01:00
 data: 2026-11-28T15:15:00+01:00
 tema: risparmio
 argomenti: ["libretto", "poste"]
@@ -66,9 +66,11 @@ Per un conto a mano, con il tasso lordo del foglio informativo, basta questa for
 
 Un esempio di pura matematica, non una previsione: 5.000 euro lasciati fermi per 6 mesi (182 giorni) all'1% lordo fanno 5.000 × 0,01 × 182 ÷ 365 ≈ 24,93 euro lordi. Tolto il 26% (6,48 euro), restano circa 18,45 euro netti. Se a metà anno prelevi 2.000 euro, da quel giorno gli interessi si calcolano su 3.000 euro.
 
+Per non fare i conti a mano c'è il [calcolatore degli interessi del libretto postale](/calcolatori/interessi-libretto-postale/): tiene conto di tasse e bollo, anche per le offerte vincolate.
+
 Due attenzioni pratiche:
 
-- **Tasso base e offerte sono due cose diverse.** Le somme "libere" prendono il tasso base, di solito basso. Le offerte più alte valgono solo per le somme che vincoli o accantoni secondo le regole dell'offerta, e spesso hanno un calcolo tutto loro: leggi il foglio informativo di quell'offerta.
+- **Tasso base e offerte sono due cose diverse.** Le somme "libere" prendono il tasso base, di solito basso. Le offerte più alte valgono solo per le somme che vincoli o accantoni secondo le regole dell'offerta, e spesso hanno un calcolo tutto loro: leggi il foglio informativo di quell'offerta. Cambia anche il bollo: secondo il foglio informativo del Libretto Smart, sulle somme accantonate nei Depositi Supersmart si paga lo 0,2% l'anno (minimo 1 euro) invece dei 34,20 euro fissi.
 - **Il tasso può cambiare.** CDP aggiorna i tassi nel tempo; il nuovo tasso vale dal giorno indicato, non per il passato.
 
 ## Costi e tasse

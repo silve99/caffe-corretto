@@ -1,0 +1,175 @@
+---
+import Calcolatore from '../../layouts/Calcolatore.astro';
+import Termine from '../../components/Termine.astro';
+
+const mesi = Array.from({ length: 12 }, (_, i) => 12 - i);
+const tipi = [
+  { id: 'buoni', nome: 'Buoni postali' },
+  { id: 'libretto', nome: 'Libretto' },
+  { id: 'conto', nome: 'Conto corrente' },
+  { id: 'deposito', nome: 'Conto deposito e titoli' },
+];
+const domande = [
+  {
+    d: "Quanto è l'imposta di bollo sul libretto postale?",
+    r: "34,20 euro l'anno per ogni libretto, ma solo se la giacenza media di tutti i tuoi libretti supera 5.000 euro. Sotto quella cifra non si paga nulla. Viene addebitata al 31 dicembre o alla chiusura, in proporzione ai giorni.",
+  },
+  {
+    d: "Come si calcola l'imposta di bollo sui buoni fruttiferi postali?",
+    r: "Si somma il valore di rimborso di tutti i buoni intestati a te al 31 dicembre. Se il totale supera 5.000 euro si paga lo 0,2% sull'intero valore, cioè 2 euro ogni 1.000. Poste accantona l'importo ogni anno e lo trattiene quando incassi il buono.",
+  },
+  {
+    d: 'Sul conto deposito c\'è la soglia dei 5.000 euro?',
+    r: "No. Sul conto deposito, libero o vincolato, il bollo è lo 0,2% l'anno della somma depositata, senza soglia e senza minimo: su 1.000 euro sono 2 euro, su 20.000 euro 40 euro.",
+  },
+  {
+    d: "L'imposta di bollo si paga anche se il conto è a zero spese?",
+    r: "Sì. È una tassa dello Stato, non un costo della banca o di Poste: un conto a canone zero la paga comunque, a meno che l'intermediario non decida di pagarla lui come promozione.",
+  },
+];
+---
+<Calcolatore
+  titolo="Calcolo imposta di bollo: buoni postali, libretto, conto deposito"
+  descrizione="Calcolatore gratuito dell'imposta di bollo 2026 su buoni fruttiferi postali, libretto, conto corrente e conto deposito: 0,2% o 34,20 euro, con la soglia dei 5.000 euro."
+  h1="Calcolatore dell'imposta di bollo"
+  intro="Buoni postali, libretto, conto corrente o conto deposito: scegli cosa hai, scrivi quanto c'è sopra e scopri quanto paghi di bollo ogni anno. Le regole cambiano molto da uno strumento all'altro, ed è qui che di solito nascono i dubbi."
+  guide={[
+    { href: '/guide/imposta-di-bollo-conto-corrente/', titolo: 'Imposta di bollo sul conto corrente: quanto e quando si paga' },
+    { href: '/guide/buoni-fruttiferi-postali-come-funzionano/', titolo: 'Buoni fruttiferi postali: cosa sono, rendimento e bollo' },
+    { href: '/guide/libretto-postale-come-funziona/', titolo: 'Libretto postale: interessi, come funziona, costi e tasse' },
+    { href: '/guide/conto-deposito-o-btp/', titolo: 'Conto deposito o BTP?' },
+    { href: '/guide/conto-titoli-cos-e-quanto-costa/', titolo: "Conto titoli: cos'è e quanto costa" },
+  ]}
+  domande={domande}
+>
+  <form class="strumento" slot="strumento" id="calc-bollo" novalidate>
+    <fieldset>
+      <legend class="solo-lettori">Cosa hai</legend>
+      <div class="schede-tipo">
+        {tipi.map((t, i) => <label><input type="radio" name="tipo" value={t.id} checked={i === 0} />{t.nome}</label>)}
+      </div>
+    </fieldset>
+    <fieldset class="campi">
+      <legend class="solo-lettori">Importi</legend>
+      <div class="campo">
+        <label for="valore" id="etichetta-valore">Valore di tutti i tuoi buoni (euro)</label>
+        <input id="valore" name="valore" inputmode="decimal" autocomplete="off" value="10.000" />
+        <small id="aiuto-valore"></small>
+      </div>
+      <div class="campo" data-solo="libretto conto">
+        <label for="quanti" id="etichetta-quanti">Quanti libretti hai</label>
+        <select id="quanti" name="quanti">{[1, 2, 3, 4, 5].map((n) => <option value={n}>{n}</option>)}</select>
+        <small>Intestati esattamente alle stesse persone.</small>
+      </div>
+      <div class="campo" data-solo="libretto conto deposito">
+        <label for="mesi">Per quanti mesi dell'anno</label>
+        <select id="mesi" name="mesi">{mesi.map((m) => <option value={m}>{m === 12 ? "Tutto l'anno" : `${m} ${m === 1 ? 'mese' : 'mesi'}`}</option>)}</select>
+        <small>Se l'hai aperto o chiuso durante l'anno.</small>
+      </div>
+    </fieldset>
+    <div class="risultato" aria-live="polite">
+      <p class="sotto">Imposta di bollo</p>
+      <p class="grande" id="r-bollo">–</p>
+      <p class="sotto" id="r-frase"></p>
+      <p id="r-regola" style="margin:0"></p>
+    </div>
+    <noscript><p>Per usare il calcolatore serve JavaScript attivo nel browser.</p></noscript>
+  </form>
+
+  <h2>Le regole in una tabella</h2>
+  <p>Valgono per le persone fisiche, cioè per i privati. Per società ed enti gli importi sono diversi.</p>
+  <table>
+    <thead><tr><th>Strumento</th><th>Quanto</th><th>Soglia</th></tr></thead>
+    <tbody>
+      <tr><td>Conto corrente</td><td>34,20 € l'anno</td><td>giacenza media oltre 5.000 €</td></tr>
+      <tr><td>Libretto postale o bancario</td><td>34,20 € l'anno per libretto</td><td>giacenza media oltre 5.000 €</td></tr>
+      <tr><td>Somme in un Deposito Supersmart</td><td>0,2% l'anno (minimo 1 €)</td><td>nessuna</td></tr>
+      <tr><td>Buoni fruttiferi postali</td><td>0,2% l'anno del valore</td><td>valore totale oltre 5.000 €</td></tr>
+      <tr><td>Conto deposito</td><td>0,2% l'anno della somma</td><td>nessuna</td></tr>
+      <tr><td>Titoli, ETF, fondi (conto titoli)</td><td>0,2% l'anno del valore</td><td>nessuna</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Perché a volte è fisso e a volte in percentuale</h2>
+  <p>
+    L'<Termine id="bollo">imposta di bollo</Termine> è una tassa dello Stato: la banca o Poste la calcolano e la versano per te, senza moduli da compilare.
+    Per i conti correnti e i libretti è una cifra fissa, 34,20 euro l'anno, che scatta solo se la <Termine id="giacenza-media">giacenza media</Termine> supera 5.000 euro:
+    con 6.000 o con 600.000 euro si paga uguale.
+  </p>
+  <p>
+    Per tutto quello che la legge considera un investimento, invece, è lo 0,2% l'anno del valore: 2 euro ogni 1.000. Ci rientrano i buoni postali,
+    i titoli e il <Termine id="conto-deposito">conto deposito</Termine>. I buoni hanno un trattamento di favore: sotto 5.000 euro di valore complessivo non si paga nulla.
+    Il conto deposito no: paga anche su 500 euro.
+  </p>
+
+  <h2>Gli errori più comuni</h2>
+  <ul>
+    <li><strong>Pensare che sui buoni si paghi solo la parte sopra 5.000 euro.</strong> Se superi la soglia, lo 0,2% si calcola su tutto il valore.</li>
+    <li><strong>Dimenticare gli altri libretti.</strong> Per la soglia si sommano tutti i libretti con la stessa intestazione. Se insieme superano 5.000 euro, i 34,20 euro si pagano su ciascuno.</li>
+    <li><strong>Non vedere il bollo dei buoni.</strong> Non compare ogni anno come addebito: Poste lo accantona e lo toglie tutto insieme quando incassi. Il conto per anno lo vedi nel <a href="/calcolatori/rendimento-buoni-fruttiferi-postali/">calcolatore del rendimento dei buoni</a>.</li>
+  </ul>
+</Calcolatore>
+
+<script>
+  import { leggiNumero, bolloBuoni, bolloFisso, bolloProporzionale, euro, numero, REGOLE } from '../../lib/calcoli';
+  const form = document.getElementById('calc-bollo') as HTMLFormElement;
+  const $ = (id: string) => document.getElementById(id)!;
+  const el = (nome: string) => form.elements.namedItem(nome) as HTMLInputElement;
+
+  const TESTI: Record<string, { etichetta: string; aiuto: string; quanti?: string }> = {
+    buoni: { etichetta: 'Valore di tutti i tuoi buoni (euro)', aiuto: 'Il valore di rimborso al 31 dicembre: capitale più interessi maturati.' },
+    libretto: { etichetta: 'Giacenza media di tutti i tuoi libretti (euro)', aiuto: "La media dei saldi giorno per giorno, sommando i libretti con la stessa intestazione.", quanti: 'Quanti libretti hai' },
+    conto: { etichetta: 'Giacenza media del conto (euro)', aiuto: "La trovi nell'estratto conto o nel documento di sintesi di fine anno.", quanti: 'Quanti conti hai nella stessa banca' },
+    deposito: { etichetta: 'Somma sul conto deposito o valore dei titoli (euro)', aiuto: 'Il valore alla data del rendiconto.' },
+  };
+
+  function aggiorna() {
+    const tipo = (form.querySelector('input[name="tipo"]:checked') as HTMLInputElement).value;
+    const t = TESTI[tipo];
+    $('etichetta-valore').textContent = t.etichetta;
+    $('aiuto-valore').textContent = t.aiuto;
+    if (t.quanti) $('etichetta-quanti').textContent = t.quanti;
+    for (const c of form.querySelectorAll<HTMLElement>('[data-solo]')) c.hidden = !c.dataset.solo!.split(' ').includes(tipo);
+
+    const input = el('valore');
+    const valore = leggiNumero(input.value);
+    const ok = Number.isFinite(valore) && valore >= 0 && valore <= 1e10;
+    input.setAttribute('aria-invalid', String(!ok));
+    if (!ok) {
+      $('r-bollo').textContent = '–';
+      $('r-frase').textContent = 'Scrivi una cifra in euro, per esempio 12.500.';
+      $('r-regola').textContent = '';
+      return;
+    }
+    const mesi = Number(el('mesi').value);
+    const giorni = mesi === 12 ? 365 : Math.round((mesi * 365) / 12);
+    const quanti = Number(el('quanti').value);
+    const soglia = numero(REGOLE.sogliaEsenzione, 0) + ' €';
+    let bollo = 0;
+    let frase = '';
+    let regola = '';
+    if (tipo === 'buoni') {
+      bollo = bolloBuoni(valore);
+      frase = bollo > 0 ? "all'anno, accantonati da Poste e trattenuti quando incassi i buoni" : 'Sei sotto la soglia: niente bollo.';
+      regola = `Regola: 0,2% del valore di rimborso, solo se il totale dei buoni supera ${soglia}. Sopra la soglia si paga su tutto il valore.`;
+    } else if (tipo === 'libretto' || tipo === 'conto') {
+      bollo = bolloFisso(valore, quanti, giorni);
+      const cosa = tipo === 'libretto' ? (quanti > 1 ? 'per i tuoi libretti' : 'per il libretto') : (quanti > 1 ? 'per i tuoi conti' : 'per il conto');
+      frase = bollo > 0
+        ? `${mesi === 12 ? "all'anno" : `per ${mesi} ${mesi === 1 ? 'mese' : 'mesi'}`} ${cosa}${tipo === 'conto' && mesi === 12 && quanti === 1 ? ', di solito 8,55 € a trimestre' : ''}`
+        : 'Sei sotto la soglia: niente bollo.';
+      regola = `Regola: ${euro(REGOLE.bolloFisso)} l'anno ${tipo === 'libretto' ? 'per ciascun libretto' : 'per ciascun conto'}, solo se la giacenza media complessiva supera ${soglia}. Con 6.000 o 600.000 euro la cifra è la stessa.${tipo === 'libretto' ? " Le somme accantonate nelle offerte vincolate (Depositi Supersmart) pagano invece lo 0,2% l'anno, come un conto deposito." : ''}`;
+    } else {
+      bollo = bolloProporzionale(valore, giorni);
+      frase = mesi === 12 ? "all'anno" : `per ${mesi} ${mesi === 1 ? 'mese' : 'mesi'}`;
+      regola = 'Regola: 0,2% l\'anno della somma, senza soglia e senza minimo. Libero o vincolato non cambia.';
+    }
+    $('r-bollo').textContent = euro(bollo);
+    $('r-frase').textContent = frase;
+    $('r-regola').textContent = regola;
+  }
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', aggiorna);
+  form.addEventListener('change', aggiorna);
+  aggiorna();
+</script>
