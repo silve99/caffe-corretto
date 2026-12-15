@@ -1,0 +1,122 @@
+---
+// Una pagina per ogni termine del glossario: /glossario/<id>/.
+// Si crea da sola per ogni voce di src/data/glossario.json, anche quelle aggiunte domani.
+import { createMarkdownProcessor } from '@astrojs/markdown-remark';
+import Base from '../../layouts/Base.astro';
+import SchedaGuida from '../../components/SchedaGuida.astro';
+import SchedaArticolo from '../../components/SchedaArticolo.astro';
+import { guidePubblicate, SEZIONE_GUIDE } from '../../lib/guide';
+import { articoliPubblicati } from '../../lib/articoli';
+import { TERMINI, PER_ID, terminiUsati, indicizzabile, type Termine } from '../../lib/glossario';
+import rehypeGlossario from '../../plugins/rehype-glossario.mjs';
+import { SITO } from '../../config';
+
+export async function getStaticPaths() {
+  const guide = await guidePubblicate();
+  const notizie = await articoliPubblicati();
+  // Per ogni termine: in quali guide e notizie compare, e con quali altri termini compare più spesso.
+  const usi = new Map<string, { guide: typeof guide; notizie: typeof notizie }>();
+  const vicini = new Map<string, Map<string, number>>();
+  const segna = (ids: string[]) => {
+    for (const a of ids)
+      for (const b of ids)
+        if (a !== b) {
+          const m = vicini.get(a) ?? new Map();
+          m.set(b, (m.get(b) ?? 0) + 1);
+          vicini.set(a, m);
+        }
+  };
+  for (const g of guide) {
+    const ids = terminiUsati(g.body);
+    for (const id of ids) (usi.get(id) ?? usi.set(id, { guide: [], notizie: [] }).get(id)!).guide.push(g);
+    segna(ids);
+  }
+  for (const a of notizie) {
+    const ids = terminiUsati(a.body);
+    for (const id of ids) (usi.get(id) ?? usi.set(id, { guide: [], notizie: [] }).get(id)!).notizie.push(a);
+    segna(ids);
+  }
+  return TERMINI.map((termine) => ({
+    params: { id: termine.id },
+    props: {
+      termine,
+      guide: usi.get(termine.id)?.guide ?? [],
+      notizie: usi.get(termine.id)?.notizie ?? [],
+      collegati: [...(vicini.get(termine.id) ?? new Map<string, number>())]
+        .sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]))
+        .map(([id]) => PER_ID.get(id)!)
+        .slice(0, 8),
+    },
+  }));
+}
+
+const { termine, guide, notizie, collegati } = Astro.props as {
+  termine: Termine;
+  guide: Awaited<ReturnType<typeof guidePubblicate>>;
+  notizie: Awaited<ReturnType<typeof articoliPubblicati>>;
+  collegati: Termine[];
+};
+const url = new URL(Astro.url.pathname, Astro.site).toString();
+const urlGlossario = new URL('/glossario/', Astro.site).toString();
+const titolo = `${termine.termine}: cos'è e cosa significa`;
+const descrizione = termine.spiegazione.length <= 165 ? termine.spiegazione : termine.spiegazione.slice(0, 162).replace(/\s+\S*$/, '') + '…';
+// L'approfondimento è Markdown: i termini citati diventano parole con la spiegazione al passaggio del mouse.
+const processore = await createMarkdownProcessor({ rehypePlugins: [[rehypeGlossario, { termini: TERMINI }]] });
+const approfondimento = termine.approfondimento?.trim() ? (await processore.render(termine.approfondimento)).code : '';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'DefinedTerm',
+      '@id': url,
+      name: termine.termine,
+      description: termine.spiegazione,
+      url,
+      inLanguage: SITO.lingua,
+      inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': urlGlossario, name: `Glossario di ${SITO.nome}`, url: urlGlossario },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: SITO.nome, item: new URL('/', Astro.site).toString() },
+        { '@type': 'ListItem', position: 2, name: 'Glossario', item: urlGlossario },
+        { '@type': 'ListItem', position: 3, name: termine.termine, item: url },
+      ],
+    },
+  ],
+};
+---
+<Base titolo={titolo} descrizione={descrizione} jsonLd={jsonLd} noindex={!indicizzabile(termine)}>
+  <article class="testo">
+    <p class="briciole"><a href="/glossario/">Glossario</a></p>
+    <h1>{titolo}</h1>
+    <p class="in-breve"><strong>In breve.</strong> {termine.spiegazione}</p>
+    {approfondimento && <div class="approfondimento" set:html={approfondimento} />}
+    <p class="fonti">
+      Spiegazione della redazione di {SITO.nome}, con solo scopo informativo: non è una consulenza finanziaria.{' '}
+      <a href="/come-lavoriamo/">Come lavoriamo</a>.
+    </p>
+  </article>
+  {guide.length > 0 && (
+    <section>
+      <h2>Per saperne di più: {SEZIONE_GUIDE.nome}</h2>
+      <ul class="lista">{guide.slice(0, 6).map((g) => <SchedaGuida guida={g} />)}</ul>
+    </section>
+  )}
+  {notizie.length > 0 && (
+    <section>
+      <h2>Ne abbiamo parlato nelle notizie</h2>
+      <ul class="lista">{notizie.slice(0, 5).map((a) => <SchedaArticolo articolo={a} />)}</ul>
+    </section>
+  )}
+  {collegati.length > 0 && (
+    <section>
+      <h2>Parole collegate</h2>
+      <p class="parole-collegate">{collegati.map((t) => <a href={`/glossario/${t.id}/`}>{t.termine}</a>)}</p>
+    </section>
+  )}
+  <p><a href="/glossario/">← Tutte le parole del glossario</a></p>
+</Base>
+<style>
+  .in-breve { font-size: 1.08rem; padding: 14px 18px; border-left: 4px solid var(--accento); background: var(--accento-tenue); border-radius: 0 8px 8px 0; }
+</style>

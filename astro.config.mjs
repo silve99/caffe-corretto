@@ -24,11 +24,19 @@ function dateContenuti() {
 }
 const DATE = dateContenuti();
 
+// Pagine del glossario ancora "sottili" (senza approfondimento): restano fuori dalla mappa del sito
+// finché la redazione non le arricchisce. Stessa soglia di src/lib/glossario.ts.
+const { termini: TERMINI } = JSON.parse(readFileSync(new URL('./src/data/glossario.json', import.meta.url), 'utf8'));
+const GLOSSARIO_SOTTILE = new Set(
+  TERMINI.filter((t) => (t.approfondimento ?? '').trim().length < 400).map((t) => `/glossario/${t.id}/`),
+);
+
 export default defineConfig({
   site: SITE,
   trailingSlash: 'always',
   integrations: [
     sitemap({
+      filter: (pagina) => !GLOSSARIO_SOTTILE.has(new URL(pagina).pathname),
       serialize(voce) {
         const quando = DATE.get(new URL(voce.url).pathname);
         if (quando) voce.lastmod = quando.toISOString();

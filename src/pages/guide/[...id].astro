@@ -2,6 +2,7 @@
 import SeguiciTelegram from '../../components/SeguiciTelegram.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import ParoleArticolo from '../../components/ParoleArticolo.astro';
 import SchedaGuida from '../../components/SchedaGuida.astro';
 import { guidePubblicate, etichettaTema, minutiLettura, SEZIONE_GUIDE, type Guida } from '../../lib/guide';
 import { formatoData, articoliPubblicati, type Articolo } from '../../lib/articoli';
@@ -79,6 +80,7 @@ const jsonLd = {
       <time datetime={ultimaModifica.toISOString()}>{formatoData(ultimaModifica)}</time>{' · '}Redazione {SITO.nome}
     </p>
     <Content />
+    <ParoleArticolo testo={guida.body} etichetta="Le parole di questa guida" />
     {calcolatori.length > 0 && (
       <aside class="riquadro-calcolatore">
         <strong>Fai il conto con le tue cifre</strong>

@@ -150,6 +150,20 @@ Ogni volta che scrivi una guida, esegui `npm run build` prima di iniziare e guar
 Aggiungili tu a `src/data/glossario.json` (solo aggiunte: `id` uguale a quello usato, `termine`,
 `spiegazione` in 1–2 frasi, max 200 caratteri, vera per sempre) nella stessa pull request della guida.
 
+**Pagine del glossario (dal 15/12/2026).** Ogni voce di `src/data/glossario.json` diventa da sola una pagina
+`/glossario/<id>/` ("<Termine>: cos'è e cosa significa"). Google la indicizza solo se la voce ha anche il campo
+`approfondimento` (almeno 400 caratteri, meglio 800–1.100): senza, la pagina esiste ma è nascosta a Google.
+- Ogni termine **nuovo** che aggiungi deve avere subito anche l'`approfondimento`.
+- In più, **ogni giorno** scrivi l'`approfondimento` di **8 voci che ancora non ce l'hanno**, partendo da quelle
+  usate più spesso negli articoli e nelle guide (conta le occorrenze di `/glossario/<id>/` in `src/content/`).
+  Quando non ne restano, migliora le voci più cercate.
+- Come scriverlo: 3 paragrafi in Markdown separati da una riga vuota, in seconda persona, tono delle guide.
+  1) cos'è, con parole semplici e un'immagine concreta; 2) come funziona, con un esempio in euro;
+  3) un paragrafo che inizia con `**Perché ti riguarda.**` o `**Da sapere.**` (rischi, tasse, errori comuni).
+  Collega 2–6 altre voci con `[parola](/glossario/<id>/)` (solo id che esistono, mai la voce stessa).
+  Solo fatti veri per sempre o verificati su fonti ufficiali; niente numeri che cambiano ogni settimana
+  (prezzi, tassi del giorno); niente consigli d'acquisto. Le virgolette dentro il testo JSON vanno scritte `\"`.
+
 ## 9. Calcolatori
 
 Il blog ha calcolatori gratuiti in `/calcolatori/` (buoni postali, interessi del libretto, imposta di bollo).

@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import ParoleArticolo from '../../components/ParoleArticolo.astro';
 import SchedaArticolo from '../../components/SchedaArticolo.astro';
 import { articoliPubblicati, formatoData, etichettaTipo, type Articolo } from '../../lib/articoli';
 import SchedaGuida from '../../components/SchedaGuida.astro';
@@ -104,6 +105,7 @@ const briciole = {
       <time datetime={data.toISOString()}>{formatoData(data)}</time> · Redazione {SITO.nome}
     </p>
     <Content />
+    <ParoleArticolo testo={articolo.body} etichetta="Le parole di questo articolo" />
     {fonti.length > 0 && (
       <section class="fonti">
         <strong>Fonti</strong>

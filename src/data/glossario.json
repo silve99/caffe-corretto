@@ -3,122 +3,146 @@
     {
       "id": "accumulazione",
       "termine": "Accumulazione",
-      "spiegazione": "ETF o fondo che reinveste da solo i dividendi incassati, invece di pagarli a chi lo possiede."
+      "spiegazione": "ETF o fondo che reinveste da solo i dividendi incassati, invece di pagarli a chi lo possiede.",
+      "approfondimento": "Un fondo o un [ETF](/glossario/etf/) ad accumulazione (spesso indicato con \"Acc\" nel nome) non distribuisce i [dividendi](/glossario/dividendo/) e le [cedole](/glossario/cedola/) che incassa: li reinveste automaticamente. Il guadagno si vede solo nel prezzo della quota, che cresce di più rispetto a un fondo che distribuisce.\n\nIl vantaggio principale è fiscale e pratico. Finché non vendi non paghi tasse su quei proventi, quindi l'intero importo resta investito e lavora per te grazie all'[interesse composto](/glossario/interesse-composto/). E non devi preoccuparti di reinvestire a mano piccole somme, magari pagando commissioni.\n\n**Quando sceglierlo.** È la versione preferita di chi investe per il lungo periodo, per esempio con un [PAC](/glossario/pac/), e non ha bisogno di un'entrata periodica. Chi invece vuole ricevere un flusso regolare di denaro sceglie la versione a [distribuzione](/glossario/distribuzione/). Lo stesso indice spesso esiste in entrambe le versioni, con codici [ISIN](/glossario/isin/) diversi."
     },
     {
       "id": "asta",
       "termine": "Asta (titoli di Stato)",
-      "spiegazione": "Vendita periodica con cui il Ministero dell'Economia colloca i nuovi titoli di Stato: il prezzo si forma in base alle richieste."
+      "spiegazione": "Vendita periodica con cui il Ministero dell'Economia colloca i nuovi titoli di Stato: il prezzo si forma in base alle richieste.",
+      "approfondimento": "L'asta è il modo principale con cui il Ministero dell'Economia e delle Finanze (MEF) vende i nuovi titoli di Stato: [BOT](/glossario/bot/), [BTP](/glossario/btp/), [CCT](/glossario/cct/). Si tengono secondo un calendario pubblicato in anticipo, più volte al mese.\n\nAlle aste partecipano direttamente solo banche e operatori specializzati, che fanno offerte indicando quantità e prezzo (o rendimento). Il risultato fissa il prezzo e il rendimento di emissione. I risparmiatori possono partecipare indirettamente prenotando i titoli presso la propria banca o alle Poste nei giorni prima dell'asta: ricevono il prezzo che esce dall'asta, senza commissioni di acquisto oltre a un limite fissato per legge.\n\n**Perché ti riguarda.** I risultati delle aste sono un termometro della fiducia nel debito italiano: se la domanda è alta, lo Stato si finanzia a tassi più bassi. Per chi compra, l'asta è un'alternativa al [MOT](/glossario/mot/), dove invece si compra in qualsiasi momento a prezzo di mercato. Diverso è il [collocamento](/glossario/collocamento/), usato per i BTP dedicati ai piccoli risparmiatori."
     },
     {
       "id": "azione",
       "termine": "Azione",
-      "spiegazione": "Una piccola quota di proprietà di una società. Chi la possiede partecipa ai guadagni (dividendi) e ai rischi dell'azienda."
+      "spiegazione": "Una piccola quota di proprietà di una società. Chi la possiede partecipa ai guadagni (dividendi) e ai rischi dell'azienda.",
+      "approfondimento": "Un'azione è una quota della proprietà di una società. Se compri un'azione di un'azienda diventi socio, per una piccolissima parte: partecipi ai suoi utili, che possono arrivarti come [dividendi](/glossario/dividendo/), e di solito hai diritto di voto in assemblea.\n\nIl prezzo in Borsa cambia ogni istante, in base a domanda e offerta: salgono quando gli investitori si aspettano utili futuri più alti, scendono quando le prospettive peggiorano. Il prezzo per il numero di azioni dà la [capitalizzazione](/glossario/capitalizzazione/) della società.\n\n**Rischi e opportunità.** Nel lungo periodo le azioni sono state l'investimento più redditizio, ma anche uno dei più volatili: in un anno difficile un titolo può perdere metà del valore, e se l'azienda fallisce gli azionisti sono gli ultimi a essere rimborsati. Per questo molti risparmiatori non comprano singole azioni ma un [ETF](/glossario/etf/), che offre [diversificazione](/glossario/diversificazione/). In Italia guadagni e dividendi sono tassati al 26%."
     },
     {
       "id": "bce",
       "termine": "BCE",
-      "spiegazione": "Banca Centrale Europea: decide i tassi d'interesse per i paesi dell'euro, con l'obiettivo di tenere l'inflazione vicina al 2%."
+      "spiegazione": "Banca Centrale Europea: decide i tassi d'interesse per i paesi dell'euro, con l'obiettivo di tenere l'inflazione vicina al 2%.",
+      "approfondimento": "La Banca Centrale Europea, con sede a Francoforte, è la banca centrale dei paesi che usano l'euro. Il suo compito principale è uno: tenere i prezzi stabili, cioè l'[inflazione](/glossario/inflazione/) vicina al 2% nel medio periodo.\n\nLo strumento più conosciuto sono i [tassi d'interesse](/glossario/tassi/) ufficiali, decisi dal Consiglio direttivo circa ogni sei settimane. Il più seguito è il tasso sui depositi: è quello che le banche ricevono quando lasciano soldi alla BCE, e da lì si muove a catena tutto il resto.\n\n**Perché ti riguarda.** Quando la BCE alza i tassi, salgono la rata dei mutui a tasso variabile (legati all'[Euribor](/glossario/euribor/)), ma anche gli interessi di [conti deposito](/glossario/conto-deposito/) e [BTP](/glossario/btp/) nuovi. Quando li abbassa succede il contrario: prestiti meno cari, risparmio meno pagato. Per questo le sue riunioni muovono Borse, spread e cambio euro-dollaro."
     },
     {
       "id": "bitcoin",
       "termine": "Bitcoin",
-      "spiegazione": "La prima criptovaluta, nata nel 2009: una moneta digitale che funziona senza banche, grazie a una rete di computer."
+      "spiegazione": "La prima criptovaluta, nata nel 2009: una moneta digitale che funziona senza banche, grazie a una rete di computer.",
+      "approfondimento": "Bitcoin è la prima [criptovaluta](/glossario/criptovaluta/), presentata nel 2008 da un autore anonimo, Satoshi Nakamoto, e attiva dal gennaio 2009. È una moneta digitale che si scambia direttamente tra persone, senza banche, grazie a una [blockchain](/glossario/blockchain/) pubblica tenuta in ordine da migliaia di computer, i [miner](/glossario/miner/).\n\nLa sua caratteristica più famosa è la scarsità: non esisteranno mai più di 21 milioni di bitcoin, e il ritmo con cui ne nascono di nuovi si dimezza circa ogni quattro anni (l'\"halving\"). Per questo molti lo considerano una sorta di \"oro digitale\", una riserva di valore più che una moneta per fare la spesa.\n\n**Da sapere.** Il prezzo è estremamente volatile: ha conosciuto crolli di oltre il 70% e risalite spettacolari. Lo si può comprare su un [exchange](/glossario/exchange/), custodire in un [wallet](/glossario/wallet/) o possedere indirettamente tramite un [ETP](/glossario/etp/) quotato in Borsa. In Italia guadagni e possesso vanno dichiarati: dal 2026 le plusvalenze sono tassate al 33%."
     },
     {
       "id": "blockchain",
       "termine": "Blockchain",
-      "spiegazione": "Registro digitale pubblico, copiato su migliaia di computer, in cui si scrivono le transazioni in blocchi collegati tra loro."
+      "spiegazione": "Registro digitale pubblico, copiato su migliaia di computer, in cui si scrivono le transazioni in blocchi collegati tra loro.",
+      "approfondimento": "La blockchain è un registro digitale in cui le operazioni vengono scritte in \"blocchi\" collegati tra loro in ordine cronologico, come le pagine numerate di un libro mastro. La particolarità è che non esiste una sola copia custodita da qualcuno: il registro è copiato su migliaia di computer in tutto il mondo.\n\nOgni blocco contiene un'\"impronta\" matematica del blocco precedente, ottenuta con la [crittografia](/glossario/crittografia/). Se qualcuno provasse a modificare un'operazione passata, l'impronta non tornerebbe più e tutti se ne accorgerebbero. Per aggiungere blocchi nuovi serve un accordo tra i partecipanti: su [Bitcoin](/glossario/bitcoin/) lo raggiungono i [miner](/glossario/miner/) con enormi quantità di calcolo, su Ethereum chi mette in garanzia le proprie monete.\n\n**A cosa serve.** È la tecnologia che permette alle [criptovalute](/glossario/criptovaluta/) di funzionare senza una banca centrale. Viene sperimentata anche per altri usi, come tracciare le merci, emettere titoli in forma digitale o certificare documenti, ma il suo uso principale resta finanziario."
     },
     {
       "id": "bollo",
       "termine": "Imposta di bollo",
-      "spiegazione": "Tassa annua dello 0,2% sul valore degli investimenti nel conto titoli (per i conti correnti c'è un importo fisso)."
+      "spiegazione": "Tassa annua dello 0,2% sul valore degli investimenti nel conto titoli (per i conti correnti c'è un importo fisso).",
+      "approfondimento": "L'imposta di bollo è la piccola tassa annuale che si paga per il solo fatto di avere soldi investiti o depositati, anche se non hai guadagnato nulla.\n\nSul [conto titoli](/glossario/conto-titoli/), sui buoni fruttiferi postali, sui [conti deposito](/glossario/conto-deposito/) e su molti altri prodotti finanziari è proporzionale: lo 0,2% all'anno del valore. Con 10.000 euro investiti sono 20 euro. Per i conti correnti e i libretti postali invece è fissa, 34,20 euro all'anno, e non si paga se la [giacenza media](/glossario/giacenza-media/) resta sotto i 5.000 euro.\n\n**Da sapere.** La trattiene la banca o la posta in automatico, di solito a fine anno o in proporzione ai mesi. Per i buoni fruttiferi postali c'è un'esenzione: se il loro valore complessivo, per persona, non supera i 5.000 euro, il bollo non si paga. Se invece tieni investimenti all'estero senza un intermediario italiano, al posto del bollo c'è l'[IVAFE](/glossario/ivafe/), da pagare con la dichiarazione dei redditi."
     },
     {
       "id": "bot",
       "termine": "BOT",
-      "spiegazione": "Buono Ordinario del Tesoro: titolo di Stato che dura al massimo un anno. Non paga cedole: guadagni la differenza tra prezzo d'acquisto e rimborso."
+      "spiegazione": "Buono Ordinario del Tesoro: titolo di Stato che dura al massimo un anno. Non paga cedole: guadagni la differenza tra prezzo d'acquisto e rimborso.",
+      "approfondimento": "Il BOT (Buono Ordinario del Tesoro) è il titolo di Stato italiano a breve termine: dura al massimo 12 mesi, con scadenze tipiche a 3, 6 e 12 mesi. È uno dei modi più semplici per far fruttare la liquidità per qualche mese.\n\nNon paga [cedole](/glossario/cedola/). Si compra a uno sconto e alla [scadenza](/glossario/scadenza/) si incassa il [valore nominale](/glossario/valore-nominale/) pieno, cioè 100: la differenza, chiamata [scarto di emissione](/glossario/scarto-di-emissione/), è il tuo guadagno. Per esempio, paghi 98 e a scadenza ricevi 100. È lo stesso meccanismo degli [zero coupon](/glossario/zero-coupon/).\n\n**Come si comprano.** All'[asta](/glossario/asta/) mensile, prenotandoli in banca o alle Poste nei giorni precedenti, oppure in qualsiasi momento sul [MOT](/glossario/mot/). Il [taglio minimo](/glossario/taglio-minimo/) è di 1.000 euro. Il guadagno è tassato al 12,5%. I rendimenti seguono da vicino i [tassi](/glossario/tassi/) della [BCE](/glossario/bce/): quando scendono, rendono meno."
     },
     {
       "id": "broker",
       "termine": "Broker",
-      "spiegazione": "Intermediario autorizzato (banca o piattaforma online) che esegue per te gli ordini di acquisto e vendita in Borsa."
+      "spiegazione": "Intermediario autorizzato (banca o piattaforma online) che esegue per te gli ordini di acquisto e vendita in Borsa.",
+      "approfondimento": "Il broker è l'intermediario che esegue per te gli ordini di acquisto e vendita in Borsa: tu decidi cosa comprare e a che prezzo, lui porta l'ordine sul mercato. Può essere la tua banca tradizionale o una piattaforma online, spesso con commissioni molto più basse.\n\nIn Italia un broker deve essere autorizzato e vigilato: dalla [Consob](/glossario/consob/) e dalla Banca d'Italia se è italiano, dall'autorità di un altro paese europeo se è straniero (e allora compare comunque negli elenchi della Consob). Diffida di chi propone investimenti senza comparire in questi registri.\n\n**Come scegliere.** Conta il costo per ogni operazione, gli eventuali canoni, i mercati disponibili (per i [BTP](/glossario/btp/) serve l'accesso al [MOT](/glossario/mot/)) e il regime fiscale. Con un broker italiano in regime amministrato le tasse le paga lui come [sostituto d'imposta](/glossario/sostituto-d-imposta/); con molti broker esteri devi dichiarare tutto tu e pagare l'[IVAFE](/glossario/ivafe/) al posto del bollo."
     },
     {
       "id": "btp",
       "termine": "BTP",
-      "spiegazione": "Buono del Tesoro Poliennale: un prestito di più anni allo Stato italiano, che ti paga un interesse (cedola) ogni sei mesi."
+      "spiegazione": "Buono del Tesoro Poliennale: un prestito di più anni allo Stato italiano, che ti paga un interesse (cedola) ogni sei mesi.",
+      "approfondimento": "Il BTP (Buono del Tesoro Poliennale) è il titolo di Stato italiano più diffuso. Comprarlo significa prestare soldi allo Stato per un certo numero di anni, da 2 a 50: in cambio ricevi una [cedola](/glossario/cedola/) ogni sei mesi e, alla [scadenza](/glossario/scadenza/), la restituzione del [valore nominale](/glossario/valore-nominale/).\n\nSi possono comprare all'[asta](/glossario/asta/) o durante un [collocamento](/glossario/collocamento/) dalla propria banca, oppure in qualsiasi momento sul [MOT](/glossario/mot/) di Borsa Italiana, con un [taglio minimo](/glossario/taglio-minimo/) di 1.000 euro. Esistono anche versioni speciali, come i BTP Italia legati all'inflazione italiana o quelli pensati per i piccoli risparmiatori.\n\n**Da sapere.** Gli interessi sono tassati al 12,5%, meno del 26% di azioni ed ETF. Se li tieni fino alla fine ti restituiscono il capitale, ma se vendi prima il prezzo può essere più basso di quello pagato: quando i [tassi](/glossario/tassi/) salgono, i BTP già in circolazione scendono di prezzo."
     },
     {
       "id": "capitalizzazione",
       "termine": "Capitalizzazione",
-      "spiegazione": "Il valore totale di una società in Borsa: prezzo di un'azione moltiplicato per il numero di azioni."
+      "spiegazione": "Il valore totale di una società in Borsa: prezzo di un'azione moltiplicato per il numero di azioni.",
+      "approfondimento": "La capitalizzazione di Borsa è quanto vale un'azienda secondo il mercato: si ottiene moltiplicando il prezzo di un'[azione](/glossario/azione/) per il numero totale di azioni esistenti. Se una società ha 1 miliardo di azioni che valgono 50 euro l'una, la sua capitalizzazione è 50 miliardi.\n\nServe a confrontare le aziende tra loro. Si parla di \"large cap\" per i colossi (decine o centinaia di miliardi), \"mid cap\" e \"small cap\" per le società via via più piccole. Le aziende più grandi del mondo, come Nvidia, Apple e Microsoft, hanno superato i 3.000 miliardi di dollari.\n\n**Perché ti riguarda.** Molti [indici](/glossario/indice/), come l'[S&P 500](/glossario/s-p-500/) o l'[MSCI World](/glossario/msci-world/), sono pesati per capitalizzazione: più un'azienda è grande, più conta. Quindi se compri un [ETF](/glossario/etf/) su questi indici stai investendo soprattutto nelle società più grandi. La capitalizzazione cambia ogni secondo con il prezzo: non è il valore \"contabile\" dell'azienda."
     },
     {
       "id": "cct",
       "termine": "CCT",
-      "spiegazione": "Certificato di Credito del Tesoro: titolo di Stato con cedola variabile, che segue l'andamento dei tassi di mercato."
+      "spiegazione": "Certificato di Credito del Tesoro: titolo di Stato con cedola variabile, che segue l'andamento dei tassi di mercato.",
+      "approfondimento": "Il CCT (Certificato di Credito del Tesoro) è un titolo di Stato italiano con [cedola](/glossario/cedola/) variabile: invece di pagare un interesse fisso, si adegua all'andamento dei [tassi](/glossario/tassi/) di mercato. Oggi si emettono i CCTeu, la cui cedola semestrale è legata all'[Euribor](/glossario/euribor/) a 6 mesi più uno spread fisso.\n\nQuesta caratteristica li rende diversi dai [BTP](/glossario/btp/) a tasso fisso. Quando i tassi salgono, la cedola del CCT sale e il prezzo resta relativamente stabile; quando scendono, la cedola si riduce. Durano in genere 5-7 anni e hanno un [taglio minimo](/glossario/taglio-minimo/) di 1.000 euro.\n\n**A chi interessano.** Sono adatti a chi vuole un titolo di Stato con oscillazioni di prezzo contenute e teme un rialzo dei tassi. Come gli altri titoli di Stato, sono tassati al 12,5% e si comprano all'[asta](/glossario/asta/) o sul [MOT](/glossario/mot/). Il loro prezzo resta comunque legato alla fiducia nell'Italia: se lo [spread](/glossario/spread/) si allarga, scendono anche loro."
     },
     {
       "id": "cedola",
       "termine": "Cedola",
-      "spiegazione": "L'interesse che un'obbligazione o un BTP ti paga a scadenze fisse, per esempio ogni sei mesi."
+      "spiegazione": "L'interesse che un'obbligazione o un BTP ti paga a scadenze fisse, per esempio ogni sei mesi.",
+      "approfondimento": "La cedola è l'interesse che un'[obbligazione](/glossario/obbligazione/) ti paga, a date fisse, finché la tieni. Il nome viene da quando i titoli erano di carta: avevano dei tagliandi da staccare e presentare in banca per incassare.\n\nLa cedola si calcola sul [valore nominale](/glossario/valore-nominale/), non sul prezzo che hai pagato. Esempio: un [BTP](/glossario/btp/) con cedola del 3% annuo e 10.000 euro nominali ti paga 300 euro lordi all'anno, divisi in due rate da 150 ogni sei mesi. Sui titoli di Stato si pagano tasse del 12,5%, quindi incassi circa 131 euro netti a semestre.\n\n**Da sapere.** Esistono cedole fisse, variabili (come nei [CCT](/glossario/cct/), legate ai tassi di mercato) e titoli che non ne pagano affatto, gli [zero coupon](/glossario/zero-coupon/) e i [BOT](/glossario/bot/). Se compri un titolo tra una cedola e l'altra paghi al venditore il [rateo](/glossario/rateo/), cioè la parte di interesse già maturata."
     },
     {
       "id": "chiavi-private",
       "termine": "Chiave privata",
-      "spiegazione": "Il codice segreto che dà accesso alle tue cripto. Chi lo possiede controlla le monete: se lo perdi, le perdi."
+      "spiegazione": "Il codice segreto che dà accesso alle tue cripto. Chi lo possiede controlla le monete: se lo perdi, le perdi.",
+      "approfondimento": "La chiave privata è un lunghissimo numero segreto che dimostra che le tue [criptovalute](/glossario/criptovaluta/) sono tue. Con essa \"firmi\" ogni operazione: senza chiave, le monete registrate sulla [blockchain](/glossario/blockchain/) a tuo nome sono inutilizzabili.\n\nDa ogni chiave privata si ricava una chiave pubblica e quindi un indirizzo, che puoi dare a chiunque per ricevere pagamenti. Il contrario invece è impossibile: dall'indirizzo non si può risalire alla chiave privata, grazie alla [crittografia](/glossario/crittografia/). Nella pratica, quasi mai si vede la chiave: il [wallet](/glossario/wallet/) la custodisce e ti dà una frase di recupero di 12 o 24 parole che la contiene.\n\n**La regola fondamentale.** \"Not your keys, not your coins\": se le chiavi le tiene un [exchange](/glossario/exchange/), le monete sono tue solo finché la piattaforma è onesta e solvibile. Se le tieni tu, nessuno può bloccarle, ma nessuno può aiutarti se le perdi o se qualcuno le ruba. Non comunicarle mai, nemmeno a chi si presenta come assistenza clienti."
     },
     {
       "id": "collocamento",
       "termine": "Collocamento",
-      "spiegazione": "Periodo di alcuni giorni in cui un nuovo titolo si può sottoscrivere direttamente, per esempio dall'home banking."
+      "spiegazione": "Periodo di alcuni giorni in cui un nuovo titolo si può sottoscrivere direttamente, per esempio dall'home banking.",
+      "approfondimento": "Il collocamento è il periodo, di solito qualche giorno, in cui un nuovo titolo viene offerto al pubblico e si può sottoscrivere direttamente al prezzo di emissione, senza passare dalla Borsa. In Italia è il metodo usato per i [BTP](/glossario/btp/) pensati per i piccoli risparmiatori, come BTP Italia, BTP Valore e simili.\n\nFunziona così: il Ministero annuncia le date e le caratteristiche principali del titolo, poi nei giorni di collocamento si può comprarlo dall'home banking, in banca o alle Poste, a 100 e senza commissioni. Le [cedole](/glossario/cedola/) minime garantite vengono annunciate prima e confermate (o alzate) all'apertura o alla chiusura del collocamento.\n\n**Da sapere.** Spesso questi titoli prevedono un premio fedeltà per chi li tiene fino alla [scadenza](/glossario/scadenza/). Dopo il collocamento il titolo si quota sul [MOT](/glossario/mot/), dove si può comprare o vendere ogni giorno a prezzo di mercato. Il collocamento è diverso dall'[asta](/glossario/asta/), dove il prezzo si forma in base alle offerte degli operatori."
     },
     {
       "id": "conto-titoli",
       "termine": "Conto titoli",
-      "spiegazione": "Il \"contenitore\" presso banca o broker dove vengono custoditi azioni, ETF e obbligazioni che compri. È collegato al conto corrente."
+      "spiegazione": "Il \"contenitore\" presso banca o broker dove vengono custoditi azioni, ETF e obbligazioni che compri. È collegato al conto corrente.",
+      "approfondimento": "Il conto titoli (chiamato anche deposito titoli o dossier titoli) è dove vengono registrati gli investimenti che compri: [azioni](/glossario/azione/), [ETF](/glossario/etf/), [BTP](/glossario/btp/), [obbligazioni](/glossario/obbligazione/). È sempre collegato a un conto corrente, da cui escono i soldi quando compri e su cui arrivano quando vendi o incassi [cedole](/glossario/cedola/) e [dividendi](/glossario/dividendo/).\n\nSi apre in banca, alle Poste o con un [broker](/glossario/broker/) online. I titoli restano di tua proprietà e sono separati dal patrimonio dell'intermediario: se la banca fallisse, non finirebbero ai suoi creditori.\n\n**Da sapere.** Ogni anno si paga l'[imposta di bollo](/glossario/bollo/) dello 0,2% sul valore, più gli eventuali canoni e le commissioni dell'intermediario, che vanno confrontati prima di scegliere. Con un intermediario italiano puoi scegliere il regime amministrato: la banca fa da [sostituto d'imposta](/glossario/sostituto-d-imposta/) e paga le tasse per te, senza nulla da scrivere nella dichiarazione dei redditi."
     },
     {
       "id": "criptovaluta",
       "termine": "Criptovaluta",
-      "spiegazione": "Moneta digitale che usa la crittografia e una blockchain per funzionare senza una banca centrale."
+      "spiegazione": "Moneta digitale che usa la crittografia e una blockchain per funzionare senza una banca centrale.",
+      "approfondimento": "Una criptovaluta è una moneta che esiste solo in forma digitale e non è emessa da nessuno Stato o banca centrale. Funziona grazie a una [blockchain](/glossario/blockchain/), un registro condiviso da migliaia di computer, e alla [crittografia](/glossario/crittografia/), che rende sicure le transazioni.\n\nLa prima è stata [Bitcoin](/glossario/bitcoin/), nel 2009. Oggi ne esistono migliaia: alcune vogliono essere \"oro digitale\", altre fanno funzionare applicazioni (come Ethereum), altre ancora, le [stablecoin](/glossario/stablecoin/), cercano di valere sempre un dollaro o un euro.\n\n**Da sapere.** I prezzi possono salire o crollare del 10-20% in pochi giorni: la [volatilità](/glossario/volatilita/) è molto più alta di azioni e obbligazioni. Si comprano su un [exchange](/glossario/exchange/) e si custodiscono in un [wallet](/glossario/wallet/); chi perde la [chiave privata](/glossario/chiavi-private/) perde le monete. In Europa le piattaforme sono regolate dal [MiCA](/glossario/mica/) e in Italia i guadagni vanno dichiarati e sono tassati."
     },
     {
       "id": "distribuzione",
       "termine": "Distribuzione",
-      "spiegazione": "ETF o fondo che paga periodicamente a chi lo possiede i dividendi incassati, accreditandoli sul conto."
+      "spiegazione": "ETF o fondo che paga periodicamente a chi lo possiede i dividendi incassati, accreditandoli sul conto.",
+      "approfondimento": "Un fondo o un [ETF](/glossario/etf/) a distribuzione (spesso con \"Dist\" nel nome) paga periodicamente a chi lo possiede i [dividendi](/glossario/dividendo/) o le [cedole](/glossario/cedola/) incassati dai titoli in portafoglio. I soldi arrivano direttamente sul conto collegato al [conto titoli](/glossario/conto-titoli/), di solito ogni tre, sei o dodici mesi.\n\nQuando l'ETF stacca il provento, il suo prezzo scende più o meno della stessa cifra: non è un guadagno in più, ma una parte del rendimento che ti viene data subito invece di restare investita.\n\n**Pro e contro.** È utile per chi vuole un'entrata regolare, per esempio per integrare la pensione. Lo svantaggio è che ogni distribuzione è tassata subito (26% per azioni e obbligazioni societarie), quindi una parte dei soldi esce dall'investimento e non si compone nel tempo. Chi investe per il lungo periodo e non ha bisogno di quell'entrata sceglie spesso la versione ad [accumulazione](/glossario/accumulazione/)."
     },
     {
       "id": "dividendo",
       "termine": "Dividendo",
-      "spiegazione": "La parte degli utili che una società distribuisce ai suoi azionisti, di solito una o più volte all'anno."
+      "spiegazione": "La parte degli utili che una società distribuisce ai suoi azionisti, di solito una o più volte all'anno.",
+      "approfondimento": "Il dividendo è la parte degli utili che una società decide di distribuire ai suoi azionisti, in contanti, invece di reinvestirla nell'attività. Lo decide l'assemblea, di solito una volta l'anno; molte aziende americane lo pagano ogni tre mesi.\n\nSi misura spesso con il \"dividend yield\", il rendimento da dividendo: il dividendo annuo diviso il prezzo dell'[azione](/glossario/azione/). Se un'azione costa 20 euro e paga 1 euro l'anno, il rendimento è del 5%. Per riceverlo bisogna possedere il titolo prima della data di stacco: quel giorno il prezzo scende più o meno dell'importo staccato.\n\n**Da sapere.** Un dividendo alto non è sempre una buona notizia: a volte è alto solo perché il prezzo è crollato. In Italia è tassato al 26%; per le azioni estere spesso c'è anche una ritenuta nel paese d'origine. Negli [ETF](/glossario/etf/) puoi scegliere tra versione a [distribuzione](/glossario/distribuzione/), che te li accredita, e ad [accumulazione](/glossario/accumulazione/), che li reinveste."
     },
     {
       "id": "etf",
       "termine": "ETF",
-      "spiegazione": "Exchange Traded Fund: un fondo che si compra e vende in Borsa come un'azione e di solito copia un indice."
+      "spiegazione": "Exchange Traded Fund: un fondo che si compra e vende in Borsa come un'azione e di solito copia un indice.",
+      "approfondimento": "Un ETF (Exchange Traded Fund) è un fondo che si compra e si vende in Borsa come una normale [azione](/glossario/azione/), dal tuo [conto titoli](/glossario/conto-titoli/). Quasi sempre non cerca di battere il mercato: lo copia, seguendo un [indice](/glossario/indice/) come l'[S&P 500](/glossario/s-p-500/) o l'[MSCI World](/glossario/msci-world/).\n\nIl vantaggio è doppio. Con un solo acquisto possiedi un pezzetto di centinaia o migliaia di aziende, quindi ottieni subito [diversificazione](/glossario/diversificazione/). E i costi sono bassi: il [TER](/glossario/ter/) di molti ETF è sotto lo 0,3% all'anno, contro l'1-2% di tanti fondi tradizionali.\n\n**Da sapere.** Un ETF non è garantito: se l'indice scende, scende anche lui. Prima di comprarlo si legge il [KID](/glossario/kid/), si controlla il codice [ISIN](/glossario/isin/) e la sigla [UCITS](/glossario/ucits/). In Italia i guadagni sono tassati al 26% come [redditi di capitale](/glossario/redditi-di-capitale/)."
     },
     {
       "id": "etp",
       "termine": "ETP / ETN",
-      "spiegazione": "Strumenti quotati in Borsa che replicano il prezzo di un bene, per esempio una criptovaluta. Si comprano con un normale conto titoli."
+      "spiegazione": "Strumenti quotati in Borsa che replicano il prezzo di un bene, per esempio una criptovaluta. Si comprano con un normale conto titoli.",
+      "approfondimento": "ETP (Exchange Traded Product) è il nome generico di tutti i prodotti quotati in Borsa che replicano qualcosa: gli [ETF](/glossario/etf/), gli ETC (sulle materie prime, come l'oro) e gli ETN (sugli altri beni, come una [criptovaluta](/glossario/criptovaluta/)). Si comprano e vendono con un normale [conto titoli](/glossario/conto-titoli/), come un'azione.\n\nLa differenza importante sta nella struttura. Un ETF è un fondo con un patrimonio separato e regole [UCITS](/glossario/ucits/) sulla diversificazione. ETC ed ETN sono invece titoli di debito emessi da una società: il loro valore dipende anche dalla solidità di chi li emette (in parte mitigata dalle garanzie, come oro fisico o cripto custodite).\n\n**Perché ti interessano.** Sono il modo più semplice per esporsi a [Bitcoin](/glossario/bitcoin/) o all'oro senza un [wallet](/glossario/wallet/) o un [exchange](/glossario/exchange/). I guadagni di ETC ed ETN sono [redditi diversi](/glossario/redditi-diversi/), quindi possono compensare perdite passate. Prima di comprare leggi il [KID](/glossario/kid/) e guarda i costi."
     },
     {
       "id": "exchange",
       "termine": "Exchange",
-      "spiegazione": "Piattaforma online dove si comprano e vendono criptovalute in cambio di euro o di altre cripto."
+      "spiegazione": "Piattaforma online dove si comprano e vendono criptovalute in cambio di euro o di altre cripto.",
+      "approfondimento": "Un exchange di criptovalute è una piattaforma, quasi sempre un sito o un'app, dove si comprano e vendono [criptovalute](/glossario/criptovaluta/) in cambio di euro, dollari o altre cripto. Funziona un po' come un [broker](/glossario/broker/) e un mercato insieme: incrocia gli ordini di chi compra e di chi vende.\n\nQuando lasci le monete sull'exchange, è lui a custodire le [chiavi private](/glossario/chiavi-private/): è comodo, ma se la piattaforma fallisce o subisce un furto puoi perdere tutto, come accadde ai clienti di FTX nel 2022. Per somme importanti molti preferiscono spostarle su un proprio [wallet](/glossario/wallet/).\n\n**Come scegliere.** In Europa gli exchange devono avere l'autorizzazione prevista dal regolamento [MiCA](/glossario/mica/): verifica che la piattaforma compaia negli elenchi ufficiali, confronta commissioni e spread di acquisto, e diffida di chi promette rendimenti garantiti. Gli exchange esteri di solito non pagano le tasse per te: guadagni e possesso vanno indicati nella dichiarazione dei redditi."
     },
     {
       "id": "fed",
       "termine": "Fed",
-      "spiegazione": "Federal Reserve: la banca centrale degli Stati Uniti. Le sue decisioni sui tassi muovono i mercati di tutto il mondo."
+      "spiegazione": "Federal Reserve: la banca centrale degli Stati Uniti. Le sue decisioni sui tassi muovono i mercati di tutto il mondo.",
+      "approfondimento": "La Federal Reserve, chiamata Fed, è la banca centrale degli Stati Uniti. Ha due obiettivi: prezzi stabili (un'[inflazione](/glossario/inflazione/) intorno al 2%) e la massima occupazione possibile.\n\nLe decisioni sui [tassi d'interesse](/glossario/tassi/) le prende il FOMC, un comitato che si riunisce otto volte l'anno. Il tasso di riferimento non è un numero solo ma una \"forchetta\", per esempio 4,25-4,50%. Ogni parola del presidente in conferenza stampa viene pesata dagli investitori per capire le mosse successive.\n\n**Perché ti riguarda anche se vivi in Italia.** Il dollaro è la moneta di riferimento del mondo: quando la Fed alza o abbassa i tassi si muovono le Borse globali, il cambio euro-dollaro, il prezzo dell'oro e quello del [Bitcoin](/glossario/bitcoin/). E se hai un [ETF](/glossario/etf/) sull'azionario mondiale, più di metà sono aziende americane."
     },
     {
       "id": "ftse-mib",
       "termine": "FTSE MIB",
-      "spiegazione": "Il principale indice della Borsa di Milano: raccoglie le 40 società italiane più grandi e scambiate."
+      "spiegazione": "Il principale indice della Borsa di Milano: raccoglie le 40 società italiane più grandi e scambiate.",
+      "approfondimento": "Il FTSE MIB è il principale [indice](/glossario/indice/) della Borsa di Milano. Raccoglie le 40 società italiane più grandi e più scambiate, tra cui banche come Intesa Sanpaolo e UniCredit, aziende dell'energia come Enel ed Eni, e marchi come Ferrari, Stellantis e Generali.\n\nÈ pesato per [capitalizzazione](/glossario/capitalizzazione/), considerando solo le azioni liberamente scambiate. La composizione viene rivista ogni tre mesi: chi diventa troppo piccolo esce, e lo sostituisce una società in crescita.\n\n**Da sapere.** Rispetto agli indici americani, il FTSE MIB è molto concentrato su banche, energia e utility, e quasi senza grandi aziende tecnologiche. Per questo reagisce in modo diverso alle notizie: si muove molto con i [tassi d'interesse](/glossario/tassi/), lo [spread](/glossario/spread/) e il prezzo del petrolio. Le banche italiane pagano spesso [dividendi](/glossario/dividendo/) generosi. Si può investire su tutto l'indice con un [ETF](/glossario/etf/) dedicato."
     },
     {
       "id": "halving",
@@ -128,12 +152,14 @@
     {
       "id": "indice",
       "termine": "Indice",
-      "spiegazione": "Un paniere di titoli scelti con regole fisse (per esempio le 40 società più grandi di Milano) che misura l'andamento di un mercato."
+      "spiegazione": "Un paniere di titoli scelti con regole fisse (per esempio le 40 società più grandi di Milano) che misura l'andamento di un mercato.",
+      "approfondimento": "Un indice di Borsa è un paniere di titoli scelti con regole precise, il cui valore riassume in un solo numero l'andamento di un mercato. Quando senti \"Milano ha chiuso in rialzo dell'1%\" si parla quasi sempre del [FTSE MIB](/glossario/ftse-mib/), l'indice delle 40 maggiori società italiane.\n\nOgni indice ha le sue regole: quali titoli entrano, ogni quanto si aggiorna, quanto pesa ciascuno. Il Dow Jones è pesato per prezzo; la maggior parte, come l'[S&P 500](/glossario/s-p-500/) o l'[MSCI World](/glossario/msci-world/), per [capitalizzazione](/glossario/capitalizzazione/). Ci sono indici di paesi, di settori, di obbligazioni e perfino di [criptovalute](/glossario/criptovaluta/).\n\n**Perché ti riguarda.** Non si può comprare un indice direttamente, ma si può comprare un [ETF](/glossario/etf/) che lo copia. È il modo più semplice ed economico per investire su un intero mercato invece che su singole aziende. Gli indici servono anche come metro di paragone: un fondo che costa caro dovrebbe fare meglio del suo indice di riferimento."
     },
     {
       "id": "inflazione",
       "termine": "Inflazione",
-      "spiegazione": "L'aumento generale dei prezzi nel tempo. Con il 3% di inflazione, ciò che oggi costa 100 euro tra un anno ne costa 103."
+      "spiegazione": "L'aumento generale dei prezzi nel tempo. Con il 3% di inflazione, ciò che oggi costa 100 euro tra un anno ne costa 103.",
+      "approfondimento": "L'inflazione è il motivo per cui un caffè al bar, che vent'anni fa costava meno di un euro, oggi ne costa di più. Non sono cambiati il caffè o la tazzina: è il denaro che, anno dopo anno, compra un po' meno cose.\n\nSi misura confrontando i prezzi di un \"carrello\" di beni e servizi che le famiglie comprano davvero: in Italia lo fa l'Istat ogni mese. Un'inflazione bassa e stabile, intorno al 2%, è considerata sana: è l'obiettivo della [BCE](/glossario/bce/). Quando corre troppo, le banche centrali alzano i [tassi d'interesse](/glossario/tassi/) per frenarla.\n\n**Perché ti riguarda.** Se tieni 10.000 euro fermi sul conto e l'inflazione è al 3%, dopo un anno quei soldi comprano cose per circa 9.700 euro di oggi. Per questo si guarda il [rendimento reale](/glossario/rendimento-reale/) di un investimento: guadagnare il 2% quando i prezzi salgono del 3% significa, in realtà, perdere potere d'acquisto."
     },
     {
       "id": "intraday",
@@ -143,62 +169,74 @@
     {
       "id": "isin",
       "termine": "ISIN",
-      "spiegazione": "Codice di 12 caratteri che identifica in modo unico un titolo, come un codice fiscale. I titoli di Stato italiani iniziano con IT."
+      "spiegazione": "Codice di 12 caratteri che identifica in modo unico un titolo, come un codice fiscale. I titoli di Stato italiani iniziano con IT.",
+      "approfondimento": "L'ISIN (International Securities Identification Number) è il codice di 12 caratteri che identifica in modo unico un titolo finanziario in tutto il mondo: un'[azione](/glossario/azione/), un'[obbligazione](/glossario/obbligazione/), un [ETF](/glossario/etf/). È un po' il suo codice fiscale.\n\nLe prime due lettere indicano il paese dell'emittente: IT per l'Italia, US per gli Stati Uniti, IE per l'Irlanda (dove hanno sede molti ETF), LU per il Lussemburgo. Seguono nove caratteri che identificano il titolo e un'ultima cifra di controllo. I [BTP](/glossario/btp/) più recenti, per esempio, hanno codici che iniziano con IT0005.\n\n**Perché è utile.** Due prodotti possono avere nomi quasi identici ma essere diversi: per esempio la versione a [distribuzione](/glossario/distribuzione/) e quella ad [accumulazione](/glossario/accumulazione/) dello stesso ETF. Cercando l'ISIN nel sito del tuo [broker](/glossario/broker/) sei sicuro di comprare esattamente quello che volevi, e con lo stesso codice trovi il [KID](/glossario/kid/) e la scheda ufficiale."
     },
     {
       "id": "kid",
       "termine": "KID",
-      "spiegazione": "Documento di poche pagine con le informazioni chiave di un prodotto d'investimento: rischi, costi e scenari."
+      "spiegazione": "Documento di poche pagine con le informazioni chiave di un prodotto d'investimento: rischi, costi e scenari.",
+      "approfondimento": "Il KID (Key Information Document, documento contenente le informazioni chiave) è una scheda di massimo tre pagine che ogni produttore deve preparare per i prodotti d'investimento venduti ai risparmiatori in Europa: [ETF](/glossario/etf/), fondi, polizze d'investimento, certificati.\n\nHa una struttura fissa, uguale per tutti, così da permettere i confronti. Spiega cos'è il prodotto e a chi si rivolge; riporta un indicatore di rischio da 1 (più basso) a 7 (più alto); mostra scenari di quanto potresti ottenere in casi favorevoli, moderati, sfavorevoli e di stress; elenca tutti i costi, compresi quelli che non vedi addebitati, come il [TER](/glossario/ter/).\n\n**Perché leggerlo.** La banca o il [broker](/glossario/broker/) deve fartelo avere prima dell'acquisto. Bastano pochi minuti per capire se un prodotto è più rischioso o più caro di quanto sembrava. Gli scenari non sono promesse: sono simulazioni basate sul passato. Lo trovi anche cercando il codice [ISIN](/glossario/isin/) sul sito dell'emittente."
     },
     {
       "id": "mica",
       "termine": "MiCA",
-      "spiegazione": "Il regolamento europeo sulle cripto-attività: stabilisce chi può offrire servizi sulle criptovalute in Europa e con quali tutele."
+      "spiegazione": "Il regolamento europeo sulle cripto-attività: stabilisce chi può offrire servizi sulle criptovalute in Europa e con quali tutele.",
+      "approfondimento": "Il MiCA (Markets in Crypto-Assets) è il regolamento dell'Unione europea che mette regole comuni sul mondo delle cripto-attività. È pienamente in vigore dalla fine del 2024, con un periodo di transizione per le piattaforme già attive.\n\nStabilisce che chi offre servizi sulle [criptovalute](/glossario/criptovaluta/) (un [exchange](/glossario/exchange/), un servizio di custodia, un consulente) deve ottenere un'autorizzazione in un paese europeo e rispettare regole su capitale, sicurezza, separazione dei fondi dei clienti e trasparenza. Le [stablecoin](/glossario/stablecoin/) devono avere riserve adeguate e chi le emette deve essere autorizzato. In Italia vigilano la [Consob](/glossario/consob/) e la Banca d'Italia.\n\n**Perché ti riguarda.** Prima di usare una piattaforma, controlla che sia autorizzata secondo il MiCA: le piattaforme senza autorizzazione non possono offrire servizi ai clienti europei. Il MiCA però non rende le cripto meno rischiose: protegge da abusi e fallimenti mal gestiti, non dai crolli di prezzo."
     },
     {
       "id": "miner",
       "termine": "Miner",
-      "spiegazione": "I computer che verificano le transazioni di Bitcoin e aggiungono nuovi blocchi alla blockchain, ricevendo in cambio nuovi bitcoin."
+      "spiegazione": "I computer che verificano le transazioni di Bitcoin e aggiungono nuovi blocchi alla blockchain, ricevendo in cambio nuovi bitcoin.",
+      "approfondimento": "I miner (minatori) sono i computer, e le persone o aziende che li gestiscono, che tengono in funzione la rete [Bitcoin](/glossario/bitcoin/). Raccolgono le nuove transazioni, le verificano e le mettono in un nuovo blocco della [blockchain](/glossario/blockchain/), circa ogni dieci minuti.\n\nPer avere il diritto di aggiungere un blocco, i miner fanno a gara a risolvere un difficile problema matematico, che richiede enormi quantità di calcolo ed energia elettrica (si chiama \"proof of work\"). Chi ci riesce per primo riceve una ricompensa in bitcoin appena creati, più le commissioni pagate dagli utenti. La ricompensa si dimezza circa ogni quattro anni con l'\"halving\".\n\n**Perché se ne parla.** Il mining consuma molta energia, il che alimenta il dibattito sull'impatto ambientale di Bitcoin. Le società di mining quotate in Borsa sono molto legate al prezzo del bitcoin e ai costi dell'elettricità, e spesso si muovono in modo ancora più estremo. Non tutte le [criptovalute](/glossario/criptovaluta/) usano i miner: Ethereum per esempio ha abbandonato il mining nel 2022."
     },
     {
       "id": "minusvalenza",
       "termine": "Minusvalenza",
-      "spiegazione": "La perdita che realizzi quando vendi un investimento a un prezzo più basso di quello d'acquisto."
+      "spiegazione": "La perdita che realizzi quando vendi un investimento a un prezzo più basso di quello d'acquisto.",
+      "approfondimento": "La minusvalenza è la perdita che realizzi quando vendi un investimento a un prezzo più basso di quello d'acquisto. Hai comprato azioni per 5.000 euro e le vendi a 4.000? Hai una minusvalenza di 1.000 euro. Finché non vendi, la perdita è solo potenziale.\n\nLe minusvalenze non sono solo un dispiacere: per il fisco valgono come un credito. Rientrano nei [redditi diversi](/glossario/redditi-diversi/) e si possono usare per compensare le [plusvalenze](/glossario/plusvalenza/) future: se l'anno dopo guadagni 1.500 euro vendendo altre azioni, paghi le tasse solo su 500. Valgono nell'anno in cui le realizzi e nei quattro successivi, poi scadono.\n\n**Il tranello degli ETF.** I guadagni degli [ETF](/glossario/etf/) e dei fondi sono [redditi di capitale](/glossario/redditi-di-capitale/), non redditi diversi: non possono \"consumare\" le minusvalenze accumulate, che rischiano di scadere inutilizzate. Le perdite sugli ETF invece generano minusvalenze. Se hai un [conto titoli](/glossario/conto-titoli/) in regime amministrato, la banca tiene il conto per te."
     },
     {
       "id": "mot",
       "termine": "MOT",
-      "spiegazione": "Mercato Telematico delle Obbligazioni di Borsa Italiana: dove si comprano e vendono ogni giorno BTP e altre obbligazioni."
+      "spiegazione": "Mercato Telematico delle Obbligazioni di Borsa Italiana: dove si comprano e vendono ogni giorno BTP e altre obbligazioni.",
+      "approfondimento": "Il MOT (Mercato Telematico delle Obbligazioni) è il mercato di Borsa Italiana dove ogni giorno si comprano e vendono titoli di Stato come [BTP](/glossario/btp/), [BOT](/glossario/bot/) e [CCT](/glossario/cct/), oltre a obbligazioni di banche e aziende. Le contrattazioni vanno dalle 9:00 alle 17:30.\n\nFunziona come la Borsa delle azioni: tu dai un ordine al tuo [broker](/glossario/broker/), che lo porta sul mercato. Il prezzo è espresso per 100 euro di [valore nominale](/glossario/valore-nominale/): se leggi 98,50 significa che con 985 euro compri 1.000 euro nominali, il [taglio minimo](/glossario/taglio-minimo/) di molti titoli di Stato.\n\n**Consigli pratici.** Usa un [ordine con limite di prezzo](/glossario/ordine-limite/), così non compri a un prezzo diverso da quello che ti aspetti, e guarda la [differenza denaro-lettera](/glossario/denaro-lettera/): più è stretta, più il titolo è scambiato facilmente. Oltre al prezzo paghi il [rateo](/glossario/rateo/) di cedola maturato. Sul MOT non serve aspettare un'asta: compri e vendi quando vuoi."
     },
     {
       "id": "msci-world",
       "termine": "MSCI World",
-      "spiegazione": "Indice che raccoglie oltre mille grandi aziende dei paesi sviluppati: uno dei più usati dagli ETF globali."
+      "spiegazione": "Indice che raccoglie oltre mille grandi aziende dei paesi sviluppati: uno dei più usati dagli ETF globali.",
+      "approfondimento": "L'MSCI World è un [indice](/glossario/indice/) creato dalla società MSCI che raccoglie circa 1.400 grandi e medie aziende di 23 paesi sviluppati: Stati Uniti, paesi europei (Italia compresa), Giappone, Canada, Australia e altri. È uno dei modi più usati per misurare l'andamento della Borsa mondiale.\n\nÈ pesato per [capitalizzazione](/glossario/capitalizzazione/), quindi le aziende più grandi contano di più. Il risultato è che gli Stati Uniti pesano circa il 70% dell'indice, e i colossi tecnologici americani come Apple, Microsoft e Nvidia sono ai primi posti. Non comprende i paesi emergenti come Cina, India o Brasile, che hanno un indice a parte; l'MSCI ACWI li include entrambi.\n\n**Perché è così popolare.** Un [ETF](/glossario/etf/) sull'MSCI World è spesso il primo passo per chi vuole investire in Borsa con un [PAC](/glossario/pac/): con un solo titolo e costi bassi ottieni una [diversificazione](/glossario/diversificazione/) ampia. Resta però un investimento azionario, con cali anche del 30% o più nelle crisi, e con il rischio di cambio legato al dollaro."
     },
     {
       "id": "nasdaq",
       "termine": "Nasdaq",
-      "spiegazione": "La Borsa americana dei titoli tecnologici, e l'indice che ne misura l'andamento (Apple, Microsoft, Nvidia...)."
+      "spiegazione": "La Borsa americana dei titoli tecnologici, e l'indice che ne misura l'andamento (Apple, Microsoft, Nvidia...).",
+      "approfondimento": "Il Nasdaq è la seconda Borsa degli Stati Uniti per dimensioni, nata nel 1971 come primo mercato completamente elettronico. Qui sono quotate molte delle aziende tecnologiche più grandi del mondo: Apple, Microsoft, Nvidia, Amazon, Alphabet (Google), Meta.\n\nCon \"Nasdaq\" i giornali indicano spesso anche i suoi [indici](/glossario/indice/). Il Nasdaq Composite comprende tutte le società quotate lì, alcune migliaia; il Nasdaq 100 raccoglie le 100 più grandi non finanziarie ed è quello che replicano tanti [ETF](/glossario/etf/) molto popolari.\n\n**Da sapere.** Essendo pieno di titoli tecnologici, il Nasdaq tende a salire più degli altri indici quando il mercato è ottimista e a scendere di più quando ha paura: la sua [volatilità](/glossario/volatilita/) è più alta di quella dell'[S&P 500](/glossario/s-p-500/). Anche i [tassi d'interesse](/glossario/tassi/) lo influenzano molto, perché pesano sulle aziende che puntano su utili futuri."
     },
     {
       "id": "obbligazione",
       "termine": "Obbligazione",
-      "spiegazione": "Un prestito che fai a uno Stato o a un'azienda: ricevi interessi (cedole) e alla scadenza ti restituiscono il capitale."
+      "spiegazione": "Un prestito che fai a uno Stato o a un'azienda: ricevi interessi (cedole) e alla scadenza ti restituiscono il capitale.",
+      "approfondimento": "Un'obbligazione è un prestito sotto forma di titolo. Chi la emette, cioè l'[emittente](/glossario/emittente/) (uno Stato, una banca, un'azienda), riceve i tuoi soldi e si impegna a pagarti degli interessi, le [cedole](/glossario/cedola/), e a restituirti il [valore nominale](/glossario/valore-nominale/) alla [scadenza](/glossario/scadenza/).\n\nA differenza di un'[azione](/glossario/azione/), non ti rende socio: sei un creditore. Per questo è di solito meno rischiosa, ma il guadagno è più limitato. I titoli di Stato italiani come i [BTP](/glossario/btp/) e i [BOT](/glossario/bot/) sono obbligazioni; lo sono anche quelle emesse da grandi aziende, le \"corporate\".\n\n**I rischi da conoscere.** Il primo è che l'emittente non riesca a pagare: il [rating](/glossario/rating/) aiuta a valutarlo. Il secondo è il rischio di tasso: se i [tassi](/glossario/tassi/) salgono, il prezzo delle obbligazioni già in circolazione scende, e chi vende prima della scadenza può perdere. Il [rendimento a scadenza](/glossario/rendimento-a-scadenza/) dice quanto rende davvero al prezzo di oggi."
     },
     {
       "id": "ordine-limite",
       "termine": "Ordine con limite di prezzo",
-      "spiegazione": "Ordine di Borsa in cui fissi il prezzo massimo a cui comprare (o minimo a cui vendere). Se il prezzo non c'è, l'ordine non viene eseguito."
+      "spiegazione": "Ordine di Borsa in cui fissi il prezzo massimo a cui comprare (o minimo a cui vendere). Se il prezzo non c'è, l'ordine non viene eseguito.",
+      "approfondimento": "L'ordine con limite di prezzo (o \"ordine limite\") è un ordine di Borsa in cui decidi tu il prezzo: il massimo che sei disposto a pagare se compri, il minimo che accetti se vendi. Se sul mercato quel prezzo non c'è, l'ordine resta in attesa e non viene eseguito.\n\nL'alternativa è l'ordine \"al meglio\" (o a mercato): compri o vendi subito, al prezzo migliore disponibile in quel momento. È più rapido, ma nei titoli poco scambiati o nei momenti di forte agitazione il prezzo può essere molto diverso da quello che avevi visto un attimo prima.\n\n**Quando usarlo.** Per [BTP](/glossario/btp/) e obbligazioni sul [MOT](/glossario/mot/), per gli [ETF](/glossario/etf/) e per le azioni poco scambiate l'ordine con limite è quasi sempre la scelta più prudente, soprattutto se la [differenza denaro-lettera](/glossario/denaro-lettera/) è larga. Di solito puoi scegliere anche quanto deve restare valido: solo per la giornata o fino a una certa data."
     },
     {
       "id": "pac",
       "termine": "PAC",
-      "spiegazione": "Piano di Accumulo del Capitale: investi una cifra fissa a intervalli regolari, per esempio 100 euro al mese."
+      "spiegazione": "Piano di Accumulo del Capitale: investi una cifra fissa a intervalli regolari, per esempio 100 euro al mese.",
+      "approfondimento": "Il PAC (Piano di Accumulo del Capitale) è un modo di investire a rate: invece di mettere una grossa somma tutta insieme, versi una cifra fissa a intervalli regolari, per esempio 100 euro al mese, in un fondo o in un [ETF](/glossario/etf/).\n\nIl vantaggio principale è psicologico e pratico: non devi indovinare il momento giusto per entrare. Quando i prezzi scendono, con la stessa rata compri più quote; quando salgono, ne compri meno. Così il prezzo medio di acquisto si \"spalma\" nel tempo e si riduce il rischio di investire tutto il giorno prima di un crollo.\n\n**Da sapere.** Il PAC funziona su orizzonti lunghi, almeno 5-10 anni, e premia la costanza: interromperlo quando i mercati scendono è l'errore più comune. Contano molto i costi: con rate piccole una commissione fissa di qualche euro pesa parecchio, per questo molti [broker](/glossario/broker/) offrono piani su ETF a commissioni basse o nulle. Con il tempo l'[interesse composto](/glossario/interesse-composto/) fa il resto."
     },
     {
       "id": "plusvalenza",
       "termine": "Plusvalenza",
-      "spiegazione": "Il guadagno che realizzi quando vendi un investimento a un prezzo più alto di quello d'acquisto. È tassato."
+      "spiegazione": "Il guadagno che realizzi quando vendi un investimento a un prezzo più alto di quello d'acquisto. È tassato.",
+      "approfondimento": "La plusvalenza è il guadagno che ottieni quando vendi un investimento a un prezzo più alto di quello a cui l'avevi comprato. Se compri azioni per 5.000 euro e le rivendi a 6.000, la plusvalenza è di 1.000 euro. Finché non vendi, il guadagno è solo \"sulla carta\" e non si paga nulla.\n\nPer il fisco italiano le plusvalenze su azioni, obbligazioni e [criptovalute](/glossario/criptovaluta/) sono [redditi diversi](/glossario/redditi-diversi/). L'aliquota è del 26% per azioni e obbligazioni societarie, del 12,5% per i titoli di Stato e, dal 2026, del 33% per le cripto. Sui 1.000 euro dell'esempio paghi quindi 260 euro di tasse.\n\n**Il vantaggio da conoscere.** Le plusvalenze si possono compensare con le [minusvalenze](/glossario/minusvalenza/), cioè le perdite realizzate in passato e non ancora \"usate\": paghi le tasse solo sulla differenza. Attenzione però: i guadagni degli [ETF](/glossario/etf/) sono [redditi di capitale](/glossario/redditi-di-capitale/) e non permettono di recuperare le perdite."
     },
     {
       "id": "proof-of-work",
@@ -208,32 +246,38 @@
     {
       "id": "rateo",
       "termine": "Rateo",
-      "spiegazione": "La parte di cedola già maturata dal venditore di un'obbligazione: chi compra la paga, e la recupera alla cedola successiva."
+      "spiegazione": "La parte di cedola già maturata dal venditore di un'obbligazione: chi compra la paga, e la recupera alla cedola successiva.",
+      "approfondimento": "Il rateo è la parte della [cedola](/glossario/cedola/) già maturata dall'ultimo pagamento al giorno in cui compri o vendi un'[obbligazione](/glossario/obbligazione/). Gli interessi infatti maturano ogni giorno, ma vengono pagati solo alle date fisse.\n\nFacciamo un esempio. Un [BTP](/glossario/btp/) paga una cedola semestrale di 150 euro e tu lo compri a metà del semestre. Il venditore ha \"maturato\" circa 75 euro di interessi che non incasserà: per questo, oltre al prezzo, tu gli paghi il rateo. Alla data di stacco incasserai l'intera cedola da 150 euro, recuperando così quello che hai anticipato.\n\n**Da sapere.** Il prezzo che vedi sul [MOT](/glossario/mot/) è il cosiddetto \"prezzo secco\", senza rateo; quello che paghi davvero è il \"tel quel\", cioè prezzo più rateo. Il rateo non è un costo né un guadagno: è solo un passaggio di interessi tra venditore e compratore. Lo trovi indicato a parte nella nota di eseguito del tuo [broker](/glossario/broker/)."
     },
     {
       "id": "redditi-di-capitale",
       "termine": "Redditi di capitale",
-      "spiegazione": "Categoria fiscale di interessi e guadagni dei fondi: i guadagni degli ETF rientrano qui e non compensano perdite precedenti."
+      "spiegazione": "Categoria fiscale di interessi e guadagni dei fondi: i guadagni degli ETF rientrano qui e non compensano perdite precedenti.",
+      "approfondimento": "Redditi di capitale è una delle due grandi categorie con cui il fisco italiano classifica i guadagni dagli investimenti. Ci rientrano gli interessi (le [cedole](/glossario/cedola/) delle obbligazioni, gli interessi di conti e [conti deposito](/glossario/conto-deposito/)), i [dividendi](/glossario/dividendo/) e i guadagni di fondi ed [ETF](/glossario/etf/), anche quelli che ottieni vendendo le quote.\n\nLa regola chiave: i redditi di capitale si tassano sempre per intero, senza sottrarre nulla. Non si possono usare per compensare le [minusvalenze](/glossario/minusvalenza/) accumulate in passato, che invece fanno parte dei [redditi diversi](/glossario/redditi-diversi/).\n\n**Esempio.** Hai una perdita di 2.000 euro da azioni vendute l'anno scorso e quest'anno guadagni 2.000 euro vendendo un ETF. Ti aspetteresti zero tasse, invece paghi il 26% su tutti i 2.000 euro: la perdita resta lì, in attesa di un guadagno da azioni, obbligazioni o certificati. È una delle trappole fiscali più comuni per chi investe in ETF."
     },
     {
       "id": "rendimento-a-scadenza",
       "termine": "Rendimento a scadenza",
-      "spiegazione": "Quanto guadagni ogni anno, in percentuale, se compri un'obbligazione al prezzo di oggi e la tieni fino alla fine."
+      "spiegazione": "Quanto guadagni ogni anno, in percentuale, se compri un'obbligazione al prezzo di oggi e la tieni fino alla fine.",
+      "approfondimento": "Il rendimento a scadenza (in inglese yield to maturity) è il guadagno annuo, in percentuale, che ottieni se compri un'[obbligazione](/glossario/obbligazione/) al prezzo di oggi e la tieni fino alla [scadenza](/glossario/scadenza/). Tiene conto di tutto: le [cedole](/glossario/cedola/) che incasserai e la differenza tra il prezzo pagato e i 100 che riceverai alla fine.\n\nPer questo è il numero giusto per confrontare titoli diversi, più della cedola. Esempio: un [BTP](/glossario/btp/) con cedola del 2% che quota 92 ha un rendimento a scadenza ben più alto del 2%, perché a scadenza recuperi anche gli 8 punti di sconto. Uno con cedola del 5% che quota 110 rende meno del 5%.\n\n**Da sapere.** Il rendimento a scadenza è lordo, cioè prima delle tasse, e presuppone di tenere il titolo fino alla fine: se vendi prima, il risultato dipende dal prezzo del momento. Lo trovi nelle pagine dei titoli sul sito di Borsa Italiana e di molti [broker](/glossario/broker/), spesso indicato anche al netto delle tasse."
     },
     {
       "id": "replica-fisica",
       "termine": "Replica fisica",
-      "spiegazione": "L'ETF compra davvero i titoli dell'indice che vuole copiare."
+      "spiegazione": "L'ETF compra davvero i titoli dell'indice che vuole copiare.",
+      "approfondimento": "Un [ETF](/glossario/etf/) a replica fisica copia il suo [indice](/glossario/indice/) comprando davvero i titoli che lo compongono. Se l'indice è l'[S&P 500](/glossario/s-p-500/), il fondo possiede azioni delle società dell'indice, negli stessi pesi.\n\nEsistono due varianti. La replica \"piena\" compra tutti i titoli dell'indice: si usa quando sono pochi e molto scambiati. La replica \"a campione\" (sampling) compra solo una selezione rappresentativa: si usa per indici con migliaia di titoli, come quelli obbligazionari o l'MSCI ACWI, dove comprarli tutti sarebbe costoso.\n\n**Da sapere.** È il metodo più intuitivo e trasparente: sai cosa c'è dentro il fondo, e l'elenco è pubblicato sul sito dell'emittente. Molti ETF fisici prestano una parte dei titoli ad altri operatori in cambio di un compenso e di garanzie (il \"prestito titoli\"): questo riduce i costi ma introduce un piccolo [rischio di controparte](/glossario/rischio-controparte/). L'alternativa è la [replica sintetica](/glossario/replica-sintetica/)."
     },
     {
       "id": "replica-sintetica",
       "termine": "Replica sintetica",
-      "spiegazione": "L'ETF copia l'indice con contratti finanziari (swap) stipulati con una banca, invece di comprare i titoli."
+      "spiegazione": "L'ETF copia l'indice con contratti finanziari (swap) stipulati con una banca, invece di comprare i titoli.",
+      "approfondimento": "Un [ETF](/glossario/etf/) a replica sintetica non compra i titoli dell'[indice](/glossario/indice/) che vuole copiare. Usa invece un contratto chiamato swap con una o più banche: il fondo possiede un paniere di altri titoli e la banca si impegna a pagargli esattamente il rendimento dell'indice, in cambio del rendimento di quel paniere.\n\nQuesto metodo è utile per indici difficili o costosi da comprare direttamente, come alcuni mercati emergenti o le materie prime, e a volte permette di copiare l'indice con più precisione e costi più bassi. Per alcuni indici azionari americani può dare anche un vantaggio fiscale sui dividendi.\n\n**Il rischio in più.** Se la banca controparte non rispetta lo swap, il fondo subisce una perdita: è il [rischio di controparte](/glossario/rischio-controparte/). Le regole [UCITS](/glossario/ucits/) lo limitano al 10% del patrimonio e gli ETF sintetici di solito lo azzerano ogni giorno con garanzie. Il tipo di replica è indicato nel [KID](/glossario/kid/) e nella scheda del fondo; l'alternativa è la [replica fisica](/glossario/replica-fisica/)."
     },
     {
       "id": "s-p-500",
       "termine": "S&P 500",
-      "spiegazione": "Indice delle 500 maggiori aziende quotate negli Stati Uniti: il termometro più seguito della Borsa americana."
+      "spiegazione": "Indice delle 500 maggiori aziende quotate negli Stati Uniti: il termometro più seguito della Borsa americana.",
+      "approfondimento": "L'S&P 500 è l'[indice](/glossario/indice/) che raccoglie circa 500 delle maggiori aziende quotate negli Stati Uniti, scelte dal comitato di S&P Dow Jones Indices. Insieme valgono circa l'80% di tutta la Borsa americana, ed è per questo il riferimento più usato per dire come va Wall Street.\n\nÈ pesato per [capitalizzazione](/glossario/capitalizzazione/): le aziende più grandi contano di più. Oggi le prime dieci, quasi tutte tecnologiche, pesano più di un terzo dell'indice, quindi le giornate di Apple, Microsoft o Nvidia lo muovono parecchio.\n\n**Perché ti riguarda.** Molti piani d'investimento a lungo termine passano da [ETF](/glossario/etf/) che replicano l'S&P 500, con costi molto bassi. Storicamente è cresciuto nel lungo periodo, ma con cadute anche del 30-50% (nel 2008 e nel 2020, per esempio). Per un investitore europeo c'è anche il rischio di cambio: se il dollaro si indebolisce, il guadagno in euro si riduce."
     },
     {
       "id": "satoshi",
@@ -243,97 +287,116 @@
     {
       "id": "scadenza",
       "termine": "Scadenza",
-      "spiegazione": "La data in cui un'obbligazione o un BTP finisce e ti viene restituito il capitale."
+      "spiegazione": "La data in cui un'obbligazione o un BTP finisce e ti viene restituito il capitale.",
+      "approfondimento": "La scadenza è la data in cui un'[obbligazione](/glossario/obbligazione/) finisce: l'[emittente](/glossario/emittente/) restituisce il [valore nominale](/glossario/valore-nominale/) e smette di pagare [cedole](/glossario/cedola/). Un [BOT](/glossario/bot/) scade entro un anno, un [BTP](/glossario/btp/) può durare da 2 fino a 50 anni.\n\nAlla scadenza ricevi 100 per ogni 100 di valore nominale, qualunque sia il prezzo pagato all'inizio. Se hai comprato a 95 guadagni la differenza; se hai pagato 105 perdi qualcosa, compensato (di solito) da cedole più alte. Per questo si guarda il [rendimento a scadenza](/glossario/rendimento-a-scadenza/).\n\n**Perché conta.** Più la scadenza è lontana, più il prezzo del titolo reagisce ai cambi dei [tassi](/glossario/tassi/): un BTP a 30 anni oscilla molto più di uno a 2 anni. Una buona regola è scegliere una scadenza vicina a quando ti serviranno i soldi, così da non essere costretto a vendere in un momento sfavorevole."
     },
     {
       "id": "sostituto-d-imposta",
       "termine": "Sostituto d'imposta",
-      "spiegazione": "Chi calcola e paga le tasse al posto tuo: per esempio la banca italiana sui guadagni del conto titoli."
+      "spiegazione": "Chi calcola e paga le tasse al posto tuo: per esempio la banca italiana sui guadagni del conto titoli.",
+      "approfondimento": "Il sostituto d'imposta è chi calcola e versa le tasse al tuo posto, trattenendole direttamente da quello che ti spetta. L'esempio più comune è il datore di lavoro, che trattiene l'[IRPEF](/glossario/irpef/) dalla busta paga. Ma anche banche, Poste e [broker](/glossario/broker/) italiani svolgono questo ruolo sugli investimenti.\n\nQuando scegli il regime amministrato per il tuo [conto titoli](/glossario/conto-titoli/), l'intermediario trattiene le tasse su [cedole](/glossario/cedola/), [dividendi](/glossario/dividendo/) e [plusvalenze](/glossario/plusvalenza/) ogni volta che incassi o vendi, tiene il conto delle [minusvalenze](/glossario/minusvalenza/) da recuperare e paga l'[imposta di bollo](/glossario/bollo/). Tu non devi scrivere nulla nella dichiarazione dei redditi.\n\n**Perché conta.** Molti broker esteri, spesso più economici, non sono sostituti d'imposta: con loro sei in regime dichiarativo e devi calcolare e dichiarare tu ogni guadagno, compilare il quadro RW e pagare l'[IVAFE](/glossario/ivafe/). Si può fare, ma richiede tempo o un commercialista: è un costo da mettere nel conto."
     },
     {
       "id": "spread",
       "termine": "Spread",
-      "spiegazione": "Differenza di rendimento tra i BTP italiani e i Bund tedeschi a 10 anni. Più è alto, più l'Italia paga per farsi prestare soldi."
+      "spiegazione": "Differenza di rendimento tra i BTP italiani e i Bund tedeschi a 10 anni. Più è alto, più l'Italia paga per farsi prestare soldi.",
+      "approfondimento": "Lo spread, nei giornali italiani, è quasi sempre la differenza tra il rendimento del [BTP](/glossario/btp/) a 10 anni e quello del [Bund](/glossario/bund/) tedesco con la stessa durata. Si misura in [punti base](/glossario/punti-base/): uno spread di 100 significa che l'Italia paga l'1% all'anno in più della Germania per farsi prestare soldi.\n\nLa Germania è presa come riferimento perché è considerata il debitore più solido dell'area euro. Quando gli investitori si fidano meno dei conti italiani chiedono un interesse più alto per comprare BTP, e lo spread sale. Nel 2011 superò i 500 punti; nei periodi tranquilli scende sotto i 150.\n\n**Perché ti riguarda.** Uno spread alto costa caro allo Stato, che spende di più in interessi sul debito pubblico, e si trasmette alle banche e quindi ai mutui. Per chi compra BTP, invece, significa cedole più generose, con un rischio percepito più alto."
     },
     {
       "id": "stablecoin",
       "termine": "Stablecoin",
-      "spiegazione": "Criptovaluta legata al valore di una moneta tradizionale, come il dollaro o l'euro, per restare stabile."
+      "spiegazione": "Criptovaluta legata al valore di una moneta tradizionale, come il dollaro o l'euro, per restare stabile.",
+      "approfondimento": "Una stablecoin è una [criptovaluta](/glossario/criptovaluta/) progettata per mantenere un valore stabile, quasi sempre agganciato a una moneta tradizionale: 1 USDT o 1 USDC vogliono valere sempre 1 dollaro, le stablecoin in euro 1 euro.\n\nPer mantenere l'aggancio, chi le emette dovrebbe tenere da parte riserve equivalenti, in contanti e titoli di Stato a breve termine. Servono soprattutto per spostarsi velocemente tra una cripto e l'altra senza tornare in euro, per pagamenti internazionali e come \"parcheggio\" durante i momenti di [volatilità](/glossario/volatilita/).\n\n**I rischi.** Stabile non vuol dire garantita. Se le riserve non sono sufficienti o non sono trasparenti, l'aggancio può saltare: nel 2022 la stablecoin TerraUSD, basata su un algoritmo e non su riserve vere, crollò quasi a zero. In Europa il regolamento [MiCA](/glossario/mica/) obbliga gli emittenti ad avere riserve adeguate e un'autorizzazione. Sul piano fiscale italiano le stablecoin in euro hanno un trattamento diverso dalle altre cripto."
     },
     {
       "id": "tassi",
       "termine": "Tassi d'interesse",
-      "spiegazione": "Il \"prezzo\" del denaro: quanto costa farsi prestare soldi e quanto si guadagna a prestarli. Li influenzano le banche centrali."
+      "spiegazione": "Il \"prezzo\" del denaro: quanto costa farsi prestare soldi e quanto si guadagna a prestarli. Li influenzano le banche centrali.",
+      "approfondimento": "Il tasso d'interesse è il prezzo del denaro nel tempo. Se chiedi un prestito, è quanto paghi in più rispetto alla somma ricevuta; se presti i tuoi soldi (a una banca, allo Stato comprando un [BTP](/glossario/btp/), a un'azienda), è quanto ti pagano per averli usati.\n\nTutto parte dalle banche centrali: la [BCE](/glossario/bce/) per l'euro e la [Fed](/glossario/fed/) per il dollaro fissano i tassi ufficiali, e a cascata si muovono quelli dei mutui, dei prestiti, dei conti deposito e delle obbligazioni. Si parla spesso di variazioni in [punti base](/glossario/punti-base/): un taglio di 25 punti base è un quarto di punto percentuale.\n\n**Perché ti riguarda.** Tassi alti significano mutui più cari ma risparmio meglio pagato; tassi bassi il contrario. Anche la Borsa reagisce: con tassi in salita le obbligazioni già in circolazione perdono valore, perché quelle nuove rendono di più."
     },
     {
       "id": "taglio-minimo",
       "termine": "Taglio minimo",
-      "spiegazione": "La quantità più piccola che puoi comprare di un titolo. Per i BTP è 1.000 euro di valore nominale: non puoi comprarne meno."
+      "spiegazione": "La quantità più piccola che puoi comprare di un titolo. Per i BTP è 1.000 euro di valore nominale: non puoi comprarne meno.",
+      "approfondimento": "Il taglio minimo è la quantità più piccola di un titolo che puoi comprare. Per i titoli di Stato italiani come [BTP](/glossario/btp/), [BOT](/glossario/bot/) e [CCT](/glossario/cct/) è di 1.000 euro di [valore nominale](/glossario/valore-nominale/), e oltre si sale a multipli di 1.000.\n\nAttenzione: si parla di valore nominale, non di prezzo. Se un BTP quota 95, il taglio minimo da 1.000 euro nominali costa circa 950 euro, più il [rateo](/glossario/rateo/) e le commissioni. Se quota 103, ne spendi circa 1.030.\n\n**Perché conta.** Per le [obbligazioni](/glossario/obbligazione/) di aziende il taglio minimo può essere molto più alto, a volte 100.000 euro: sono pensate per investitori istituzionali e restano fuori dalla portata dei piccoli risparmiatori. In quel caso, per avere quei titoli si passa da un [ETF](/glossario/etf/) obbligazionario. Sul [MOT](/glossario/mot/) di Borsa Italiana trovi il taglio minimo di ogni titolo nella sua scheda."
     },
     {
       "id": "ter",
       "termine": "TER",
-      "spiegazione": "Total Expense Ratio: il costo annuo di un fondo o ETF, in percentuale. Con un TER dello 0,20% paghi 2 euro all'anno ogni 1.000 investiti."
+      "spiegazione": "Total Expense Ratio: il costo annuo di un fondo o ETF, in percentuale. Con un TER dello 0,20% paghi 2 euro all'anno ogni 1.000 investiti.",
+      "approfondimento": "Il TER (Total Expense Ratio) è il costo annuo di un fondo o di un [ETF](/glossario/etf/), espresso in percentuale sul capitale investito. Comprende la commissione di gestione e le altre spese di funzionamento del fondo.\n\nNon lo paghi con un addebito separato: viene tolto ogni giorno, un pezzetto alla volta, dal valore del fondo. Per questo è facile dimenticarlo, ma pesa. Esempio: con 10.000 euro investiti, un TER dello 0,20% costa 20 euro all'anno; un TER del 2%, comune in molti fondi venduti allo sportello, ne costa 200.\n\n**Perché conta.** Su orizzonti lunghi la differenza si moltiplica per effetto dell'[interesse composto](/glossario/interesse-composto/): in vent'anni l'1,8% in più di costi può mangiarsi una parte importante del guadagno. Il TER si trova nel [KID](/glossario/kid/) e nella scheda del prodotto. Attenzione: non include le commissioni del [broker](/glossario/broker/) per comprarlo né le tasse."
     },
     {
       "id": "ucits",
       "termine": "UCITS",
-      "spiegazione": "Sigla delle regole europee che tutelano chi investe nei fondi e negli ETF: limiti di rischio, diversificazione e trasparenza."
+      "spiegazione": "Sigla delle regole europee che tutelano chi investe nei fondi e negli ETF: limiti di rischio, diversificazione e trasparenza.",
+      "approfondimento": "UCITS (in italiano OICVM) è la sigla della direttiva europea che fissa le regole per i fondi d'investimento venduti al pubblico, compresi la maggior parte degli [ETF](/glossario/etf/). Quando un fondo è \"UCITS\", vuol dire che rispetta un insieme di tutele comuni in tutta l'Unione.\n\nLe principali: il fondo deve essere diversificato (non può mettere troppi soldi su un solo titolo), ha limiti precisi all'uso di prestiti e strumenti derivati, deve custodire il patrimonio presso una banca depositaria, separato da quello della società di gestione, e deve pubblicare documenti chiari come il [KID](/glossario/kid/) e i rendiconti periodici.\n\n**Perché controllarlo.** Un fondo UCITS può essere venduto liberamente in tutta Europa e offre tutele standard ai piccoli risparmiatori. Molti ETF americani invece non sono UCITS e, per le regole europee, i [broker](/glossario/broker/) non possono venderli ai clienti al dettaglio. Per questo gli ETF che compri da un conto italiano hanno quasi sempre sede in Irlanda o Lussemburgo e la sigla UCITS nel nome."
     },
     {
       "id": "valore-nominale",
       "termine": "Valore nominale",
-      "spiegazione": "Il valore \"di etichetta\" di un'obbligazione, quello che ti viene restituito alla scadenza. Il prezzo di mercato può essere diverso."
+      "spiegazione": "Il valore \"di etichetta\" di un'obbligazione, quello che ti viene restituito alla scadenza. Il prezzo di mercato può essere diverso.",
+      "approfondimento": "Il valore nominale è il valore \"scritto sull'etichetta\" di un'[obbligazione](/glossario/obbligazione/): è la cifra che l'[emittente](/glossario/emittente/) ti restituisce alla [scadenza](/glossario/scadenza/) e su cui si calcolano le [cedole](/glossario/cedola/). Per i titoli di Stato italiani il [taglio minimo](/glossario/taglio-minimo/) è di 1.000 euro nominali.\n\nIl prezzo di mercato invece cambia ogni giorno e si esprime \"per 100\" di nominale. Se un [BTP](/glossario/btp/) quota 96, per comprare 10.000 euro nominali ne spendi 9.600 (più il [rateo](/glossario/rateo/) e le commissioni). A scadenza ne riceverai 10.000: i 400 euro di differenza sono un guadagno in più, oltre alle cedole.\n\n**Perché conta.** Quando il prezzo è sotto 100 si dice che il titolo quota \"sotto la pari\" e il [rendimento a scadenza](/glossario/rendimento-a-scadenza/) è più alto della cedola; sopra 100 è il contrario. Confondere valore nominale e prezzo è un errore frequente quando si legge un estratto conto."
     },
     {
       "id": "volatilita",
       "termine": "Volatilità",
-      "spiegazione": "Quanto e quanto velocemente si muove il prezzo di un investimento. Alta volatilità significa sbalzi forti, in su e in giù."
+      "spiegazione": "Quanto e quanto velocemente si muove il prezzo di un investimento. Alta volatilità significa sbalzi forti, in su e in giù.",
+      "approfondimento": "La volatilità misura quanto oscilla il prezzo di un investimento. Un titolo molto volatile può salire del 5% un giorno e scendere del 6% il giorno dopo; uno poco volatile si muove a piccoli passi.\n\nTecnicamente si calcola come deviazione standard dei rendimenti, cioè quanto i risultati si allontanano dalla media. Esiste anche un \"indice della paura\", il VIX, che misura la volatilità attesa per la Borsa americana: quando sale molto, gli investitori sono nervosi.\n\n**Perché ti riguarda.** Volatilità non è sinonimo di perdita, ma di incertezza: in media gli investimenti più volatili, come azioni e [criptovalute](/glossario/criptovaluta/), possono rendere di più nel lungo periodo, a patto di sopportarne gli scossoni. Per questo conta l'[orizzonte temporale](/glossario/orizzonte-temporale/): se ti servono i soldi tra un anno, un forte calo arriva nel momento sbagliato. Il [KID](/glossario/kid/) di ogni prodotto riporta un indicatore di rischio da 1 a 7 che ne tiene conto."
     },
     {
       "id": "wallet",
       "termine": "Wallet",
-      "spiegazione": "Il \"portafoglio\" digitale che custodisce le chiavi per usare le tue criptovalute. Può essere un'app o un piccolo dispositivo."
+      "spiegazione": "Il \"portafoglio\" digitale che custodisce le chiavi per usare le tue criptovalute. Può essere un'app o un piccolo dispositivo.",
+      "approfondimento": "Il wallet (portafoglio) di criptovalute è lo strumento che custodisce le [chiavi private](/glossario/chiavi-private/), cioè i codici che ti permettono di usare le tue monete. Le cripto in realtà non stanno \"dentro\" il wallet: sono registrate sulla [blockchain](/glossario/blockchain/), e il wallet ti dà il potere di spostarle.\n\nNe esistono vari tipi. I wallet \"custodial\" sono quelli degli [exchange](/glossario/exchange/): le chiavi le tiene la piattaforma, come una banca. I wallet \"non custodial\" ti danno le chiavi in mano: possono essere app sul telefono (hot wallet, sempre collegati a internet) o piccoli dispositivi fisici simili a chiavette USB (cold wallet, offline e più sicuri).\n\n**La regola d'oro.** Quando crei un wallet ricevi una frase di recupero di 12 o 24 parole: è l'unico modo per ripristinarlo se perdi il telefono. Va scritta su carta e conservata al sicuro, mai fotografata o salvata online. Chi la conosce può prendere le tue monete, e nessuno può annullare il furto."
     },
     {
       "id": "bund",
       "termine": "Bund",
-      "spiegazione": "Titolo di Stato tedesco a lungo termine. Il decennale è il riferimento per misurare lo spread degli altri paesi dell'euro."
+      "spiegazione": "Titolo di Stato tedesco a lungo termine. Il decennale è il riferimento per misurare lo spread degli altri paesi dell'euro.",
+      "approfondimento": "Il Bund (Bundesanleihe) è il titolo di Stato tedesco a lungo termine, di solito a 10 o 30 anni. La Germania ha conti pubblici solidi e il massimo [rating](/glossario/rating/), quindi il Bund è considerato uno dei titoli più sicuri dell'area euro: per questo paga di solito il rendimento più basso.\n\nIl Bund a 10 anni è il punto di riferimento per tutti gli altri titoli di Stato europei. Lo [spread](/glossario/spread/) che si legge sui giornali è proprio la differenza tra il rendimento del [BTP](/glossario/btp/) decennale e quello del Bund decennale.\n\n**Perché se ne parla.** Nei momenti di paura gli investitori comprano Bund come \"porto sicuro\": il loro prezzo sale e il rendimento scende, mentre lo spread degli altri paesi tende ad allargarsi. Al contrario, quando la Germania annuncia di spendere e indebitarsi di più, come è accaduto con i piani su difesa e infrastrutture, il rendimento del Bund sale e trascina con sé quelli di tutta l'area euro."
     },
     {
       "id": "conto-deposito",
       "termine": "Conto deposito",
-      "spiegazione": "Conto bancario collegato al conto corrente che paga un interesse in cambio di tenere fermi i soldi, liberi o vincolati per un periodo."
+      "spiegazione": "Conto bancario collegato al conto corrente che paga un interesse in cambio di tenere fermi i soldi, liberi o vincolati per un periodo.",
+      "approfondimento": "Il conto deposito è un conto che serve solo a mettere da parte i soldi e farli fruttare: non ci sono carte, bonifici verso terzi o pagamenti. È sempre collegato a un conto corrente, da cui arrivano i soldi e su cui tornano.\n\nNe esistono due tipi. Il conto deposito libero ti permette di ritirare i soldi quando vuoi, con un interesse più basso. Il vincolato ti chiede di lasciarli fermi per un periodo (3, 6, 12 mesi o più) in cambio di un tasso più alto; svincolare prima spesso significa perdere parte degli interessi.\n\n**Da sapere.** Il tasso pubblicizzato è lordo: sugli interessi si paga il 26% di tasse, più l'[imposta di bollo](/glossario/bollo/) dello 0,2% annuo sulle somme depositate. I depositi sono protetti dal Fondo interbancario di tutela dei depositi fino a 100.000 euro per persona e per banca, se la banca fallisce. I tassi offerti seguono quelli della [BCE](/glossario/bce/): quando scendono, anche le offerte nuove si fanno meno generose."
     },
     {
       "id": "euribor",
       "termine": "Euribor",
-      "spiegazione": "Tasso a cui le banche dell'area euro si prestano denaro tra loro. È il riferimento dei mutui a tasso variabile."
+      "spiegazione": "Tasso a cui le banche dell'area euro si prestano denaro tra loro. È il riferimento dei mutui a tasso variabile.",
+      "approfondimento": "L'Euribor (Euro Interbank Offered Rate) è il tasso d'interesse medio a cui le principali banche europee si prestano denaro tra loro. Viene calcolato ogni giorno lavorativo per diverse durate: 1 settimana, 1, 3, 6 e 12 mesi. In Italia il più usato è quello a 3 mesi.\n\nNon lo decide nessuno direttamente, ma segue da vicino i [tassi](/glossario/tassi/) della [BCE](/glossario/bce/), anticipando spesso le sue mosse: se il mercato si aspetta un taglio, l'Euribor scende già prima.\n\n**Perché ti riguarda.** È il riferimento dei mutui a tasso variabile. La rata si calcola come Euribor più uno \"spread\" fisso deciso dalla banca: per esempio Euribor 3 mesi al 2% più spread dell'1% fa un tasso del 3%. Quando l'Euribor sale, la rata sale; quando scende, la rata scende. Per i mutui a tasso fisso invece il riferimento è un altro, l'IRS (Eurirs)."
     },
     {
       "id": "fondo-comune",
       "termine": "Fondo comune d'investimento",
-      "spiegazione": "Patrimonio formato dai soldi di molti risparmiatori, investito da una società di gestione in titoli diversi. Ognuno possiede delle quote."
+      "spiegazione": "Patrimonio formato dai soldi di molti risparmiatori, investito da una società di gestione in titoli diversi. Ognuno possiede delle quote.",
+      "approfondimento": "Un fondo comune d'investimento raccoglie i soldi di tanti risparmiatori e li investe tutti insieme in un portafoglio di titoli: azioni, obbligazioni o entrambi. Ogni risparmiatore possiede delle quote, il cui valore cambia ogni giorno in base all'andamento dei titoli posseduti.\n\nA gestirlo è una società di gestione del risparmio (SGR), che decide cosa comprare e vendere seguendo la politica del fondo. Il patrimonio è separato da quello della SGR e custodito da una banca depositaria. Si compra di solito in banca, in posta o tramite piattaforme online; molti fondi sono soggetti alle regole [UCITS](/glossario/ucits/).\n\n**Fondi e ETF.** La maggior parte dei fondi tradizionali è \"attiva\": il gestore prova a fare meglio del mercato, in cambio di costi annui ([TER](/glossario/ter/)) spesso tra l'1% e il 2%, a volte con commissioni d'ingresso. Gli [ETF](/glossario/etf/) sono fondi quasi sempre \"passivi\" che copiano un indice e si comprano in Borsa, con costi molto più bassi. Tutti i fondi devono avere un [KID](/glossario/kid/)."
     },
     {
       "id": "interesse-composto",
       "termine": "Interesse composto",
-      "spiegazione": "Meccanismo per cui gli interessi guadagnati si sommano al capitale e producono a loro volta altri interessi."
+      "spiegazione": "Meccanismo per cui gli interessi guadagnati si sommano al capitale e producono a loro volta altri interessi.",
+      "approfondimento": "L'interesse composto è quello che succede quando gli interessi guadagnati non vengono spesi ma si aggiungono al capitale, e a loro volta producono altri interessi. È spesso chiamato \"interessi sugli interessi\", ed è il motore più potente del risparmio a lungo termine.\n\nEsempio: 10.000 euro al 5% annuo. Con l'interesse semplice guadagni 500 euro ogni anno: dopo 20 anni hai 20.000 euro. Con l'interesse composto, il secondo anno guadagni il 5% su 10.500, il terzo su 11.025 e così via: dopo 20 anni hai circa 26.500 euro, dopo 30 anni oltre 43.000. La differenza cresce sempre più col passare del tempo.\n\n**La lezione.** Conta più il tempo che la cifra: cominciare presto, anche con poco, fa una differenza enorme. Ma l'effetto vale anche al contrario: costi annui alti, come un [TER](/glossario/ter/) del 2%, si compongono anch'essi e si mangiano una parte crescente del risultato. Per sfruttarlo con fondi ed [ETF](/glossario/etf/) si sceglie spesso la versione ad [accumulazione](/glossario/accumulazione/)."
     },
     {
       "id": "punti-base",
       "termine": "Punti base",
-      "spiegazione": "Unità di misura dei tassi: 100 punti base equivalgono a un punto percentuale (1%)."
+      "spiegazione": "Unità di misura dei tassi: 100 punti base equivalgono a un punto percentuale (1%).",
+      "approfondimento": "Il punto base (in inglese basis point, abbreviato bp o pb) è un centesimo di punto percentuale: 0,01%. Quindi 100 punti base fanno l'1%, 25 punti base lo 0,25%.\n\nSi usano per descrivere piccole variazioni di [tassi d'interesse](/glossario/tassi/) e rendimenti in modo chiaro. Dire \"il tasso è salito dell'1%\" è ambiguo: da 3% a 4% (un punto percentuale) o da 3% a 3,03% (l'uno per cento del 3%)? Dire \"è salito di 100 punti base\" non lascia dubbi.\n\n**Dove li incontri.** Quando la [BCE](/glossario/bce/) o la [Fed](/glossario/fed/) tagliano i tassi \"di 25 punti base\", li abbassano di un quarto di punto, per esempio dal 2,25% al 2%. Lo [spread](/glossario/spread/) tra [BTP](/glossario/btp/) e [Bund](/glossario/bund/) si misura sempre in punti base: uno spread di 120 significa che l'Italia paga l'1,20% in più della Germania. Anche i costi dei fondi talvolta si esprimono così."
     },
     {
       "id": "fondo-pensione",
       "termine": "Fondo pensione",
-      "spiegazione": "Forma di risparmio per la vecchiaia che si aggiunge alla pensione pubblica, con vantaggi fiscali. I soldi restano vincolati fino alla pensione, salvo eccezioni."
+      "spiegazione": "Forma di risparmio per la vecchiaia che si aggiunge alla pensione pubblica, con vantaggi fiscali. I soldi restano vincolati fino alla pensione, salvo eccezioni.",
+      "approfondimento": "Il fondo pensione è uno strumento per costruirsi una pensione integrativa, che si aggiunge a quella pubblica dell'INPS. Ci versi una parte del tuo reddito, e spesso il TFR, durante la vita lavorativa; i soldi vengono investiti e ti tornano quando vai in pensione, come rendita mensile o in parte come capitale.\n\nEsistono fondi negoziali (di categoria, legati al contratto di lavoro), fondi aperti e PIP (piani individuali pensionistici, offerti dalle assicurazioni). Nei negoziali, se aderisci, anche il datore di lavoro versa un contributo: soldi in più che altrimenti non riceveresti.\n\n**I vantaggi fiscali.** I versamenti sono deducibili dal reddito fino a 5.300 euro all'anno: abbassano l'[IRPEF](/glossario/irpef/) che paghi. I rendimenti sono tassati al 20% invece del 26%, e la prestazione finale tra il 15% e il 9% a seconda degli anni di adesione. Lo svantaggio è che i soldi restano vincolati: puoi ritirarli prima solo in casi precisi, come acquisto della prima casa, spese mediche o perdita del lavoro."
     },
     {
       "id": "irpef",
       "termine": "IRPEF",
-      "spiegazione": "Imposta sul reddito delle persone fisiche: la principale tassa su stipendi, pensioni e redditi da lavoro, con aliquote che crescono per scaglioni."
+      "spiegazione": "Imposta sul reddito delle persone fisiche: la principale tassa su stipendi, pensioni e redditi da lavoro, con aliquote che crescono per scaglioni.",
+      "approfondimento": "L'IRPEF (Imposta sul Reddito delle Persone Fisiche) è la principale tassa italiana: colpisce stipendi, pensioni, redditi da lavoro autonomo, affitti (se non si sceglie la cedolare secca) e altri redditi. È progressiva: chi guadagna di più paga una percentuale più alta, ma solo sulla parte di reddito che supera ogni soglia.\n\nFunziona a scaglioni. Nel 2026 l'aliquota è del 23% fino a 28.000 euro, del 33% da 28.000 a 50.000 euro e del 43% oltre. Chi guadagna 35.000 euro non paga il 33% su tutto: paga il 23% sui primi 28.000 e il 33% solo sui 7.000 successivi. A questo si aggiungono le addizionali regionali e comunali, e si sottraggono detrazioni e deduzioni.\n\n**Cosa c'entra con gli investimenti.** La maggior parte dei redditi finanziari non paga l'IRPEF ma un'imposta separata a parte, al 26% o al 12,5% per i titoli di Stato. Però alcune scelte riducono l'IRPEF: per esempio i versamenti in un [fondo pensione](/glossario/fondo-pensione/) sono deducibili, cioè abbassano il reddito su cui si calcola."
     },
     {
       "id": "tfr",
@@ -343,12 +406,14 @@
     {
       "id": "redditi-diversi",
       "termine": "Redditi diversi",
-      "spiegazione": "Per il fisco, i guadagni da vendita di titoli (plusvalenze) e le relative perdite. Solo tra redditi diversi si possono compensare le minusvalenze."
+      "spiegazione": "Per il fisco, i guadagni da vendita di titoli (plusvalenze) e le relative perdite. Solo tra redditi diversi si possono compensare le minusvalenze.",
+      "approfondimento": "Redditi diversi è la categoria fiscale che raccoglie, tra l'altro, i guadagni e le perdite che nascono dalla vendita di un investimento: le [plusvalenze](/glossario/plusvalenza/) e le [minusvalenze](/glossario/minusvalenza/). Ci rientrano le compravendite di [azioni](/glossario/azione/), [obbligazioni](/glossario/obbligazione/), certificati, [ETP](/glossario/etp/), derivati e [criptovalute](/glossario/criptovaluta/).\n\nLa caratteristica più importante è la compensazione: solo all'interno dei redditi diversi le perdite possono ridurre i guadagni. Una minusvalenza si può usare nello stesso anno o nei quattro successivi.\n\n**Perché conta.** Due investimenti simili possono avere una sorte fiscale diversa. Un [ETF](/glossario/etf/) genera guadagni che sono [redditi di capitale](/glossario/redditi-di-capitale/) (quindi non compensabili), mentre un ETC o un ETN sulle materie prime genera redditi diversi, che possono \"usare\" le perdite passate. Per questo chi ha minusvalenze da recuperare guarda anche questo aspetto prima di scegliere dove investire."
     },
     {
       "id": "ivafe",
       "termine": "IVAFE",
-      "spiegazione": "Imposta sul valore delle attività finanziarie detenute all'estero senza intermediario italiano: 0,2% all'anno, da pagare con la dichiarazione dei redditi."
+      "spiegazione": "Imposta sul valore delle attività finanziarie detenute all'estero senza intermediario italiano: 0,2% all'anno, da pagare con la dichiarazione dei redditi.",
+      "approfondimento": "L'IVAFE (Imposta sul Valore delle Attività Finanziarie detenute all'Estero) è la versione \"estera\" dell'[imposta di bollo](/glossario/bollo/). La paga chi possiede investimenti o conti all'estero senza passare da un intermediario italiano, per esempio con un [broker](/glossario/broker/) o una banca straniera.\n\nL'aliquota è la stessa del bollo: lo 0,2% all'anno sul valore degli investimenti, calcolato in proporzione ai giorni di possesso. Per i conti correnti e i libretti esteri c'è invece un importo fisso di 34,20 euro. Anche le [criptovalute](/glossario/criptovaluta/) hanno un'imposta simile, sempre dello 0,2%.\n\n**Come si paga.** Non la trattiene nessuno: va calcolata nel quadro RW della dichiarazione dei redditi, dove si indicano anche gli investimenti esteri (monitoraggio fiscale), e si versa con l'F24 insieme alle altre imposte. Dimenticarla può costare sanzioni. È uno dei motivi per cui chi usa broker esteri spesso si fa aiutare da un commercialista o da un CAF."
     },
     {
       "id": "irs",
@@ -358,17 +423,20 @@
     {
       "id": "ipo",
       "termine": "IPO",
-      "spiegazione": "Offerta pubblica iniziale: il debutto in Borsa di una società, che vende per la prima volta le sue azioni al pubblico."
+      "spiegazione": "Offerta pubblica iniziale: il debutto in Borsa di una società, che vende per la prima volta le sue azioni al pubblico.",
+      "approfondimento": "L'IPO (Initial Public Offering, offerta pubblica iniziale) è il momento in cui una società si quota in Borsa per la prima volta e mette in vendita le sue [azioni](/glossario/azione/) al pubblico. In italiano si parla anche di \"debutto in Borsa\" o \"quotazione\".\n\nL'azienda, con l'aiuto di alcune banche, fissa una forchetta di prezzo e raccoglie le richieste degli investitori; alla fine stabilisce il prezzo definitivo e il primo giorno di negoziazione. Con l'IPO la società può raccogliere soldi nuovi per crescere, oppure i soci esistenti (fondatori, fondi) possono vendere una parte delle loro quote.\n\n**Da sapere.** Le IPO attirano molta attenzione e a volte il primo giorno il prezzo vola, ma non è una regola: molte società negli anni successivi scendono sotto il prezzo di debutto. Per i piccoli risparmiatori è spesso difficile ottenere azioni al prezzo d'offerta. Prima di comprare conviene leggere il prospetto informativo, approvato in Italia dalla [Consob](/glossario/consob/), e capire come guadagna l'azienda."
     },
     {
       "id": "dazi",
       "termine": "Dazi",
-      "spiegazione": "Tasse che uno Stato applica sulle merci importate dall'estero. Rendono i prodotti stranieri più cari e possono scatenare ritorsioni commerciali."
+      "spiegazione": "Tasse che uno Stato applica sulle merci importate dall'estero. Rendono i prodotti stranieri più cari e possono scatenare ritorsioni commerciali.",
+      "approfondimento": "I dazi sono tasse che uno Stato applica sulle merci che arrivano dall'estero. Se gli Stati Uniti mettono un dazio del 20% su un prodotto europeo che costa 100 dollari, l'importatore americano deve versare 20 dollari allo Stato: per recuperarli, di solito alza il prezzo di vendita.\n\nServono a proteggere i produttori nazionali dalla concorrenza straniera o come arma nei negoziati tra paesi. Il rischio è la ritorsione: il paese colpito risponde con dazi propri, e si arriva a una \"guerra commerciale\" in cui le merci costano di più per tutti e gli scambi rallentano.\n\n**Perché ti riguarda.** I dazi possono far salire i prezzi, quindi l'[inflazione](/glossario/inflazione/), e rallentare la crescita. Le Borse reagiscono con forza ai loro annunci: soffrono soprattutto i settori che esportano molto, come auto, lusso, macchinari e agroalimentare, molto importanti per l'Italia. Possono muoversi anche le valute e le decisioni delle banche centrali sui [tassi](/glossario/tassi/)."
     },
     {
       "id": "consob",
       "termine": "Consob",
-      "spiegazione": "Autorità pubblica italiana che vigila sui mercati finanziari, sulle società quotate in Borsa e su chi offre investimenti ai risparmiatori."
+      "spiegazione": "Autorità pubblica italiana che vigila sui mercati finanziari, sulle società quotate in Borsa e su chi offre investimenti ai risparmiatori.",
+      "approfondimento": "La Consob (Commissione Nazionale per le Società e la Borsa) è l'autorità pubblica che vigila sui mercati finanziari italiani. Nata nel 1974, controlla che le società quotate informino correttamente gli investitori, che banche e [broker](/glossario/broker/) rispettino le regole quando vendono investimenti e che nessuno manipoli i prezzi.\n\nTra i suoi compiti c'è anche la caccia agli abusivi: oscura i siti di chi offre investimenti senza autorizzazione e pubblica gli avvisi sui truffatori. Con il regolamento [MiCA](/glossario/mica/) vigila, insieme alla Banca d'Italia, anche su chi offre servizi sulle [criptovalute](/glossario/criptovaluta/).\n\n**Come usarla per proteggerti.** Prima di affidare soldi a qualcuno, controlla sul sito della Consob che sia iscritto negli albi degli intermediari autorizzati e che non compaia negli avvisi ai risparmiatori. Se hai un problema con un intermediario, puoi rivolgerti all'Arbitro per le Controversie Finanziarie (ACF), gestito dalla Consob: è gratuito e non serve un avvocato."
     },
     {
       "id": "book",
@@ -378,7 +446,8 @@
     {
       "id": "denaro-lettera",
       "termine": "Differenza denaro-lettera",
-      "spiegazione": "Distanza tra il prezzo più alto offerto da chi compra (denaro) e il più basso chiesto da chi vende (lettera). Più è stretta, più il titolo è scambiato."
+      "spiegazione": "Distanza tra il prezzo più alto offerto da chi compra (denaro) e il più basso chiesto da chi vende (lettera). Più è stretta, più il titolo è scambiato.",
+      "approfondimento": "In Borsa per ogni titolo ci sono due prezzi in ogni momento: il \"denaro\" (in inglese bid), cioè il prezzo più alto che qualcuno è disposto a pagare per comprare, e la \"lettera\" (ask), cioè il prezzo più basso a cui qualcuno è disposto a vendere. La differenza tra i due si chiama differenza denaro-lettera, o spread denaro-lettera.\n\nSe un [ETF](/glossario/etf/) ha denaro a 99,80 e lettera a 100,00, chi vuole comprare subito paga 100 e chi vuole vendere subito incassa 99,80. Quei 20 centesimi sono un costo nascosto: se compri e rivendi immediatamente, perdi la differenza anche se il prezzo non si è mosso.\n\n**Come usarla.** Più la differenza è stretta, più il titolo è liquido, cioè scambiato spesso e da molti operatori. I grandi ETF e le azioni principali hanno differenze minime; obbligazioni poco scambiate o titoli piccoli possono averle molto larghe. In questi casi conviene usare un [ordine con limite di prezzo](/glossario/ordine-limite/) ed evitare i primi minuti di Borsa."
     },
     {
       "id": "asta-di-apertura",
@@ -403,12 +472,14 @@
     {
       "id": "orizzonte-temporale",
       "termine": "Orizzonte temporale",
-      "spiegazione": "Il tempo per cui si pensa di lasciare investiti i soldi prima di averne bisogno. Più è lungo, più si possono sopportare le oscillazioni."
+      "spiegazione": "Il tempo per cui si pensa di lasciare investiti i soldi prima di averne bisogno. Più è lungo, più si possono sopportare le oscillazioni.",
+      "approfondimento": "L'orizzonte temporale è per quanto tempo puoi lasciare investiti i tuoi soldi prima di averne bisogno: per l'anticipo della casa tra 3 anni, per gli studi dei figli tra 15, per la pensione tra 30. È una delle domande più importanti da farsi prima di qualsiasi investimento.\n\nIl motivo è semplice: i mercati salgono nel lungo periodo, ma nel breve possono scendere molto. Su un anno solo, le azioni possono perdere il 30%; su vent'anni, storicamente, i periodi in perdita sono stati molto più rari. Più tempo hai, più puoi permetterti strumenti con alta [volatilità](/glossario/volatilita/), perché hai margine per aspettare che si riprendano.\n\n**In pratica.** Per obiettivi vicini si scelgono strumenti stabili: [conti deposito](/glossario/conto-deposito/), [BOT](/glossario/bot/), [BTP](/glossario/btp/) con [scadenza](/glossario/scadenza/) vicina alla data in cui ti servono i soldi. Per obiettivi lontani si può dare più spazio alle azioni, magari con un [PAC](/glossario/pac/) su un [ETF](/glossario/etf/) diversificato. Il [KID](/glossario/kid/) di ogni prodotto indica il periodo di detenzione raccomandato."
     },
     {
       "id": "diversificazione",
       "termine": "Diversificazione",
-      "spiegazione": "Dividere i risparmi tra strumenti, settori e paesi diversi, così che la perdita di uno pesi meno sul totale."
+      "spiegazione": "Dividere i risparmi tra strumenti, settori e paesi diversi, così che la perdita di uno pesi meno sul totale.",
+      "approfondimento": "Diversificare significa non mettere tutte le uova nello stesso paniere. Invece di investire tutti i risparmi in un solo titolo, si dividono tra strumenti diversi (azioni, obbligazioni, liquidità), settori diversi (tecnologia, energia, banche...) e paesi diversi.\n\nL'idea è semplice: raramente tutto scende nello stesso momento e della stessa misura. Se possiedi una sola [azione](/glossario/azione/) e l'azienda va in crisi, perdi molto; se ne possiedi mille, la crisi di una pesa pochissimo sul totale. Non elimina il rischio, perché in una crisi generale quasi tutto scende, ma riduce quello legato al singolo caso.\n\n**Come si fa, in pratica.** Il modo più semplice per un piccolo risparmiatore è un [ETF](/glossario/etf/) su un indice ampio come l'[MSCI World](/glossario/msci-world/), che con un solo acquisto distribuisce i soldi su oltre mille aziende di paesi diversi. Poi si sceglie quanta parte mettere in azioni e quanta in obbligazioni in base all'[orizzonte temporale](/glossario/orizzonte-temporale/) e a quanto si sopportano gli sbalzi."
     },
     {
       "id": "estr",
@@ -418,17 +489,20 @@
     {
       "id": "rischio-controparte",
       "termine": "Rischio di controparte",
-      "spiegazione": "Il rischio che chi ha firmato un contratto con te, per esempio una banca in uno swap, non rispetti i suoi impegni."
+      "spiegazione": "Il rischio che chi ha firmato un contratto con te, per esempio una banca in uno swap, non rispetti i suoi impegni.",
+      "approfondimento": "Il rischio di controparte è il rischio che chi ha preso un impegno con te non lo rispetti: non paghi quanto dovuto, non consegni quanto promesso, fallisca nel frattempo. Esiste in ogni contratto in cui una parte deve fare qualcosa in futuro.\n\nNel mondo degli investimenti compare spesso. In un [ETF](/glossario/etf/) a [replica sintetica](/glossario/replica-sintetica/) il fondo ottiene il rendimento dell'indice tramite un contratto (swap) con una banca: se la banca non paga, il fondo subisce una perdita. Le regole [UCITS](/glossario/ucits/) limitano però questa esposizione al 10% del patrimonio e impongono garanzie. Anche ETC ed ETN, che sono titoli di debito, dipendono dalla solidità dell'emittente.\n\n**Come difendersi.** Controlla nel [KID](/glossario/kid/) e nel prospetto chi è la controparte e quali garanzie sono previste, preferisci emittenti solidi e diversifica tra più intermediari. Nelle [criptovalute](/glossario/criptovaluta/) il rischio di controparte è quello di lasciare le monete su un [exchange](/glossario/exchange/) che poi fallisce."
     },
     {
       "id": "cdp",
       "termine": "Cassa Depositi e Prestiti",
-      "spiegazione": "Società controllata dal Ministero dell'Economia che emette buoni fruttiferi e libretti postali, venduti da Poste Italiane."
+      "spiegazione": "Società controllata dal Ministero dell'Economia che emette buoni fruttiferi e libretti postali, venduti da Poste Italiane.",
+      "approfondimento": "Cassa Depositi e Prestiti (CDP) è una società per azioni controllata per circa l'83% dal Ministero dell'Economia e partecipata dalle fondazioni bancarie. Nata nel 1850, finanzia lo Stato, gli enti locali, le infrastrutture e le imprese italiane, e possiede quote importanti in aziende come Eni, Poste, Terna e Snam.\n\nPer i risparmiatori, CDP è soprattutto la società che emette i buoni fruttiferi postali e i libretti di risparmio postale. Li vende Poste Italiane, ma il debito è di CDP, e soprattutto è garantito dallo Stato italiano: in caso di problemi, a rispondere è lo Stato.\n\n**Perché conta.** Il risparmio postale è uno dei più diffusi in Italia proprio per la garanzia statale, l'assenza di costi di sottoscrizione e la semplicità. Gli interessi sono tassati al 12,5% come quelli dei titoli di Stato, e i buoni sono esenti dall'imposta di successione. I tassi sono fissati da CDP e cambiano nel tempo, in base all'andamento dei [tassi](/glossario/tassi/) di mercato."
     },
     {
       "id": "isee",
       "termine": "ISEE",
-      "spiegazione": "Indicatore della situazione economica di una famiglia, calcolato su redditi e patrimonio: serve per bonus, agevolazioni e tariffe."
+      "spiegazione": "Indicatore della situazione economica di una famiglia, calcolato su redditi e patrimonio: serve per bonus, agevolazioni e tariffe.",
+      "approfondimento": "L'ISEE (Indicatore della Situazione Economica Equivalente) è il numero che misura la condizione economica di una famiglia per decidere chi ha diritto a bonus, agevolazioni e tariffe ridotte: assegno unico, bonus nido, tasse universitarie, mense scolastiche e molti altri.\n\nSi ottiene presentando la DSU (Dichiarazione Sostitutiva Unica) all'INPS, da soli sul sito o tramite un CAF. Tiene conto di redditi, immobili e patrimonio mobiliare (conti, titoli, fondi) di tutti i componenti del nucleo familiare, e lo \"divide\" con una scala che pesa il numero dei familiari.\n\n**Perché interessa a chi risparmia.** Per i conti e i libretti conta la [giacenza media](/glossario/giacenza-media/) dell'anno, oltre al saldo di fine anno. Una novità utile: i titoli di Stato come i [BTP](/glossario/btp/), i buoni fruttiferi e i libretti postali sono esclusi dal calcolo fino a 50.000 euro complessivi per famiglia. Spostare risparmi su questi strumenti può quindi abbassare l'ISEE."
     },
     {
       "id": "buono-fruttifero-postale",
@@ -448,7 +522,8 @@
     {
       "id": "emittente",
       "termine": "Emittente",
-      "spiegazione": "Chi emette un'obbligazione e si impegna a ripagarla: uno Stato, un ente pubblico, una banca o un'azienda."
+      "spiegazione": "Chi emette un'obbligazione e si impegna a ripagarla: uno Stato, un ente pubblico, una banca o un'azienda.",
+      "approfondimento": "L'emittente è chi crea e vende un titolo per raccogliere soldi, impegnandosi a rispettarne le condizioni. Per un'[obbligazione](/glossario/obbligazione/) è il debitore: lo Stato italiano per i [BTP](/glossario/btp/), una banca, un comune, un'azienda come Enel o Eni. Per un'[azione](/glossario/azione/) è la società stessa.\n\nQuando compri un'obbligazione, il tuo guadagno dipende dalla capacità dell'emittente di pagare le [cedole](/glossario/cedola/) e restituire il capitale alla [scadenza](/glossario/scadenza/). Per questo è la prima cosa da guardare: il suo [rating](/glossario/rating/), la sua salute finanziaria e il paese in cui ha sede.\n\n**In pratica.** Più l'emittente è considerato rischioso, più deve offrire rendimenti alti per trovare chi gli presta soldi: un rendimento molto più alto della media è quasi sempre il segnale di un rischio più alto. Anche ETC ed ETN, prodotti simili agli [ETF](/glossario/etf/), hanno un emittente, e la loro sicurezza dipende in parte da lui."
     },
     {
       "id": "alla-pari",
@@ -463,12 +538,14 @@
     {
       "id": "rating",
       "termine": "Rating",
-      "spiegazione": "Il voto che un'agenzia indipendente dà alla capacità di uno Stato o di un'azienda di ripagare i debiti, da AAA (massima solidità) in giù."
+      "spiegazione": "Il voto che un'agenzia indipendente dà alla capacità di uno Stato o di un'azienda di ripagare i debiti, da AAA (massima solidità) in giù.",
+      "approfondimento": "Il rating è un voto sulla capacità di uno Stato, di una banca o di un'azienda di ripagare i propri debiti. Lo assegnano agenzie specializzate, le più note sono S&P Global, Moody's e Fitch, con una scala di lettere: da AAA (massima solidità) giù fino a D (insolvenza).\n\nLa linea che conta di più è quella tra \"investment grade\" (da AAA a BBB-, debitori considerati affidabili) e \"speculativo\" o \"high yield\" (da BB+ in giù). L'Italia, per esempio, è nella fascia BBB: affidabile ma non tra i primi della classe.\n\n**Perché ti riguarda.** Il rating influenza il rendimento delle [obbligazioni](/glossario/obbligazione/): un [emittente](/glossario/emittente/) con voto basso deve offrire [cedole](/glossario/cedola/) più alte per convincere qualcuno a prestargli soldi. Quando un'agenzia promuove o boccia un paese, possono muoversi lo [spread](/glossario/spread/) e le Borse. Il rating però è un'opinione, non una garanzia: nel 2008 diversi titoli con il massimo dei voti si rivelarono spazzatura."
     },
     {
       "id": "zero-coupon",
       "termine": "Zero coupon",
-      "spiegazione": "Obbligazione che non paga cedole: si compra sotto 100 e alla scadenza si incassa 100. Il guadagno è tutto nella differenza, come per i BOT."
+      "spiegazione": "Obbligazione che non paga cedole: si compra sotto 100 e alla scadenza si incassa 100. Il guadagno è tutto nella differenza, come per i BOT.",
+      "approfondimento": "Uno zero coupon è un'[obbligazione](/glossario/obbligazione/) che non paga [cedole](/glossario/cedola/) durante la sua vita. Invece di ricevere interessi periodici, la compri a un prezzo più basso del [valore nominale](/glossario/valore-nominale/) e alla [scadenza](/glossario/scadenza/) incassi 100: il guadagno è tutto nella differenza.\n\nEsempio: compri uno zero coupon a 2 anni a 95 euro ogni 100 nominali. Non incassi nulla per due anni, poi ricevi 100: hai guadagnato 5 euro lordi, poco più del 2,5% all'anno. In Italia sono zero coupon i [BOT](/glossario/bot/), che durano al massimo un anno, e lo erano i vecchi CTZ, titoli di Stato a 2 anni.\n\n**Da sapere.** Non dovendo gestire cedole, sono comodi per chi ha un obiettivo a una data precisa. Il prezzo però è molto sensibile ai [tassi](/glossario/tassi/): soprattutto per le scadenze lunghe, se i tassi salgono il prezzo scende parecchio. Il guadagno si tassa alla scadenza o alla vendita, con l'aliquota prevista per quel tipo di titolo."
     },
     {
       "id": "opec",
@@ -483,7 +560,8 @@
     {
       "id": "gas",
       "termine": "Gas",
-      "spiegazione": "Commissione pagata in ether per eseguire un'operazione sulla rete Ethereum: sale quando la rete è affollata."
+      "spiegazione": "Commissione pagata in ether per eseguire un'operazione sulla rete Ethereum: sale quando la rete è affollata.",
+      "approfondimento": "Il gas è la commissione che si paga per eseguire un'operazione sulla rete Ethereum: inviare ether, scambiare token, usare un'applicazione. Si paga in ether (ETH), la moneta della rete, e serve a ricompensare chi elabora e convalida le transazioni.\n\nIl costo dipende da due cose: quanto è complessa l'operazione (un semplice invio richiede meno \"gas\" di uno scambio su un'app finanziaria) e quanto è affollata la rete in quel momento. Nei momenti di grande richiesta il prezzo del gas può salire molto, e un'operazione che di solito costa pochi centesimi può arrivare a costare diversi euro.\n\n**Da sapere.** Per risparmiare si possono usare le reti di \"secondo livello\" collegate a Ethereum, come Arbitrum, Optimism o Base, che raggruppano molte operazioni e costano meno. Il gas si paga anche se l'operazione fallisce, perché il lavoro di calcolo è stato comunque fatto. Prima di confermare, il tuo [wallet](/glossario/wallet/) ti mostra la stima della commissione."
     },
     {
       "id": "proof-of-stake",
@@ -603,7 +681,8 @@
     {
       "id": "giacenza-media",
       "termine": "Giacenza media",
-      "spiegazione": "La media dei soldi presenti su un conto o libretto giorno per giorno nell'anno. Serve per il bollo e per l'ISEE."
+      "spiegazione": "La media dei soldi presenti su un conto o libretto giorno per giorno nell'anno. Serve per il bollo e per l'ISEE.",
+      "approfondimento": "La giacenza media è la media dei soldi che sono rimasti su un conto, giorno per giorno, durante un periodo (di solito l'anno). Si calcola sommando i saldi di ogni giorno e dividendo per il numero di giorni.\n\nEsempio: se tieni 10.000 euro sul conto per sei mesi e poi li sposti tutti su un [conto deposito](/glossario/conto-deposito/), la giacenza media dell'anno sul conto corrente sarà di circa 5.000 euro, anche se a dicembre il saldo è quasi zero. Per questo non conta solo quanto hai a fine anno, ma anche quanto tempo i soldi sono rimasti lì.\n\n**Dove conta.** Per l'[imposta di bollo](/glossario/bollo/) su conti correnti e libretti postali: i 34,20 euro annui si pagano solo se la giacenza media supera i 5.000 euro. E per l'[ISEE](/glossario/isee/), dove per conti e libretti si dichiarano sia il saldo al 31 dicembre sia la giacenza media dell'anno di riferimento. Banche e Poste la indicano nell'estratto conto o la forniscono su richiesta."
     },
     {
       "id": "scarto-di-emissione",
@@ -613,7 +692,8 @@
     {
       "id": "crittografia",
       "termine": "Crittografia",
-      "spiegazione": "Insieme di tecniche matematiche che rendono un messaggio leggibile solo da chi ha la chiave giusta: protegge pagamenti online, password e criptovalute."
+      "spiegazione": "Insieme di tecniche matematiche che rendono un messaggio leggibile solo da chi ha la chiave giusta: protegge pagamenti online, password e criptovalute.",
+      "approfondimento": "La crittografia è la scienza che protegge le informazioni trasformandole in modo che solo chi ha la chiave giusta possa leggerle o usarle. La usi ogni giorno senza saperlo: quando paghi con la carta online, quando apri l'home banking o mandi un messaggio su WhatsApp.\n\nNelle [criptovalute](/glossario/criptovaluta/), di cui è la base (da qui il prefisso \"cripto\"), serve soprattutto a due cose. La prima: le firme digitali. Con la tua [chiave privata](/glossario/chiavi-private/) \"firmi\" un'operazione e chiunque può verificare che sia autentica, senza conoscere la chiave. La seconda: collegare i blocchi della [blockchain](/glossario/blockchain/) con delle \"impronte digitali\" matematiche (hash), così che modificare una transazione passata sia praticamente impossibile.\n\n**Perché conta.** La crittografia rende sicuro il sistema, non il singolo utente. Quasi tutti i furti di cripto non avvengono \"rompendo\" la crittografia, ma rubando le chiavi o la frase di recupero con truffe, siti falsi o app contraffatte."
     },
     {
       "id": "indicizzazione",
@@ -623,7 +703,8 @@
     {
       "id": "rendimento-reale",
       "termine": "Rendimento reale",
-      "spiegazione": "Il guadagno di un investimento dopo aver tolto l'inflazione: se rendi il 3% e i prezzi salgono del 2%, il rendimento reale è circa l'1%."
+      "spiegazione": "Il guadagno di un investimento dopo aver tolto l'inflazione: se rendi il 3% e i prezzi salgono del 2%, il rendimento reale è circa l'1%.",
+      "approfondimento": "Il rendimento reale è quanto guadagni davvero, una volta tolta l'[inflazione](/glossario/inflazione/). Il rendimento \"nominale\" è quello scritto sul contratto o sul titolo; quello reale ti dice se il tuo potere d'acquisto è aumentato o diminuito.\n\nIl calcolo approssimato è facile: rendimento nominale meno inflazione. Un [conto deposito](/glossario/conto-deposito/) al 3% con inflazione al 2% dà un rendimento reale di circa l'1%. Se l'inflazione sale al 4%, lo stesso conto ti fa perdere l'1% all'anno, anche se il saldo cresce. Per essere precisi andrebbero tolte anche tasse e costi.\n\n**Perché conta.** Negli anni 2021-2023, con l'inflazione europea sopra il 5%, quasi tutti i risparmi tenuti sul conto hanno avuto rendimenti reali fortemente negativi. Per proteggersi esistono titoli legati all'inflazione, come i BTP Italia e i BTP€i, che adeguano il capitale all'andamento dei prezzi. Guardare al rendimento reale aiuta a capire che anche \"non investire\" ha un costo."
     },
     {
       "id": "foi",

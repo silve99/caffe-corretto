@@ -7,5 +7,5 @@ const voce = glossario.termini.find((t) => t.id === Astro.props.id);
 if (!voce) console.warn(`[glossario] termine "${Astro.props.id}" non trovato in src/data/glossario.json`);
 ---
 {voce
-  ? <span class="termine" tabindex="0" data-titolo={voce.termine}><slot /><span class="termine-spiega"> ({voce.spiegazione})</span></span>
+  ? <span class="termine" tabindex="0" data-titolo={voce.termine} data-id={voce.id}><slot /><span class="termine-spiega"> ({voce.spiegazione})</span></span>
   : <slot />}
