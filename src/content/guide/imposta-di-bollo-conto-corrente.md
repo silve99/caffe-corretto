@@ -65,7 +65,7 @@ Se il conto è aperto o chiuso a metà periodo, il bollo si calcola in proporzio
 
 **Libretti postali e bancari.** Seguono la stessa regola dei conti correnti: 34,20 euro sopra i 5.000 euro di giacenza media. Lo spieghiamo anche nella guida sul [libretto postale](/guide/libretto-postale-come-funziona/).
 
-**Conti deposito.** Qui le regole sono diverse: si paga lo 0,2% l'anno sul valore, come per gli investimenti. Su 20.000 euro fanno 40 euro.
+**Conti deposito.** Qui le regole sono diverse: si paga lo 0,2% l'anno sul valore, come per gli investimenti. Su 20.000 euro fanno 40 euro. Per calcolare il bollo di conti, libretti, buoni e conti deposito con le tue cifre c'è il [calcolatore dell'imposta di bollo](/calcolatori/imposta-di-bollo/).
 
 ## Chi non paga
 

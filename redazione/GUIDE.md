@@ -149,3 +149,12 @@ Ogni volta che scrivi una guida, esegui `npm run build` prima di iniziare e guar
 `[glossario] termine "<id>" non trovato`: sono termini usati negli articoli del mattino che mancano.
 Aggiungili tu a `src/data/glossario.json` (solo aggiunte: `id` uguale a quello usato, `termine`,
 `spiegazione` in 1–2 frasi, max 200 caratteri, vera per sempre) nella stessa pull request della guida.
+
+## 9. Calcolatori
+
+Il blog ha calcolatori gratuiti in `/calcolatori/` (buoni postali, interessi del libretto, imposta di bollo).
+Quando una guida parla di questi argomenti, linka il calcolatore nel testo, per esempio
+`[calcolatore dell'imposta di bollo](/calcolatori/imposta-di-bollo/)`. Il riquadro "Fai il conto"
+in fondo alle guide compare da solo se l'indirizzo della guida contiene una parola di `argomenti`
+in `src/lib/calcolatori.ts` (file che la redazione automatica non modifica). Aliquote e soglie dei
+calcolatori stanno in `src/lib/calcoli.ts`: se una guida scopre che sono cambiate, lo segnala nella PR.
