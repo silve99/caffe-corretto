@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T04:18:04.060510+00:00",
+ "aggiornato": "2026-12-15T04:22:48.059602+00:00",
  "finestra_ore": 26,
  "notizie_considerate": 158,
  "gruppi": [
@@ -311,7 +311,7 @@
   {
    "id": "e3700dab0d63a3d8",
    "titolo": "Artema Labs Inc. Announces Breakthrough Quantum-Secure Signature Scheme, Offers Royalty Free License to Bitcoin",
-   "punteggio": 1.6,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -406,27 +406,6 @@
    ]
   },
   {
-   "id": "bc8b4e493a668194",
-   "titolo": "/C O R R E C T I O N - Inside Real Estate/",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T03:37:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Inside Real Estate/",
-     "url": "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "a1921778ac1f3804",
    "titolo": "Dogs spread festive cheer among Chelsea Pensioners",
    "punteggio": 0.9,
@@ -442,6 +421,27 @@
      "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bc8b4e493a668194",
+   "titolo": "/C O R R E C T I O N - Inside Real Estate/",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T03:37:00+00:00",
+   "link": [
+    {
+     "titolo": "/C O R R E C T I O N - Inside Real Estate/",
+     "url": "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
@@ -833,7 +833,7 @@
   {
    "id": "5327e3dde39d374f",
    "titolo": "Century Communities Elects Wendy Forsythe to Board of Directors",
-   "punteggio": -0.4,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,

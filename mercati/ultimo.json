@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-15T04:18:09.003696+00:00",
- "aggiornato_roma": "15/12/2026 05:18",
+ "aggiornato": "2026-12-15T04:22:51.145707+00:00",
+ "aggiornato_roma": "15/12/2026 05:22",
  "errori": [],
  "cambi_bce": {
   "fonte": "Banca Centrale Europea",
@@ -37,45 +37,45 @@
   "dati": {
    "BTC": {
     "nome": "Bitcoin",
-    "prezzo_eur": 41856,
-    "variazione_24h_pct": -4.65,
-    "capitalizzazione_eur": 841705823739
+    "prezzo_eur": 41805,
+    "variazione_24h_pct": -4.51,
+    "capitalizzazione_eur": 841309255889
    },
    "ETH": {
     "nome": "Ethereum",
-    "prezzo_eur": 1283.83,
-    "variazione_24h_pct": -5.96,
-    "capitalizzazione_eur": 156947336388
+    "prezzo_eur": 1283.19,
+    "variazione_24h_pct": -5.78,
+    "capitalizzazione_eur": 156940863535
    },
    "BNB": {
     "nome": "BNB",
-    "prezzo_eur": 401.33,
-    "variazione_24h_pct": -2.91,
-    "capitalizzazione_eur": 52761398346
+    "prezzo_eur": 400.14,
+    "variazione_24h_pct": -3.03,
+    "capitalizzazione_eur": 52622326267
    },
    "XRP": {
     "nome": "XRP",
-    "prezzo_eur": 0.68897,
-    "variazione_24h_pct": -5.25,
-    "capitalizzazione_eur": 43907246841
+    "prezzo_eur": 0.688181,
+    "variazione_24h_pct": -5.18,
+    "capitalizzazione_eur": 43869231027
    },
    "SOL": {
     "nome": "Solana",
-    "prezzo_eur": 51.32,
-    "variazione_24h_pct": -4.23,
-    "capitalizzazione_eur": 30492452264
+    "prezzo_eur": 51.28,
+    "variazione_24h_pct": -3.99,
+    "capitalizzazione_eur": 30481836677
    },
    "DOGE": {
     "nome": "Dogecoin",
-    "prezzo_eur": 0.04203637,
-    "variazione_24h_pct": -5.84,
-    "capitalizzazione_eur": 6604657034
+    "prezzo_eur": 0.04198089,
+    "variazione_24h_pct": -5.79,
+    "capitalizzazione_eur": 6597770462
    },
    "ADA": {
     "nome": "Cardano",
-    "prezzo_eur": 0.109564,
+    "prezzo_eur": 0.109553,
     "variazione_24h_pct": -5.43,
-    "capitalizzazione_eur": 4119111007
+    "capitalizzazione_eur": 4119557130
    }
   }
  },
