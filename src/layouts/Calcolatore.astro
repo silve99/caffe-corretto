@@ -1,0 +1,76 @@
+---
+// Pagina di un calcolatore: titolo, strumento (slot "strumento"), spiegazione, domande frequenti,
+// guide collegate e avvertenze. Dati strutturati per Google: WebApplication, FAQ e briciole.
+import Base from './Base.astro';
+import { SITO, editore } from '../config';
+import { REGOLE } from '../lib/calcoli';
+
+interface Collegamento { href: string; titolo: string }
+interface Domanda { d: string; r: string }
+interface Props {
+  titolo: string; // per Google (tag <title>)
+  descrizione: string;
+  h1: string;
+  intro: string;
+  guide: Collegamento[];
+  domande?: Domanda[];
+}
+const { titolo, descrizione, h1, intro, guide, domande = [] } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).toString();
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebApplication',
+      name: h1,
+      description: descrizione,
+      url,
+      inLanguage: SITO.lingua,
+      applicationCategory: 'FinanceApplication',
+      operatingSystem: 'Tutti (funziona nel browser)',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+      publisher: editore(Astro.site),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: SITO.nome, item: new URL('/', Astro.site).toString() },
+        { '@type': 'ListItem', position: 2, name: 'Calcolatori', item: new URL('/calcolatori/', Astro.site).toString() },
+        { '@type': 'ListItem', position: 3, name: h1, item: url },
+      ],
+    },
+    ...(domande.length
+      ? [{
+          '@type': 'FAQPage',
+          mainEntity: domande.map((q) => ({ '@type': 'Question', name: q.d, acceptedAnswer: { '@type': 'Answer', text: q.r } })),
+        }]
+      : []),
+  ],
+};
+---
+<Base titolo={titolo} descrizione={descrizione} jsonLd={jsonLd}>
+  <article class="testo calcolatore">
+    <p class="briciole"><a href="/calcolatori/">Calcolatori</a> › gratis, senza registrazione</p>
+    <h1>{h1}</h1>
+    <p class="intro">{intro}</p>
+    <slot name="strumento" />
+    <p class="nota-calcolo">
+      È una stima di pura matematica, non una previsione né una consulenza. Regole fiscali per le persone fisiche
+      aggiornate a {REGOLE.aggiornate}: per la cifra esatta fa fede il documento del tuo intermediario (Poste, banca).
+      I numeri che scrivi restano sul tuo telefono o computer: non li salviamo e non li inviamo a nessuno.
+    </p>
+    <slot />
+    {domande.length > 0 && (
+      <section>
+        <h2>Domande frequenti</h2>
+        {domande.map((q) => (<><p><strong>{q.d}</strong><br />{q.r}</p></>))}
+      </section>
+    )}
+    <section class="collegati">
+      <h2>Per capire meglio</h2>
+      <ul>{guide.map((g) => <li><a href={g.href}>{g.titolo}</a></li>)}</ul>
+      <p>Tutti gli strumenti sono nella pagina dei <a href="/calcolatori/">calcolatori gratuiti</a>.</p>
+    </section>
+  </article>
+</Base>

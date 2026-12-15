@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITO } from '../../config';
+import { CALCOLATORI } from '../../lib/calcolatori';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `Calcolatori gratuiti di ${SITO.nome}`,
+  itemListElement: CALCOLATORI.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.titolo, url: new URL(c.href, Astro.site).toString() })),
+};
+---
+<Base titolo="Calcolatori gratuiti: buoni postali, libretto, imposta di bollo" descrizione="Calcolatori gratuiti e senza registrazione: rendimento netto dei buoni fruttiferi postali, interessi del libretto postale, imposta di bollo su conti, libretti e conto deposito." jsonLd={jsonLd}>
+  <div class="occhiello">Strumenti</div>
+  <h1>Calcolatori gratuiti</h1>
+  <p>Fai i conti in tasca ai tuoi risparmi in un minuto: scrivi le tue cifre e scopri quanto restano dopo tasse e bollo. Gratis, senza registrazione, e i numeri non lasciano il tuo telefono.</p>
+  <ul class="lista lista-calcolatori">
+    {CALCOLATORI.map((c) => (
+      <li class="scheda">
+        <h2><a href={c.href}>{c.titolo}</a></h2>
+        <p>{c.descrizione}</p>
+      </li>
+    ))}
+  </ul>
+  <p>Per capire come funzionano gli strumenti, ci sono le <a href="/guide/">guide</a>; per le parole difficili, il <a href="/glossario/">glossario</a>.</p>
+</Base>

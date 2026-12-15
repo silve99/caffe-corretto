@@ -1,0 +1,11 @@
+---
+// Parola del glossario dentro una pagina .astro (nei file Markdown basta il link /glossario/<id>/).
+// Stesso aspetto e stesso fumetto del plugin rehype-glossario.
+import glossario from '../data/glossario.json';
+interface Props { id: string }
+const voce = glossario.termini.find((t) => t.id === Astro.props.id);
+if (!voce) console.warn(`[glossario] termine "${Astro.props.id}" non trovato in src/data/glossario.json`);
+---
+{voce
+  ? <span class="termine" tabindex="0" data-titolo={voce.termine} data-id={voce.id}><slot /><span class="termine-spiega"> ({voce.spiegazione})</span></span>
+  : <slot />}

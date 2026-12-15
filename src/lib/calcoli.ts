@@ -1,0 +1,143 @@
+// Conti dei calcolatori (/calcolatori/). Funzioni pure, usate dal codice che gira nel browser.
+// Le regole fiscali stanno tutte qui, in un posto solo: se cambiano, si aggiorna questo file
+// (e la data in REGOLE.aggiornate, che compare sotto ogni calcolatore).
+
+export const REGOLE = {
+  aggiornate: 'dicembre 2026',
+  tasseTitoliStato: 0.125, // interessi di buoni postali e titoli di Stato
+  tasseDepositi: 0.26, // interessi di libretti, conti correnti e conti deposito
+  bolloProporzionale: 0.002, // 0,2% l'anno su buoni, conti deposito, titoli
+  bolloFisso: 34.2, // euro l'anno per conto corrente o libretto (persone fisiche)
+  sogliaEsenzione: 5000, // sotto questa cifra niente bollo (buoni: valore di rimborso; conti e libretti: giacenza media)
+};
+
+/** Legge un numero scritto all'italiana: "10.000", "10000", "2,5", "1.250,50", "3.5". */
+export function leggiNumero(testo: string): number {
+  let s = String(testo ?? '').trim().replace(/[\s€%]/g, '');
+  if (!s) return NaN;
+  if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
+  else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+  const n = Number(s);
+  return Number.isFinite(n) ? n : NaN;
+}
+
+/** Numero all'italiana con il punto anche per le migliaia a 4 cifre (Intl in italiano scrive "3329,46"). */
+export function numero(n: number, cifre = 2): string {
+  const [intera, decimali] = Math.abs(n).toFixed(cifre).split('.');
+  const conPunti = intera.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  const segno = n < 0 && Number(Math.abs(n).toFixed(cifre)) !== 0 ? '−' : '';
+  return segno + conPunti + (decimali ? ',' + decimali : '');
+}
+export const euro = (n: number) => numero(n) + ' €';
+export const percento = (n: number, cifre = 2) => numero(n * 100, cifre) + '%';
+
+// ---------- Buoni fruttiferi postali ----------
+
+export interface AnnoBuono { anno: number; valore: number; bollo: number }
+export interface RisultatoBuono {
+  valoreLordo: number;
+  interessiLordi: number;
+  tasse: number;
+  bollo: number;
+  netto: number;
+  guadagnoNetto: number;
+  rendimentoNettoAnnuo: number;
+  anni: AnnoBuono[];
+}
+
+/**
+ * Stima quanto rende un buono tenuto `anni` anni a un rendimento lordo annuo composto `tasso` (0,03 = 3%).
+ * Il bollo (0,2%) si calcola ogni 31 dicembre sul valore di rimborso del buono, solo se questo
+ * sommato agli altri buoni della stessa persona supera 5.000 euro; Poste lo trattiene al rimborso.
+ * Semplificazione: un 31 dicembre per ogni anno di possesso, valore a fine anno.
+ */
+export function simulaBuono(importo: number, tasso: number, anni: number, altriBuoni = 0): RisultatoBuono {
+  const righe: AnnoBuono[] = [];
+  let bollo = 0;
+  for (let k = 1; k <= anni; k++) {
+    const valore = importo * Math.pow(1 + tasso, k);
+    const b = valore + altriBuoni > REGOLE.sogliaEsenzione ? valore * REGOLE.bolloProporzionale : 0;
+    bollo += b;
+    righe.push({ anno: k, valore, bollo: b });
+  }
+  const valoreLordo = importo * Math.pow(1 + tasso, anni);
+  const interessiLordi = valoreLordo - importo;
+  const tasse = Math.max(0, interessiLordi) * REGOLE.tasseTitoliStato;
+  const netto = valoreLordo - tasse - bollo;
+  return {
+    valoreLordo,
+    interessiLordi,
+    tasse,
+    bollo,
+    netto,
+    guadagnoNetto: netto - importo,
+    rendimentoNettoAnnuo: anni > 0 && importo > 0 && netto > 0 ? Math.pow(netto / importo, 1 / anni) - 1 : 0,
+    anni: righe,
+  };
+}
+
+// ---------- Interessi del libretto postale ----------
+
+export interface RisultatoLibretto {
+  interessiLordi: number;
+  tasse: number;
+  bollo: number;
+  saldoFinale: number;
+  guadagnoNetto: number;
+}
+
+/**
+ * Interessi di un libretto con `saldo` fermo per `giorni` giorni al tasso lordo `tasso` (0,01 = 1%).
+ * Interessi giorno per giorno (saldo × tasso × giorni / 365), sommati al libretto ogni 31 dicembre
+ * già al netto del 26%. Bollo 34,20 € l'anno (in proporzione ai giorni) se la giacenza media di
+ * tutti i libretti della persona supera 5.000 €; con più libretti si paga su ciascuno.
+ * Semplificazione: si parte il 1° gennaio, il saldo non cambia, tasso costante.
+ */
+export function simulaLibretto(saldo: number, tasso: number, giorni: number, altriLibretti = 0): RisultatoLibretto {
+  let corrente = saldo;
+  let interessiLordi = 0;
+  let tasse = 0;
+  let bollo = 0;
+  let restanti = giorni;
+  while (restanti > 0) {
+    const g = Math.min(365, restanti);
+    const lordi = (corrente * tasso * g) / 365;
+    const t = lordi * REGOLE.tasseDepositi;
+    const b = corrente + altriLibretti > REGOLE.sogliaEsenzione ? (REGOLE.bolloFisso * g) / 365 : 0;
+    interessiLordi += lordi;
+    tasse += t;
+    bollo += b;
+    corrente += lordi - t - b;
+    restanti -= g;
+  }
+  return { interessiLordi, tasse, bollo, saldoFinale: corrente, guadagnoNetto: corrente - saldo };
+}
+
+/**
+ * Somme accantonate in un Deposito Supersmart (offerta vincolata del Libretto Smart): interessi semplici
+ * pagati alla scadenza, 26% di tasse, bollo proporzionale 0,2% l'anno (minimo 1 euro) al posto dei 34,20 €.
+ */
+export function simulaSupersmart(somma: number, tasso: number, giorni: number): RisultatoLibretto {
+  const interessiLordi = (somma * tasso * giorni) / 365;
+  const tasse = interessiLordi * REGOLE.tasseDepositi;
+  const bollo = somma > 0 ? Math.max(1, bolloProporzionale(somma, giorni)) : 0;
+  const saldoFinale = somma + interessiLordi - tasse - bollo;
+  return { interessiLordi, tasse, bollo, saldoFinale, guadagnoNetto: saldoFinale - somma };
+}
+
+// ---------- Imposta di bollo ----------
+
+/** Buoni postali: 0,2% del valore di rimborso al 31/12, solo se il totale dei buoni supera 5.000 €. */
+export function bolloBuoni(valoreTotale: number): number {
+  return valoreTotale > REGOLE.sogliaEsenzione ? valoreTotale * REGOLE.bolloProporzionale : 0;
+}
+
+/** Conti correnti e libretti (persone fisiche): 34,20 € l'anno ciascuno se la giacenza media complessiva supera 5.000 €. */
+export function bolloFisso(giacenzaMedia: number, quanti = 1, giorni = 365): number {
+  return giacenzaMedia > REGOLE.sogliaEsenzione ? (REGOLE.bolloFisso * quanti * giorni) / 365 : 0;
+}
+
+/** Conti deposito e investimenti: 0,2% l'anno del valore, nessuna soglia, in proporzione ai giorni. */
+export function bolloProporzionale(valore: number, giorni = 365): number {
+  return (valore * REGOLE.bolloProporzionale * giorni) / 365;
+}

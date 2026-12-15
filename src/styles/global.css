@@ -98,3 +98,36 @@ article.testo blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(
 .telegram-testo { margin: 0 0 12px; }
 .telegram-bottone { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: #229ED9; color: #fff; font-weight: 600; text-decoration: none; }
 .telegram-bottone:hover, .telegram-bottone:focus-visible { background: #1b86b9; color: #fff; }
+
+/* Calcolatori (src/pages/calcolatori/, src/layouts/Calcolatore.astro) */
+.calcolatore .intro { font-size: 1.05rem; }
+.strumento { background: var(--carta); border: 2px solid var(--accento); border-radius: 12px; padding: 18px 20px; margin: 20px 0 12px; }
+.strumento fieldset { border: 0; padding: 0; margin: 0; }
+.campi { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.campo label { display: block; font-weight: 600; font-size: .95rem; margin-bottom: 4px; }
+.campo small { display: block; color: var(--tenue); font-size: .82rem; line-height: 1.4; margin-top: 4px; }
+.campo input, .campo select { width: 100%; font: inherit; font-size: 1.05rem; padding: 9px 12px; border: 1px solid var(--bordo); border-radius: 8px; background: var(--sfondo); color: var(--testo); }
+.campo input:focus, .campo select:focus { outline: 2px solid var(--accento); outline-offset: 1px; border-color: var(--accento); }
+.campo input[aria-invalid="true"] { border-color: var(--giu); }
+.schede-tipo { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.schede-tipo label { border: 1px solid var(--bordo); border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: .92rem; background: var(--sfondo); }
+.schede-tipo input { position: absolute; opacity: 0; pointer-events: none; }
+.schede-tipo label:has(input:checked) { background: var(--accento); border-color: var(--accento); color: var(--carta); font-weight: 600; }
+.schede-tipo label:has(input:focus-visible) { outline: 2px solid var(--accento); outline-offset: 2px; }
+.risultato { margin-top: 18px; padding: 16px 18px; border-radius: 10px; background: var(--accento-tenue); }
+.risultato .grande { font-family: var(--serif); font-size: clamp(1.5rem, 6vw, 2rem); font-weight: 700; margin: 0; line-height: 1.2; }
+.risultato .sotto { margin: 4px 0 12px; color: var(--tenue); font-size: .92rem; }
+.risultato dl { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; margin: 0; }
+.risultato dt { margin: 0; }
+.risultato dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.risultato dd.meno { color: var(--giu); }
+.risultato .totale { border-top: 1px solid var(--bordo); padding-top: 6px; }
+.risultato details { margin-top: 12px; }
+.risultato summary { cursor: pointer; color: var(--accento); font-weight: 600; }
+.risultato table td:not(:first-child), .risultato table th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.nota-calcolo { font-size: .85rem; color: var(--tenue); }
+.calcolatore .collegati { border-top: 1px solid var(--bordo); margin-top: 2em; }
+.lista-calcolatori .scheda { border-left: 4px solid var(--accento); }
+.riquadro-calcolatore { margin: 1.4em 0; padding: 14px 18px; border: 2px dashed var(--accento); border-radius: 10px; }
+.solo-lettori { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 480px) { .testata nav { gap: 12px; } .testata nav a { font-size: .86rem; } .campi { grid-template-columns: 1fr; gap: 10px; } }

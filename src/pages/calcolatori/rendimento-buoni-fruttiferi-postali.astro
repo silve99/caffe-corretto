@@ -1,0 +1,172 @@
+---
+import Calcolatore from '../../layouts/Calcolatore.astro';
+import Termine from '../../components/Termine.astro';
+
+const anni = Array.from({ length: 30 }, (_, i) => i + 1);
+const domande = [
+  {
+    d: 'Come faccio a sapere il tasso del mio buono?',
+    r: "È scritto nel foglio informativo (o nella scheda di sintesi) della serie del tuo buono, sul sito di Poste o di Cassa Depositi e Prestiti. Cerca il rendimento effettivo annuo lordo per il periodo in cui pensi di tenerlo. Per i buoni di carta vecchi chiedi il valore in ufficio postale.",
+  },
+  {
+    d: 'Se incasso il buono prima della scadenza perdo i soldi?',
+    r: "No, il capitale versato non si perde mai. Ma il rendimento è più basso, e per molti buoni nei primi 12 o 18 mesi ricevi solo il capitale, senza interessi.",
+  },
+  {
+    d: "Quanto si paga di bollo su 10.000 euro di buoni postali?",
+    r: "Lo 0,2% l'anno del valore di rimborso: su 10.000 euro sono circa 20 euro l'anno. Poste li accantona ogni 31 dicembre e li trattiene quando incassi il buono.",
+  },
+  {
+    d: 'Le tasse sui buoni postali sono del 12,5% o del 26%?',
+    r: "Del 12,5% sugli interessi, come per i titoli di Stato. Poste le trattiene in automatico al rimborso: non devi metterle nella dichiarazione dei redditi.",
+  },
+];
+---
+<Calcolatore
+  titolo="Calcolo rendimento buoni fruttiferi postali, netto di tasse e bollo"
+  descrizione="Calcolatore gratuito: quanto rende il tuo buono fruttifero postale dopo il 12,5% di tasse e l'imposta di bollo dello 0,2%. Anno per anno, in euro, senza registrazione."
+  h1="Quanto rende il mio buono postale? Il calcolatore"
+  intro="Scrivi quanto vuoi versare, il tasso del buono e per quanti anni lo terrai: ti diciamo quanto incassi alla fine, già tolte le tasse e l'imposta di bollo. Funziona per i buoni nuovi, digitali o di carta."
+  guide={[
+    { href: '/guide/buoni-fruttiferi-postali-come-funzionano/', titolo: 'Buoni fruttiferi postali: cosa sono, rendimento e bollo' },
+    { href: '/guide/interesse-composto-spiegato-semplice/', titolo: "L'interesse composto spiegato semplice" },
+    { href: '/guide/investire-per-i-figli-libretto-buoni-pac/', titolo: 'Investire per i figli: libretto per minori, buoni e PAC' },
+    { href: '/calcolatori/imposta-di-bollo/', titolo: 'Calcolatore: imposta di bollo su buoni, libretto e conto deposito' },
+  ]}
+  domande={domande}
+>
+  <form class="strumento" slot="strumento" id="calc-buoni" novalidate>
+    <fieldset class="campi">
+      <legend class="solo-lettori">Dati del buono</legend>
+      <div class="campo">
+        <label for="importo">Quanto versi (euro)</label>
+        <input id="importo" name="importo" inputmode="decimal" autocomplete="off" value="10.000" />
+        <small>Minimo 50 euro, a multipli di 50.</small>
+      </div>
+      <div class="campo">
+        <label for="tasso">Rendimento lordo annuo (%)</label>
+        <input id="tasso" name="tasso" inputmode="decimal" autocomplete="off" value="3" />
+        <small>Lo trovi nel foglio informativo del buono.</small>
+      </div>
+      <div class="campo">
+        <label for="anni">Per quanti anni lo tieni</label>
+        <select id="anni" name="anni">{anni.map((a) => <option value={a} selected={a === 4}>{a} {a === 1 ? 'anno' : 'anni'}</option>)}</select>
+      </div>
+      <div class="campo">
+        <label for="altri">Altri buoni che hai già (euro)</label>
+        <input id="altri" name="altri" inputmode="decimal" autocomplete="off" value="0" />
+        <small>Servono per la soglia di 5.000 euro del bollo.</small>
+      </div>
+    </fieldset>
+    <div class="risultato" aria-live="polite">
+      <p class="sotto">Alla fine incassi circa</p>
+      <p class="grande" id="r-netto">–</p>
+      <p class="sotto" id="r-frase"></p>
+      <dl>
+        <dt>Valore lordo del buono</dt><dd id="r-lordo">–</dd>
+        <dt>Interessi lordi</dt><dd id="r-interessi">–</dd>
+        <dt>Tasse sugli interessi (12,5%)</dt><dd class="meno" id="r-tasse">–</dd>
+        <dt>Imposta di bollo (0,2% l'anno)</dt><dd class="meno" id="r-bollo">–</dd>
+        <dt class="totale">Guadagno netto</dt><dd class="totale" id="r-guadagno">–</dd>
+        <dt>Rendimento netto annuo</dt><dd id="r-rendimento">–</dd>
+      </dl>
+      <details>
+        <summary>Vedi anno per anno</summary>
+        <table>
+          <thead><tr><th>Anno</th><th>Valore al 31/12</th><th>Bollo</th></tr></thead>
+          <tbody id="r-tabella"></tbody>
+        </table>
+      </details>
+    </div>
+    <noscript><p>Per usare il calcolatore serve JavaScript attivo nel browser.</p></noscript>
+  </form>
+
+  <h2>Come funziona il calcolo</h2>
+  <p>
+    Gli interessi del buono si sommano anno dopo anno e li incassi tutti insieme alla fine: è l'<Termine id="interesse-composto">interesse composto</Termine>.
+    Il calcolatore fa tre passaggi, gli stessi che fa Poste quando ti rimborsa il buono:
+  </p>
+  <ol>
+    <li><strong>Valore lordo</strong>: quanto versi × (1 + tasso) elevato al numero di anni. Con 10.000 euro al 3% per 4 anni fanno circa 11.255 euro.</li>
+    <li><strong>Tasse</strong>: il 12,5% sui soli interessi, come per i titoli di Stato. Sui 1.255 euro dell'esempio sono circa 157 euro.</li>
+    <li>
+      <strong><Termine id="bollo">Imposta di bollo</Termine></strong>: ogni 31 dicembre lo 0,2% del valore del buono in quel momento,
+      solo se tutti i tuoi buoni insieme superano 5.000 euro. Poste non te la toglie subito: la mette da parte e la trattiene al rimborso.
+      Nell'esempio sono circa 86 euro in quattro anni.
+    </li>
+  </ol>
+
+  <h2>Dove trovo il tasso del mio buono</h2>
+  <p>
+    Ogni serie di <Termine id="buono-fruttifero-postale">buoni fruttiferi postali</Termine> ha il suo foglio informativo, pubblicato sui siti di Poste
+    e di Cassa Depositi e Prestiti. Dentro c'è una tabella con il <strong>rendimento effettivo annuo lordo</strong> per ogni periodo di possesso:
+    usa quello del periodo in cui pensi di tenere il buono. Molti buoni rendono di più se arrivi alla scadenza, e meno se esci prima.
+  </p>
+  <p>
+    Attenzione a due casi in cui il calcolatore non basta. Il primo: per molti buoni, se li incassi nei primi 12 o 18 mesi ricevi solo il capitale.
+    Il secondo: i vecchi buoni di carta emessi prima del 2009 hanno tabelle tutte loro e regole diverse anche per il bollo. Per quelli il valore esatto
+    te lo dà l'ufficio postale o il servizio di calcolo sul sito di Poste.
+  </p>
+
+  <h2>Cosa il calcolatore semplifica</h2>
+  <ul>
+    <li>Considera un 31 dicembre per ogni anno di possesso. Nella realtà il primo e l'ultimo anno possono essere più corti, quindi il bollo vero può essere un po' diverso.</li>
+    <li>Usa un tasso fisso per tutti gli anni. Per i buoni indicizzati all'inflazione il rendimento cambia ogni anno: scrivi una stima e ricordati che è una stima.</li>
+    <li>Gli "altri buoni" servono solo per capire se superi la soglia dei 5.000 euro: il bollo di quei buoni non è nel conto.</li>
+  </ul>
+</Calcolatore>
+
+<script>
+  import { leggiNumero, simulaBuono, euro, percento } from '../../lib/calcoli';
+  const form = document.getElementById('calc-buoni') as HTMLFormElement;
+  const $ = (id: string) => document.getElementById(id)!;
+  const campo = (nome: string) => form.elements.namedItem(nome) as HTMLInputElement;
+
+  function valido(input: HTMLInputElement, n: number, min: number, max: number) {
+    const ok = Number.isFinite(n) && n >= min && n <= max;
+    input.setAttribute('aria-invalid', String(!ok));
+    return ok;
+  }
+
+  function aggiorna() {
+    const importo = leggiNumero(campo('importo').value);
+    const tasso = leggiNumero(campo('tasso').value);
+    const anni = Number(campo('anni').value);
+    const altri = leggiNumero(campo('altri').value || '0');
+    const ok = [
+      valido(campo('importo'), importo, 50, 1e9),
+      valido(campo('tasso'), tasso, 0, 20),
+      valido(campo('altri'), altri, 0, 1e9),
+    ].every(Boolean);
+    if (!ok) {
+      $('r-netto').textContent = '–';
+      $('r-frase').textContent = 'Controlla i numeri: importo da 50 euro in su, tasso tra 0 e 20%.';
+      return;
+    }
+    const r = simulaBuono(importo, tasso / 100, anni, altri);
+    $('r-netto').textContent = euro(r.netto);
+    $('r-frase').textContent = `Hai versato ${euro(importo)}: dopo ${anni} ${anni === 1 ? 'anno' : 'anni'} guadagni ${euro(r.guadagnoNetto)} netti.`;
+    $('r-lordo').textContent = euro(r.valoreLordo);
+    $('r-interessi').textContent = euro(r.interessiLordi);
+    $('r-tasse').textContent = '− ' + euro(r.tasse);
+    $('r-bollo').textContent = r.bollo > 0 ? '− ' + euro(r.bollo) : 'non dovuta (sotto 5.000 €)';
+    $('r-guadagno').textContent = euro(r.guadagnoNetto);
+    $('r-rendimento').textContent = percento(r.rendimentoNettoAnnuo);
+    const corpo = $('r-tabella');
+    corpo.replaceChildren(
+      ...r.anni.map((a) => {
+        const tr = document.createElement('tr');
+        for (const v of [String(a.anno), euro(a.valore), a.bollo > 0 ? euro(a.bollo) : '0 €']) {
+          const td = document.createElement('td');
+          td.textContent = v;
+          tr.append(td);
+        }
+        return tr;
+      }),
+    );
+  }
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', aggiorna);
+  form.addEventListener('change', aggiorna);
+  aggiorna();
+</script>

@@ -1,0 +1,160 @@
+---
+import Calcolatore from '../../layouts/Calcolatore.astro';
+import Termine from '../../components/Termine.astro';
+
+const durate = [
+  { giorni: 30, nome: '1 mese' },
+  { giorni: 91, nome: '3 mesi' },
+  { giorni: 182, nome: '6 mesi' },
+  { giorni: 273, nome: '9 mesi' },
+  { giorni: 365, nome: '1 anno' },
+  { giorni: 730, nome: '2 anni' },
+  { giorni: 1095, nome: '3 anni' },
+  { giorni: 1825, nome: '5 anni' },
+  { giorni: 3650, nome: '10 anni' },
+];
+const domande = [
+  {
+    d: 'Quanto rendono 10.000 euro sul libretto postale?',
+    r: "Dipende dal tasso. Al tasso base del Libretto Smart (0,001% lordo) rendono pochi centesimi l'anno, e con il bollo da 34,20 euro il saldo scende. In un'offerta vincolata al 2% lordo per un anno sarebbero 200 euro di interessi: tolti il 26% (52 euro) e il bollo dello 0,2% (20 euro), restano 128 euro.",
+  },
+  {
+    d: 'Quando arrivano gli interessi sul libretto postale?',
+    r: "Una volta l'anno, al 31 dicembre, già al netto del 26% di tasse. Maturano però giorno per giorno: se chiudi il libretto prima, ricevi quelli maturati fino alla chiusura.",
+  },
+  {
+    d: 'Sul libretto postale le tasse sono al 12,5%?',
+    r: "No. Sugli interessi del libretto si paga il 26%, come sui conti correnti. Il 12,5% vale per buoni fruttiferi postali e titoli di Stato.",
+  },
+];
+---
+<Calcolatore
+  titolo="Calcolo interessi libretto postale, netti di tasse e bollo"
+  descrizione="Calcolatore gratuito degli interessi del libretto postale: quanto rendono i tuoi soldi dopo il 26% di tasse e i 34,20 euro di bollo. Per mesi o anni, senza registrazione."
+  h1="Calcolatore degli interessi del libretto postale"
+  intro="Quanti soldi ci sono sul libretto, a che tasso e per quanto tempo: il calcolatore ti dice quanto guadagni davvero, dopo le tasse e l'imposta di bollo. A volte la risposta sorprende."
+  guide={[
+    { href: '/guide/libretto-postale-come-funziona/', titolo: 'Libretto postale: interessi, come funziona, costi e tasse' },
+    { href: '/guide/buoni-fruttiferi-postali-come-funzionano/', titolo: 'Buoni fruttiferi postali: cosa sono, rendimento e bollo' },
+    { href: '/guide/conto-deposito-o-btp/', titolo: 'Conto deposito o BTP?' },
+    { href: '/guide/inflazione-cos-e-come-funziona/', titolo: "Inflazione: cos'è e come funziona" },
+    { href: '/calcolatori/imposta-di-bollo/', titolo: 'Calcolatore: imposta di bollo su buoni, libretto e conto deposito' },
+  ]}
+  domande={domande}
+>
+  <form class="strumento" slot="strumento" id="calc-libretto" novalidate>
+    <fieldset class="campi">
+      <legend class="solo-lettori">Dati del libretto</legend>
+      <div class="campo">
+        <label for="tipo">Dove sono i soldi</label>
+        <select id="tipo" name="tipo">
+          <option value="libero">Sul libretto, liberi</option>
+          <option value="supersmart">Offerta vincolata (Supersmart)</option>
+        </select>
+        <small>Le offerte hanno tasse uguali ma un bollo diverso.</small>
+      </div>
+      <div class="campo">
+        <label for="saldo">Soldi sul libretto (euro)</label>
+        <input id="saldo" name="saldo" inputmode="decimal" autocomplete="off" value="10.000" />
+      </div>
+      <div class="campo">
+        <label for="tasso">Tasso lordo annuo (%)</label>
+        <input id="tasso" name="tasso" inputmode="decimal" autocomplete="off" value="1" />
+        <small>Lo trovi nel foglio informativo del libretto o dell'offerta.</small>
+      </div>
+      <div class="campo">
+        <label for="giorni">Per quanto tempo</label>
+        <select id="giorni" name="giorni">{durate.map((d) => <option value={d.giorni} selected={d.giorni === 365}>{d.nome}</option>)}</select>
+      </div>
+      <div class="campo" id="campo-altri">
+        <label for="altri">Su altri libretti hai (euro)</label>
+        <input id="altri" name="altri" inputmode="decimal" autocomplete="off" value="0" />
+        <small>Contano per la soglia di 5.000 euro del bollo.</small>
+      </div>
+    </fieldset>
+    <div class="risultato" aria-live="polite">
+      <p class="sotto">Guadagno netto</p>
+      <p class="grande" id="r-guadagno">–</p>
+      <p class="sotto" id="r-frase"></p>
+      <dl>
+        <dt>Interessi lordi</dt><dd id="r-lordi">–</dd>
+        <dt>Tasse sugli interessi (26%)</dt><dd class="meno" id="r-tasse">–</dd>
+        <dt>Imposta di bollo</dt><dd class="meno" id="r-bollo">–</dd>
+        <dt class="totale">Saldo finale</dt><dd class="totale" id="r-saldo">–</dd>
+      </dl>
+    </div>
+    <noscript><p>Per usare il calcolatore serve JavaScript attivo nel browser.</p></noscript>
+  </form>
+
+  <h2>Come si calcolano gli interessi del libretto</h2>
+  <p>La formula è scritta nei fogli informativi di Cassa Depositi e Prestiti, ed è la stessa che usa il calcolatore:</p>
+  <p><strong>saldo × tasso lordo × giorni ÷ 365 = interessi lordi</strong></p>
+  <p>
+    Gli interessi maturano ogni giorno sul saldo di quel giorno e vengono aggiunti al libretto una volta l'anno, al 31 dicembre: è la
+    <Termine id="capitalizzazione-interessi">capitalizzazione degli interessi</Termine>. Sugli interessi Poste trattiene in automatico il 26%.
+    Se la <Termine id="giacenza-media">giacenza media</Termine> di tutti i tuoi libretti supera 5.000 euro, si pagano anche 34,20 euro l'anno di
+    <Termine id="bollo">imposta di bollo</Termine> per ogni libretto, in proporzione ai giorni.
+  </p>
+
+  <h2>Tasso base e offerte: non confonderli</h2>
+  <p>
+    Le somme "libere" sul libretto prendono il tasso base, che è quasi zero: per il Libretto Smart è lo 0,001% lordo, fermo dal 2016.
+    I tassi più alti delle pubblicità, come quelli dei Depositi Supersmart, valgono solo per le somme che accantoni per qualche mese,
+    secondo le regole dell'offerta. Per queste somme gli interessi si pagano alla scadenza e il bollo cambia: non più 34,20 euro fissi,
+    ma lo 0,2% l'anno della somma accantonata, con un minimo di 1 euro. Nel calcolatore scegli "offerta vincolata" e scrivi il tasso e la durata dell'offerta.
+  </p>
+  <p>
+    Un conto che vale la pena fare: con 10.000 euro al tasso base, il bollo da 34,20 euro supera di molto gli interessi e il saldo, anno dopo anno,
+    scende. Se quei soldi non ti servono a breve, guarda anche come funzionano i <a href="/calcolatori/rendimento-buoni-fruttiferi-postali/">buoni fruttiferi postali</a>,
+    tassati al 12,5%.
+  </p>
+
+  <h2>Cosa il calcolatore semplifica</h2>
+  <ul>
+    <li>Considera un saldo fermo: niente versamenti né prelievi nel periodo. Se muovi i soldi, gli interessi cambiano dal giorno del movimento.</li>
+    <li>Usa lo stesso tasso per tutto il periodo. CDP può cambiarlo: il nuovo tasso vale dal giorno indicato, non per il passato.</li>
+    <li>Sui periodi lunghi aggiunge gli interessi netti ogni anno e toglie il bollo ogni anno, come succede sul libretto vero.</li>
+  </ul>
+</Calcolatore>
+
+<script>
+  import { leggiNumero, simulaLibretto, simulaSupersmart, euro } from '../../lib/calcoli';
+  const form = document.getElementById('calc-libretto') as HTMLFormElement;
+  const $ = (id: string) => document.getElementById(id)!;
+  const campo = (nome: string) => form.elements.namedItem(nome) as HTMLInputElement;
+
+  function valido(input: HTMLInputElement, n: number, min: number, max: number) {
+    const ok = Number.isFinite(n) && n >= min && n <= max;
+    input.setAttribute('aria-invalid', String(!ok));
+    return ok;
+  }
+
+  function aggiorna() {
+    const saldo = leggiNumero(campo('saldo').value);
+    const tasso = leggiNumero(campo('tasso').value);
+    const giorni = Number(campo('giorni').value);
+    const altri = leggiNumero(campo('altri').value || '0');
+    const ok = [valido(campo('saldo'), saldo, 0, 1e9), valido(campo('tasso'), tasso, 0, 20), valido(campo('altri'), altri, 0, 1e9)].every(Boolean);
+    if (!ok) {
+      $('r-guadagno').textContent = '–';
+      $('r-frase').textContent = 'Controlla i numeri: cifre in euro e un tasso tra 0 e 20%.';
+      return;
+    }
+    const offerta = campo('tipo').value === 'supersmart';
+    $('campo-altri').hidden = offerta;
+    const r = offerta ? simulaSupersmart(saldo, tasso / 100, giorni) : simulaLibretto(saldo, tasso / 100, giorni, altri);
+    const durata = (campo('giorni') as unknown as HTMLSelectElement).selectedOptions[0].textContent;
+    $('r-guadagno').textContent = euro(r.guadagnoNetto);
+    $('r-frase').textContent = r.guadagnoNetto < 0
+      ? `In ${durata} il libretto ti costa più di quanto rende: il bollo supera gli interessi.`
+      : `In ${durata}, su ${euro(saldo)} lasciati sul libretto.`;
+    $('r-lordi').textContent = euro(r.interessiLordi);
+    $('r-tasse').textContent = '− ' + euro(r.tasse);
+    $('r-bollo').textContent = r.bollo > 0 ? '− ' + euro(r.bollo) + (offerta ? ' (0,2% annuo)' : '') : 'non dovuta (sotto 5.000 €)';
+    $('r-saldo').textContent = euro(r.saldoFinale);
+  }
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', aggiorna);
+  form.addEventListener('change', aggiorna);
+  aggiorna();
+</script>

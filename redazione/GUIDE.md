@@ -163,3 +163,12 @@ Aggiungili tu a `src/data/glossario.json` (solo aggiunte: `id` uguale a quello u
   Collega 2–6 altre voci con `[parola](/glossario/<id>/)` (solo id che esistono, mai la voce stessa).
   Solo fatti veri per sempre o verificati su fonti ufficiali; niente numeri che cambiano ogni settimana
   (prezzi, tassi del giorno); niente consigli d'acquisto. Le virgolette dentro il testo JSON vanno scritte `\"`.
+
+## 9. Calcolatori
+
+Il blog ha calcolatori gratuiti in `/calcolatori/` (buoni postali, interessi del libretto, imposta di bollo).
+Quando una guida parla di questi argomenti, linka il calcolatore nel testo, per esempio
+`[calcolatore dell'imposta di bollo](/calcolatori/imposta-di-bollo/)`. Il riquadro "Fai il conto"
+in fondo alle guide compare da solo se l'indirizzo della guida contiene una parola di `argomenti`
+in `src/lib/calcolatori.ts` (file che la redazione automatica non modifica). Aliquote e soglie dei
+calcolatori stanno in `src/lib/calcoli.ts`: se una guida scopre che sono cambiate, lo segnala nella PR.

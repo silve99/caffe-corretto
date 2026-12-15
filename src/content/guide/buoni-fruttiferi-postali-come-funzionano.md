@@ -56,7 +56,7 @@ Prima di sottoscrivere un buono, leggi sempre il suo **foglio informativo**: è 
 
 Nei buoni il rendimento non è una cedola pagata ogni anno, come nei [BTP](/glossario/btp/): gli interessi si accumulano e li incassi tutti insieme al rimborso. In genere sono **interessi composti**, cioè ogni anno si calcolano anche sugli interessi già maturati. Il meccanismo è spiegato nella guida all'[interesse composto](/guide/interesse-composto-spiegato-semplice/).
 
-Un esempio di pura matematica, non una previsione: un buono da 10.000 euro con un tasso lordo del 3% annuo composto vale dopo 4 anni circa 11.255 euro lordi. Gli interessi sono 1.255 euro; tolto il 12,5% (circa 157 euro) ne restano circa 1.098 netti.
+Un esempio di pura matematica, non una previsione: un buono da 10.000 euro con un tasso lordo del 3% annuo composto vale dopo 4 anni circa 11.255 euro lordi. Gli interessi sono 1.255 euro; tolto il 12,5% (circa 157 euro) ne restano circa 1.098 netti. Vuoi farlo con le tue cifre, bollo compreso? C'è il nostro [calcolatore del rendimento dei buoni postali](/calcolatori/rendimento-buoni-fruttiferi-postali/).
 
 Per i buoni di carta di vecchia emissione il calcolo è più complicato, perché le serie hanno tabelle diverse e alcune sono state modificate per legge. Il modo più sicuro è chiedere il valore in ufficio postale o usare il servizio di calcolo sul sito di Poste.
 
