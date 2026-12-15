@@ -1,12 +1,52 @@
 {
- "aggiornato": "2026-12-15T04:22:48.059602+00:00",
+ "aggiornato": "2026-12-15T07:54:23.910337+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 158,
+ "notizie_considerate": 175,
  "gruppi": [
+  {
+   "id": "6b71e1888cea696d",
+   "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
+   "punteggio": 12.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
+     "url": "http://www.bangladeshsun.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+     "fonte": "bangladeshsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
+     "url": "http://www.laosnews.net/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+     "fonte": "laosnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
+     "url": "http://www.srilankasource.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+     "fonte": "srilankasource.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
+     "url": "http://www.israelherald.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+     "fonte": "israelherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "edb00f97efc9fcb4",
    "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "punteggio": 10.9,
+   "punteggio": 10.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -46,7 +86,7 @@
   {
    "id": "aee64a6cfb5ff4e5",
    "titolo": "ECB selects design for new euro banknotes",
-   "punteggio": 8.7,
+   "punteggio": 8.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -67,7 +107,7 @@
   {
    "id": "a77c1e4a7b93386a",
    "titolo": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "punteggio": 8.3,
+   "punteggio": 7.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -88,7 +128,7 @@
   {
    "id": "f762403141fb07c1",
    "titolo": "Broadcom (NASDAQ: AVGO) Posts 97% Revenue Surge While Tesla (NASDAQ: TSLA), Nvidia (NASDAQ: NVDA), GameStop (NYSE: GME), And Lululemon (NASDAQ: LULU) Face Painful Setbacks",
-   "punteggio": 5.9,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -107,7 +147,7 @@
   {
    "id": "4de581365b337bf5",
    "titolo": "Here's a list of November inflation rates for selected Canadian cities",
-   "punteggio": 5.8,
+   "punteggio": 5.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -131,9 +171,85 @@
    ]
   },
   {
+   "id": "42d0a684456dc0b3",
+   "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
+     "url": "https://www.pravda.sk/uzitocna/peniaze/clanok/2098215-takto-budu-vyzerat-nase-nove-peniaze-ecb-odhalila-podobu-eurobankoviek-co-bude-s-tymi-ktore-mate-doma-foto",
+     "fonte": "pravda.sk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "65577776ab52a6b0",
+   "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
+     "url": "https://www.finanzas.com/mercados/bce-prepara-otra-subida-tipos-mira-marzo-cos.html",
+     "fonte": "finanzas.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b78b861f2b043255",
+   "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
+     "url": "https://www.presse-citron.net/la-bce-va-relever-ses-taux-dinteret-jeudi-quelles-seront-les-consequences-sur-votre-quotidien/",
+     "fonte": "presse-citron.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b7232a9f697adf3c",
+   "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/curva-dei-rendimenti-spread-tra-l-euro-e-i-principali-paesi-nRC_15122026_0740_33255866.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5d6e977c5b4bff54",
    "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-   "punteggio": 4.9,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -150,9 +266,142 @@
    ]
   },
   {
+   "id": "edf5e638320fe51a",
+   "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
+     "url": "https://www.iranoilgas.com/news/details.aspx?id=29286&title=Global+oil+market+highlights+in+November+2026+as+reported+by+OPEC+(Report)",
+     "fonte": "iranoilgas.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f193982fadc6bc62",
+   "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
+     "url": "https://blueprint.ng/nigeria-s-oil-production-rises-to-1-522mbpd-beats-opec-quota-again/",
+     "fonte": "blueprint.ng",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "216b7a1b84b36035",
+   "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
+     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-fall-today-december-15-2026-check-city-wise-rates-484087",
+     "fonte": "sakshipost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "eb75a4743715259d",
+   "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
+     "url": "https://www.finanzen.net/nachricht/aktien/robotaxi-strategie-tesla-aktie-legt-zu-werksleiter-in-gruenheide-setzt-auf-autonomes-fahren-00-16117607",
+     "fonte": "finanzen.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "982a132fdf803280",
+   "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
+     "url": "https://www.soldionline.it/notizie/azioni-italia/enel-sp-global-ratings-rating-14-dicembre-2026",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0d05a2d5dc525386",
+   "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
+     "url": "https://www.soldionline.it/notizie/forex-commodities/oro-in-rialzo-cosa-sta-spingendo-il-prezzo-a-3695-dollari",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ffa7aaad426a9b7e",
+   "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
+     "url": "https://www.soldionline.it/notizie/forex-commodities/petrolio-in-rialzo-wti-a-7789-dollari-e-brent-sopra-85",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e6c3f0d3ccace881",
    "titolo": "Gold Rates Today, December 15: Will Gold Give You Any Returns in Future? Check 24K, 22K and 18K Gold Prices in Delhi, Mumbai, Chennai and Bengaluru",
-   "punteggio": 4.0,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,20 +414,13 @@
      "fonte": "jagranjosh.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Gold Rate Today, December 14, 2026: 24K Gold Falls to ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru",
-     "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-december-14-2026-24k-gold-falls-to-129-lakh-again-check-24k-22k-18k-rates-in-mumbai-chennai-delhi-and-bengaluru-1820014763-1",
-     "fonte": "jagranjosh.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "cba7c77bc6216dc0",
    "titolo": "Canada CPI: Inflation falls sharply to 2.4% in November",
-   "punteggio": 3.8,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -197,7 +439,7 @@
   {
    "id": "759fae567ab44698",
    "titolo": "US margin debt hits biggest monthly drop on record: US margin debt falls a record $88 billion in November to $1.36 trillion, still 124% above its 2022 low: is Wall Street shedding leverage or simply preparing for its next market rally?",
-   "punteggio": 3.8,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -214,9 +456,47 @@
    ]
   },
   {
+   "id": "0e3719ad6972aad5",
+   "titolo": "Borsa Italiana, il commento della seduta del 15 dicembre 2026",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa Italiana, il commento della seduta del 15 dicembre 2026",
+     "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-15-dicembre-2026",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7f5df0671f3230a9",
+   "titolo": "Curva zero coupon: Eurozona - Borsa Italiana",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Curva zero coupon: Eurozona - Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/curva-zero-coupon-eurozona-nRC_15122026_0740_35255866.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5cd1b8a2ad556906",
    "titolo": "Wall Street claws back more of last week's sell-off as AI-related stocks climb",
-   "punteggio": 2.8,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -233,9 +513,85 @@
    ]
   },
   {
+   "id": "6bb4b32bb2cfa2d2",
+   "titolo": "How to Pronounce Nvidia, According to Nvidia - Business Insider",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "How to Pronounce Nvidia, According to Nvidia - Business Insider",
+     "url": "https://www.businessinsider.com/how-to-pronounce-nvidia-jensen-huang-2026-12",
+     "fonte": "Business Insider",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "da1a3ac876113ab1",
+   "titolo": "Assegno unico dicembre 2026, quando viene pagato: data e importo",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Assegno unico dicembre 2026, quando viene pagato: data e importo",
+     "url": "https://www.adnkronos.com/economia/assegno-unico-dicembre-2026_1ESAtl1r8wTJplFWUv36N5",
+     "fonte": "Adnkronos",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b6f8229fda5e9cae",
+   "titolo": "Putin al G20 difende l'aggressione a Kiev. (E Lavrov è escluso dalla foto di gruppo) – il Giornale",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Putin al G20 difende l'aggressione a Kiev. (E Lavrov è escluso dalla foto di gruppo) – il Giornale",
+     "url": "https://www.ilgiornale.it/news/politica-estera/putin-al-g20-difende-laggressione-a-kiev-e-lavrov-e-escluso-dalla-foto-di-gruppo/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ded1842df1f06e39",
+   "titolo": "Redelfi, approvato il piano 2026-2029. Previsti dividendi o buyback dal 2029",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Redelfi, approvato il piano 2026-2029. Previsti dividendi o buyback dal 2029",
+     "url": "https://www.soldionline.it/notizie/azioni-italia/redelfi-approvato-piano-2026-2029-previsti-dividendi-buyback",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7e75012c5aab2768",
    "titolo": "Amazon stock forecast 2027: Why one Wall Street bank sees big gains as AWS AI growth accelerates",
-   "punteggio": 1.9,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -254,7 +610,7 @@
   {
    "id": "6c8fc8255e7b2f2c",
    "titolo": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027, According to Wall Street",
-   "punteggio": 1.9,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -273,7 +629,7 @@
   {
    "id": "d18bfa9fcbea04a2",
    "titolo": "Huron Consulting (HURN) Surged on Record Quarterly Results and Raised Full-Year Guidance",
-   "punteggio": 1.8,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -292,7 +648,7 @@
   {
    "id": "3b7e36d8005b5bad",
    "titolo": "Canada's inflation cools as oil prices fall",
-   "punteggio": 1.8,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,9 +665,28 @@
    ]
   },
   {
+   "id": "5d0921d8fd8dbe3f",
+   "titolo": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
+     "url": "https://www.theguardian.com/books/2026/dec/15/embargo-by-philip-delves-broughton-what-can-we-learn-from-the-70s-oil-shock",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e3700dab0d63a3d8",
    "titolo": "Artema Labs Inc. Announces Breakthrough Quantum-Secure Signature Scheme, Offers Royalty Free License to Bitcoin",
-   "punteggio": 1.5,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -330,9 +705,30 @@
    ]
   },
   {
+   "id": "a9989c9463390c0e",
+   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6,109 milioni di token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,5 miliardi di dollari",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T06:14:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6,109 milioni di token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,5 miliardi di dollari",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-109-milioni-di-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-9-5-milia-302967429.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "da375cdb9f131640",
    "titolo": "Asian shares mostly gain after Wall Street halts a global sell-off",
-   "punteggio": 1.3,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -349,66 +745,9 @@
    ]
   },
   {
-   "id": "55e33c80130be798",
-   "titolo": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
-     "url": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
-     "fonte": "investinglive.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "02f56d3b697c1593",
-   "titolo": "ESR | Fed hikes interest rates! But is it enough? Or is it too much?",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "ESR | Fed hikes interest rates! But is it enough? Or is it too much?",
-     "url": "http://www.enterstageright.com/archive/articles/1226/fedratehikes.html",
-     "fonte": "enterstageright.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "36c31afb74866004",
-   "titolo": "Fed's Neel Kashkari Says Officials Will Work to Bring Down Inflation",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed's Neel Kashkari Says Officials Will Work to Bring Down Inflation",
-     "url": "https://newsindiatimes.com/feds-neel-kashkari-says-officials-will-work-to-bring-down-inflation/",
-     "fonte": "newsindiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a1921778ac1f3804",
    "titolo": "Dogs spread festive cheer among Chelsea Pensioners",
-   "punteggio": 0.9,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -427,7 +766,7 @@
   {
    "id": "bc8b4e493a668194",
    "titolo": "/C O R R E C T I O N - Inside Real Estate/",
-   "punteggio": 0.8,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -448,7 +787,7 @@
   {
    "id": "3637bd8d675ab56d",
    "titolo": "What Are VA Loan Rates Today, Dec. 14, 2026 — and the Best Lenders",
-   "punteggio": 0.8,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -467,7 +806,7 @@
   {
    "id": "048f387aa851829c",
    "titolo": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
-   "punteggio": 0.7,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -488,7 +827,7 @@
   {
    "id": "0508f66da3188fd3",
    "titolo": "Finseca Surpasses 16,000 Members in Record Year, Sets Sights on 40,000 by 2030",
-   "punteggio": 0.7,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -507,9 +846,28 @@
    ]
   },
   {
+   "id": "45b19d7ccaeda9f0",
+   "titolo": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+     "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "22a05fe71e7e6e31",
    "titolo": "SAKAR INTERNATIONAL EXPANDS GLOBAL BRAND PORTFOLIO WITH ACQUISITION OF HOMEDICS, HOUSE OF MARLEY, MOTORDAYZ, REVAMP AND MORE!",
-   "punteggio": 0.5,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -530,7 +888,7 @@
   {
    "id": "f73386b565384790",
    "titolo": "Coda partners with Roblox to expand access to Robux across Southeast Asia",
-   "punteggio": 0.4,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -551,7 +909,7 @@
   {
    "id": "301d7058531cc1a6",
    "titolo": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft",
-   "punteggio": 0.4,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -570,30 +928,9 @@
    ]
   },
   {
-   "id": "20360bc642a181af",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T01:09:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "326c7fc687f75a37",
    "titolo": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
-   "punteggio": 0.4,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -614,7 +951,7 @@
   {
    "id": "722cfe410b39912b",
    "titolo": "Oil Prices Bring Wholesale Inflation Down, But Non-Food Prices Rise 13.85%",
-   "punteggio": 0.4,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -631,9 +968,30 @@
    ]
   },
   {
+   "id": "20360bc642a181af",
+   "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
+   "punteggio": -0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T01:09:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "c7d1a8d4647e5cee",
    "titolo": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
-   "punteggio": 0.3,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -650,47 +1008,9 @@
    ]
   },
   {
-   "id": "07dc00570c4abd24",
-   "titolo": "Strategy (NASDAQ: MSTR) Sells Stock To Rescue Preferred Shares As Bitcoin Bet Sits 37% Underwater",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Strategy (NASDAQ: MSTR) Sells Stock To Rescue Preferred Shares As Bitcoin Bet Sits 37% Underwater",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/13/strategy-nasdaq-mstr-sells-stock-to-rescue-preferred-shares-as-bitcoin-bet-sits-37-underwater/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3991fdac74a8b603",
-   "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
-     "url": "https://www.moneycontrol.com/news/business/markets/commodity-corner-oil-edges-higher-gold-steady-ahead-of-us-inflation-data-14102144.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "00e8cc95f6f65f59",
    "titolo": "Car Insurance Factors Explained by Insurance Expert Jamie Smith in HelloNation Feature",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -711,7 +1031,7 @@
   {
    "id": "45454bd459e5a51a",
    "titolo": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -730,7 +1050,7 @@
   {
    "id": "d8d95da179e355f5",
    "titolo": "GreenPointe celebrates groundbreaking at Treasure Cay",
-   "punteggio": -0.2,
+   "punteggio": -0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -751,7 +1071,7 @@
   {
    "id": "a674f43af9141627",
    "titolo": "Stellantis plans to idle nine North American plants to cut inventories",
-   "punteggio": -0.2,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -770,7 +1090,7 @@
   {
    "id": "2f5c55d79e3c95a2",
    "titolo": "Yatra to Sell Controlling Stake to ixigo",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -791,7 +1111,7 @@
   {
    "id": "c45ea38b8eb994e2",
    "titolo": "Invesco Mortgage Capital Inc. December 2026 Dividend Announcement and November Financial Update",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -812,7 +1132,7 @@
   {
    "id": "eb4fbebf0cc89789",
    "titolo": "Die bisher größte ADFW begrüßt über 43.000 Besucher sowie Finanzfachleute, die Vermögenswerte in Höhe von mehr als 72 Billionen US-Dollar verwalten, in Abu Dhabi",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -833,7 +1153,7 @@
   {
    "id": "5327e3dde39d374f",
    "titolo": "Century Communities Elects Wendy Forsythe to Board of Directors",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -854,7 +1174,7 @@
   {
    "id": "3949a5ba184e5dc4",
    "titolo": "As Rents Climb, a StreetEasy Parody Lists Subway Tiles for Rent",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -875,7 +1195,7 @@
   {
    "id": "c11d94411554ccee",
    "titolo": "Scottsdale Beyond the Listing TV Series Highlights Real Estate, Lifestyle and Community on REAL Shows Network",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -896,7 +1216,7 @@
   {
    "id": "ed2ed32b54be59b8",
    "titolo": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
-   "punteggio": -0.6,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -908,332 +1228,6 @@
     {
      "titolo": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
      "url": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f78cd9f7e94c21b8",
-   "titolo": "Jeffrey Martin to Redefine Lifestyle, Real Estate and Local Storytelling with New Television Series, DMV Redefined",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T20:09:00+00:00",
-   "link": [
-    {
-     "titolo": "Jeffrey Martin to Redefine Lifestyle, Real Estate and Local Storytelling with New Television Series, DMV Redefined",
-     "url": "https://www.prnewswire.com/news-releases/jeffrey-martin-to-redefine-lifestyle-real-estate-and-local-storytelling-with-new-television-series-dmv-redefined-302966954.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8085e4f2b86310e3",
-   "titolo": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "A horrible new flu season is here – so why are vaccination rates so low? | Devi Sridhar",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/14/horrible-new-flu-season-vaccination-rates-low",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b4bb962277a2a331",
-   "titolo": "Giving Back: A Holiday Tradition at Spectrum Investment Advisors",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T19:22:00+00:00",
-   "link": [
-    {
-     "titolo": "Giving Back: A Holiday Tradition at Spectrum Investment Advisors",
-     "url": "https://www.prnewswire.com/news-releases/giving-back-a-holiday-tradition-at-spectrum-investment-advisors-302966920.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "20cf206eab93f810",
-   "titolo": "ARES DYNAMIC CREDIT ALLOCATION FUND DECLARES A MONTHLY DISTRIBUTION OF $0.1125 PER SHARE",
-   "punteggio": -0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T19:09:00+00:00",
-   "link": [
-    {
-     "titolo": "ARES DYNAMIC CREDIT ALLOCATION FUND DECLARES A MONTHLY DISTRIBUTION OF $0.1125 PER SHARE",
-     "url": "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bedbaa0888751926",
-   "titolo": "Fannie Mae Announces Sale of Reperforming Loans",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Fannie Mae Announces Sale of Reperforming Loans",
-     "url": "https://www.prnewswire.com/news-releases/fannie-mae-announces-sale-of-reperforming-loans-302966887.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6bc4ec8c0a0d693d",
-   "titolo": "FaverGray Completes Vandeveer (N11) at Pearl Square in Downtown Jacksonville",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "FaverGray Completes Vandeveer (N11) at Pearl Square in Downtown Jacksonville",
-     "url": "https://www.prnewswire.com/news-releases/favergray-completes-vandeveer-n11-at-pearl-square-in-downtown-jacksonville-302966884.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "60049999468a10b2",
-   "titolo": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
-     "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "20fde9cb3ee1c907",
-   "titolo": "Gold and silver price today, December 14: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and silver price today, December 14: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-14-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14102922.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f5131a16b952f8fb",
-   "titolo": "/C O R R E C T I O N - CIVITAS CAPITAL GROUP/",
-   "punteggio": -1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T18:32:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - CIVITAS CAPITAL GROUP/",
-     "url": "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4c70f3e7359654fe",
-   "titolo": "Teachers Federal Credit Union Opens Estero Branch, Expanding its Presence in Southwest Florida",
-   "punteggio": -1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T18:21:00+00:00",
-   "link": [
-    {
-     "titolo": "Teachers Federal Credit Union Opens Estero Branch, Expanding its Presence in Southwest Florida",
-     "url": "https://www.prnewswire.com/news-releases/teachers-federal-credit-union-opens-estero-branch-expanding-its-presence-in-southwest-florida-302966870.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1fff18d1d07e45d2",
-   "titolo": "Inside Meta's Effort to Train AI on Books Without Paying Authors",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Inside Meta's Effort to Train AI on Books Without Paying Authors",
-     "url": "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2c901c3ca269fc53",
-   "titolo": "/C O R R E C T I O N - Bronstein, Gewirtz & Grossman, LLC/",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T17:28:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Bronstein, Gewirtz & Grossman, LLC/",
-     "url": "https://www.prnewswire.com/news-releases/servicenow-inc-nyse-now-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-9-2027--contact-bronstein-gewirtz--grossman-302964965.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "92cfbc906b675d97",
-   "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,109 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,5 miljard dollar bedraagt",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T17:25:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,109 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,5 miljard dollar bedraagt",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-109-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-9-5-miljard-dollar-bedraagt-302966826.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "54d22775beee0469",
-   "titolo": "The Price of Gold Today, Dec. 14, 2026 — and the Best Places to Buy",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-14T17:15:00+00:00",
-   "link": [
-    {
-     "titolo": "The Price of Gold Today, Dec. 14, 2026 — and the Best Places to Buy",
-     "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-14-2026/",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6b2e8ca44bafe4c5",
-   "titolo": "Newsweek names Veridian among America's Best Credit Unions for 2027",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T17:09:00+00:00",
-   "link": [
-    {
-     "titolo": "Newsweek names Veridian among America's Best Credit Unions for 2027",
-     "url": "https://www.prnewswire.com/news-releases/newsweek-names-veridian-among-americas-best-credit-unions-for-2027-302966814.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "588f77b7bb4ff306",
-   "titolo": "BECU's People Helping People Awards Build on a Historic Year of Local Nonprofit Investment",
-   "punteggio": -1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "BECU's People Helping People Awards Build on a Historic Year of Local Nonprofit Investment",
-     "url": "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
