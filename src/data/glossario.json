@@ -1059,6 +1059,26 @@
       "id": "default",
       "termine": "Default",
       "spiegazione": "Insolvenza: quando un debitore non paga interessi o capitale alle scadenze previste. Chi gli ha prestato soldi rischia di perderne una parte o tutti."
+    },
+    {
+      "id": "responsabilita-genitoriale",
+      "termine": "Responsabilità genitoriale",
+      "spiegazione": "L'insieme di diritti e doveri dei genitori verso il figlio minorenne, tra cui rappresentarlo e amministrarne i beni fino ai 18 anni."
+    },
+    {
+      "id": "giudice-tutelare",
+      "termine": "Giudice tutelare",
+      "spiegazione": "Giudice del tribunale che vigila sugli interessi di minori e persone fragili e autorizza le operazioni sui loro beni che vanno oltre l'ordinaria amministrazione."
+    },
+    {
+      "id": "familiare-a-carico",
+      "termine": "Familiare fiscalmente a carico",
+      "spiegazione": "Familiare, come un figlio, con un reddito annuo sotto la soglia fissata dalla legge: chi lo mantiene può usare alcune detrazioni e deduzioni per lui."
+    },
+    {
+      "id": "deduzione",
+      "termine": "Deduzione",
+      "spiegazione": "Somma che si sottrae dal reddito prima di calcolare l'IRPEF: abbassa il reddito tassato, quindi il risparmio dipende dalla propria aliquota."
     }
   ]
 }
