@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITO } from '../../config';
+import { TERMINI, lettera } from '../../lib/glossario';
+
+const url = new URL('/glossario/', Astro.site).toString();
+const gruppi = new Map<string, typeof TERMINI>();
+for (const t of TERMINI) gruppi.set(lettera(t), [...(gruppi.get(lettera(t)) ?? []), t]);
+const lettere = [...gruppi.keys()];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'DefinedTermSet',
+      '@id': url,
+      name: `Glossario di ${SITO.nome}`,
+      url,
+      inLanguage: SITO.lingua,
+      hasDefinedTerm: TERMINI.map((t) => ({
+        '@type': 'DefinedTerm',
+        name: t.termine,
+        description: t.spiegazione,
+        url: new URL(`/glossario/${t.id}/`, Astro.site).toString(),
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: SITO.nome, item: new URL('/', Astro.site).toString() },
+        { '@type': 'ListItem', position: 2, name: 'Glossario', item: url },
+      ],
+    },
+  ],
+};
+---
+<Base titolo="Glossario: le parole della finanza spiegate semplici" descrizione={`Dalla A alla Z, ${TERMINI.length} parole di Borsa, risparmio e cripto spiegate semplici: ETF, BTP, spread, cedola, TER, blockchain e molte altre.`} jsonLd={jsonLd}>
+  <article class="testo">
+    <h1>Glossario</h1>
+    <p>Le parole della finanza spiegate semplici. Negli articoli e nelle guide le trovi <span class="termine-esempio">sottolineate a puntini</span>: passaci sopra con il mouse, o toccale sul telefono, per leggere la spiegazione. Qui sotto le trovi tutte: tocca una parola per aprire la sua pagina, con la spiegazione completa e gli articoli in cui ne parliamo.</p>
+    <nav class="lettere" aria-label="Lettere">
+      {lettere.map((l) => <a href={`#lettera-${l === '#' ? 'num' : l}`}>{l}</a>)}
+    </nav>
+    {lettere.map((l) => (
+      <section class="gruppo-lettera">
+        <h2 id={`lettera-${l === '#' ? 'num' : l}`}>{l}</h2>
+        <dl class="glossario">
+          {(gruppi.get(l) ?? []).map((t) => (
+            <><dt id={t.id}><a href={`/glossario/${t.id}/`}>{t.termine}</a></dt><dd>{t.spiegazione}</dd></>
+          ))}
+        </dl>
+      </section>
+    ))}
+  </article>
+</Base>
+<style>
+  .termine-esempio { text-decoration: underline dotted var(--accento); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .lettere { display: flex; flex-wrap: wrap; gap: 6px; margin: 1.2em 0; }
+  .lettere a { min-width: 2.1em; text-align: center; padding: 4px 6px; border: 1px solid var(--bordo); border-radius: 6px; background: var(--carta); text-decoration: none; font-weight: 600; }
+  .gruppo-lettera h2 { scroll-margin-top: 16px; border-bottom: 1px solid var(--bordo); padding-bottom: .2em; }
+</style>

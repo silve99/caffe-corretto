@@ -1,0 +1,16 @@
+---
+// "Le parole di questo articolo": in fondo a notizie e guide, i termini del glossario usati nel
+// testo, con il link alla loro pagina. Aiuta chi legge e fa trovare a Google le pagine del glossario.
+import { PER_ID, terminiUsati } from '../lib/glossario';
+interface Props { testo?: string; etichetta?: string }
+const { testo = '', etichetta = 'Le parole di questo articolo' } = Astro.props;
+const termini = terminiUsati(testo).map((id) => PER_ID.get(id)!);
+---
+{termini.length > 0 && (
+  <nav class="parole-articolo" aria-label={etichetta}>
+    <strong>{etichetta}</strong>
+    <ul class="parole-collegate">
+      {termini.map((t) => <li><a href={`/glossario/${t.id}/`}>{t.termine}</a></li>)}
+    </ul>
+  </nav>
+)}

@@ -28,6 +28,13 @@ Nei testi `[cedola](/glossario/cedola/)` diventa una parola sottolineata a punti
 al passaggio del mouse o al tocco (plugin `src/plugins/rehype-glossario.mjs`, fumetto in `src/components/Spiegazioni.astro`).
 Le spiegazioni stanno in `src/data/glossario.json`, modificabili dal pannello; la pagina `/glossario/` le elenca tutte.
 
+Ogni voce ha anche una pagina propria, `/glossario/<id>/` ("BTP: cos'è e cosa significa"), creata in automatico
+da `src/pages/glossario/[id].astro`: spiegazione breve, `approfondimento` (Markdown, facoltativo), guide e notizie
+che usano il termine, parole collegate, dati strutturati `DefinedTerm`. Il fumetto ha il link "Leggi di più" e in
+fondo a notizie e guide c'è il riquadro "Le parole di questo articolo". Finché una voce non ha un approfondimento
+di almeno 400 caratteri la sua pagina è `noindex` e fuori dalla sitemap (pagina "sottile"); la redazione delle
+guide le arricchisce un po' ogni giorno (`redazione/GUIDE.md`, sezione 8).
+
 ## Cloudflare Pages
 
 - Comando di build: `npm run build`

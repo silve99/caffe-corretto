@@ -83,6 +83,13 @@ article.testo blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(
 @media (prefers-color-scheme: dark) { #spiegazione strong { color: #7a4a2a; } }
 .glossario dt { font-family: var(--serif); font-weight: 700; font-size: 1.1rem; margin-top: 1em; scroll-margin-top: 16px; }
 .glossario dd { margin: .2em 0 0; }
+/* Elenco di parole del glossario come "pastiglie" (pagine dei termini e fondo di articoli e guide) */
+.parole-collegate { display: flex; flex-wrap: wrap; gap: 8px; margin: .6em 0 0; padding: 0; list-style: none; }
+.parole-collegate a { border: 1px solid var(--bordo); border-radius: 999px; padding: 3px 12px; background: var(--carta); font-size: .9rem; text-decoration: none; }
+.parole-collegate a:hover, .parole-collegate a:focus-visible { border-color: var(--accento); }
+.parole-articolo { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--bordo); }
+.parole-articolo strong { font-family: var(--serif); }
+#spiegazione a { color: inherit; font-weight: 600; white-space: nowrap; }
 .titolo-home { font-size: clamp(1.3rem, 4vw, 1.6rem); margin-top: 0; }
 
 /* Riquadro "Seguici su Telegram" (src/components/SeguiciTelegram.astro) */

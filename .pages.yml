@@ -61,13 +61,14 @@ content:
     fields:
       - name: termini
         label: Termini
-        description: Nei testi si usa così: [cedola](/glossario/cedola/), dove "cedola" è il codice qui sotto.
+        description: 'Nei testi si usa così: [cedola](/glossario/cedola/), dove "cedola" è il codice qui sotto. Ogni termine ha anche una sua pagina: /glossario/cedola/.'
         type: object
         list: true
         fields:
           - { name: id, label: Codice (minuscole e trattini, non cambiarlo se è già usato), type: string, required: true }
           - { name: termine, label: Termine, type: string, required: true }
           - { name: spiegazione, label: Spiegazione (1-2 frasi), type: text, required: true, options: { maxlength: 200 } }
+          - { name: approfondimento, label: "Approfondimento (pagina del termine, 3 paragrafi separati da una riga vuota)", description: "Compare solo nella pagina /glossario/codice/. Senza, la pagina resta nascosta a Google.", type: text }
 
   - name: pagine
     label: Pagine (chi siamo, contatti, legali)
