@@ -1,12 +1,108 @@
 {
- "aggiornato": "2026-12-16T13:34:04.820895+00:00",
+ "aggiornato": "2026-12-16T15:17:01.602063+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 187,
+ "notizie_considerate": 258,
  "gruppi": [
+  {
+   "id": "b64aa035ad9d3bac",
+   "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+   "punteggio": 17.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 32,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.cambstimes.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "cambstimes.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.wandsworthguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "wandsworthguardian.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.greenocktelegraph.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "greenocktelegraph.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.newarkadvertiser.co.uk/national/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-175639/",
+     "fonte": "newarkadvertiser.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.yourlocalguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "yourlocalguardian.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.enfieldindependent.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "enfieldindependent.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "braintreeandwithamtimes.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.nwemail.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "nwemail.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.clydebankpost.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "clydebankpost.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.wimbledonguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "wimbledonguardian.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.dailyecho.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "dailyecho.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
+     "url": "https://www.oxfordmail.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "oxfordmail.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "a6ca8a7f0064e816",
    "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
-   "punteggio": 14.9,
+   "punteggio": 14.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,9 +147,49 @@
    ]
   },
   {
+   "id": "1a9f2e3f0bd36db6",
+   "titolo": "Why did inflation flatline and what does it mean for interest rates?",
+   "punteggio": 12.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Why did inflation flatline and what does it mean for interest rates?",
+     "url": "https://www.newarkadvertiser.co.uk/national/why-did-inflation-flatline-and-what-does-it-mean-for-interest-rates-175638/",
+     "fonte": "newarkadvertiser.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Why did inflation flatline and what does it mean for interest rates?",
+     "url": "https://www.dissexpress.co.uk/national/why-did-inflation-flatline-and-what-does-it-mean-for-interest-rates-175638/",
+     "fonte": "dissexpress.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Why did inflation flatline and what does it mean for interest rates?",
+     "url": "https://www.kentonline.co.uk/news/national/why-did-inflation-flatline-and-what-does-it-mean-for-interest-rates-175638/",
+     "fonte": "kentonline.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Why did inflation flatline and what does it mean for interest rates?",
+     "url": "https://www.aol.co.uk/articles/why-did-inflation-flatline-does-135734000.html",
+     "fonte": "aol.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2ff7e9949ea5d310",
    "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-   "punteggio": 8.9,
+   "punteggio": 8.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -70,9 +206,99 @@
    ]
   },
   {
+   "id": "7667a8cc2832ce47",
+   "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
+   "punteggio": 8.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
+     "url": "https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/",
+     "fonte": "dailyherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
+     "url": "http://www.idahopress.com/ap_news/us/nvidia-leads-wall-street-higher-even-though-most-of-the-us-stock-market-is-falling/article_67facd31-fbf3-5cc5-a5dd-8527e0e712a2.html",
+     "fonte": "idahopress.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
+     "url": "https://www.thetimes-tribune.com/2026/12/16/technology-stocks-wall-street/",
+     "fonte": "thetimes-tribune.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c470bb94e1394fb5",
+   "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e662cb879d74f9d1",
+   "titolo": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+     "url": "https://www.citizensvoice.com/2026/12/16/editorial-kevin-warsh-fed-chairman-interest-rates-donald-trump/",
+     "fonte": "citizensvoice.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "86bcf5082b5ddc05",
+   "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies | Burnham and Highbridge Weekly News",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies | Burnham and Highbridge Weekly News",
+     "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
+     "fonte": "burnhamandhighbridgeweeklynews.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7a59b04d973d5135",
    "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
-   "punteggio": 6.9,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -91,7 +317,7 @@
   {
    "id": "a957349479ad276f",
    "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 6.9,
+   "punteggio": 6.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,9 +334,73 @@
    ]
   },
   {
+   "id": "0aaba27b8c5fabe2",
+   "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
+     "url": "https://econotimes.com/Fed-s-Bowman-Says-Inflation-Shows-Signs-of-Broadening-as-U-S-Growth-Strengthens-1787364",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "09ee2c8cd4c12e54",
+   "titolo": "Telangana rice inflation hits 33.42% in November, CPI data shows",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Telangana rice inflation hits 33.42% in November, CPI data shows",
+     "url": "https://dailypioneer.com/telangana/rice-prices-up-33-in-telangana-as-state-inflation-outpaces-national-average",
+     "fonte": "dailypioneer.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8b974c5e30f277cf",
+   "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
+     "url": "https://www.nugget.ca/press-releases/globe-newswire/recovery-rates-move-into-focus-for-an-eight-year-new-zealand-gold-antimony-mine-plan/",
+     "fonte": "nugget.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
+     "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/recovery-rates-move-into-focus-for-an-eight-year-new-zealand-gold-antimony-mine-plan/",
+     "fonte": "chathamdailynews.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "142ea628ca787d09",
    "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-   "punteggio": 6.1,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -129,7 +419,7 @@
   {
    "id": "e8d5dc4877bdc1e6",
    "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
-   "punteggio": 5.9,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,9 +436,47 @@
    ]
   },
   {
+   "id": "181cc41d2d6233ca",
+   "titolo": "Bank Indonesia raises rates again as rupiah hits record low",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bank Indonesia raises rates again as rupiah hits record low",
+     "url": "https://news.az/news/bank-indonesia-raises-rates-again-as-rupiah-hits-record-low",
+     "fonte": "news.az",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ec70fc59916c8d33",
+   "titolo": "Federal Reserve Releases Latest Industrial Production and Capacity Utilization Data",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve Releases Latest Industrial Production and Capacity Utilization Data",
+     "url": "https://newsroomamerica.com/a/Uxs5Z5g72AnetXYW7jGxHEgNE48/the_federal_reserve_has_published_the_newest_g_17_data_covering_industrial_production_and_capacity_utilization_with_the_figures_available_through_the_central_bank_s_website.html",
+     "fonte": "newsroomamerica.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "166b0d7b7b1091fc",
    "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-   "punteggio": 5.1,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,9 +493,92 @@
    ]
   },
   {
+   "id": "a6f5e51adbf0593e",
+   "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+   "punteggio": 4.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+     "url": "https://www.bbc.com/news/articles/cmpqrg33388yo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+     "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "76a0ad8ac139b701",
+   "titolo": "Nvidia leads Wall Street higher a day after the Dow lost all of its gain for 2026",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia leads Wall Street higher a day after the Dow lost all of its gain for 2026",
+     "url": "http://www.thegazette.com/news/world/nvidia-leads-wall-street-higher-a-day-after-the-dow-lost-all-of-its-gain/article_ad0c0745-bed3-5686-9d26-129503ef9c07.html",
+     "fonte": "thegazette.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e538b02ae18237b7",
+   "titolo": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
+     "url": "https://hedgeco.net/news/12/2026/winton-enters-the-u-s-etf-market-with-the-winton-managed-futures-etf-bringing-trend-following-to-nasdaq.html",
+     "fonte": "hedgeco.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0711a83e7870274e",
+   "titolo": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
+     "url": "https://www.aol.com/articles/us-stock-futures-rise-ai-110313000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "de9c01082c5dc500",
    "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 4.1,
+   "punteggio": 3.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -193,7 +604,7 @@
   {
    "id": "3f6bdd160cec0fc5",
    "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-   "punteggio": 4.1,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -212,7 +623,7 @@
   {
    "id": "95666718bfab9c12",
    "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-   "punteggio": 3.9,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -231,7 +642,7 @@
   {
    "id": "a7e973c2c5293e12",
    "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
-   "punteggio": 3.9,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -248,9 +659,49 @@
    ]
   },
   {
+   "id": "62804ea05a3a357a",
+   "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-dai-giornali-usa-nRC_16122026_1338_419214705.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8e7cd33bd3ea72ed",
+   "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
+   "punteggio": 2.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:21:00+00:00",
+   "link": [
+    {
+     "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
+     "url": "https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "49b298b7271fa7d1",
    "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-   "punteggio": 3.1,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -269,7 +720,7 @@
   {
    "id": "c23d6976f47f75b3",
    "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 2.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -288,7 +739,7 @@
   {
    "id": "d083ec02f5c3e7fe",
    "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-   "punteggio": 2.0,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -307,7 +758,7 @@
   {
    "id": "174be4f12c9d8de4",
    "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-   "punteggio": 2.0,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -326,7 +777,7 @@
   {
    "id": "8028c8f046e198b3",
    "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
-   "punteggio": 1.9,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -345,7 +796,7 @@
   {
    "id": "3ebff25bc4d74528",
    "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
-   "punteggio": 1.9,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -364,7 +815,7 @@
   {
    "id": "c0c1c90c59e0d837",
    "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 1.9,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,9 +832,413 @@
    ]
   },
   {
+   "id": "aa13659e51e9d357",
+   "titolo": "Meta launches changes for teens in US following $18bn settlement",
+   "punteggio": 1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Meta launches changes for teens in US following $18bn settlement",
+     "url": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7dc7d79065d7bbb8",
+   "titolo": "Functional Unemployment Remained Stable in November, Says Ludwig Institute",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:12:00+00:00",
+   "link": [
+    {
+     "titolo": "Functional Unemployment Remained Stable in November, Says Ludwig Institute",
+     "url": "https://www.prnewswire.com/news-releases/functional-unemployment-remained-stable-in-november-says-ludwig-institute-302969431.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2a88727c3607ce3e",
+   "titolo": "MacPaw's Moonlock 2026 Threat Report Reveals How the Lines Between State-Sponsored Hacking and Cybercrime Are Blurring in the Age of AI",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:12:00+00:00",
+   "link": [
+    {
+     "titolo": "MacPaw's Moonlock 2026 Threat Report Reveals How the Lines Between State-Sponsored Hacking and Cybercrime Are Blurring in the Age of AI",
+     "url": "https://www.prnewswire.com/news-releases/macpaws-moonlock-2026-threat-report-reveals-how-the-lines-between-state-sponsored-hacking-and-cybercrime-are-blurring-in-the-age-of-ai-302969430.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c9b5ffaeba3f47f2",
+   "titolo": "All Wellvana ACOs Earn Shared Savings, Generating $290 Million in Gross Savings for Medicare in 2025",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:08:00+00:00",
+   "link": [
+    {
+     "titolo": "All Wellvana ACOs Earn Shared Savings, Generating $290 Million in Gross Savings for Medicare in 2025",
+     "url": "https://www.prnewswire.com/news-releases/all-wellvana-acos-earn-shared-savings-generating-290-million-in-gross-savings-for-medicare-in-2025-302968499.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "93cf7cc18d3a9c00",
+   "titolo": "ActivTrak Wins 2026 Brandon Hall Group Excellence in Technology Award",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:03:00+00:00",
+   "link": [
+    {
+     "titolo": "ActivTrak Wins 2026 Brandon Hall Group Excellence in Technology Award",
+     "url": "https://www.prnewswire.com/news-releases/activtrak-wins-2026-brandon-hall-group-excellence-in-technology-award-302969420.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "20d2b618c0cc407e",
+   "titolo": "Die Welt erwartet: Accor präsentiert einige seiner bemerkenswertesten Hoteleröffnungen für 2027",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Die Welt erwartet: Accor präsentiert einige seiner bemerkenswertesten Hoteleröffnungen für 2027",
+     "url": "https://www.prnewswire.com/news-releases/die-welt-erwartet-accor-prasentiert-einige-seiner-bemerkenswertesten-hoteleroffnungen-fur-2027-302969139.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "754ab280403fbe72",
+   "titolo": "Jennifer McLachlan returns to Gilsbar as Large Firm Account Executive",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Jennifer McLachlan returns to Gilsbar as Large Firm Account Executive",
+     "url": "https://www.prnewswire.com/news-releases/jennifer-mclachlan-returns-to-gilsbar-as-large-firm-account-executive-302968843.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "891541b2dfe8bbfe",
+   "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
+     "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968324.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
+     "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968347.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "21bbdc325d9159d4",
+   "titolo": "Guardian's Individual Life Contact Center receives JD Power Certification for outstanding customer service for ninth year",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Guardian's Individual Life Contact Center receives JD Power Certification for outstanding customer service for ninth year",
+     "url": "https://www.prnewswire.com/news-releases/guardians-individual-life-contact-center-receives-jd-power-certification-for-outstanding-customer-service-for-ninth-year-302969403.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9bcbcf986940e932",
+   "titolo": "Conduit Security Secures Minority Growth Investment from Growth Street Partners",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Conduit Security Secures Minority Growth Investment from Growth Street Partners",
+     "url": "https://www.prnewswire.com/news-releases/conduit-security-secures-minority-growth-investment-from-growth-street-partners-302966051.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "097abfe1949fec17",
+   "titolo": "Smith & Vinson Law Firm Urges Austin-Area Residents to Make Safety a Priority During Holiday Celebrations",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Smith & Vinson Law Firm Urges Austin-Area Residents to Make Safety a Priority During Holiday Celebrations",
+     "url": "https://www.prnewswire.com/news-releases/smith--vinson-law-firm-urges-austin-area-residents-to-make-safety-a-priority-during-holiday-celebrations-302968373.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c68bd577d5f2984b",
+   "titolo": "Republic Business Credit Welcomes Seven Team Members as It Closes Out 15th Anniversary Year",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Republic Business Credit Welcomes Seven Team Members as It Closes Out 15th Anniversary Year",
+     "url": "https://www.prnewswire.com/news-releases/republic-business-credit-welcomes-seven-team-members-as-it-closes-out-15th-anniversary-year-302968845.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c9612e7303758aa5",
+   "titolo": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
+     "url": "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3766fd594d6e3729",
+   "titolo": "Bluerock Names Robert Speidel and Michael Roman to Bluerock Capital Markets, Growing Firm's National Distribution Team",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:35:00+00:00",
+   "link": [
+    {
+     "titolo": "Bluerock Names Robert Speidel and Michael Roman to Bluerock Capital Markets, Growing Firm's National Distribution Team",
+     "url": "https://www.prnewswire.com/news-releases/bluerock-names-robert-speidel-and-michael-roman-to-bluerock-capital-markets-growing-firms-national-distribution-team-302968590.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2805c86e76a9fb1a",
+   "titolo": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:33:00+00:00",
+   "link": [
+    {
+     "titolo": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
+     "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "aacb34d3eb6fbe04",
+   "titolo": "Spot Pet Insurance Busts Five Myths About Shelter Pets",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Spot Pet Insurance Busts Five Myths About Shelter Pets",
+     "url": "https://www.prnewswire.com/news-releases/spot-pet-insurance-busts-five-myths-about-shelter-pets-302969373.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7c61fa56d9cd4813",
+   "titolo": "Zone & Co Accelerates Its AI Evolution with Appointment of Billie Miric to Chief Product Officer",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Zone & Co Accelerates Its AI Evolution with Appointment of Billie Miric to Chief Product Officer",
+     "url": "https://www.prnewswire.com/news-releases/zone--co-accelerates-its-ai-evolution-with-appointment-of-billie-miric-to-chief-product-officer-302968832.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ad79c3562b97945d",
+   "titolo": "Miami Condo Sales Rise as Ultra-Luxury Market Breaks Annual Records",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:08:00+00:00",
+   "link": [
+    {
+     "titolo": "Miami Condo Sales Rise as Ultra-Luxury Market Breaks Annual Records",
+     "url": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "434ecb2763c789f5",
+   "titolo": "Accurately estimating wildfire risk",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T14:06:00+00:00",
+   "link": [
+    {
+     "titolo": "Accurately estimating wildfire risk",
+     "url": "https://www.prnewswire.com/news-releases/accurately-estimating-wildfire-risk-302968653.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "416f5892d93f39f1",
    "titolo": "Peacock Tariff Consulting Wins 2026 Supply Chainer Award for Tariff Compliance",
-   "punteggio": 1.0,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -404,7 +1259,7 @@
   {
    "id": "ab9ca6ffd656445d",
    "titolo": "PARKE BANCORP, INC. ANNOUNCES CASH DIVIDEND",
-   "punteggio": 1.0,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -425,7 +1280,7 @@
   {
    "id": "aeacae527ea61c1d",
    "titolo": "Hyperlink InfoSystem Featured Among the Top 10 FinTech Software Development Companies in 2027",
-   "punteggio": 1.0,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -446,7 +1301,7 @@
   {
    "id": "d85c60b3bb4d5eb0",
    "titolo": "Nuveen Closes $541 million CLO Issuance Fund",
-   "punteggio": 1.0,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -467,7 +1322,7 @@
   {
    "id": "701e677dd6502e4d",
    "titolo": "Nearly 7 in 10 Workers Surveyed With Variable Income Paid Credit Card Interest, a Late Fee, an Overdraft Charge or Other Cost Tied to Income Timing",
-   "punteggio": 1.0,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -488,7 +1343,7 @@
   {
    "id": "e17dc3a3f7b86d20",
    "titolo": "Current price of silver as of Wednesday, Dec. 16, 2026",
-   "punteggio": 0.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -508,760 +1363,6 @@
      "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b0023cf684f7684d",
-   "titolo": "Farmonaut 2026 Annual Report: A Year of AI-Powered Mineral Exploration",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:09:00+00:00",
-   "link": [
-    {
-     "titolo": "Farmonaut 2026 Annual Report: A Year of AI-Powered Mineral Exploration",
-     "url": "https://www.prnewswire.com/news-releases/farmonaut-2026-annual-report-a-year-of-ai-powered-mineral-exploration-302969192.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7c61be4f4a902b31",
-   "titolo": "Equisoft appoints insurance technology veteran Michael Enzweiler to help U.S carriers accelerate AI-driven modernization",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Equisoft appoints insurance technology veteran Michael Enzweiler to help U.S carriers accelerate AI-driven modernization",
-     "url": "https://www.prnewswire.com/news-releases/equisoft-appoints-insurance-technology-veteran-michael-enzweiler-to-help-us-carriers-accelerate-ai-driven-modernization-302968934.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ba3bf7e7bf090c09",
-   "titolo": "Robert Half Survey: Nearly 4 in 10 Professionals Plan to Look for a New Job in the First Half of 2027",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Robert Half Survey: Nearly 4 in 10 Professionals Plan to Look for a New Job in the First Half of 2027",
-     "url": "https://www.prnewswire.com/news-releases/robert-half-survey-nearly-4-in-10-professionals-plan-to-look-for-a-new-job-in-the-first-half-of-2027-302969265.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8ec50c0465506d8d",
-   "titolo": "Diebold Nixdorf Brings Intelligent Retail Insights to Life at NRF 2027",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:04:00+00:00",
-   "link": [
-    {
-     "titolo": "Diebold Nixdorf Brings Intelligent Retail Insights to Life at NRF 2027",
-     "url": "https://www.prnewswire.com/news-releases/diebold-nixdorf-brings-intelligent-retail-insights-to-life-at-nrf-2027-302969213.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d89f60b90c26225d",
-   "titolo": "ConstructConnect Announces AEC Cares 2027 Project Benefitting Catholic Charities of Philadelphia",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:03:00+00:00",
-   "link": [
-    {
-     "titolo": "ConstructConnect Announces AEC Cares 2027 Project Benefitting Catholic Charities of Philadelphia",
-     "url": "https://www.prnewswire.com/news-releases/constructconnect-announces-aec-cares-2027-project-benefitting-catholic-charities-of-philadelphia-302968272.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aa69860d1935d167",
-   "titolo": "Gen Z Is the Least Picky Holiday Houseguest: 40% Would Sleep on the Floor, Versus 17% of Boomers",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gen Z Is the Least Picky Holiday Houseguest: 40% Would Sleep on the Floor, Versus 17% of Boomers",
-     "url": "https://www.prnewswire.com/news-releases/gen-z-is-the-least-picky-holiday-houseguest-40-would-sleep-on-the-floor-versus-17-of-boomers-302968795.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "fc9c9a722767ffc5",
-   "titolo": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
-     "url": "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4d54f51f0fefd902",
-   "titolo": "Cresset Expands Family Office Services Capabilities Through Strategic Combination with Kovarik & Kim",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Cresset Expands Family Office Services Capabilities Through Strategic Combination with Kovarik & Kim",
-     "url": "https://www.prnewswire.com/news-releases/cresset-expands-family-office-services-capabilities-through-strategic-combination-with-kovarik--kim-302968162.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "afda3f5087411ea0",
-   "titolo": "Experity Is Rewriting the Economics of Revenue Cycle Management for On-Demand Care",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Experity Is Rewriting the Economics of Revenue Cycle Management for On-Demand Care",
-     "url": "https://www.prnewswire.com/news-releases/experity-is-rewriting-the-economics-of-revenue-cycle-management-for-on-demand-care-302968446.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "6e37f95cdc2f440e",
-   "titolo": "Achieve Pro launches home equity TPO channel with Lower as first correspondent lender partner",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Achieve Pro launches home equity TPO channel with Lower as first correspondent lender partner",
-     "url": "https://www.prnewswire.com/news-releases/achieve-pro-launches-home-equity-tpo-channel-with-lower-as-first-correspondent-lender-partner-302968688.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f82d4528649ac5a1",
-   "titolo": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf",
-     "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "77312b5d709b1eca",
-   "titolo": "Deloitte Announces Strategic Relationship with AMD to Accelerate Enterprise AI with Core-Optimized Infrastructure for the Hybrid Era",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Deloitte Announces Strategic Relationship with AMD to Accelerate Enterprise AI with Core-Optimized Infrastructure for the Hybrid Era",
-     "url": "https://www.prnewswire.com/news-releases/deloitte-announces-strategic-relationship-with-amd-to-accelerate-enterprise-ai-with-core-optimized-infrastructure-for-the-hybrid-era-302968761.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "db516df4695f3b54",
-   "titolo": "PKF O'Connor Davies and PKF Littlejohn to Combine, Creating a Transatlantic Accounting and Advisory Firm",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "PKF O'Connor Davies and PKF Littlejohn to Combine, Creating a Transatlantic Accounting and Advisory Firm",
-     "url": "https://www.prnewswire.com/news-releases/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm-302968351.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f5703b0ea663f524",
-   "titolo": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix® Assessment 2026",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix® Assessment 2026",
-     "url": "https://www.prnewswire.com/news-releases/nusummit-recognized-as-a-major-contender-and-star-performer-in-everest-groups-capital-markets-it-services-peak-matrix-assessment-2026-302968055.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b92c1742013dce57",
-   "titolo": "Mattamy Homes Celebrates Grand Opening of Two Model Homes at Amara Bay Townes in St. Petersburg, Florida",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T12:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Mattamy Homes Celebrates Grand Opening of Two Model Homes at Amara Bay Townes in St. Petersburg, Florida",
-     "url": "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-two-model-homes-at-amara-bay-townes-in-st-petersburg-florida-302964686.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "51669b7dd94d433c",
-   "titolo": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-     "url": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "986a8ed4579c5aba",
-   "titolo": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-     "url": "https://www.ibtimes.com/sp-500-falls-below-7000-wall-street-2027-forecasts-3810921",
-     "fonte": "ibtimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "370feb94154c72d2",
-   "titolo": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-     "url": "https://www.fool.com/investing/2026/12/15/can-stocks-bounce-back-in-2027-here-s-where-wall-street-sees-the-s-and-p-500-in-a-year/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9a8bc4270e000f08",
-   "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-831350342.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968569.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e10905ae4a5c9997",
-   "titolo": "Follow the Oracle of Omaha: Warren Buffett was a big believer in homeownership",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Follow the Oracle of Omaha: Warren Buffett was a big believer in homeownership",
-     "url": "https://fortune.com/2026/12/16/warren-buffett-homeownership-buy-a-home-stocks-gen-z/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "138f644e237498e2",
-   "titolo": "Ray Dalio: Governments will devalue currency to offset debt crisis and service payments",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Ray Dalio: Governments will devalue currency to offset debt crisis and service payments",
-     "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6183c825785dcec0",
-   "titolo": "Want Medicare for All? Start by making health care simpler",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Want Medicare for All? Start by making health care simpler",
-     "url": "https://fortune.com/2026/12/16/medicare-for-all-health-care-complexity-no-surprises-act/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b52298dd62e08297",
-   "titolo": "Sonoco's next CEO Ernest Haynes III on rising from the night shift",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Sonoco's next CEO Ernest Haynes III on rising from the night shift",
-     "url": "https://fortune.com/2026/12/16/sonoco-ceo-ernest-haynes-night-shift/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "59ecc393243bfb3b",
-   "titolo": "Hochul's FutureWorks AI report: New York eyes wage insurance for pay cuts after layoffs",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Hochul's FutureWorks AI report: New York eyes wage insurance for pay cuts after layoffs",
-     "url": "https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5b7e0250c8d9dcdd",
-   "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
-   "punteggio": -1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T01:52:00+00:00",
-   "link": [
-    {
-     "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
-     "url": "https://www.prnewswire.com/news-releases/moodys-upgrades-first-horizon-to-baa2-from-baa3-outlook-stable-long-term-issuer-rating-302968588.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "74e68e9c1fb461c0",
-   "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
-   "punteggio": -1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T01:51:00+00:00",
-   "link": [
-    {
-     "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
-     "url": "https://www.prnewswire.com/news-releases/evon-medics-reports-improved-dementia-severity-scores-with-home-based-coat-treatment-302968584.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "91a0b4bf653f8f77",
-   "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
-   "punteggio": -1.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
-     "url": "https://www.prnewswire.com/news-releases/designrush-features-coingeek-on-the-risks-of-third-party-stock-tokenization-302967456.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "70d3dd6acdd645a1",
-   "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
-   "punteggio": -1.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T01:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
-     "url": "https://www.prnewswire.com/news-releases/mettle-capital-launches-with-a-335-million-inaugural-fund-to-back-indias-most-ambitious-founders-302968186.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2f00f849d7a8e1cb",
-   "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T00:03:00+00:00",
-   "link": [
-    {
-     "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
-     "url": "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f4380d585ddbb269",
-   "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:56:00+00:00",
-   "link": [
-    {
-     "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
-     "url": "https://www.prnewswire.com/news-releases/phemex-feiert-sein-siebenjahriges-jubilaum-mit-vorbereitungen-fur-postquantene-sicherheit-302968511.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e29f073f2cfef28b",
-   "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
-     "url": "https://www.prnewswire.com/news-releases/phemex-celebre-son-7e-anniversaire-dans-le-cadre-des-preparatifs-en-matiere-de-securite-post-quantique-302968510.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c86b85637f321a71",
-   "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:51:00+00:00",
-   "link": [
-    {
-     "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
-     "url": "https://www.prnewswire.com/news-releases/cognizant-fuhrt-ki-gestutzte-hypothekenplattform-fur-europaische-finanzinstitute-ein-302968509.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "41daa8d1dfb17dd2",
-   "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:49:00+00:00",
-   "link": [
-    {
-     "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
-     "url": "https://www.prnewswire.com/news-releases/cognizant-lance-un-service-de-gestion-de-prets-hypothecaires-basee-sur-lia-pour-les-institutions-financieres-europeennes-302968507.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2b207844753b9b0d",
-   "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:45:00+00:00",
-   "link": [
-    {
-     "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
-     "url": "https://www.prnewswire.com/news-releases/home-bancorp-announces-new-share-repurchase-plan-302968505.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b1e49d9f499e1be7",
-   "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:23:00+00:00",
-   "link": [
-    {
-     "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
-     "url": "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-releases-new-interior-renderings-and-announces-immersive-sales-gallery-opening-in-late-january-302968484.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2675cf54d9597db5",
-   "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:23:00+00:00",
-   "link": [
-    {
-     "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
-     "url": "https://www.prnewswire.com/news-releases/la-plus-grande-edition-jamais-organisee-de-la-semaine-financiere-dabou-dabi-adfw-accueille-plus-de-43-000-participants-et-des-dirigeants-financiers-gerant-plus-de-72-000-milliards-de-dollars-americains-dactifs-302968486.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
