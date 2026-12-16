@@ -1,12 +1,97 @@
 {
- "aggiornato": "2026-12-16T04:23:30.007455+00:00",
+ "aggiornato": "2026-12-16T13:34:04.820895+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 168,
+ "notizie_considerate": 187,
  "gruppi": [
+  {
+   "id": "a6ca8a7f0064e816",
+   "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
+   "punteggio": 14.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike",
+     "fonte": "winnipegfreepress.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+     "url": "https://www.wral.com/news/ap/d72c4-uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/",
+     "fonte": "wral.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+     "url": "https://www.clickorlando.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/",
+     "fonte": "clickorlando.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+     "url": "http://www.dailyadvance.com/news/world/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to/article_c6f6064f-35a9-5d58-a383-3d5eddd4166f.html",
+     "fonte": "dailyadvance.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+     "url": "http://www.gazettextra.com/news/nation_world/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to/article_c335baad-63ba-56f3-b356-fd4fb36b70d3.html",
+     "fonte": "gazettextra.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2ff7e9949ea5d310",
+   "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
+     "url": "https://www.rttnews.com/story.aspx?Id=3723691",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7a59b04d973d5135",
+   "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
+     "url": "https://economictimes.indiatimes.com/world/business/the-sp-500-is-nearly-12-below-its-record-what-does-a-market-correction-mean-and-why-it-isnt-the-same-as-a-stock-market-crash/articleshow/136790300.cms",
+     "fonte": "indiatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "a957349479ad276f",
    "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 8.7,
+   "punteggio": 6.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +110,7 @@
   {
    "id": "142ea628ca787d09",
    "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-   "punteggio": 7.9,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,40 +127,19 @@
    ]
   },
   {
-   "id": "6b71e1888cea696d",
-   "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-   "punteggio": 7.9,
-   "verificata": true,
+   "id": "e8d5dc4877bdc1e6",
+   "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
+   "punteggio": 5.9,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 4,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T08:00:00+00:00",
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
    "link": [
     {
-     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-     "url": "http://www.bangladeshsun.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-     "fonte": "bangladeshsun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-     "url": "http://www.laosnews.net/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-     "fonte": "laosnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-     "url": "http://www.srilankasource.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-     "fonte": "srilankasource.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-     "url": "http://www.israelherald.com/news/279504430/rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-     "fonte": "israelherald.com",
+     "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
+     "url": "https://www.eadt.co.uk/news/26822125.city-watch-bank-england-rates-face-inflation-pressure/",
+     "fonte": "eadt.co.uk",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -84,7 +148,7 @@
   {
    "id": "166b0d7b7b1091fc",
    "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-   "punteggio": 7.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,49 +165,9 @@
    ]
   },
   {
-   "id": "edb00f97efc9fcb4",
-   "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "punteggio": 6.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 4,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-     "url": "https://news.wjct.org/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-     "fonte": "wjct.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-     "url": "https://www.ypradio.org/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-     "fonte": "ypradio.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-     "url": "https://www.kasu.org/politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-     "fonte": "kasu.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-     "url": "https://www.mynspr.org/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-     "fonte": "mynspr.org",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "de9c01082c5dc500",
    "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 6.0,
+   "punteggio": 4.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -169,7 +193,7 @@
   {
    "id": "3f6bdd160cec0fc5",
    "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-   "punteggio": 5.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,9 +210,47 @@
    ]
   },
   {
+   "id": "95666718bfab9c12",
+   "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
+     "url": "https://www.rttnews.com/story.aspx?Id=3723684",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a7e973c2c5293e12",
+   "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
+     "url": "https://www.rttnews.com/story.aspx?Id=3723707",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "49b298b7271fa7d1",
    "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-   "punteggio": 5.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -207,7 +269,7 @@
   {
    "id": "c23d6976f47f75b3",
    "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 4.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -226,7 +288,7 @@
   {
    "id": "d083ec02f5c3e7fe",
    "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-   "punteggio": 3.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -245,7 +307,7 @@
   {
    "id": "174be4f12c9d8de4",
    "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-   "punteggio": 3.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -262,9 +324,47 @@
    ]
   },
   {
+   "id": "8028c8f046e198b3",
+   "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
+     "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3ebff25bc4d74528",
+   "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
+     "url": "https://fortune.com/2026/12/16/nvidia-jensen-huang-affairs-slovenian-taiwan-security-clearances/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c0c1c90c59e0d837",
    "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 3.7,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -281,9 +381,455 @@
    ]
   },
   {
+   "id": "416f5892d93f39f1",
+   "titolo": "Peacock Tariff Consulting Wins 2026 Supply Chainer Award for Tariff Compliance",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:32:00+00:00",
+   "link": [
+    {
+     "titolo": "Peacock Tariff Consulting Wins 2026 Supply Chainer Award for Tariff Compliance",
+     "url": "https://www.prnewswire.com/news-releases/peacock-tariff-consulting-wins-2026-supply-chainer-award-for-tariff-compliance-302968552.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ab9ca6ffd656445d",
+   "titolo": "PARKE BANCORP, INC. ANNOUNCES CASH DIVIDEND",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "PARKE BANCORP, INC. ANNOUNCES CASH DIVIDEND",
+     "url": "https://www.prnewswire.com/news-releases/parke-bancorp-inc-announces-cash-dividend-302968113.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "aeacae527ea61c1d",
+   "titolo": "Hyperlink InfoSystem Featured Among the Top 10 FinTech Software Development Companies in 2027",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Hyperlink InfoSystem Featured Among the Top 10 FinTech Software Development Companies in 2027",
+     "url": "https://www.prnewswire.com/news-releases/hyperlink-infosystem-featured-among-the-top-10-fintech-software-development-companies-in-2027-302969239.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d85c60b3bb4d5eb0",
+   "titolo": "Nuveen Closes $541 million CLO Issuance Fund",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Nuveen Closes $541 million CLO Issuance Fund",
+     "url": "https://www.prnewswire.com/news-releases/nuveen-closes-541-million-clo-issuance-fund-302968490.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "701e677dd6502e4d",
+   "titolo": "Nearly 7 in 10 Workers Surveyed With Variable Income Paid Credit Card Interest, a Late Fee, an Overdraft Charge or Other Cost Tied to Income Timing",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Nearly 7 in 10 Workers Surveyed With Variable Income Paid Credit Card Interest, a Late Fee, an Overdraft Charge or Other Cost Tied to Income Timing",
+     "url": "https://www.prnewswire.com/news-releases/nearly-7-in-10-workers-surveyed-with-variable-income-paid-credit-card-interest-a-late-fee-an-overdraft-charge-or-other-cost-tied-to-income-timing-302968689.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e17dc3a3f7b86d20",
+   "titolo": "Current price of silver as of Wednesday, Dec. 16, 2026",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Current price of silver as of Wednesday, Dec. 16, 2026",
+     "url": "https://fortune.com/article/current-price-of-silver-12-16-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Current price of oil as of Dec. 16, 2026",
+     "url": "https://fortune.com/article/price-of-oil-12-16-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b0023cf684f7684d",
+   "titolo": "Farmonaut 2026 Annual Report: A Year of AI-Powered Mineral Exploration",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:09:00+00:00",
+   "link": [
+    {
+     "titolo": "Farmonaut 2026 Annual Report: A Year of AI-Powered Mineral Exploration",
+     "url": "https://www.prnewswire.com/news-releases/farmonaut-2026-annual-report-a-year-of-ai-powered-mineral-exploration-302969192.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7c61be4f4a902b31",
+   "titolo": "Equisoft appoints insurance technology veteran Michael Enzweiler to help U.S carriers accelerate AI-driven modernization",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Equisoft appoints insurance technology veteran Michael Enzweiler to help U.S carriers accelerate AI-driven modernization",
+     "url": "https://www.prnewswire.com/news-releases/equisoft-appoints-insurance-technology-veteran-michael-enzweiler-to-help-us-carriers-accelerate-ai-driven-modernization-302968934.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ba3bf7e7bf090c09",
+   "titolo": "Robert Half Survey: Nearly 4 in 10 Professionals Plan to Look for a New Job in the First Half of 2027",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Robert Half Survey: Nearly 4 in 10 Professionals Plan to Look for a New Job in the First Half of 2027",
+     "url": "https://www.prnewswire.com/news-releases/robert-half-survey-nearly-4-in-10-professionals-plan-to-look-for-a-new-job-in-the-first-half-of-2027-302969265.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8ec50c0465506d8d",
+   "titolo": "Diebold Nixdorf Brings Intelligent Retail Insights to Life at NRF 2027",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:04:00+00:00",
+   "link": [
+    {
+     "titolo": "Diebold Nixdorf Brings Intelligent Retail Insights to Life at NRF 2027",
+     "url": "https://www.prnewswire.com/news-releases/diebold-nixdorf-brings-intelligent-retail-insights-to-life-at-nrf-2027-302969213.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d89f60b90c26225d",
+   "titolo": "ConstructConnect Announces AEC Cares 2027 Project Benefitting Catholic Charities of Philadelphia",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:03:00+00:00",
+   "link": [
+    {
+     "titolo": "ConstructConnect Announces AEC Cares 2027 Project Benefitting Catholic Charities of Philadelphia",
+     "url": "https://www.prnewswire.com/news-releases/constructconnect-announces-aec-cares-2027-project-benefitting-catholic-charities-of-philadelphia-302968272.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "aa69860d1935d167",
+   "titolo": "Gen Z Is the Least Picky Holiday Houseguest: 40% Would Sleep on the Floor, Versus 17% of Boomers",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gen Z Is the Least Picky Holiday Houseguest: 40% Would Sleep on the Floor, Versus 17% of Boomers",
+     "url": "https://www.prnewswire.com/news-releases/gen-z-is-the-least-picky-holiday-houseguest-40-would-sleep-on-the-floor-versus-17-of-boomers-302968795.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "fc9c9a722767ffc5",
+   "titolo": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
+     "url": "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4d54f51f0fefd902",
+   "titolo": "Cresset Expands Family Office Services Capabilities Through Strategic Combination with Kovarik & Kim",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Cresset Expands Family Office Services Capabilities Through Strategic Combination with Kovarik & Kim",
+     "url": "https://www.prnewswire.com/news-releases/cresset-expands-family-office-services-capabilities-through-strategic-combination-with-kovarik--kim-302968162.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "afda3f5087411ea0",
+   "titolo": "Experity Is Rewriting the Economics of Revenue Cycle Management for On-Demand Care",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Experity Is Rewriting the Economics of Revenue Cycle Management for On-Demand Care",
+     "url": "https://www.prnewswire.com/news-releases/experity-is-rewriting-the-economics-of-revenue-cycle-management-for-on-demand-care-302968446.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6e37f95cdc2f440e",
+   "titolo": "Achieve Pro launches home equity TPO channel with Lower as first correspondent lender partner",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Achieve Pro launches home equity TPO channel with Lower as first correspondent lender partner",
+     "url": "https://www.prnewswire.com/news-releases/achieve-pro-launches-home-equity-tpo-channel-with-lower-as-first-correspondent-lender-partner-302968688.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f82d4528649ac5a1",
+   "titolo": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf",
+     "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "77312b5d709b1eca",
+   "titolo": "Deloitte Announces Strategic Relationship with AMD to Accelerate Enterprise AI with Core-Optimized Infrastructure for the Hybrid Era",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Deloitte Announces Strategic Relationship with AMD to Accelerate Enterprise AI with Core-Optimized Infrastructure for the Hybrid Era",
+     "url": "https://www.prnewswire.com/news-releases/deloitte-announces-strategic-relationship-with-amd-to-accelerate-enterprise-ai-with-core-optimized-infrastructure-for-the-hybrid-era-302968761.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "db516df4695f3b54",
+   "titolo": "PKF O'Connor Davies and PKF Littlejohn to Combine, Creating a Transatlantic Accounting and Advisory Firm",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "PKF O'Connor Davies and PKF Littlejohn to Combine, Creating a Transatlantic Accounting and Advisory Firm",
+     "url": "https://www.prnewswire.com/news-releases/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm-302968351.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f5703b0ea663f524",
+   "titolo": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix® Assessment 2026",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix® Assessment 2026",
+     "url": "https://www.prnewswire.com/news-releases/nusummit-recognized-as-a-major-contender-and-star-performer-in-everest-groups-capital-markets-it-services-peak-matrix-assessment-2026-302968055.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b92c1742013dce57",
+   "titolo": "Mattamy Homes Celebrates Grand Opening of Two Model Homes at Amara Bay Townes in St. Petersburg, Florida",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T12:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Mattamy Homes Celebrates Grand Opening of Two Model Homes at Amara Bay Townes in St. Petersburg, Florida",
+     "url": "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-two-model-homes-at-amara-bay-townes-in-st-petersburg-florida-302964686.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "51669b7dd94d433c",
    "titolo": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "punteggio": 2.7,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -302,7 +848,7 @@
   {
    "id": "986a8ed4579c5aba",
    "titolo": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-   "punteggio": 2.7,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -321,7 +867,7 @@
   {
    "id": "370feb94154c72d2",
    "titolo": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-   "punteggio": 2.7,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -340,7 +886,7 @@
   {
    "id": "9a8bc4270e000f08",
    "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-   "punteggio": 2.5,
+   "punteggio": 0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -373,95 +919,95 @@
    ]
   },
   {
-   "id": "f762403141fb07c1",
-   "titolo": "Broadcom (NASDAQ: AVGO) Posts 97% Revenue Surge While Tesla (NASDAQ: TSLA), Nvidia (NASDAQ: NVDA), GameStop (NYSE: GME), And Lululemon (NASDAQ: LULU) Face Painful Setbacks",
-   "punteggio": 1.1,
+   "id": "e10905ae4a5c9997",
+   "titolo": "Follow the Oracle of Omaha: Warren Buffett was a big believer in homeownership",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T04:00:00+00:00",
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
    "link": [
     {
-     "titolo": "Broadcom (NASDAQ: AVGO) Posts 97% Revenue Surge While Tesla (NASDAQ: TSLA), Nvidia (NASDAQ: NVDA), GameStop (NYSE: GME), And Lululemon (NASDAQ: LULU) Face Painful Setbacks",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/14/broadcom-nasdaq-avgo-posts-97-revenue-surge-while-tesla-nasdaq-tsla-nvidia-nasdaq-nvda-gamestop-nyse-gme-and-lululemon-nasdaq-lulu-face-painful-setbacks/",
-     "fonte": "foreignpolicyjournal.com",
+     "titolo": "Follow the Oracle of Omaha: Warren Buffett was a big believer in homeownership",
+     "url": "https://fortune.com/2026/12/16/warren-buffett-homeownership-buy-a-home-stocks-gen-z/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "42d0a684456dc0b3",
-   "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
-   "punteggio": 0.9,
+   "id": "138f644e237498e2",
+   "titolo": "Ray Dalio: Governments will devalue currency to offset debt crisis and service payments",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
    "link": [
     {
-     "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
-     "url": "https://www.pravda.sk/uzitocna/peniaze/clanok/2098215-takto-budu-vyzerat-nase-nove-peniaze-ecb-odhalila-podobu-eurobankoviek-co-bude-s-tymi-ktore-mate-doma-foto",
-     "fonte": "pravda.sk",
+     "titolo": "Ray Dalio: Governments will devalue currency to offset debt crisis and service payments",
+     "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "65577776ab52a6b0",
-   "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
-   "punteggio": 0.8,
+   "id": "6183c825785dcec0",
+   "titolo": "Want Medicare for All? Start by making health care simpler",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
    "link": [
     {
-     "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
-     "url": "https://www.finanzas.com/mercados/bce-prepara-otra-subida-tipos-mira-marzo-cos.html",
-     "fonte": "finanzas.com",
+     "titolo": "Want Medicare for All? Start by making health care simpler",
+     "url": "https://fortune.com/2026/12/16/medicare-for-all-health-care-complexity-no-surprises-act/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "b78b861f2b043255",
-   "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
-   "punteggio": 0.8,
+   "id": "b52298dd62e08297",
+   "titolo": "Sonoco's next CEO Ernest Haynes III on rising from the night shift",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T07:30:00+00:00",
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
    "link": [
     {
-     "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
-     "url": "https://www.presse-citron.net/la-bce-va-relever-ses-taux-dinteret-jeudi-quelles-seront-les-consequences-sur-votre-quotidien/",
-     "fonte": "presse-citron.net",
+     "titolo": "Sonoco's next CEO Ernest Haynes III on rising from the night shift",
+     "url": "https://fortune.com/2026/12/16/sonoco-ceo-ernest-haynes-night-shift/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "b7232a9f697adf3c",
-   "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
-   "punteggio": 0.8,
+   "id": "59ecc393243bfb3b",
+   "titolo": "Hochul's FutureWorks AI report: New York eyes wage insurance for pay cuts after layoffs",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T07:15:00+00:00",
+   "ultima_ora": "2026-12-16T13:15:00+00:00",
    "link": [
     {
-     "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/curva-dei-rendimenti-spread-tra-l-euro-e-i-principali-paesi-nRC_15122026_0740_33255866.html",
-     "fonte": "Borsa Italiana",
+     "titolo": "Hochul's FutureWorks AI report: New York eyes wage insurance for pay cuts after layoffs",
+     "url": "https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -470,7 +1016,7 @@
   {
    "id": "5b7e0250c8d9dcdd",
    "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
-   "punteggio": 0.5,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -491,7 +1037,7 @@
   {
    "id": "74e68e9c1fb461c0",
    "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
-   "punteggio": 0.5,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -512,7 +1058,7 @@
   {
    "id": "91a0b4bf653f8f77",
    "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
-   "punteggio": 0.4,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -533,7 +1079,7 @@
   {
    "id": "70d3dd6acdd645a1",
    "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
-   "punteggio": 0.3,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -554,7 +1100,7 @@
   {
    "id": "2f00f849d7a8e1cb",
    "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
-   "punteggio": 0.1,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -575,7 +1121,7 @@
   {
    "id": "f4380d585ddbb269",
    "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
-   "punteggio": 0.1,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -596,7 +1142,7 @@
   {
    "id": "e29f073f2cfef28b",
    "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
-   "punteggio": 0.1,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -617,7 +1163,7 @@
   {
    "id": "c86b85637f321a71",
    "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
-   "punteggio": 0.1,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -638,7 +1184,7 @@
   {
    "id": "41daa8d1dfb17dd2",
    "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
-   "punteggio": 0.1,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -659,7 +1205,7 @@
   {
    "id": "2b207844753b9b0d",
    "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
-   "punteggio": 0.1,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -678,47 +1224,9 @@
    ]
   },
   {
-   "id": "5d6e977c5b4bff54",
-   "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/14/rocket-lab-nasdaq-rklb-posts-59-revenue-surge-but-investors-face-steep-downside-risk-in-any-market-sell-off/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "004a4f53ce19537b",
-   "titolo": "Maxay tahay sababta Booliska magaalo Maraykanka ka tirsan ay dhamaantood isku casileen?",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Maxay tahay sababta Booliska magaalo Maraykanka ka tirsan ay dhamaantood isku casileen?",
-     "url": "https://www.bbc.com/somali/articles/c6x29wq8wvvxo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b1e49d9f499e1be7",
    "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
-   "punteggio": -0.0,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -739,7 +1247,7 @@
   {
    "id": "2675cf54d9597db5",
    "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
-   "punteggio": -0.0,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -751,515 +1259,6 @@
     {
      "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
      "url": "https://www.prnewswire.com/news-releases/la-plus-grande-edition-jamais-organisee-de-la-semaine-financiere-dabou-dabi-adfw-accueille-plus-de-43-000-participants-et-des-dirigeants-financiers-gerant-plus-de-72-000-milliards-de-dollars-americains-dactifs-302968486.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f89ec9b539f84e2c",
-   "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:20:00+00:00",
-   "link": [
-    {
-     "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
-     "url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f20c35930205639c",
-   "titolo": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-     "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "96492e6e4735755b",
-   "titolo": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
-     "url": "https://www.prnewswire.com/news-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-community-banks-and-credit-unions-302968318.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "edf5e638320fe51a",
-   "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
-     "url": "https://www.iranoilgas.com/news/details.aspx?id=29286&title=Global+oil+market+highlights+in+November+2026+as+reported+by+OPEC+(Report)",
-     "fonte": "iranoilgas.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f193982fadc6bc62",
-   "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
-     "url": "https://blueprint.ng/nigeria-s-oil-production-rises-to-1-522mbpd-beats-opec-quota-again/",
-     "fonte": "blueprint.ng",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "216b7a1b84b36035",
-   "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
-     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-fall-today-december-15-2026-check-city-wise-rates-484087",
-     "fonte": "sakshipost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "eb75a4743715259d",
-   "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
-     "url": "https://www.finanzen.net/nachricht/aktien/robotaxi-strategie-tesla-aktie-legt-zu-werksleiter-in-gruenheide-setzt-auf-autonomes-fahren-00-16117607",
-     "fonte": "finanzen.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "982a132fdf803280",
-   "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
-     "url": "https://www.soldionline.it/notizie/azioni-italia/enel-sp-global-ratings-rating-14-dicembre-2026",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0d05a2d5dc525386",
-   "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
-     "url": "https://www.soldionline.it/notizie/forex-commodities/oro-in-rialzo-cosa-sta-spingendo-il-prezzo-a-3695-dollari",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ffa7aaad426a9b7e",
-   "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
-     "url": "https://www.soldionline.it/notizie/forex-commodities/petrolio-in-rialzo-wti-a-7789-dollari-e-brent-sopra-85",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c5db5cba5f6e930e",
-   "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
-   "punteggio": -0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T22:26:00+00:00",
-   "link": [
-    {
-     "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
-     "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3b748a89e8646a50",
-   "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T22:07:00+00:00",
-   "link": [
-    {
-     "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
-     "url": "https://www.prnewswire.com/news-releases/seia-wins-thinkadvisor-luminaries-award-for-service-innovation-in-advanced-financial-planning-302968440.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f0320c58bc49da34",
-   "titolo": "Safeguard Scientifics Announces Reconstituted Board of Directors and Appointment of Executive Officers",
-   "punteggio": -0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:39:00+00:00",
-   "link": [
-    {
-     "titolo": "Safeguard Scientifics Announces Reconstituted Board of Directors and Appointment of Executive Officers",
-     "url": "https://www.prnewswire.com/news-releases/safeguard-scientifics-announces-reconstituted-board-of-directors-and-appointment-of-executive-officers-302968418.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "68a762fa1e0710d7",
-   "titolo": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
-     "url": "https://www.prnewswire.com/news-releases/growing-coalition-opposes-cpuc-attempt-to-rewrite-wildfire-accountability-standard-shielding-utility-shareholders-at-ratepayers-expense-says-consumer-watchdog-302968412.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "57b059f7aa00d2ae",
-   "titolo": "Fulton Financial Corporation Announces Increased Common Stock Dividend, Preferred Stock Dividend and $200 Million Repurchase Program",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fulton Financial Corporation Announces Increased Common Stock Dividend, Preferred Stock Dividend and $200 Million Repurchase Program",
-     "url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-announces-increased-common-stock-dividend-preferred-stock-dividend-and-200-million-repurchase-program-302968372.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ee016d8a5c6c3f4e",
-   "titolo": "THOR INDUSTRIES ANNOUNCES REGULAR QUARTERLY DIVIDEND",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "THOR INDUSTRIES ANNOUNCES REGULAR QUARTERLY DIVIDEND",
-     "url": "https://www.prnewswire.com/news-releases/thor-industries-announces-regular-quarterly-dividend-302968184.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5372045b7e273ffc",
-   "titolo": "SETTLE FUNDING, LLC TO AUCTION THE PERSONAL PROPERTY OF FARMER'S DEFENSE INC. VIA PUBLIC SALE",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "SETTLE FUNDING, LLC TO AUCTION THE PERSONAL PROPERTY OF FARMER'S DEFENSE INC. VIA PUBLIC SALE",
-     "url": "https://www.prnewswire.com/news-releases/settle-funding-llc-to-auction-the-personal-property-of-farmers-defense-inc-via-public-sale-302968222.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "837f66bdb932d83b",
-   "titolo": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:28:00+00:00",
-   "link": [
-    {
-     "titolo": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
-     "url": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "95a5908a70fb7729",
-   "titolo": "America First Credit Union Opens New Branch in Southwest Las Vegas",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:24:00+00:00",
-   "link": [
-    {
-     "titolo": "America First Credit Union Opens New Branch in Southwest Las Vegas",
-     "url": "https://www.prnewswire.com/news-releases/america-first-credit-union-opens-new-branch-in-southwest-las-vegas-302968404.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "19ef5c86bf417471",
-   "titolo": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock",
-     "url": "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-declares-cash-dividend-on-its-series-i-preferred-stock-302968394.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "356912b9ce56c6bd",
-   "titolo": "Camden National Corporation Increases Quarterly Dividend",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Camden National Corporation Increases Quarterly Dividend",
-     "url": "https://www.prnewswire.com/news-releases/camden-national-corporation-increases-quarterly-dividend-302968093.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c78120c1c041289b",
-   "titolo": "EastGroup Properties Announces 188th Consecutive Quarterly Cash Dividend",
-   "punteggio": -0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "EastGroup Properties Announces 188th Consecutive Quarterly Cash Dividend",
-     "url": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-188th-consecutive-quarterly-cash-dividend-302968345.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c2ae92c311ec5972",
-   "titolo": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-     "url": "https://www.prnewswire.com/news-releases/realty-income-announces-holding-company-reorganization-into-upreit-structure-302968358.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e0252539557dc86b",
-   "titolo": "The Hanover Announces Executive Leadership Appointments to Support Next Phase of Growth and Transformation",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "The Hanover Announces Executive Leadership Appointments to Support Next Phase of Growth and Transformation",
-     "url": "https://www.prnewswire.com/news-releases/the-hanover-announces-executive-leadership-appointments-to-support-next-phase-of-growth-and-transformation-302968387.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b9de4776f1a93bb6",
-   "titolo": "Half of States See Possible Medicaid Shortfall in FY 2027, KFF-HMA Budget Survey Finds",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:28:00+00:00",
-   "link": [
-    {
-     "titolo": "Half of States See Possible Medicaid Shortfall in FY 2027, KFF-HMA Budget Survey Finds",
-     "url": "https://www.prnewswire.com/news-releases/half-of-states-see-possible-medicaid-shortfall-in-fy-2027-kffhma-budget-survey-finds-302968357.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
