@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-15T21:50:17.704811+00:00",
+ "aggiornato": "2026-12-16T03:39:13.189072+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 152,
+ "notizie_considerate": 160,
  "gruppi": [
   {
    "id": "a957349479ad276f",
    "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 10.0,
+   "punteggio": 8.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +25,7 @@
   {
    "id": "6b71e1888cea696d",
    "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-   "punteggio": 9.2,
+   "punteggio": 8.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -65,7 +65,7 @@
   {
    "id": "edb00f97efc9fcb4",
    "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "punteggio": 7.4,
+   "punteggio": 6.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -105,7 +105,7 @@
   {
    "id": "c23d6976f47f75b3",
    "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 6.0,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -122,9 +122,47 @@
    ]
   },
   {
+   "id": "d083ec02f5c3e7fe",
+   "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+     "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "174be4f12c9d8de4",
+   "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
+     "url": "https://econotimes.com/S-P-500-IT-Sector-Enters-Technical-Bear-Market-Nvidia-s-2026-Decline-Exceeds-36-1787176",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c0c1c90c59e0d837",
    "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 5.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -143,7 +181,7 @@
   {
    "id": "51669b7dd94d433c",
    "titolo": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "punteggio": 4.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -162,7 +200,7 @@
   {
    "id": "986a8ed4579c5aba",
    "titolo": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-   "punteggio": 4.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -181,7 +219,7 @@
   {
    "id": "370feb94154c72d2",
    "titolo": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-   "punteggio": 4.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -198,9 +236,44 @@
    ]
   },
   {
+   "id": "9a8bc4270e000f08",
+   "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+   "punteggio": 2.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-831350342.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968569.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f762403141fb07c1",
    "titolo": "Broadcom (NASDAQ: AVGO) Posts 97% Revenue Surge While Tesla (NASDAQ: TSLA), Nvidia (NASDAQ: NVDA), GameStop (NYSE: GME), And Lululemon (NASDAQ: LULU) Face Painful Setbacks",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -219,7 +292,7 @@
   {
    "id": "42d0a684456dc0b3",
    "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
-   "punteggio": 2.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -238,7 +311,7 @@
   {
    "id": "65577776ab52a6b0",
    "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
-   "punteggio": 2.1,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -257,7 +330,7 @@
   {
    "id": "b78b861f2b043255",
    "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
-   "punteggio": 2.1,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -276,7 +349,7 @@
   {
    "id": "b7232a9f697adf3c",
    "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
-   "punteggio": 2.1,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,9 +366,156 @@
    ]
   },
   {
+   "id": "5b7e0250c8d9dcdd",
+   "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T01:52:00+00:00",
+   "link": [
+    {
+     "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
+     "url": "https://www.prnewswire.com/news-releases/moodys-upgrades-first-horizon-to-baa2-from-baa3-outlook-stable-long-term-issuer-rating-302968588.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "74e68e9c1fb461c0",
+   "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T01:51:00+00:00",
+   "link": [
+    {
+     "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
+     "url": "https://www.prnewswire.com/news-releases/evon-medics-reports-improved-dementia-severity-scores-with-home-based-coat-treatment-302968584.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "91a0b4bf653f8f77",
+   "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
+     "url": "https://www.prnewswire.com/news-releases/designrush-features-coingeek-on-the-risks-of-third-party-stock-tokenization-302967456.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "70d3dd6acdd645a1",
+   "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T01:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
+     "url": "https://www.prnewswire.com/news-releases/mettle-capital-launches-with-a-335-million-inaugural-fund-to-back-indias-most-ambitious-founders-302968186.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2f00f849d7a8e1cb",
+   "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T00:03:00+00:00",
+   "link": [
+    {
+     "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
+     "url": "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f4380d585ddbb269",
+   "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:56:00+00:00",
+   "link": [
+    {
+     "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
+     "url": "https://www.prnewswire.com/news-releases/phemex-feiert-sein-siebenjahriges-jubilaum-mit-vorbereitungen-fur-postquantene-sicherheit-302968511.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e29f073f2cfef28b",
+   "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:55:00+00:00",
+   "link": [
+    {
+     "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
+     "url": "https://www.prnewswire.com/news-releases/phemex-celebre-son-7e-anniversaire-dans-le-cadre-des-preparatifs-en-matiere-de-securite-post-quantique-302968510.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "5d6e977c5b4bff54",
    "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-   "punteggio": 1.4,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -312,9 +532,156 @@
    ]
   },
   {
+   "id": "c86b85637f321a71",
+   "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:51:00+00:00",
+   "link": [
+    {
+     "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
+     "url": "https://www.prnewswire.com/news-releases/cognizant-fuhrt-ki-gestutzte-hypothekenplattform-fur-europaische-finanzinstitute-ein-302968509.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "41daa8d1dfb17dd2",
+   "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:49:00+00:00",
+   "link": [
+    {
+     "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
+     "url": "https://www.prnewswire.com/news-releases/cognizant-lance-un-service-de-gestion-de-prets-hypothecaires-basee-sur-lia-pour-les-institutions-financieres-europeennes-302968507.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2b207844753b9b0d",
+   "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:45:00+00:00",
+   "link": [
+    {
+     "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
+     "url": "https://www.prnewswire.com/news-releases/home-bancorp-announces-new-share-repurchase-plan-302968505.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b1e49d9f499e1be7",
+   "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:23:00+00:00",
+   "link": [
+    {
+     "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
+     "url": "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-releases-new-interior-renderings-and-announces-immersive-sales-gallery-opening-in-late-january-302968484.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2675cf54d9597db5",
+   "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:23:00+00:00",
+   "link": [
+    {
+     "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
+     "url": "https://www.prnewswire.com/news-releases/la-plus-grande-edition-jamais-organisee-de-la-semaine-financiere-dabou-dabi-adfw-accueille-plus-de-43-000-participants-et-des-dirigeants-financiers-gerant-plus-de-72-000-milliards-de-dollars-americains-dactifs-302968486.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f89ec9b539f84e2c",
+   "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:20:00+00:00",
+   "link": [
+    {
+     "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
+     "url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "96492e6e4735755b",
+   "titolo": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T23:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
+     "url": "https://www.prnewswire.com/news-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-community-banks-and-credit-unions-302968318.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "edf5e638320fe51a",
    "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
-   "punteggio": 1.2,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -331,9 +698,30 @@
    ]
   },
   {
+   "id": "c5db5cba5f6e930e",
+   "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
+   "punteggio": -0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T22:26:00+00:00",
+   "link": [
+    {
+     "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
+     "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f193982fadc6bc62",
    "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -352,7 +740,7 @@
   {
    "id": "216b7a1b84b36035",
    "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -371,7 +759,7 @@
   {
    "id": "eb75a4743715259d",
    "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -390,7 +778,7 @@
   {
    "id": "982a132fdf803280",
    "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -409,7 +797,7 @@
   {
    "id": "0d05a2d5dc525386",
    "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -428,7 +816,7 @@
   {
    "id": "ffa7aaad426a9b7e",
    "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
-   "punteggio": 1.2,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -445,9 +833,30 @@
    ]
   },
   {
+   "id": "3b748a89e8646a50",
+   "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T22:07:00+00:00",
+   "link": [
+    {
+     "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
+     "url": "https://www.prnewswire.com/news-releases/seia-wins-thinkadvisor-luminaries-award-for-service-innovation-in-advanced-financial-planning-302968440.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f0320c58bc49da34",
    "titolo": "Safeguard Scientifics Announces Reconstituted Board of Directors and Appointment of Executive Officers",
-   "punteggio": 1.0,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -468,7 +877,7 @@
   {
    "id": "68a762fa1e0710d7",
    "titolo": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
-   "punteggio": 0.9,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -489,7 +898,7 @@
   {
    "id": "57b059f7aa00d2ae",
    "titolo": "Fulton Financial Corporation Announces Increased Common Stock Dividend, Preferred Stock Dividend and $200 Million Repurchase Program",
-   "punteggio": 0.9,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -508,30 +917,9 @@
    ]
   },
   {
-   "id": "53cc19d1eabf74b6",
-   "titolo": "NEUBERGER MUNICIPAL FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "NEUBERGER MUNICIPAL FUND ANNOUNCES MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-municipal-fund-announces-monthly-distribution-302968288.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "ee016d8a5c6c3f4e",
    "titolo": "THOR INDUSTRIES ANNOUNCES REGULAR QUARTERLY DIVIDEND",
-   "punteggio": 0.9,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -552,7 +940,7 @@
   {
    "id": "5372045b7e273ffc",
    "titolo": "SETTLE FUNDING, LLC TO AUCTION THE PERSONAL PROPERTY OF FARMER'S DEFENSE INC. VIA PUBLIC SALE",
-   "punteggio": 0.9,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -573,7 +961,7 @@
   {
    "id": "837f66bdb932d83b",
    "titolo": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
-   "punteggio": 0.9,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -594,7 +982,7 @@
   {
    "id": "95a5908a70fb7729",
    "titolo": "America First Credit Union Opens New Branch in Southwest Las Vegas",
-   "punteggio": 0.9,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -615,7 +1003,7 @@
   {
    "id": "19ef5c86bf417471",
    "titolo": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock",
-   "punteggio": 0.9,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -636,7 +1024,7 @@
   {
    "id": "356912b9ce56c6bd",
    "titolo": "Camden National Corporation Increases Quarterly Dividend",
-   "punteggio": 0.9,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -657,7 +1045,7 @@
   {
    "id": "c78120c1c041289b",
    "titolo": "EastGroup Properties Announces 188th Consecutive Quarterly Cash Dividend",
-   "punteggio": 0.9,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -678,7 +1066,7 @@
   {
    "id": "c2ae92c311ec5972",
    "titolo": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-   "punteggio": 0.8,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -699,7 +1087,7 @@
   {
    "id": "e0252539557dc86b",
    "titolo": "The Hanover Announces Executive Leadership Appointments to Support Next Phase of Growth and Transformation",
-   "punteggio": 0.8,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -720,7 +1108,7 @@
   {
    "id": "b9de4776f1a93bb6",
    "titolo": "Half of States See Possible Medicaid Shortfall in FY 2027, KFF-HMA Budget Survey Finds",
-   "punteggio": 0.7,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -741,7 +1129,7 @@
   {
    "id": "7b6e270981842d1e",
    "titolo": "NatGold Digital lance le trading de NATG sur Uniswap",
-   "punteggio": 0.7,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -762,7 +1150,7 @@
   {
    "id": "8ee01357c6022cef",
    "titolo": "Real Estate Expert Kristin Bramer Shows Sellers Why Decluttering and Small Repairs Come First",
-   "punteggio": 0.7,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -783,7 +1171,7 @@
   {
    "id": "627ff460c210c2c0",
    "titolo": "Bluerock Homes Trust (BHM) Announces Fourth Quarter Dividends on Common Stock",
-   "punteggio": 0.6,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -804,7 +1192,7 @@
   {
    "id": "e5553e256b880be7",
    "titolo": "A&S Construction of Louisville, Inc. Earns TimberTech Platinum Status, Joining Its TrexPro Platinum Standing",
-   "punteggio": 0.6,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -825,7 +1213,7 @@
   {
    "id": "4579cd69bc42dfa9",
    "titolo": "Rabobank et Cognizant concluent un partenariat stratégique pour simplifier et accélérer les demandes et la gestion des prêts hypothécaires",
-   "punteggio": 0.6,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -846,7 +1234,7 @@
   {
    "id": "510cdbcfd092e96d",
    "titolo": "Mission Bank Adds Former Bakersfield Condors President Matt Riley to Team as Marketing and Business Development Officer",
-   "punteggio": 0.6,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -867,7 +1255,7 @@
   {
    "id": "e6c3f0d3ccace881",
    "titolo": "Gold Rates Today, December 15: Will Gold Give You Any Returns in Future? Check 24K, 22K and 18K Gold Prices in Delhi, Mumbai, Chennai and Bengaluru",
-   "punteggio": 0.5,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -880,366 +1268,6 @@
      "fonte": "jagranjosh.com",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0e3719ad6972aad5",
-   "titolo": "Borsa Italiana, il commento della seduta del 15 dicembre 2026",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa Italiana, il commento della seduta del 15 dicembre 2026",
-     "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-15-dicembre-2026",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7f5df0671f3230a9",
-   "titolo": "Curva zero coupon: Eurozona - Borsa Italiana",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Curva zero coupon: Eurozona - Borsa Italiana",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/curva-zero-coupon-eurozona-nRC_15122026_0740_35255866.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "767c02605eafc81a",
-   "titolo": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-   "punteggio": 0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-     "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6bb4b32bb2cfa2d2",
-   "titolo": "How to Pronounce Nvidia, According to Nvidia - Business Insider",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "How to Pronounce Nvidia, According to Nvidia - Business Insider",
-     "url": "https://www.businessinsider.com/how-to-pronounce-nvidia-jensen-huang-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "da1a3ac876113ab1",
-   "titolo": "Assegno unico dicembre 2026, quando viene pagato: data e importo",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Assegno unico dicembre 2026, quando viene pagato: data e importo",
-     "url": "https://www.adnkronos.com/economia/assegno-unico-dicembre-2026_1ESAtl1r8wTJplFWUv36N5",
-     "fonte": "Adnkronos",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b6f8229fda5e9cae",
-   "titolo": "Putin al G20 difende l'aggressione a Kiev. (E Lavrov è escluso dalla foto di gruppo) – il Giornale",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Putin al G20 difende l'aggressione a Kiev. (E Lavrov è escluso dalla foto di gruppo) – il Giornale",
-     "url": "https://www.ilgiornale.it/news/politica-estera/putin-al-g20-difende-laggressione-a-kiev-e-lavrov-e-escluso-dalla-foto-di-gruppo/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ded1842df1f06e39",
-   "titolo": "Redelfi, approvato il piano 2026-2029. Previsti dividendi o buyback dal 2029",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Redelfi, approvato il piano 2026-2029. Previsti dividendi o buyback dal 2029",
-     "url": "https://www.soldionline.it/notizie/azioni-italia/redelfi-approvato-piano-2026-2029-previsti-dividendi-buyback",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5d0921d8fd8dbe3f",
-   "titolo": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
-     "url": "https://www.theguardian.com/books/2026/dec/15/embargo-by-philip-delves-broughton-what-can-we-learn-from-the-70s-oil-shock",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a9989c9463390c0e",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6,109 milioni di token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,5 miliardi di dollari",
-   "punteggio": -2.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T06:14:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6,109 milioni di token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,5 miliardi di dollari",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-109-milioni-di-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-9-5-milia-302967429.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bc8b4e493a668194",
-   "titolo": "/C O R R E C T I O N - Inside Real Estate/",
-   "punteggio": -2.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T03:37:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Inside Real Estate/",
-     "url": "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "45b19d7ccaeda9f0",
-   "titolo": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T07:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
-     "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f73386b565384790",
-   "titolo": "Coda partners with Roblox to expand access to Robux across Southeast Asia",
-   "punteggio": -3.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Coda partners with Roblox to expand access to Robux across Southeast Asia",
-     "url": "https://www.prnewswire.com/news-releases/coda-partners-with-roblox-to-expand-access-to-robux-across-southeast-asia-302967137.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "301d7058531cc1a6",
-   "titolo": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft",
-   "punteggio": -3.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T01:17:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-6-109-millionen-token-erreicht-hat-und-sich-der-gesamtbestand-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-auf-9-5-milliarden-us-doll-302967125.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "20360bc642a181af",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
-   "punteggio": -3.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T01:09:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "00e8cc95f6f65f59",
-   "titolo": "Car Insurance Factors Explained by Insurance Expert Jamie Smith in HelloNation Feature",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T22:41:00+00:00",
-   "link": [
-    {
-     "titolo": "Car Insurance Factors Explained by Insurance Expert Jamie Smith in HelloNation Feature",
-     "url": "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d8d95da179e355f5",
-   "titolo": "GreenPointe celebrates groundbreaking at Treasure Cay",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T22:21:00+00:00",
-   "link": [
-    {
-     "titolo": "GreenPointe celebrates groundbreaking at Treasure Cay",
-     "url": "https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2f5c55d79e3c95a2",
-   "titolo": "Yatra to Sell Controlling Stake to ixigo",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T21:29:00+00:00",
-   "link": [
-    {
-     "titolo": "Yatra to Sell Controlling Stake to ixigo",
-     "url": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c45ea38b8eb994e2",
-   "titolo": "Invesco Mortgage Capital Inc. December 2026 Dividend Announcement and November Financial Update",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-14T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Invesco Mortgage Capital Inc. December 2026 Dividend Announcement and November Financial Update",
-     "url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
