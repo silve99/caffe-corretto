@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-16T15:17:01.602063+00:00",
+ "aggiornato": "2026-12-16T22:44:38.583648+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 258,
+ "notizie_considerate": 268,
  "gruppi": [
   {
    "id": "b64aa035ad9d3bac",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-   "punteggio": 17.0,
+   "punteggio": 15.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 32,
@@ -102,7 +102,7 @@
   {
    "id": "a6ca8a7f0064e816",
    "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
-   "punteggio": 14.6,
+   "punteggio": 13.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -149,7 +149,7 @@
   {
    "id": "1a9f2e3f0bd36db6",
    "titolo": "Why did inflation flatline and what does it mean for interest rates?",
-   "punteggio": 12.0,
+   "punteggio": 10.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -189,7 +189,7 @@
   {
    "id": "2ff7e9949ea5d310",
    "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-   "punteggio": 8.5,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -208,7 +208,7 @@
   {
    "id": "7667a8cc2832ce47",
    "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-   "punteggio": 8.0,
+   "punteggio": 6.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -241,7 +241,7 @@
   {
    "id": "c470bb94e1394fb5",
    "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "punteggio": 7.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +260,7 @@
   {
    "id": "e662cb879d74f9d1",
    "titolo": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "punteggio": 6.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +279,7 @@
   {
    "id": "86bcf5082b5ddc05",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies | Burnham and Highbridge Weekly News",
-   "punteggio": 6.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +298,7 @@
   {
    "id": "7a59b04d973d5135",
    "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
-   "punteggio": 6.6,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +317,7 @@
   {
    "id": "a957349479ad276f",
    "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 6.5,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -334,9 +334,28 @@
    ]
   },
   {
+   "id": "e2a61d5f62e541dc",
+   "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:15:00+00:00",
+   "link": [
+    {
+     "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
+     "url": "http://www.bignewsnetwork.com/news/279508410/european-council-appoints-pablo-hernandez-de-cos-as-next-ecb-president",
+     "fonte": "bignewsnetwork.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0aaba27b8c5fabe2",
    "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
-   "punteggio": 6.0,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,7 +374,7 @@
   {
    "id": "09ee2c8cd4c12e54",
    "titolo": "Telangana rice inflation hits 33.42% in November, CPI data shows",
-   "punteggio": 5.9,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -374,7 +393,7 @@
   {
    "id": "8b974c5e30f277cf",
    "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
-   "punteggio": 5.9,
+   "punteggio": 4.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -400,7 +419,7 @@
   {
    "id": "142ea628ca787d09",
    "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-   "punteggio": 5.7,
+   "punteggio": 4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -419,7 +438,7 @@
   {
    "id": "e8d5dc4877bdc1e6",
    "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
-   "punteggio": 5.5,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -436,9 +455,66 @@
    ]
   },
   {
+   "id": "a60115f584a03d0b",
+   "titolo": "Google urges Quebec's energy regulator to reject proposed data centre rate hike",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Google urges Quebec's energy regulator to reject proposed data centre rate hike",
+     "url": "https://www.stcatharinesstandard.ca/business/google-urges-quebec-s-energy-regulator-to-reject-proposed-data-centre-rate-hike/article_1a091065-7599-515a-8c3d-e4f0acc8a7a1.html",
+     "fonte": "stcatharinesstandard.ca",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6655361bf8d50316",
+   "titolo": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+     "url": "https://www.mining.com/web/gold-price-dips-to-two-week-low-as-dollar-yields-rise-fed-hike-concerns-loom/",
+     "fonte": "mining.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6ee2f573f88ac7d0",
+   "titolo": "Wall Street bounces higher Wednesday; Nasdaq climbs 342 points",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street bounces higher Wednesday; Nasdaq climbs 342 points",
+     "url": "http://www.bignewsnetwork.com/news/279508346/wall-street-bounces-higher-wednesday-nasdaq-climbs-342-points",
+     "fonte": "bignewsnetwork.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "181cc41d2d6233ca",
    "titolo": "Bank Indonesia raises rates again as rupiah hits record low",
-   "punteggio": 5.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,7 +533,7 @@
   {
    "id": "ec70fc59916c8d33",
    "titolo": "Federal Reserve Releases Latest Industrial Production and Capacity Utilization Data",
-   "punteggio": 4.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -476,7 +552,7 @@
   {
    "id": "166b0d7b7b1091fc",
    "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-   "punteggio": 4.8,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -493,9 +569,30 @@
    ]
   },
   {
+   "id": "390228ecdc5a3059",
+   "titolo": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
+   "punteggio": 2.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:29:00+00:00",
+   "link": [
+    {
+     "titolo": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
+     "url": "https://www.prnewswire.com/news-releases/mcrae-industries-inc-reports-earnings-for-the-first-quarter-of-fiscal-2027-302969724.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a6f5e51adbf0593e",
    "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -521,7 +618,7 @@
   {
    "id": "76a0ad8ac139b701",
    "titolo": "Nvidia leads Wall Street higher a day after the Dow lost all of its gain for 2026",
-   "punteggio": 3.9,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -540,7 +637,7 @@
   {
    "id": "e538b02ae18237b7",
    "titolo": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -559,7 +656,7 @@
   {
    "id": "0711a83e7870274e",
    "titolo": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -578,7 +675,7 @@
   {
    "id": "de9c01082c5dc500",
    "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 3.8,
+   "punteggio": 2.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -604,7 +701,7 @@
   {
    "id": "3f6bdd160cec0fc5",
    "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-   "punteggio": 3.7,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -623,7 +720,7 @@
   {
    "id": "95666718bfab9c12",
    "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-   "punteggio": 3.5,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -642,7 +739,7 @@
   {
    "id": "a7e973c2c5293e12",
    "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
-   "punteggio": 3.5,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -659,9 +756,28 @@
    ]
   },
   {
+   "id": "6d433ecec6a1d060",
+   "titolo": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "62804ea05a3a357a",
    "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
-   "punteggio": 2.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -680,7 +796,7 @@
   {
    "id": "8e7cd33bd3ea72ed",
    "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
-   "punteggio": 2.8,
+   "punteggio": 1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -701,7 +817,7 @@
   {
    "id": "49b298b7271fa7d1",
    "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-   "punteggio": 2.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -720,7 +836,7 @@
   {
    "id": "c23d6976f47f75b3",
    "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 2.5,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -737,9 +853,408 @@
    ]
   },
   {
+   "id": "3d7892ba8f9ce950",
+   "titolo": "LV Petroleum Surpasses 250 Restaurant Operations, Accelerating National Expansion with New Bojangles, Sbarro and Starbucks Locations",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T22:20:00+00:00",
+   "link": [
+    {
+     "titolo": "LV Petroleum Surpasses 250 Restaurant Operations, Accelerating National Expansion with New Bojangles, Sbarro and Starbucks Locations",
+     "url": "https://www.prnewswire.com/news-releases/lv-petroleum-surpasses-250-restaurant-operations-accelerating-national-expansion-with-new-bojangles-sbarro-and-starbucks-locations-302969895.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9051d8b1b9b3d4ad",
+   "titolo": "Keesler Federal's Susan Song Named The Financial Brand's 2026 Growth Marketing Executive of the Year, CMO Category",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:54:00+00:00",
+   "link": [
+    {
+     "titolo": "Keesler Federal's Susan Song Named The Financial Brand's 2026 Growth Marketing Executive of the Year, CMO Category",
+     "url": "https://www.prnewswire.com/news-releases/keesler-federals-susan-song-named-the-financial-brands-2026-growth-marketing-executive-of-the-year-cmo-category-302969885.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "fa46af29ed9a6bdf",
+   "titolo": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES",
+     "url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-appoints-executives-to-chief-operating-officer-chief-risk-officer-roles-302969821.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "00068c58ed1c060b",
+   "titolo": "Lennar Reports Fourth Quarter and Fiscal 2026 Results",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Lennar Reports Fourth Quarter and Fiscal 2026 Results",
+     "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "759a0fc8da66a47b",
+   "titolo": "Ralph A. LaRossa appointed to Truist Board of Directors",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Ralph A. LaRossa appointed to Truist Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/ralph-a-larossa-appointed-to-truist-board-of-directors-302969861.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b47cc402532fdc1b",
+   "titolo": "Globe Life Inc. Announces CEO Transition and Retirement of Frank M. Svoboda",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Globe Life Inc. Announces CEO Transition and Retirement of Frank M. Svoboda",
+     "url": "https://www.prnewswire.com/news-releases/globe-life-inc-announces-ceo-transition-and-retirement-of-frank-m-svoboda-302969867.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ed5d639f8c22747a",
+   "titolo": "Junction Appoints Luke Walker as Chief Financial Officer",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:25:00+00:00",
+   "link": [
+    {
+     "titolo": "Junction Appoints Luke Walker as Chief Financial Officer",
+     "url": "https://www.prnewswire.com/news-releases/junction-appoints-luke-walker-as-chief-financial-officer-302969869.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c0d600666198023e",
+   "titolo": "Bank of America Declares Preferred Stock Dividends Payable in January and February 2027",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bank of America Declares Preferred Stock Dividends Payable in January and February 2027",
+     "url": "https://www.prnewswire.com/news-releases/bank-of-america-declares-preferred-stock-dividends-payable-in-january-and-february-2027-302969781.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "743d33373e70b13a",
+   "titolo": "Allison Completes Partial Redemption of 4.750% Senior Notes due 2027",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Allison Completes Partial Redemption of 4.750% Senior Notes due 2027",
+     "url": "https://www.prnewswire.com/news-releases/allison-completes-partial-redemption-of-4-750-senior-notes-due-2027--302969487.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "a638acddc8eefab1",
+   "titolo": "AAR to announce second quarter fiscal year 2027 results on January 6, 2027",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "AAR to announce second quarter fiscal year 2027 results on January 6, 2027",
+     "url": "https://www.prnewswire.com/news-releases/aar-to-announce-second-quarter-fiscal-year-2027-results-on-january-6-2027-302968316.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "83ea8e623d8a298e",
+   "titolo": "Happen, Inc. Appoints Jag Duggal to Board of Directors",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Happen, Inc. Appoints Jag Duggal to Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/happen-inc-appoints-jag-duggal-to-board-of-directors-302969827.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ba37beb2a2bfd33b",
+   "titolo": "The Banker recognizes Banorte, led by Carlos Hank Gonzalez, as Bank of the Year in Mexico for its innovation and financial inclusion",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:41:00+00:00",
+   "link": [
+    {
+     "titolo": "The Banker recognizes Banorte, led by Carlos Hank Gonzalez, as Bank of the Year in Mexico for its innovation and financial inclusion",
+     "url": "https://www.prnewswire.com/news-releases/the-banker-recognizes-banorte-led-by-carlos-hank-gonzalez-as-bank-of-the-year-in-mexico-for-its-innovation-and-financial-inclusion-302969837.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9981d27401911553",
+   "titolo": "Collage sécurisé, décollement ciblé : tesa et TRUMPF associent leur expertise en matière d'adhésifs et de lasers pour les batteries de véhicules électriques (VE)",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:12:00+00:00",
+   "link": [
+    {
+     "titolo": "Collage sécurisé, décollement ciblé : tesa et TRUMPF associent leur expertise en matière d'adhésifs et de lasers pour les batteries de véhicules électriques (VE)",
+     "url": "https://www.prnewswire.com/news-releases/collage-securise-decollement-cible--tesa-et-trumpf-associent-leur-expertise-en-matiere-dadhesifs-et-de-lasers-pour-les-batteries-de-vehicules-electriques-ve-302969811.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0c5146e05efee697",
+   "titolo": "Vanguard Claims Administration Partners with Latitude Subrogation Services to Help Clients Recover More",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:07:00+00:00",
+   "link": [
+    {
+     "titolo": "Vanguard Claims Administration Partners with Latitude Subrogation Services to Help Clients Recover More",
+     "url": "https://www.prnewswire.com/news-releases/vanguard-claims-administration-partners-with-latitude-subrogation-services-to-help-clients-recover-more-302969799.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "590bd38b5f650835",
+   "titolo": "Alliv Introduces a New Era of Intelligent Property and Community Management",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:07:00+00:00",
+   "link": [
+    {
+     "titolo": "Alliv Introduces a New Era of Intelligent Property and Community Management",
+     "url": "https://www.prnewswire.com/news-releases/alliv-introduces-a-new-era-of-intelligent-property-and-community-management-302969801.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "df69ef866787b240",
+   "titolo": "La fintech philippine GCash et la blockchain Sui s'associent pour proposer des transferts quasi instantanés vers les Philippines, sans frais de gaz",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:06:00+00:00",
+   "link": [
+    {
+     "titolo": "La fintech philippine GCash et la blockchain Sui s'associent pour proposer des transferts quasi instantanés vers les Philippines, sans frais de gaz",
+     "url": "https://www.prnewswire.com/news-releases/la-fintech-philippine-gcash-et-la-blockchain-sui-sassocient-pour-proposer-des-transferts-quasi-instantanes-vers-les-philippines-sans-frais-de-gaz-302969798.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d157ef43d62a994a",
+   "titolo": "Cirrus Social Club Holiday Event Raises $30,000 for Beleaguered Colfax Businesses Affected by Bus Rapid Transit Construction",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T20:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Cirrus Social Club Holiday Event Raises $30,000 for Beleaguered Colfax Businesses Affected by Bus Rapid Transit Construction",
+     "url": "https://www.prnewswire.com/news-releases/cirrus-social-club-holiday-event-raises-30-000-for-beleaguered-colfax-businesses-affected-by-bus-rapid-transit-construction-302969755.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "1231319c5722ed8c",
+   "titolo": "La fintech filipina GCash y la blockchain Sui se asocian",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T19:54:00+00:00",
+   "link": [
+    {
+     "titolo": "La fintech filipina GCash y la blockchain Sui se asocian",
+     "url": "https://www.prnewswire.com/news-releases/la-fintech-filipina-gcash-y-la-blockchain-sui-se-asocian-302969782.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "67cf55c4b4f8868e",
+   "titolo": "Spicewood Ventures Announces Successful Exit of Foxtrot Professional Services to Washington Harbour Partners",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T19:44:00+00:00",
+   "link": [
+    {
+     "titolo": "Spicewood Ventures Announces Successful Exit of Foxtrot Professional Services to Washington Harbour Partners",
+     "url": "https://www.prnewswire.com/news-releases/spicewood-ventures-announces-successful-exit-of-foxtrot-professional-services-to-washington-harbour-partners-302969557.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "d083ec02f5c3e7fe",
    "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-   "punteggio": 1.7,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -758,7 +1273,7 @@
   {
    "id": "174be4f12c9d8de4",
    "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-   "punteggio": 1.7,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -777,7 +1292,7 @@
   {
    "id": "8028c8f046e198b3",
    "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
-   "punteggio": 1.6,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -796,7 +1311,7 @@
   {
    "id": "3ebff25bc4d74528",
    "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
-   "punteggio": 1.6,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -815,7 +1330,7 @@
   {
    "id": "c0c1c90c59e0d837",
    "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 1.5,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -826,541 +1341,6 @@
      "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
      "url": "https://www.rttnews.com/story.aspx?Id=3723464",
      "fonte": "rttnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "aa13659e51e9d357",
-   "titolo": "Meta launches changes for teens in US following $18bn settlement",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Meta launches changes for teens in US following $18bn settlement",
-     "url": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7dc7d79065d7bbb8",
-   "titolo": "Functional Unemployment Remained Stable in November, Says Ludwig Institute",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:12:00+00:00",
-   "link": [
-    {
-     "titolo": "Functional Unemployment Remained Stable in November, Says Ludwig Institute",
-     "url": "https://www.prnewswire.com/news-releases/functional-unemployment-remained-stable-in-november-says-ludwig-institute-302969431.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2a88727c3607ce3e",
-   "titolo": "MacPaw's Moonlock 2026 Threat Report Reveals How the Lines Between State-Sponsored Hacking and Cybercrime Are Blurring in the Age of AI",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:12:00+00:00",
-   "link": [
-    {
-     "titolo": "MacPaw's Moonlock 2026 Threat Report Reveals How the Lines Between State-Sponsored Hacking and Cybercrime Are Blurring in the Age of AI",
-     "url": "https://www.prnewswire.com/news-releases/macpaws-moonlock-2026-threat-report-reveals-how-the-lines-between-state-sponsored-hacking-and-cybercrime-are-blurring-in-the-age-of-ai-302969430.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c9b5ffaeba3f47f2",
-   "titolo": "All Wellvana ACOs Earn Shared Savings, Generating $290 Million in Gross Savings for Medicare in 2025",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:08:00+00:00",
-   "link": [
-    {
-     "titolo": "All Wellvana ACOs Earn Shared Savings, Generating $290 Million in Gross Savings for Medicare in 2025",
-     "url": "https://www.prnewswire.com/news-releases/all-wellvana-acos-earn-shared-savings-generating-290-million-in-gross-savings-for-medicare-in-2025-302968499.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "93cf7cc18d3a9c00",
-   "titolo": "ActivTrak Wins 2026 Brandon Hall Group Excellence in Technology Award",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:03:00+00:00",
-   "link": [
-    {
-     "titolo": "ActivTrak Wins 2026 Brandon Hall Group Excellence in Technology Award",
-     "url": "https://www.prnewswire.com/news-releases/activtrak-wins-2026-brandon-hall-group-excellence-in-technology-award-302969420.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "20d2b618c0cc407e",
-   "titolo": "Die Welt erwartet: Accor präsentiert einige seiner bemerkenswertesten Hoteleröffnungen für 2027",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Die Welt erwartet: Accor präsentiert einige seiner bemerkenswertesten Hoteleröffnungen für 2027",
-     "url": "https://www.prnewswire.com/news-releases/die-welt-erwartet-accor-prasentiert-einige-seiner-bemerkenswertesten-hoteleroffnungen-fur-2027-302969139.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "754ab280403fbe72",
-   "titolo": "Jennifer McLachlan returns to Gilsbar as Large Firm Account Executive",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Jennifer McLachlan returns to Gilsbar as Large Firm Account Executive",
-     "url": "https://www.prnewswire.com/news-releases/jennifer-mclachlan-returns-to-gilsbar-as-large-firm-account-executive-302968843.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "891541b2dfe8bbfe",
-   "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
-     "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968324.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
-     "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968347.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "21bbdc325d9159d4",
-   "titolo": "Guardian's Individual Life Contact Center receives JD Power Certification for outstanding customer service for ninth year",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Guardian's Individual Life Contact Center receives JD Power Certification for outstanding customer service for ninth year",
-     "url": "https://www.prnewswire.com/news-releases/guardians-individual-life-contact-center-receives-jd-power-certification-for-outstanding-customer-service-for-ninth-year-302969403.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9bcbcf986940e932",
-   "titolo": "Conduit Security Secures Minority Growth Investment from Growth Street Partners",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Conduit Security Secures Minority Growth Investment from Growth Street Partners",
-     "url": "https://www.prnewswire.com/news-releases/conduit-security-secures-minority-growth-investment-from-growth-street-partners-302966051.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "097abfe1949fec17",
-   "titolo": "Smith & Vinson Law Firm Urges Austin-Area Residents to Make Safety a Priority During Holiday Celebrations",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Smith & Vinson Law Firm Urges Austin-Area Residents to Make Safety a Priority During Holiday Celebrations",
-     "url": "https://www.prnewswire.com/news-releases/smith--vinson-law-firm-urges-austin-area-residents-to-make-safety-a-priority-during-holiday-celebrations-302968373.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c68bd577d5f2984b",
-   "titolo": "Republic Business Credit Welcomes Seven Team Members as It Closes Out 15th Anniversary Year",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Republic Business Credit Welcomes Seven Team Members as It Closes Out 15th Anniversary Year",
-     "url": "https://www.prnewswire.com/news-releases/republic-business-credit-welcomes-seven-team-members-as-it-closes-out-15th-anniversary-year-302968845.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c9612e7303758aa5",
-   "titolo": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
-     "url": "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3766fd594d6e3729",
-   "titolo": "Bluerock Names Robert Speidel and Michael Roman to Bluerock Capital Markets, Growing Firm's National Distribution Team",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Bluerock Names Robert Speidel and Michael Roman to Bluerock Capital Markets, Growing Firm's National Distribution Team",
-     "url": "https://www.prnewswire.com/news-releases/bluerock-names-robert-speidel-and-michael-roman-to-bluerock-capital-markets-growing-firms-national-distribution-team-302968590.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2805c86e76a9fb1a",
-   "titolo": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:33:00+00:00",
-   "link": [
-    {
-     "titolo": "Creative Planning Acquires San Jose-Based Potentia Wealth, Expanding Integrated Wealth Management for Bay Area Families",
-     "url": "https://www.prnewswire.com/news-releases/creative-planning-acquires-san-jose-based-potentia-wealth-expanding-integrated-wealth-management-for-bay-area-families-302969394.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aacb34d3eb6fbe04",
-   "titolo": "Spot Pet Insurance Busts Five Myths About Shelter Pets",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Spot Pet Insurance Busts Five Myths About Shelter Pets",
-     "url": "https://www.prnewswire.com/news-releases/spot-pet-insurance-busts-five-myths-about-shelter-pets-302969373.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7c61fa56d9cd4813",
-   "titolo": "Zone & Co Accelerates Its AI Evolution with Appointment of Billie Miric to Chief Product Officer",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Zone & Co Accelerates Its AI Evolution with Appointment of Billie Miric to Chief Product Officer",
-     "url": "https://www.prnewswire.com/news-releases/zone--co-accelerates-its-ai-evolution-with-appointment-of-billie-miric-to-chief-product-officer-302968832.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ad79c3562b97945d",
-   "titolo": "Miami Condo Sales Rise as Ultra-Luxury Market Breaks Annual Records",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:08:00+00:00",
-   "link": [
-    {
-     "titolo": "Miami Condo Sales Rise as Ultra-Luxury Market Breaks Annual Records",
-     "url": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "434ecb2763c789f5",
-   "titolo": "Accurately estimating wildfire risk",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:06:00+00:00",
-   "link": [
-    {
-     "titolo": "Accurately estimating wildfire risk",
-     "url": "https://www.prnewswire.com/news-releases/accurately-estimating-wildfire-risk-302968653.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "416f5892d93f39f1",
-   "titolo": "Peacock Tariff Consulting Wins 2026 Supply Chainer Award for Tariff Compliance",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:32:00+00:00",
-   "link": [
-    {
-     "titolo": "Peacock Tariff Consulting Wins 2026 Supply Chainer Award for Tariff Compliance",
-     "url": "https://www.prnewswire.com/news-releases/peacock-tariff-consulting-wins-2026-supply-chainer-award-for-tariff-compliance-302968552.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ab9ca6ffd656445d",
-   "titolo": "PARKE BANCORP, INC. ANNOUNCES CASH DIVIDEND",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "PARKE BANCORP, INC. ANNOUNCES CASH DIVIDEND",
-     "url": "https://www.prnewswire.com/news-releases/parke-bancorp-inc-announces-cash-dividend-302968113.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aeacae527ea61c1d",
-   "titolo": "Hyperlink InfoSystem Featured Among the Top 10 FinTech Software Development Companies in 2027",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Hyperlink InfoSystem Featured Among the Top 10 FinTech Software Development Companies in 2027",
-     "url": "https://www.prnewswire.com/news-releases/hyperlink-infosystem-featured-among-the-top-10-fintech-software-development-companies-in-2027-302969239.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d85c60b3bb4d5eb0",
-   "titolo": "Nuveen Closes $541 million CLO Issuance Fund",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nuveen Closes $541 million CLO Issuance Fund",
-     "url": "https://www.prnewswire.com/news-releases/nuveen-closes-541-million-clo-issuance-fund-302968490.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "701e677dd6502e4d",
-   "titolo": "Nearly 7 in 10 Workers Surveyed With Variable Income Paid Credit Card Interest, a Late Fee, an Overdraft Charge or Other Cost Tied to Income Timing",
-   "punteggio": 0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nearly 7 in 10 Workers Surveyed With Variable Income Paid Credit Card Interest, a Late Fee, an Overdraft Charge or Other Cost Tied to Income Timing",
-     "url": "https://www.prnewswire.com/news-releases/nearly-7-in-10-workers-surveyed-with-variable-income-paid-credit-card-interest-a-late-fee-an-overdraft-charge-or-other-cost-tied-to-income-timing-302968689.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e17dc3a3f7b86d20",
-   "titolo": "Current price of silver as of Wednesday, Dec. 16, 2026",
-   "punteggio": 0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Current price of silver as of Wednesday, Dec. 16, 2026",
-     "url": "https://fortune.com/article/current-price-of-silver-12-16-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current price of oil as of Dec. 16, 2026",
-     "url": "https://fortune.com/article/price-of-oil-12-16-2026/",
-     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
