@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-16T03:39:13.189072+00:00",
+ "aggiornato": "2026-12-16T04:18:02.291370+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 160,
+ "notizie_considerate": 166,
  "gruppi": [
   {
    "id": "a957349479ad276f",
    "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 8.9,
+   "punteggio": 8.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +23,28 @@
    ]
   },
   {
+   "id": "142ea628ca787d09",
+   "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
+     "url": "https://www.moneycontrol.com/news/business/commodities/gold-falls-as-sticky-us-inflation-reinforces-rate-hike-outlook-14104916.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6b71e1888cea696d",
    "titolo": "RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research",
-   "punteggio": 8.1,
+   "punteggio": 7.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -63,9 +82,28 @@
    ]
   },
   {
+   "id": "166b0d7b7b1091fc",
+   "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
+     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-oracle-stocks-rally-10-despite-dow-jones-nasdaq-crash-expert-sees-further-upside-heres-why-11797389869582.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "edb00f97efc9fcb4",
    "titolo": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "punteggio": 6.3,
+   "punteggio": 6.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -103,9 +141,54 @@
    ]
   },
   {
+   "id": "de9c01082c5dc500",
+   "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-16-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797271726830.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold and silver price today, December 16: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-16-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14104897.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3f6bdd160cec0fc5",
+   "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
+     "url": "https://www.thehindubusinessline.com/economy/rbi-may-hike-interest-rates-again-as-food-inflation-keeps-indias-retail-prices-above-6/article71820855.ece",
+     "fonte": "thehindubusinessline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c23d6976f47f75b3",
    "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 4.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -124,7 +207,7 @@
   {
    "id": "d083ec02f5c3e7fe",
    "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-   "punteggio": 4.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -143,7 +226,7 @@
   {
    "id": "174be4f12c9d8de4",
    "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-   "punteggio": 4.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -162,7 +245,7 @@
   {
    "id": "c0c1c90c59e0d837",
    "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 3.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -181,7 +264,7 @@
   {
    "id": "51669b7dd94d433c",
    "titolo": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -200,7 +283,7 @@
   {
    "id": "986a8ed4579c5aba",
    "titolo": "The S&P 500 Has Fallen Below 7,000. But Even As Wall Street Cuts Its Forecasts, Banks Still See Double-Digit Gains.",
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -219,7 +302,7 @@
   {
    "id": "370feb94154c72d2",
    "titolo": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -238,7 +321,7 @@
   {
    "id": "9a8bc4270e000f08",
    "titolo": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-   "punteggio": 2.7,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -273,7 +356,7 @@
   {
    "id": "f762403141fb07c1",
    "titolo": "Broadcom (NASDAQ: AVGO) Posts 97% Revenue Surge While Tesla (NASDAQ: TSLA), Nvidia (NASDAQ: NVDA), GameStop (NYSE: GME), And Lululemon (NASDAQ: LULU) Face Painful Setbacks",
-   "punteggio": 1.3,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -292,7 +375,7 @@
   {
    "id": "42d0a684456dc0b3",
    "titolo": "Takto budú vyzerať nové eurá. ECB odhalila podobu eurobankoviek. Čo bude s tými, ktoré máte doma? + foto - Peniaze - Užitočná pravda",
-   "punteggio": 1.0,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -311,7 +394,7 @@
   {
    "id": "65577776ab52a6b0",
    "titolo": "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -330,7 +413,7 @@
   {
    "id": "b78b861f2b043255",
    "titolo": "La BCE va relever ses taux d'intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -349,7 +432,7 @@
   {
    "id": "b7232a9f697adf3c",
    "titolo": "Curva dei rendimenti: spread tra l'euro e i principali Paesi",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -368,7 +451,7 @@
   {
    "id": "5b7e0250c8d9dcdd",
    "titolo": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
-   "punteggio": 0.6,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -389,7 +472,7 @@
   {
    "id": "74e68e9c1fb461c0",
    "titolo": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
-   "punteggio": 0.6,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -410,7 +493,7 @@
   {
    "id": "91a0b4bf653f8f77",
    "titolo": "DesignRush Features CoinGeek on the Risks of Third-Party Stock Tokenization",
-   "punteggio": 0.5,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -431,7 +514,7 @@
   {
    "id": "70d3dd6acdd645a1",
    "titolo": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -452,7 +535,7 @@
   {
    "id": "2f00f849d7a8e1cb",
    "titolo": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -473,7 +556,7 @@
   {
    "id": "f4380d585ddbb269",
    "titolo": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -494,7 +577,7 @@
   {
    "id": "e29f073f2cfef28b",
    "titolo": "Phemex célèbre son 7e anniversaire dans le cadre des préparatifs en matière de sécurité post-quantique",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -513,28 +596,9 @@
    ]
   },
   {
-   "id": "5d6e977c5b4bff54",
-   "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/14/rocket-lab-nasdaq-rklb-posts-59-revenue-surge-but-investors-face-steep-downside-risk-in-any-market-sell-off/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "c86b85637f321a71",
    "titolo": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
-   "punteggio": 0.2,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -555,7 +619,7 @@
   {
    "id": "41daa8d1dfb17dd2",
    "titolo": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
-   "punteggio": 0.2,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -576,7 +640,7 @@
   {
    "id": "2b207844753b9b0d",
    "titolo": "HOME BANCORP ANNOUNCES NEW SHARE REPURCHASE PLAN",
-   "punteggio": 0.2,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -595,9 +659,28 @@
    ]
   },
   {
+   "id": "5d6e977c5b4bff54",
+   "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
+   "punteggio": 0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-15T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Rocket Lab (NASDAQ: RKLB) Posts 59% Revenue Surge But Investors Face Steep Downside Risk In Any Market Sell-Off",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/14/rocket-lab-nasdaq-rklb-posts-59-revenue-surge-but-investors-face-steep-downside-risk-in-any-market-sell-off/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b1e49d9f499e1be7",
    "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
-   "punteggio": 0.1,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -618,7 +701,7 @@
   {
    "id": "2675cf54d9597db5",
    "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
-   "punteggio": 0.1,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -639,7 +722,7 @@
   {
    "id": "f89ec9b539f84e2c",
    "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
-   "punteggio": 0.1,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -658,9 +741,28 @@
    ]
   },
   {
+   "id": "f20c35930205639c",
+   "titolo": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+     "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "96492e6e4735755b",
    "titolo": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -681,7 +783,7 @@
   {
    "id": "edf5e638320fe51a",
    "titolo": "Global oil market highlights in November 2026 as reported by OPEC (Report)",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -698,30 +800,9 @@
    ]
   },
   {
-   "id": "c5db5cba5f6e930e",
-   "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T22:26:00+00:00",
-   "link": [
-    {
-     "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
-     "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "f193982fadc6bc62",
    "titolo": "Nigeria â€™s oil production rises to 1.522mbpd, beats OPEC quota again - Blueprint Newspapers Limited",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -740,7 +821,7 @@
   {
    "id": "216b7a1b84b36035",
    "titolo": "Gold and Silver Prices Fall Today, December 15, 2026: Check City-Wise Rates",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -759,7 +840,7 @@
   {
    "id": "eb75a4743715259d",
    "titolo": "NASDAQ-Titel Tesla-Aktie springt an: Grünheide-Werksleiter sieht Zukunft im autonomen Fahren",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -778,7 +859,7 @@
   {
    "id": "982a132fdf803280",
    "titolo": "Enel, S&P Global Ratings alza il rating - SoldiOnline.it",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -797,7 +878,7 @@
   {
    "id": "0d05a2d5dc525386",
    "titolo": "Oro in rialzo: cosa sta spingendo il prezzo a 3.695 dollari",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -816,7 +897,7 @@
   {
    "id": "ffa7aaad426a9b7e",
    "titolo": "Petrolio in rialzo: Wti a 77,89 dollari e Brent sopra 85",
-   "punteggio": 0.0,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -833,9 +914,30 @@
    ]
   },
   {
+   "id": "c5db5cba5f6e930e",
+   "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-15T22:26:00+00:00",
+   "link": [
+    {
+     "titolo": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
+     "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "3b748a89e8646a50",
    "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
-   "punteggio": -0.1,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -856,7 +958,7 @@
   {
    "id": "f0320c58bc49da34",
    "titolo": "Safeguard Scientifics Announces Reconstituted Board of Directors and Appointment of Executive Officers",
-   "punteggio": -0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -877,7 +979,7 @@
   {
    "id": "68a762fa1e0710d7",
    "titolo": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
-   "punteggio": -0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -898,7 +1000,7 @@
   {
    "id": "57b059f7aa00d2ae",
    "titolo": "Fulton Financial Corporation Announces Increased Common Stock Dividend, Preferred Stock Dividend and $200 Million Repurchase Program",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -919,7 +1021,7 @@
   {
    "id": "ee016d8a5c6c3f4e",
    "titolo": "THOR INDUSTRIES ANNOUNCES REGULAR QUARTERLY DIVIDEND",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -940,7 +1042,7 @@
   {
    "id": "5372045b7e273ffc",
    "titolo": "SETTLE FUNDING, LLC TO AUCTION THE PERSONAL PROPERTY OF FARMER'S DEFENSE INC. VIA PUBLIC SALE",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -961,7 +1063,7 @@
   {
    "id": "837f66bdb932d83b",
    "titolo": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -982,7 +1084,7 @@
   {
    "id": "95a5908a70fb7729",
    "titolo": "America First Credit Union Opens New Branch in Southwest Las Vegas",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1003,7 +1105,7 @@
   {
    "id": "19ef5c86bf417471",
    "titolo": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1024,7 +1126,7 @@
   {
    "id": "356912b9ce56c6bd",
    "titolo": "Camden National Corporation Increases Quarterly Dividend",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1045,7 +1147,7 @@
   {
    "id": "c78120c1c041289b",
    "titolo": "EastGroup Properties Announces 188th Consecutive Quarterly Cash Dividend",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1066,7 +1168,7 @@
   {
    "id": "c2ae92c311ec5972",
    "titolo": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1087,7 +1189,7 @@
   {
    "id": "e0252539557dc86b",
    "titolo": "The Hanover Announces Executive Leadership Appointments to Support Next Phase of Growth and Transformation",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1108,7 +1210,7 @@
   {
    "id": "b9de4776f1a93bb6",
    "titolo": "Half of States See Possible Medicaid Shortfall in FY 2027, KFF-HMA Budget Survey Finds",
-   "punteggio": -0.4,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1129,7 +1231,7 @@
   {
    "id": "7b6e270981842d1e",
    "titolo": "NatGold Digital lance le trading de NATG sur Uniswap",
-   "punteggio": -0.4,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1150,7 +1252,7 @@
   {
    "id": "8ee01357c6022cef",
    "titolo": "Real Estate Expert Kristin Bramer Shows Sellers Why Decluttering and Small Repairs Come First",
-   "punteggio": -0.4,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1165,109 +1267,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "627ff460c210c2c0",
-   "titolo": "Bluerock Homes Trust (BHM) Announces Fourth Quarter Dividends on Common Stock",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Bluerock Homes Trust (BHM) Announces Fourth Quarter Dividends on Common Stock",
-     "url": "https://www.prnewswire.com/news-releases/bluerock-homes-trust-bhm-announces-fourth-quarter-dividends-on-common-stock-302968086.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e5553e256b880be7",
-   "titolo": "A&S Construction of Louisville, Inc. Earns TimberTech Platinum Status, Joining Its TrexPro Platinum Standing",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:03:00+00:00",
-   "link": [
-    {
-     "titolo": "A&S Construction of Louisville, Inc. Earns TimberTech Platinum Status, Joining Its TrexPro Platinum Standing",
-     "url": "https://www.prnewswire.com/news-releases/as-construction-of-louisville-inc-earns-timbertech-platinum-status-joining-its-trexpro-platinum-standing-302968322.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4579cd69bc42dfa9",
-   "titolo": "Rabobank et Cognizant concluent un partenariat stratégique pour simplifier et accélérer les demandes et la gestion des prêts hypothécaires",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:02:00+00:00",
-   "link": [
-    {
-     "titolo": "Rabobank et Cognizant concluent un partenariat stratégique pour simplifier et accélérer les demandes et la gestion des prêts hypothécaires",
-     "url": "https://www.prnewswire.com/news-releases/rabobank-et-cognizant-concluent-un-partenariat-strategique-pour-simplifier-et-accelerer-les-demandes-et-la-gestion-des-prets-hypothecaires-302968319.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "510cdbcfd092e96d",
-   "titolo": "Mission Bank Adds Former Bakersfield Condors President Matt Riley to Team as Marketing and Business Development Officer",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Mission Bank Adds Former Bakersfield Condors President Matt Riley to Team as Marketing and Business Development Officer",
-     "url": "https://www.prnewswire.com/news-releases/mission-bank-adds-former-bakersfield-condors-president-matt-riley-to-team-as-marketing-and-business-development-officer-302967506.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e6c3f0d3ccace881",
-   "titolo": "Gold Rates Today, December 15: Will Gold Give You Any Returns in Future? Check 24K, 22K and 18K Gold Prices in Delhi, Mumbai, Chennai and Bengaluru",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Rates Today, December 15: Will Gold Give You Any Returns in Future? Check 24K, 22K and 18K Gold Prices in Delhi, Mumbai, Chennai and Bengaluru",
-     "url": "https://www.jagranjosh.com/general-knowledge/gold-rates-today-december-15-will-gold-give-you-any-returns-in-future-check-24k-22k-and-18k-gold-prices-in-delhi-mumbai-chennai-and-bengaluru-1820014815-1",
-     "fonte": "jagranjosh.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
