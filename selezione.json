@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-16T04:18:02.291370+00:00",
+ "aggiornato": "2026-12-16T04:23:30.007455+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 166,
+ "notizie_considerate": 168,
  "gruppi": [
   {
    "id": "a957349479ad276f",
@@ -180,6 +180,25 @@
      "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
      "url": "https://www.thehindubusinessline.com/economy/rbi-may-hike-interest-rates-again-as-food-inflation-keeps-indias-retail-prices-above-6/article71820855.ece",
      "fonte": "thehindubusinessline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "49b298b7271fa7d1",
+   "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
+     "url": "https://maharashtratimes.com/business/share-bazaar/nvidia-stock-crash-50-pc-from-all-time-high-after-jensen-huang-confess-sexual-relationships-with-multiple-foreign-women/articleshow/136775702.cms",
+     "fonte": "maharashtratimes.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -678,9 +697,28 @@
    ]
   },
   {
+   "id": "004a4f53ce19537b",
+   "titolo": "Maxay tahay sababta Booliska magaalo Maraykanka ka tirsan ay dhamaantood isku casileen?",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Maxay tahay sababta Booliska magaalo Maraykanka ka tirsan ay dhamaantood isku casileen?",
+     "url": "https://www.bbc.com/somali/articles/c6x29wq8wvvxo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b1e49d9f499e1be7",
    "titolo": "Roche Bobois St. Pete Tower Releases New Interior Renderings and Announces Immersive Sales Gallery Opening in Late January",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -701,7 +739,7 @@
   {
    "id": "2675cf54d9597db5",
    "titolo": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -722,7 +760,7 @@
   {
    "id": "f89ec9b539f84e2c",
    "titolo": "Cohen & Steers Closed-End Funds Declare Distributions for January, February and March 2027",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -937,7 +975,7 @@
   {
    "id": "3b748a89e8646a50",
    "titolo": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
-   "punteggio": -0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -979,7 +1017,7 @@
   {
    "id": "68a762fa1e0710d7",
    "titolo": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1168,7 +1206,7 @@
   {
    "id": "c2ae92c311ec5972",
    "titolo": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-   "punteggio": -0.4,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1189,7 +1227,7 @@
   {
    "id": "e0252539557dc86b",
    "titolo": "The Hanover Announces Executive Leadership Appointments to Support Next Phase of Growth and Transformation",
-   "punteggio": -0.4,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1222,48 +1260,6 @@
     {
      "titolo": "Half of States See Possible Medicaid Shortfall in FY 2027, KFF-HMA Budget Survey Finds",
      "url": "https://www.prnewswire.com/news-releases/half-of-states-see-possible-medicaid-shortfall-in-fy-2027-kffhma-budget-survey-finds-302968357.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7b6e270981842d1e",
-   "titolo": "NatGold Digital lance le trading de NATG sur Uniswap",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:27:00+00:00",
-   "link": [
-    {
-     "titolo": "NatGold Digital lance le trading de NATG sur Uniswap",
-     "url": "https://www.prnewswire.com/news-releases/natgold-digital-lance-le-trading-de-natg-sur-uniswap-302968356.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8ee01357c6022cef",
-   "titolo": "Real Estate Expert Kristin Bramer Shows Sellers Why Decluttering and Small Repairs Come First",
-   "punteggio": -0.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-15T20:25:00+00:00",
-   "link": [
-    {
-     "titolo": "Real Estate Expert Kristin Bramer Shows Sellers Why Decluttering and Small Repairs Come First",
-     "url": "https://www.prnewswire.com/news-releases/real-estate-expert-kristin-bramer-shows-sellers-why-decluttering-and-small-repairs-come-first-302968353.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null

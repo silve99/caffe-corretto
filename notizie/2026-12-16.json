@@ -32,6 +32,38 @@
   "raccolto": "2026-12-16T04:18:02.291370+00:00"
  },
  {
+  "titolo": "Maxay tahay sababta Booliska magaalo Maraykanka ka tirsan ay dhamaantood isku casileen?",
+  "url": "https://www.bbc.com/somali/articles/c6x29wq8wvvxo",
+  "pubblicato": "2026-12-16T04:15:00+00:00",
+  "fonte": "gdelt:bbc.com",
+  "fonte_nome": "BBC",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": true,
+  "id": "004a4f53ce19537b",
+  "raccolto": "2026-12-16T04:23:30.007455+00:00"
+ },
+ {
+  "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
+  "url": "https://maharashtratimes.com/business/share-bazaar/nvidia-stock-crash-50-pc-from-all-time-high-after-jensen-huang-confess-sexual-relationships-with-multiple-foreign-women/articleshow/136775702.cms",
+  "pubblicato": "2026-12-16T04:15:00+00:00",
+  "fonte": "gdelt:maharashtratimes.com",
+  "fonte_nome": "maharashtratimes.com",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": false,
+  "id": "49b298b7271fa7d1",
+  "raccolto": "2026-12-16T04:23:30.007455+00:00"
+ },
+ {
   "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
   "url": "https://www.moneycontrol.com/news/business/commodities/gold-falls-as-sticky-us-inflation-reinforces-rate-hike-outlook-14104916.html",
   "pubblicato": "2026-12-16T04:00:00+00:00",
