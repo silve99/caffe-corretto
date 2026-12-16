@@ -401,7 +401,8 @@
     {
       "id": "tfr",
       "termine": "TFR",
-      "spiegazione": "Trattamento di fine rapporto: la liquidazione. Ogni anno si accantona circa una mensilità di stipendio, che si riceve a fine lavoro o va in un fondo pensione."
+      "spiegazione": "Trattamento di fine rapporto: la liquidazione. Ogni anno si accantona circa una mensilità di stipendio, che si riceve a fine lavoro o va in un fondo pensione.",
+      "approfondimento": "Il TFR, trattamento di fine rapporto, è una parte dello stipendio che il datore di lavoro privato mette da parte per te ogni anno e ti consegna quando il rapporto finisce. È la vecchia \"liquidazione\".\n\nOgni anno si accantona una somma pari alla retribuzione annua divisa per 13,5: circa una mensilità. Se resta in azienda, il TFR si rivaluta ogni anno dell'1,5% più il 75% dell'[inflazione](/glossario/inflazione/) misurata dall'Istat. In alternativa puoi destinarlo a un [fondo pensione](/glossario/fondo-pensione/), dove viene investito e, al momento della prestazione, tassato in modo agevolato.\n\n**Da sapere.** Per chi è assunto dal 1° luglio 2026 l'adesione al fondo pensione è automatica, salvo rinuncia entro 60 giorni. Chi lascia il TFR in azienda può cambiare idea in seguito; chi lo destina al fondo pensione, di norma, non può tornare indietro. Puoi chiedere un anticipo per spese sanitarie, acquisto della prima casa o altre esigenze previste dalla legge."
     },
     {
       "id": "redditi-diversi",
@@ -418,7 +419,8 @@
     {
       "id": "irs",
       "termine": "IRS (Eurirs)",
-      "spiegazione": "Tasso di riferimento per i mutui a tasso fisso: riflette quanto il mercato si aspetta che costi il denaro negli anni futuri."
+      "spiegazione": "Tasso di riferimento per i mutui a tasso fisso: riflette quanto il mercato si aspetta che costi il denaro negli anni futuri.",
+      "approfondimento": "L'IRS (Interest Rate Swap), in Italia chiamato anche Eurirs, è il tasso a cui le banche si scambiano tra loro un tasso fisso contro uno variabile per una certa durata: 10, 20, 30 anni. Riflette quanto il mercato si aspetta che costerà il denaro in futuro.\n\nÈ il punto di partenza dei mutui a tasso fisso. La banca prende l'IRS della durata del mutuo e aggiunge il suo margine (lo spread): se l'IRS a 20 anni è al 2,5% e lo spread all'1%, il tasso del mutuo sarà intorno al 3,5%. Per i mutui variabili, invece, il riferimento è l'[Euribor](/glossario/euribor/).\n\n**Perché ti riguarda.** L'IRS si muove ogni giorno e dipende soprattutto dalle attese sui [tassi](/glossario/tassi/) della [BCE](/glossario/bce/) negli anni futuri, non dalla decisione di oggi. Per questo può salire o scendere anche quando la BCE resta ferma. Una volta firmato il mutuo fisso, la rata non cambia più."
     },
     {
       "id": "ipo",
@@ -528,12 +530,14 @@
     {
       "id": "alla-pari",
       "termine": "Alla pari",
-      "spiegazione": "Un'obbligazione quota alla pari quando il suo prezzo è 100, cioè uguale al valore che verrà rimborsato alla scadenza."
+      "spiegazione": "Un'obbligazione quota alla pari quando il suo prezzo è 100, cioè uguale al valore che verrà rimborsato alla scadenza.",
+      "approfondimento": "Un'[obbligazione](/glossario/obbligazione/) è alla pari quando il suo prezzo è 100, cioè uguale al [valore nominale](/glossario/valore-nominale/) che verrà rimborsato a [scadenza](/glossario/scadenza/). Per convenzione i prezzi dei bond si indicano in percentuale del nominale: 100 significa che paghi 1.000 euro per 1.000 euro di titolo.\n\nSe il prezzo è sopra 100 si dice sopra la pari, se è sotto 100 sotto la pari. Il prezzo cambia con i tassi di mercato: se i tassi salgono, i titoli già esistenti con [cedola](/glossario/cedola/) più bassa scendono sotto la pari; se i tassi scendono, salgono sopra. Esempio: compri a 95 e a scadenza ricevi 100, guadagnando 5 oltre alle cedole.\n\n**Da sapere.** Chi tiene il titolo fino a scadenza riceve sempre 100, salvo [default](/glossario/default/) dell'emittente. Chi compra sopra la pari, invece, a scadenza registra una perdita sul prezzo, compensata in tutto o in parte dalle cedole: guarda sempre il [rendimento a scadenza](/glossario/rendimento-a-scadenza/)."
     },
     {
       "id": "duration",
       "termine": "Duration",
-      "spiegazione": "Misura, in anni, quanto è sensibile il prezzo di un'obbligazione ai tassi: con duration 5, se i tassi salgono dell'1% il prezzo scende circa del 5%."
+      "spiegazione": "Misura, in anni, quanto è sensibile il prezzo di un'obbligazione ai tassi: con duration 5, se i tassi salgono dell'1% il prezzo scende circa del 5%.",
+      "approfondimento": "La duration misura quanto il prezzo di un'[obbligazione](/glossario/obbligazione/) reagisce ai cambiamenti dei tassi di interesse. Si esprime in anni ed è una specie di durata media ponderata dei flussi che il titolo ti pagherà, tra [cedole](/glossario/cedola/) e rimborso.\n\nLa regola pratica è semplice: con una duration di 5 anni, se i tassi di mercato salgono dell'1% il prezzo scende circa del 5%; se scendono dell'1%, sale circa del 5%. Un [BTP](/glossario/btp/) a 30 anni ha una duration molto più alta di un [BOT](/glossario/bot/) a 12 mesi, quindi oscilla molto di più. Gli [zero coupon](/glossario/zero-coupon/) hanno una duration pari alla loro vita residua.\n\n**Perché ti riguarda.** Se pensi di vendere prima della scadenza, la duration ti dice quanto rischi in caso di rialzo dei tassi. Chi tiene fino a scadenza, invece, recupera il valore nominale. Nei fondi ed ETF obbligazionari la duration media è indicata nella scheda del prodotto."
     },
     {
       "id": "rating",
@@ -550,7 +554,8 @@
     {
       "id": "opec",
       "termine": "OPEC (OPEC+)",
-      "spiegazione": "Organizzazione dei principali paesi esportatori di petrolio. Con alleati come la Russia (OPEC+) decide quanto greggio produrre, influenzando il prezzo."
+      "spiegazione": "Organizzazione dei principali paesi esportatori di petrolio. Con alleati come la Russia (OPEC+) decide quanto greggio produrre, influenzando il prezzo.",
+      "approfondimento": "L'OPEC è l'Organizzazione dei Paesi esportatori di petrolio, nata nel 1960 e con sede a Vienna. Riunisce grandi produttori come Arabia Saudita, Iraq, Emirati Arabi Uniti e Kuwait. Dal 2016 collabora con altri produttori, tra cui la Russia, in un gruppo più ampio chiamato OPEC+.\n\nIl suo strumento principale sono le quote di produzione: i membri decidono insieme quanti barili estrarre al giorno. Se tagliano la produzione, l'offerta cala e il prezzo tende a salire; se la aumentano, tende a scendere. Le riunioni sono seguite dai mercati perché possono muovere il prezzo del greggio in poche ore.\n\n**Perché ti riguarda.** Il prezzo del petrolio arriva nelle bollette, nel pieno di benzina e nell'[inflazione](/glossario/inflazione/), che a sua volta influenza le scelte della [BCE](/glossario/bce/) sui tassi. Una decisione dell'OPEC+ può quindi toccare anche la rata di un mutuo variabile."
     },
     {
       "id": "smart-contract",
@@ -571,7 +576,8 @@
     {
       "id": "staking",
       "termine": "Staking",
-      "spiegazione": "Bloccare criptovalute per aiutare a far funzionare una blockchain proof of stake, in cambio di un premio non garantito."
+      "spiegazione": "Bloccare criptovalute per aiutare a far funzionare una blockchain proof of stake, in cambio di un premio non garantito.",
+      "approfondimento": "Lo staking è il modo in cui funzionano le blockchain [proof of stake](/glossario/proof-of-stake/), come Ethereum. Chi possiede la criptovaluta la blocca per aiutare a convalidare le transazioni e, in cambio, riceve nuove monete come premio.\n\nSi può fare da soli, gestendo un nodo, oppure affidando le monete a un [exchange](/glossario/exchange/) o a un servizio che lo fa per te. Il premio è espresso in percentuale annua, ma non è garantito: cambia con le regole della rete e con quante persone partecipano. Esempio di pura matematica: con un premio del 3% su 1 ether, dopo un anno avresti circa 1,03 ether, che però possono valere meno in euro se il prezzo scende.\n\n**Da sapere.** Le monete in staking possono restare bloccate per un periodo, e chi sbaglia a convalidare rischia di perderne una parte. Se le affidi a un intermediario, sei esposto anche al suo fallimento: in Europa controlla che sia un [CASP](/glossario/casp/) autorizzato. Anche i premi hanno conseguenze fiscali."
     },
     {
       "id": "defi",
@@ -586,7 +592,8 @@
     {
       "id": "bene-rifugio",
       "termine": "Bene rifugio",
-      "spiegazione": "Attività che i risparmiatori cercano nei momenti di paura sui mercati, come l'oro, perché ritenuta capace di conservare valore meglio di altre."
+      "spiegazione": "Attività che i risparmiatori cercano nei momenti di paura sui mercati, come l'oro, perché ritenuta capace di conservare valore meglio di altre.",
+      "approfondimento": "Un bene rifugio è un investimento che molti cercano quando hanno paura: guerre, crisi finanziarie, crolli di Borsa. L'idea è che conservi valore meglio di altri, o addirittura salga, proprio quando tutto il resto scende.\n\nL'esempio classico è l'oro, che nessuna banca centrale può stampare. Altri beni considerati rifugio sono i titoli di Stato tedeschi ([Bund](/glossario/bund/)), quelli americani e alcune valute come il franco svizzero. Nei giorni di panico si vede spesso lo stesso schema: azioni giù, oro e Bund su, perché gli investitori spostano i soldi verso ciò che percepiscono come più sicuro.\n\n**Da sapere.** \"Rifugio\" non vuol dire senza rischio. Anche l'oro ha avuto anni di forti cali e non paga [cedole](/glossario/cedola/) né [dividendi](/glossario/dividendo/). Funziona soprattutto come parte di un portafoglio [diversificato](/glossario/diversificazione/), non come scommessa su una crisi."
     },
     {
       "id": "etc",
@@ -789,7 +796,8 @@
     {
       "id": "esma",
       "termine": "ESMA",
-      "spiegazione": "L'Autorità europea degli strumenti finanziari e dei mercati: vigila sui mercati dell'Unione e, tra l'altro, registra e sorveglia le agenzie di rating."
+      "spiegazione": "L'Autorità europea degli strumenti finanziari e dei mercati: vigila sui mercati dell'Unione e, tra l'altro, registra e sorveglia le agenzie di rating.",
+      "approfondimento": "L'ESMA (European Securities and Markets Authority) è l'autorità che vigila sui mercati finanziari dell'Unione europea. Nata nel 2011 e con sede a Parigi, lavora insieme alle autorità nazionali, come la [Consob](/glossario/consob/) in Italia.\n\nIl suo compito è far applicare le stesse regole in tutti i Paesi dell'Unione. Scrive linee guida tecniche sulle norme europee, come la [MiFID](/glossario/mifid/) e la [MiCA](/glossario/mica/) sulle cripto, raccoglie dati sui mercati e sorveglia direttamente alcuni soggetti, come le agenzie di [rating](/glossario/rating/) registrate nell'Unione. Può anche limitare temporaneamente prodotti molto rischiosi per i piccoli risparmiatori.\n\n**Perché ti riguarda.** Molte tutele che trovi quando investi, come gli avvisi sui prodotti complessi o le regole su chi può venderti strumenti finanziari, nascono da norme europee che l'ESMA aiuta ad applicare. Sul suo sito puoi controllare se un'agenzia di rating è registrata."
     },
     {
       "id": "conflitto-di-interessi",
@@ -1160,6 +1168,72 @@
       "id": "deduzione",
       "termine": "Deduzione",
       "spiegazione": "Somma che si sottrae dal reddito prima di calcolare l'IRPEF: abbassa il reddito tassato, quindi il risparmio dipende dalla propria aliquota."
+    },
+    {
+      "id": "patrimoniale",
+      "termine": "Patrimoniale",
+      "spiegazione": "Imposta calcolata su quello che una persona possiede (case, conti, titoli) e non su quello che guadagna in un anno.",
+      "approfondimento": "Una patrimoniale è una tassa che guarda alla fotografia di quello che hai accumulato: la casa, i risparmi, i titoli nel [conto titoli](/glossario/conto-titoli/). La differenza con l'[IRPEF](/glossario/irpef/) è tutta qui: l'IRPEF colpisce il reddito di un anno, la patrimoniale colpisce il patrimonio, anche se in quell'anno non ti ha fatto guadagnare nulla.\n\nPuò essere ordinaria (si paga ogni anno) o straordinaria (una volta sola, come il prelievo del 6 per mille sui depositi del luglio 1992). Può colpire tutta la ricchezza netta sopra una soglia, come in Norvegia, Spagna e Svizzera, oppure singoli beni. In Italia esistono solo patrimoniali su singoli beni: l'[IMU](/glossario/imu/) sugli immobili, il [bollo](/glossario/bollo/) su conti e investimenti, l'[IVAFE](/glossario/ivafe/) e l'[IVIE](/glossario/ivie/) sui beni all'estero. Per esempio, su 10.000 euro investiti in ETF tenuti in Italia il bollo dello 0,2% vale 20 euro l'anno.\n\n**Da sapere.** Le proposte di patrimoniale sulla ricchezza netta di solito prevedono una soglia di esenzione alta e un'[aliquota](/glossario/aliquota/) che cresce con il patrimonio. Spostare i soldi all'estero non evita le patrimoniali italiane: i beni esteri vanno dichiarati nel [quadro RW](/glossario/quadro-rw/)."
+    },
+    {
+      "id": "aliquota",
+      "termine": "Aliquota",
+      "spiegazione": "La percentuale con cui si calcola un'imposta: con un'aliquota del 26% su 100 euro di guadagno, la tassa è di 26 euro.",
+      "approfondimento": "L'aliquota è la percentuale che trasforma una base (un reddito, un guadagno, un valore) in un'imposta. Se guadagni 1.000 euro da un investimento tassato al 26%, paghi 260 euro e ne tieni 740.\n\nPuò essere fissa o crescere a scaglioni. Le [plusvalenze](/glossario/plusvalenza/) su azioni ed ETF hanno un'aliquota fissa del 26%, quelle sui titoli di Stato come i [BTP](/glossario/btp/) del 12,5%. L'[IRPEF](/glossario/irpef/), invece, ha aliquote che salgono a scaglioni: ogni fascia di reddito ha la sua percentuale, e quella più alta si applica solo alla parte che supera la soglia, non a tutto il reddito.\n\n**Da sapere.** Un errore comune è pensare che passare a uno scaglione superiore faccia pagare di più su tutto il reddito: non è così, cambia solo la parte in più. Le aliquote cambiano con le leggi di bilancio: controlla sempre quelle in vigore nell'anno che ti interessa."
+    },
+    {
+      "id": "progressivita",
+      "termine": "Progressività",
+      "spiegazione": "Principio per cui chi ha di più paga una percentuale più alta: l'aliquota sale man mano che cresce il reddito o il patrimonio.",
+      "approfondimento": "La progressività è l'idea che le tasse debbano pesare di più, in proporzione, su chi ha di più. Non vuol dire solo pagare di più in euro (succede anche con un'[aliquota](/glossario/aliquota/) fissa), ma pagare una percentuale più alta.\n\nIn Italia è scritta nella Costituzione: l'articolo 53 dice che il sistema tributario è informato a criteri di progressività. L'esempio tipico è l'[IRPEF](/glossario/irpef/), divisa in scaglioni: la parte di reddito più bassa ha l'aliquota più bassa, le parti successive aliquote via via più alte. Così, chi guadagna 60.000 euro paga in media una percentuale più alta di chi ne guadagna 20.000.\n\n**Da sapere.** La Corte costituzionale ha chiarito che la progressività riguarda il sistema fiscale nel suo insieme, non ogni singola tassa. Per questo convivono tasse progressive e tasse ad aliquota fissa, come il 26% sui [redditi di capitale](/glossario/redditi-di-capitale/)."
+    },
+    {
+      "id": "imu",
+      "termine": "IMU",
+      "spiegazione": "Imposta municipale propria: la tassa che si paga al Comune sugli immobili posseduti. Sull'abitazione principale non si paga, salvo le case di lusso.",
+      "approfondimento": "L'IMU è la principale tassa sugli immobili in Italia e va ai Comuni. La pagano i proprietari (o chi ha l'usufrutto) di case, negozi, capannoni e terreni, di norma in due rate: acconto a giugno e saldo a dicembre.\n\nSi calcola partendo dalla rendita catastale, rivalutata e moltiplicata per un coefficiente che dipende dal tipo di immobile, e poi applicando l'[aliquota](/glossario/aliquota/) decisa dal Comune. La legge fissa un'aliquota di base dello 0,86%, che i Comuni possono alzare o abbassare entro certi limiti. L'abitazione principale è esente, tranne le case di lusso nelle categorie catastali A/1, A/8 e A/9.\n\n**Perché ti riguarda.** Se erediti o compri una seconda casa, l'IMU diventa un costo fisso ogni anno, anche se la casa è vuota. È una vera [patrimoniale](/glossario/patrimoniale/) su un singolo bene: le aliquote esatte le trovi nella delibera del tuo Comune."
+    },
+    {
+      "id": "imposta-di-successione",
+      "termine": "Imposta di successione",
+      "spiegazione": "Tassa su ciò che si riceve in eredità. Per coniuge e figli è del 4%, solo sulla parte che supera 1 milione di euro per ciascun erede.",
+      "approfondimento": "L'imposta di successione colpisce il patrimonio che passa da chi muore agli eredi: case, conti, titoli. Si paga dopo aver presentato la [dichiarazione di successione](/glossario/dichiarazione-di-successione/) all'Agenzia delle Entrate.\n\nAliquote e franchigie dipendono dalla parentela. Coniuge e parenti in linea retta (figli, genitori) pagano il 4%, ma solo sopra 1 milione di euro ciascuno. Fratelli e sorelle pagano il 6% sopra 100.000 euro. Gli altri parenti il 6% senza franchigia, tutti gli altri l'8%. Un esempio: un figlio che eredita 1,2 milioni paga il 4% su 200.000 euro, cioè 8.000 euro. I [titoli di Stato](/glossario/btp/) e i [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) sono esclusi dal calcolo.\n\n**Da sapere.** Sugli immobili si pagano anche le imposte ipotecaria e catastale, ridotte a cifre fisse se l'erede ha i requisiti prima casa. Per la maggior parte delle famiglie l'imposta di successione è zero grazie alla franchigia, ma la dichiarazione va fatta lo stesso."
+    },
+    {
+      "id": "decreto-legge",
+      "termine": "Decreto-legge",
+      "spiegazione": "Atto con forza di legge che il governo può adottare in casi di urgenza. Vale subito, ma il Parlamento deve convertirlo in legge entro 60 giorni.",
+      "approfondimento": "Il decreto-legge è lo strumento con cui il governo interviene quando c'è fretta. Lo prevede l'articolo 77 della Costituzione: in casi straordinari di necessità e urgenza, il governo approva un testo che entra in vigore subito, appena pubblicato in Gazzetta Ufficiale.\n\nIl Parlamento ha poi 60 giorni per convertirlo in legge, anche con modifiche. Se non lo fa, il decreto perde efficacia fin dall'inizio, come se non fosse mai esistito. In economia lo si usa spesso per misure fiscali o salvataggi: fu un decreto-legge, l'11 luglio 1992, a introdurre il prelievo straordinario del 6 per mille sui depositi bancari e postali, una [patrimoniale](/glossario/patrimoniale/) una tantum.\n\n**Da sapere.** Quando leggi che una tassa è stata introdotta \"per decreto\", controlla se il decreto è stato poi convertito e con quali modifiche: il testo finale può essere diverso da quello iniziale."
+    },
+    {
+      "id": "ocse",
+      "termine": "OCSE",
+      "spiegazione": "Organizzazione per la cooperazione e lo sviluppo economico: riunisce una quarantina di Paesi avanzati, tra cui l'Italia, e studia economia e fisco.",
+      "approfondimento": "L'OCSE (in inglese OECD) è un'organizzazione internazionale con sede a Parigi, nata nel 1961. Ne fanno parte una quarantina di Paesi, soprattutto economie avanzate di Europa, America e Asia, tra cui l'Italia.\n\nNon fa leggi, ma produce studi, statistiche e raccomandazioni che i governi usano come riferimento. Per esempio confronta il peso delle tasse nei vari Paesi, pubblica previsioni sul [PIL](/glossario/pil/) e ha guidato accordi sul fisco internazionale, come lo [scambio automatico di informazioni](/glossario/scambio-automatico-informazioni/) sui conti esteri e l'imposta minima globale sulle grandi multinazionali.\n\n**Perché ti riguarda.** Molte regole che senti in Italia nascono da lavori dell'OCSE. Quando una notizia cita un suo rapporto, ricorda che è un'analisi autorevole, non una legge: decide sempre il Parlamento di ciascun Paese."
+    },
+    {
+      "id": "gettito",
+      "termine": "Gettito",
+      "spiegazione": "Quanto incassa lo Stato da un'imposta in un certo periodo, di solito in un anno.",
+      "approfondimento": "Il gettito è l'incasso di una tassa. Quando si legge che l'IMU vale circa 20 miliardi l'anno, si parla del suo gettito: la somma di tutto quello che pagano i contribuenti.\n\nPrevedere il gettito di una tassa nuova non è facile. Dipende da quanti la pagheranno, da quanto vale la base su cui si calcola e da come cambieranno i comportamenti. Se un'[aliquota](/glossario/aliquota/) sale molto, qualcuno può spostare i soldi, cambiare investimento o evadere: così il gettito reale può risultare più basso di quello stimato. È una delle critiche più frequenti alla [patrimoniale](/glossario/patrimoniale/).\n\n**Da sapere.** Il gettito previsto finisce nei conti della legge di bilancio. Se poi l'incasso è minore, lo Stato deve trovare altre entrate o tagliare spese: per questo le stime di gettito delle nuove tasse sono sempre molto discusse."
+    },
+    {
+      "id": "liquidita",
+      "termine": "Liquidità",
+      "spiegazione": "Denaro disponibile subito, oppure la facilità con cui un bene si trasforma in contanti senza perdere valore.",
+      "approfondimento": "La parola ha due significati vicini. Il primo: i soldi pronti da usare, come quelli sul conto corrente. Quando si dice che una famiglia \"ha liquidità\", vuol dire che può pagare una spesa senza vendere nulla.\n\nIl secondo: quanto è facile vendere un bene in fretta e a un prezzo giusto. Un [ETF](/glossario/etf/) sulle grandi Borse si vende in pochi secondi: è molto liquido. Una casa può richiedere mesi, e un'obbligazione poco scambiata può costringere a vendere a uno sconto, perché la differenza tra [denaro e lettera](/glossario/denaro-lettera/) è ampia.\n\n**Perché ti riguarda.** Avere un patrimonio alto non significa avere liquidità: chi possiede una casa ma ha un reddito basso può faticare a pagare tasse o imprevisti. Per questo si parla spesso di fondo d'emergenza: una parte dei risparmi tenuta in forme facili da usare subito, come il conto corrente o un [conto deposito](/glossario/conto-deposito/) non vincolato."
+    },
+    {
+      "id": "ires",
+      "termine": "IRES",
+      "spiegazione": "Imposta sul reddito delle società: la tassa sugli utili di società di capitali, banche e assicurazioni. L'aliquota ordinaria è del 24%.",
+      "approfondimento": "L'IRES è per le aziende quello che l'[IRPEF](/glossario/irpef/) è per le persone: un'imposta sul reddito, in questo caso sugli utili di società per azioni, società a responsabilità limitata, cooperative ed enti commerciali.\n\nL'aliquota ordinaria è del 24%: su 1 milione di utile, la società paga 240.000 euro di IRES. A questa si aggiunge in genere l'IRAP, l'imposta regionale sulle attività produttive. Le leggi di bilancio possono prevedere aliquote ridotte per chi reinveste gli utili o maggiorazioni per alcuni settori, come più volte discusso per banche e assicurazioni.\n\n**Perché ti riguarda.** Se possiedi [azioni](/glossario/azione/) di una società italiana, l'IRES riduce l'utile da cui nascono i [dividendi](/glossario/dividendo/). Quando leggi che l'IRES sale o scende per un settore, aspettati effetti sui conti delle aziende coinvolte."
+    },
+    {
+      "id": "tokenizzazione",
+      "termine": "Tokenizzazione",
+      "spiegazione": "Rappresentare un bene, come un'azione, un'obbligazione o una quota di un fondo, con un token digitale registrato su una blockchain.",
+      "approfondimento": "Tokenizzare vuol dire creare una copia digitale di un diritto su un bene. Invece di registrare un titolo solo nei sistemi tradizionali di banche e depositari, lo si rappresenta con un token su una [blockchain](/glossario/blockchain/), che si può trasferire in modo rapido e tracciabile.\n\nSi possono tokenizzare obbligazioni, quote di fondi, [ETF](/glossario/etf/), immobili o perfino opere d'arte, anche in frazioni piccole. Un esempio: un immobile da 1 milione diviso in 10.000 token da 100 euro ciascuno. Nell'Unione europea esiste un regime di sperimentazione, il DLT Pilot Regime (Regolamento UE 2022/858), che permette a mercati autorizzati di negoziare strumenti finanziari tokenizzati.\n\n**Da sapere.** Un token vale quanto il diritto che rappresenta e quanto è affidabile chi lo emette e custodisce il bene. Le [stablecoin](/glossario/stablecoin/) sono una forma di tokenizzazione della moneta. Diffida di chi vende token \"garantiti\" fuori dai canali autorizzati."
     }
   ]
 }
