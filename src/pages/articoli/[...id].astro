@@ -17,6 +17,8 @@ export async function getStaticPaths() {
 const { articolo, tutti, guide } = Astro.props as { articolo: Articolo; tutti: Articolo[]; guide: Guida[] };
 const { titolo, descrizione, data, aggiornato, tipo, fonti, categorie } = articolo.data;
 const ultimaModifica = aggiornato ?? data;
+// Ora di pubblicazione visibile (Google News vuole data e ora chiare in pagina).
+const orario = (d: Date) => ', ore ' + d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
 // Link interni automatici: altre notizie (prima quelle sugli stessi temi) e le guide collegate.
 const altri = tutti.filter((a) => a.id !== articolo.id);
 const stessoTema = (a: Articolo) => a.data.categorie.some((c) => categorie.includes(c));
@@ -101,7 +103,10 @@ const briciole = {
     <p class="briciole"><a href="/articoli/">Notizie</a> › {etichettaTipo[tipo] ?? tipo}</p>
     <h1>{titolo}</h1>
     <p class="meta">
-      <time datetime={data.toISOString()}>{formatoData(data)}</time> · Redazione {SITO.nome}
+      <time datetime={data.toISOString()}>{formatoData(data)}</time>{orario(data)} · <a href="/chi-siamo/" rel="author">Redazione {SITO.nome}</a>
+      {aggiornato && aggiornato.getTime() > data.getTime() && (
+        <><br />Aggiornato <time datetime={aggiornato.toISOString()}>{formatoData(aggiornato)}{orario(aggiornato)}</time></>
+      )}
     </p>
     <Content />
     {fonti.length > 0 && (
