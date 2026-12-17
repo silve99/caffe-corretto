@@ -1,87 +1,59 @@
 {
- "aggiornato": "2026-12-17T10:27:35.952597+00:00",
- "aggiornato_roma": "17/12/2026 11:27",
- "errori": [],
- "cambi_bce": {
-  "fonte": "Banca Centrale Europea",
-  "dati": {
-   "EUR/CHF": {
-    "valore": 0.9326,
-    "data": "2026-12-16",
-    "variazione_pct": 0.05
-   },
-   "EUR/CNY": {
-    "valore": 7.1843,
-    "data": "2026-12-16",
-    "variazione_pct": -0.07
-   },
-   "EUR/GBP": {
-    "valore": 0.83885,
-    "data": "2026-12-16",
-    "variazione_pct": 0.24
-   },
-   "EUR/JPY": {
-    "valore": 173.42,
-    "data": "2026-12-16",
-    "variazione_pct": -0.29
-   },
-   "EUR/USD": {
-    "valore": 1.0704,
-    "data": "2026-12-16",
-    "variazione_pct": -0.27
-   }
-  }
- },
+ "aggiornato": "2026-12-17T16:53:32.701702+00:00",
+ "aggiornato_roma": "17/12/2026 17:53",
+ "errori": [
+  "bce: The read operation timed out"
+ ],
  "cripto": {
   "fonte": "Powered by CoinGecko",
   "dati": {
    "BTC": {
     "nome": "Bitcoin",
-    "prezzo_eur": 42227,
-    "variazione_24h_pct": 3.27,
-    "capitalizzazione_eur": 849650817984
+    "prezzo_eur": 42694,
+    "variazione_24h_pct": 6.41,
+    "capitalizzazione_eur": 859154553572
    },
    "ETH": {
     "nome": "Ethereum",
-    "prezzo_eur": 1319.75,
-    "variazione_24h_pct": 3.33,
-    "capitalizzazione_eur": 161393708253
+    "prezzo_eur": 1377.5,
+    "variazione_24h_pct": 12.01,
+    "capitalizzazione_eur": 168454813862
    },
    "BNB": {
     "nome": "BNB",
-    "prezzo_eur": 405.16,
-    "variazione_24h_pct": 1.7,
-    "capitalizzazione_eur": 53275636645
+    "prezzo_eur": 411.99,
+    "variazione_24h_pct": 5.21,
+    "capitalizzazione_eur": 54178192483
    },
    "XRP": {
     "nome": "XRP",
-    "prezzo_eur": 0.708019,
-    "variazione_24h_pct": 2.71,
-    "capitalizzazione_eur": 45129990164
+    "prezzo_eur": 0.720043,
+    "variazione_24h_pct": 6.52,
+    "capitalizzazione_eur": 45901324688
    },
    "SOL": {
     "nome": "Solana",
-    "prezzo_eur": 52.83,
-    "variazione_24h_pct": 2.39,
-    "capitalizzazione_eur": 31460755252
+    "prezzo_eur": 53.79,
+    "variazione_24h_pct": 6.79,
+    "capitalizzazione_eur": 32037301395
    },
    "DOGE": {
     "nome": "Dogecoin",
-    "prezzo_eur": 0.04266505,
-    "variazione_24h_pct": 4.56,
-    "capitalizzazione_eur": 6704768714
+    "prezzo_eur": 0.04396325,
+    "variazione_24h_pct": 9.32,
+    "capitalizzazione_eur": 6912088158
    },
    "ADA": {
     "nome": "Cardano",
-    "prezzo_eur": 0.117999,
-    "variazione_24h_pct": 4.92,
-    "capitalizzazione_eur": 4437501615
+    "prezzo_eur": 0.120976,
+    "variazione_24h_pct": 9.89,
+    "capitalizzazione_eur": 4549196156
    }
   }
  },
  "cripto_globale": {
-  "capitalizzazione_totale_eur": 1591161328514.0283,
-  "variazione_24h_pct": -0.47,
-  "dominanza_btc_pct": 53.4
+  "capitalizzazione_totale_eur": 1605226314446.0696,
+  "variazione_24h_pct": 2.63,
+  "dominanza_btc_pct": 53.2
  }
 }
