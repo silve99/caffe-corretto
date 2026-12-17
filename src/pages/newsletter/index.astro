@@ -1,0 +1,45 @@
+---
+// Pagina della newsletter email: spiega cosa arriva e ospita il modulo. Chi si iscrive senza
+// JavaScript torna qui con ?esito=ok|email|errore e vede il messaggio giusto.
+import Base from '../../layouts/Base.astro';
+import RiceviCaffe from '../../components/RiceviCaffe.astro';
+import { NEWSLETTER, SITO } from '../../config';
+---
+<Base
+  titolo="Newsletter: il caffè delle 06:30 nella tua email"
+  descrizione={`Iscriviti gratis alla newsletter di ${SITO.nome}: ogni mattina alle 06:30 le notizie di Borsa, cripto ed economia spiegate semplici, nella tua casella email.`}
+  noindex={!NEWSLETTER.attiva}
+>
+  <article class="testo">
+    <h1>Il caffè delle 06:30, nella tua email</h1>
+    <p id="esito-iscrizione" class="iscrizione-esito" role="status" aria-live="polite"></p>
+    {NEWSLETTER.attiva ? (
+      <>
+        <p>Ogni mattina, dal lunedì al venerdì, alle 06:30 ti arriva <strong>il caffè</strong>: le notizie di Borsa, cripto ed economia che contano, spiegate in parole semplici, da leggere in cinque minuti prima di uscire di casa. Il sabato, <strong>la settimana in un caffè</strong>: il riepilogo di tutto quello che è successo.</p>
+        <ul>
+          <li><strong>Gratis</strong>, per sempre.</li>
+          <li><strong>Niente spam</strong>: solo il caffè, mai pubblicità di terzi nella tua casella.</li>
+          <li><strong>Ti cancelli con un clic</strong>, dal link in fondo a ogni email.</li>
+        </ul>
+        <RiceviCaffe variante="pagina" />
+        <p class="meta">Dopo l'iscrizione ti mandiamo un'email di conferma: apri il link che contiene e sei dentro. Se non la trovi, guarda nella cartella Spam o Promozioni.</p>
+      </>
+    ) : (
+      <p>La newsletter via email sta per partire. Nel frattempo trovi il caffè ogni mattina alle 06:30 <a href="/">sul sito</a> e sul nostro canale Telegram.</p>
+    )}
+  </article>
+</Base>
+
+<script>
+  const MESSAGGI: Record<string, string> = {
+    ok: 'Ci siamo quasi! Ti abbiamo mandato una email: apri il link per confermare l’iscrizione.',
+    email: 'L’indirizzo email non sembra giusto: controllalo e riprova.',
+    errore: 'Qualcosa non ha funzionato. Riprova tra poco o scrivici.',
+  };
+  const esito = new URLSearchParams(location.search).get('esito');
+  const riga = document.getElementById('esito-iscrizione');
+  if (esito && riga && MESSAGGI[esito]) {
+    riga.textContent = MESSAGGI[esito];
+    riga.dataset.esito = esito;
+  }
+</script>

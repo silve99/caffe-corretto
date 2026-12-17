@@ -73,3 +73,8 @@ jobs:
       - name: Avvisa il canale Telegram subito
         continue-on-error: true
         run: gh workflow run telegram.yml --repo "${{ github.repository }}" --ref main
+
+      - name: Manda la newsletter email (solo il caffè, non le guide)
+        if: startsWith(github.event.pull_request.head.ref, 'caffe-')
+        continue-on-error: true
+        run: gh workflow run email.yml --repo "${{ github.repository }}" --ref main -f modo=invia

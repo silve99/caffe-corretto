@@ -1,0 +1,73 @@
+---
+// Riquadro "Ricevi il caffè": iscrizione alla newsletter email (se in src/data/sito.json → newsletter.attiva
+// è true) e link al canale Telegram (se c'è social.telegram). Il modulo manda l'indirizzo a
+// functions/api/iscriviti.js, che lo passa a Kit; Kit chiede la conferma via email.
+import { SOCIAL, NEWSLETTER } from '../config';
+
+interface Props {
+  variante?: 'notizie' | 'guide' | 'pagina';
+}
+const { variante = 'notizie' } = Astro.props;
+const canale = SOCIAL.find((s) => s.chiave === 'telegram');
+const email = NEWSLETTER.attiva;
+const testo = email
+  ? variante === 'guide'
+    ? 'Ogni mattina alle 06:30 le notizie che contano, spiegate semplici, direttamente nella tua casella email. Gratis, senza spam, ti cancelli con un clic.'
+    : 'Ogni mattina alle 06:30 il caffè con le notizie che contano, direttamente nella tua casella email. Gratis, senza spam, ti cancelli con un clic.'
+  : variante === 'guide'
+    ? 'Ogni mattina alle 06:30 le notizie che contano e, quando escono, le nuove guide. Gratis, direttamente sul telefono.'
+    : 'Ogni mattina alle 06:30 il caffè con le notizie che contano, direttamente sul telefono. Gratis, senza spam.';
+const iconaTelegram = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21.9 4.6 18.7 19.7c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13.4l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 3.2c.9-.3 1.7.2 1.4 1.4Z"/></svg>';
+---
+{email ? (
+  <aside class="telegram ricevi" aria-label="Ricevi il caffè via email">
+    <p class="telegram-titolo">{variante === 'pagina' ? '✉️ Iscriviti gratis' : '☕ Il caffè ti arriva anche via email'}</p>
+    <p class="telegram-testo">{testo}</p>
+    <form class="iscrizione" method="post" action="/api/iscriviti">
+      <label class="nascosto" for={`email-${variante}`}>Il tuo indirizzo email</label>
+      <input id={`email-${variante}`} type="email" name="email" required autocomplete="email" inputmode="email" placeholder="la-tua@email.it" />
+      <span class="nascosto" aria-hidden="true"><input type="text" name="sito_web" tabindex="-1" autocomplete="off" /></span>
+      <input type="hidden" name="pagina" value={Astro.url.pathname} />
+      <button type="submit">Iscriviti gratis</button>
+    </form>
+    <p class="iscrizione-esito" role="status" aria-live="polite"></p>
+    <p class="iscrizione-nota">Ti mandiamo un'email per confermare. Usiamo il tuo indirizzo solo per la newsletter: <a href="/privacy/#iscrizione-alla-newsletter">privacy</a>.</p>
+    {canale && (
+      <p class="iscrizione-nota">Preferisci il telefono? <a href={canale.url} rel="noopener" target="_blank"><Fragment set:html={iconaTelegram} /> Seguici su Telegram</a></p>
+    )}
+  </aside>
+) : canale && (
+  <aside class="telegram" aria-label="Canale Telegram">
+    <p class="telegram-titolo">☕ Il caffè ti arriva anche su Telegram</p>
+    <p class="telegram-testo">{testo}</p>
+    <a class="telegram-bottone" href={canale.url} rel="noopener" target="_blank">
+      <Fragment set:html={iconaTelegram} />
+      Seguici su Telegram
+    </a>
+  </aside>
+)}
+
+<script>
+  // Invio senza ricaricare la pagina (senza JavaScript il modulo funziona lo stesso).
+  for (const modulo of document.querySelectorAll<HTMLFormElement>('form.iscrizione')) {
+    modulo.addEventListener('submit', async (evento) => {
+      evento.preventDefault();
+      const esito = modulo.parentElement?.querySelector<HTMLElement>('.iscrizione-esito');
+      const bottone = modulo.querySelector('button');
+      if (bottone) bottone.disabled = true;
+      try {
+        const r = await fetch(modulo.action, { method: 'POST', body: new FormData(modulo), headers: { accept: 'application/json' } });
+        const dati = await r.json();
+        if (esito) {
+          esito.textContent = dati.messaggio;
+          esito.dataset.esito = dati.esito;
+        }
+        if (dati.esito === 'ok') modulo.hidden = true;
+      } catch {
+        if (esito) esito.textContent = 'Connessione non riuscita: riprova tra poco.';
+      } finally {
+        if (bottone) bottone.disabled = false;
+      }
+    });
+  }
+</script>

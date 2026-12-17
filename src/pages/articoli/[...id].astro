@@ -8,7 +8,7 @@ import SchedaGuida from '../../components/SchedaGuida.astro';
 import { guidePubblicate, SEZIONE_GUIDE, type Guida } from '../../lib/guide';
 import { SITO, editore } from '../../config';
 import { testoPiano, punteggioArgomenti } from '../../lib/vicinanza';
-import SeguiciTelegram from '../../components/SeguiciTelegram.astro';
+import RiceviCaffe from '../../components/RiceviCaffe.astro';
 
 export async function getStaticPaths() {
   const tutti = await articoliPubblicati();
@@ -130,7 +130,7 @@ const briciole = {
       <ul class="lista">{caffeDelGiorno.map((a) => <SchedaArticolo articolo={a} />)}</ul>
     </section>
   )}
-  <SeguiciTelegram />
+  <RiceviCaffe />
   {guideCorrelate.length > 0 && (
     <section>
       <h2>Per capire meglio</h2>

@@ -22,6 +22,11 @@ export const SITO = {
   emailContatti: (dati.emailContatti ?? '').trim(),
 };
 
+// Newsletter email (Kit): il modulo di iscrizione compare solo quando "attiva" è true.
+export const NEWSLETTER = {
+  attiva: Boolean((dati as { newsletter?: { attiva?: boolean } }).newsletter?.attiva),
+};
+
 // Solo i social compilati, nell'ordine sopra.
 export const SOCIAL = Object.entries(dati.social ?? {})
   .map(([chiave, url]) => ({ chiave, nome: NOMI_SOCIAL[chiave] ?? chiave, url: String(url ?? '').trim() }))
