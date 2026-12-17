@@ -1,18 +1,39 @@
 {
- "aggiornato": "2026-12-17T04:22:31.015756+00:00",
+ "aggiornato": "2026-12-17T08:35:13.659725+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 299,
+ "notizie_considerate": 319,
  "gruppi": [
   {
-   "id": "db943d7e3b76140f",
+   "id": "92c9b9be11e1e2ba",
    "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-   "punteggio": 16.0,
+   "punteggio": 15.9,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 43,
+   "fonti_distinte": 46,
    "categorie": [],
-   "ultima_ora": "2026-12-17T04:30:00+00:00",
+   "ultima_ora": "2026-12-17T08:15:00+00:00",
    "link": [
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.andoveradvertiser.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "andoveradvertiser.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England expected to hike interest rates despite inflation steadying",
+     "url": "https://www.lbc.co.uk/article/bank-of-england-expected-to-hike-interest-rates-despite-inflation-steadying-5HjdpbL_2/",
+     "fonte": "lbc.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "bromsgroveadvertiser.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
      "url": "https://www.dudleynews.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
@@ -75,34 +96,13 @@
      "fonte": "hexham-courant.co.uk",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.burytimes.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "burytimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.keighleynews.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "keighleynews.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.romfordrecorder.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "romfordrecorder.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "b64aa035ad9d3bac",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-   "punteggio": 14.4,
+   "punteggio": 13.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 32,
@@ -198,7 +198,7 @@
   {
    "id": "a6ca8a7f0064e816",
    "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
-   "punteggio": 12.0,
+   "punteggio": 11.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -245,7 +245,7 @@
   {
    "id": "7be1badf89674641",
    "titolo": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year",
-   "punteggio": 10.9,
+   "punteggio": 10.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -264,7 +264,7 @@
   {
    "id": "1a9f2e3f0bd36db6",
    "titolo": "Why did inflation flatline and what does it mean for interest rates?",
-   "punteggio": 9.4,
+   "punteggio": 8.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -304,7 +304,7 @@
   {
    "id": "47fc7b201c345890",
    "titolo": "BCE reports results of Series AK and AL preferred share conversions",
-   "punteggio": 9.0,
+   "punteggio": 8.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -337,7 +337,7 @@
   {
    "id": "4682cde7371d5383",
    "titolo": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-   "punteggio": 7.9,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -356,7 +356,7 @@
   {
    "id": "0f493dc56841a24e",
    "titolo": "ECB to hike rates again as investors look ahead to 2027",
-   "punteggio": 7.7,
+   "punteggio": 6.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -375,7 +375,7 @@
   {
    "id": "414af9618d4a43a5",
    "titolo": "Dollar holds near 21-month high as focus turns to ECB, BOE meetings",
-   "punteggio": 6.9,
+   "punteggio": 6.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -401,7 +401,7 @@
   {
    "id": "9f1197e1de27df13",
    "titolo": "US markets today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise after Wall Street rebound",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,42 +418,9 @@
    ]
   },
   {
-   "id": "1d0ba5eea696e1f4",
-   "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 5.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-17-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14105743.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-16-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797271726830.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold and silver price today, December 16: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-16-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14104897.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "2ff7e9949ea5d310",
    "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-   "punteggio": 5.9,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -470,9 +437,47 @@
    ]
   },
   {
+   "id": "cf388ce4ac5d6e19",
+   "titolo": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
+     "url": "https://www.rttnews.com/3723892/european-shares-seen-higher-at-open-ahead-of-ecb-boe-meetings.aspx",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3e43ef847631dc04",
+   "titolo": "Spain's Hernandez de Cos confirmed as next ECB chief",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Spain's Hernandez de Cos confirmed as next ECB chief",
+     "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-hernandez-de-cos/",
+     "fonte": "rte.ie",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "7667a8cc2832ce47",
    "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -505,7 +510,7 @@
   {
    "id": "5c29466f38d7eacd",
    "titolo": "Strategy (NASDAQ: MSTR) Spent 13 Times More Buying Back Preferred Stock Than Bitcoin Last Week As IR Chief Admits $6B Issuance Error",
-   "punteggio": 4.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -524,7 +529,7 @@
   {
    "id": "acf3c06587abefaa",
    "titolo": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same?",
-   "punteggio": 4.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -541,9 +546,54 @@
    ]
   },
   {
+   "id": "fd405ea4b2d30273",
+   "titolo": "Asian shares rise as Wall Street overnight rally lifts sentiment - Shafaqna English",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Asian shares rise as Wall Street overnight rally lifts sentiment - Shafaqna English",
+     "url": "https://en.shafaqna.com/500388/asian-shares-rise-as-wall-street-overnight-rally-lifts-sentiment/",
+     "fonte": "shafaqna.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cf09347f57993732",
+   "titolo": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+     "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold holds steady as markets assess Fed rate outlook",
+     "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-markets-assess-fed-rate-outlook",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c470bb94e1394fb5",
    "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "punteggio": 4.4,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -562,7 +612,7 @@
   {
    "id": "e662cb879d74f9d1",
    "titolo": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "punteggio": 4.3,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -581,7 +631,7 @@
   {
    "id": "86bcf5082b5ddc05",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies | Burnham and Highbridge Weekly News",
-   "punteggio": 4.3,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -600,7 +650,7 @@
   {
    "id": "7a59b04d973d5135",
    "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -617,28 +667,9 @@
    ]
   },
   {
-   "id": "6c9c736306abf79d",
-   "titolo": "Gold holds steady as markets assess Fed rate outlook",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold holds steady as markets assess Fed rate outlook",
-     "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-markets-assess-fed-rate-outlook",
-     "fonte": "businesstimes.com.sg",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "3f7f59ab141b99d1",
    "titolo": "Gold Rate Today, December 17: 18K Gold Falls Below ₹1 Lakh; Check 24K, 22K Rates In Mumbai, Delhi, Chennai, Hyderabad & Bengaluru",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -655,9 +686,28 @@
    ]
   },
   {
+   "id": "1d0ba5eea696e1f4",
+   "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-17-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14105743.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8c1c29ef9a342d65",
    "titolo": "Asian stocks rise as Wall Street rally lifts regional markets",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -674,19 +724,19 @@
    ]
   },
   {
-   "id": "e2a61d5f62e541dc",
-   "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
-   "punteggio": 3.8,
+   "id": "f27819cace297ad6",
+   "titolo": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-16T22:15:00+00:00",
+   "ultima_ora": "2026-12-17T08:15:00+00:00",
    "link": [
     {
-     "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
-     "url": "http://www.bignewsnetwork.com/news/279508410/european-council-appoints-pablo-hernandez-de-cos-as-next-ecb-president",
-     "fonte": "bignewsnetwork.com",
+     "titolo": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -695,7 +745,7 @@
   {
    "id": "60b957a8c61b92c1",
    "titolo": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -712,9 +762,49 @@
    ]
   },
   {
+   "id": "e2a61d5f62e541dc",
+   "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T22:15:00+00:00",
+   "link": [
+    {
+     "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
+     "url": "http://www.bignewsnetwork.com/news/279508410/european-council-appoints-pablo-hernandez-de-cos-as-next-ecb-president",
+     "fonte": "bignewsnetwork.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7b4b0f7ffdfb97c1",
+   "titolo": "La Banque Royale du Canada finalise l'acquisition de Yarra Capital Management",
+   "punteggio": 2.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T07:07:00+00:00",
+   "link": [
+    {
+     "titolo": "La Banque Royale du Canada finalise l'acquisition de Yarra Capital Management",
+     "url": "https://www.prnewswire.com/news-releases/la-banque-royale-du-canada-finalise-lacquisition-de-yarra-capital-management-302970417.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0aaba27b8c5fabe2",
    "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
-   "punteggio": 3.4,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -733,7 +823,7 @@
   {
    "id": "09ee2c8cd4c12e54",
    "titolo": "Telangana rice inflation hits 33.42% in November, CPI data shows",
-   "punteggio": 3.3,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -752,7 +842,7 @@
   {
    "id": "8b974c5e30f277cf",
    "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
-   "punteggio": 3.3,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -776,36 +866,24 @@
    ]
   },
   {
-   "id": "142ea628ca787d09",
-   "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-     "url": "https://www.moneycontrol.com/news/business/commodities/gold-falls-as-sticky-us-inflation-reinforces-rate-hike-outlook-14104916.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "77774901d6865648",
+   "id": "5af5428ba69da9e5",
    "titolo": "AlbaneseCormier Expands Texas Footprint with Acquisition of The Fountains at Farah, a 595,061 Square Foot Power-Lifestyle Center in El Paso",
-   "punteggio": 2.9,
+   "punteggio": 2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T03:49:00+00:00",
+   "ultima_ora": "2026-12-17T04:21:00+00:00",
    "link": [
+    {
+     "titolo": "AlbaneseCormier Expands Texas Footprint with Acquisition of The Fountains at Farah, a 595,061 Square Foot Power-Lifestyle Center in El Paso",
+     "url": "https://www.prnewswire.com/news-releases/albanesecormier-expands-texas-footprint-with-acquisition-of-the-fountains-at-farah-a-595-061-square-foot-power-lifestyle-center-in-el-paso-872767595.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
     {
      "titolo": "AlbaneseCormier Expands Texas Footprint with Acquisition of The Fountains at Farah, a 595,061 Square Foot Power-Lifestyle Center in El Paso",
      "url": "https://www.prnewswire.com/news-releases/albanesecormier-expands-texas-footprint-with-acquisition-of-the-fountains-at-farah-a-595-061-square-foot-power-lifestyle-center-in-el-paso-302970124.html",
@@ -816,9 +894,28 @@
    ]
   },
   {
+   "id": "e8d5dc4877bdc1e6",
+   "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
+   "punteggio": 2.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-16T13:00:00+00:00",
+   "link": [
+    {
+     "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
+     "url": "https://www.eadt.co.uk/news/26822125.city-watch-bank-england-rates-face-inflation-pressure/",
+     "fonte": "eadt.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a60115f584a03d0b",
    "titolo": "Google urges Quebec's energy regulator to reject proposed data centre rate hike",
-   "punteggio": 2.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -837,7 +934,7 @@
   {
    "id": "6655361bf8d50316",
    "titolo": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-   "punteggio": 2.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -854,28 +951,9 @@
    ]
   },
   {
-   "id": "e8d5dc4877bdc1e6",
-   "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
-     "url": "https://www.eadt.co.uk/news/26822125.city-watch-bank-england-rates-face-inflation-pressure/",
-     "fonte": "eadt.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "6ee2f573f88ac7d0",
    "titolo": "Wall Street bounces higher Wednesday; Nasdaq climbs 342 points",
-   "punteggio": 2.8,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -894,7 +972,7 @@
   {
    "id": "181cc41d2d6233ca",
    "titolo": "Bank Indonesia raises rates again as rupiah hits record low",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -913,7 +991,7 @@
   {
    "id": "ec70fc59916c8d33",
    "titolo": "Federal Reserve Releases Latest Industrial Production and Capacity Utilization Data",
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -930,28 +1008,9 @@
    ]
   },
   {
-   "id": "166b0d7b7b1091fc",
-   "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-oracle-stocks-rally-10-despite-dow-jones-nasdaq-crash-expert-sees-further-upside-heres-why-11797389869582.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1a4d8892ff801cab",
    "titolo": "Amazon CEO Says the Mamdani-Backed NYC Bill Makes Business 'Untenable'",
-   "punteggio": 1.9,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -970,7 +1029,7 @@
   {
    "id": "c04020a82f89c81a",
    "titolo": "SEC Staff Says Some DeFi Lending Pools Don't Require Registration",
-   "punteggio": 1.9,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -987,9 +1046,72 @@
    ]
   },
   {
+   "id": "674f03b6cf8f5b28",
+   "titolo": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
+     "url": "https://www.prnewswire.com/news-releases/atrenew-opens-dubai-office-and-operation-center-at-dafz-expanding-its-global-distribution-network-302970462.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8fca1119b362611d",
+   "titolo": "Royal Bank of Canada voltooit de overname van Yarra Capital Management",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T07:25:00+00:00",
+   "link": [
+    {
+     "titolo": "Royal Bank of Canada voltooit de overname van Yarra Capital Management",
+     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-voltooit-de-overname-van-yarra-capital-management-302970452.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9b56de7f12b5641e",
+   "titolo": "Das philippinische Fintech-Unternehmen GCash und die Sui-Blockchain schließen eine Partnerschaft für nahezu sofortige Überweisungen auf die Philippinen ohne Gasgebühren",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T07:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Das philippinische Fintech-Unternehmen GCash und die Sui-Blockchain schließen eine Partnerschaft für nahezu sofortige Überweisungen auf die Philippinen ohne Gasgebühren",
+     "url": "https://www.prnewswire.com/news-releases/das-philippinische-fintech-unternehmen-gcash-und-die-sui-blockchain-schlieWen-eine-partnerschaft-fur-nahezu-sofortige-uberweisungen-auf-die-philippinen-ohne-gasgebuhren-302970446.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "390228ecdc5a3059",
    "titolo": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
-   "punteggio": 1.6,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1008,9 +1130,72 @@
    ]
   },
   {
+   "id": "e199c194f383a692",
+   "titolo": "Royal Bank of Canada schließt die Übernahme von Yarra Capital Management ab",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T07:18:00+00:00",
+   "link": [
+    {
+     "titolo": "Royal Bank of Canada schließt die Übernahme von Yarra Capital Management ab",
+     "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-schlieWt-die-ubernahme-von-yarra-capital-management-ab-302970439.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3a026651a9b4d5f7",
+   "titolo": "Elbit Systems' Surface-to-Surface Missiles Selected for the German Armed Forces Modernization Program",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T07:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Elbit Systems' Surface-to-Surface Missiles Selected for the German Armed Forces Modernization Program",
+     "url": "https://www.prnewswire.com/news-releases/elbit-systems-surface-to-surface-missiles-selected-for-the-german-armed-forces-modernization-program-302970416.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "fbb23b4bb0a99358",
+   "titolo": "Saudi Arabia's Mnzil raises $61.4 million as it transforms blue collar lives across the region",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T06:58:00+00:00",
+   "link": [
+    {
+     "titolo": "Saudi Arabia's Mnzil raises $61.4 million as it transforms blue collar lives across the region",
+     "url": "https://www.prnewswire.com/news-releases/saudi-arabias-mnzil-raises-61-4-million-as-it-transforms-blue-collar-lives-across-the-region-302970406.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a6f5e51adbf0593e",
    "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
-   "punteggio": 1.4,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -1036,7 +1221,7 @@
   {
    "id": "76a0ad8ac139b701",
    "titolo": "Nvidia leads Wall Street higher a day after the Dow lost all of its gain for 2026",
-   "punteggio": 1.3,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1053,9 +1238,30 @@
    ]
   },
   {
+   "id": "7ecc6707054078be",
+   "titolo": "Sinolink Financial Holding leverages cross-border synergies to deepen financial services, helping consolidate Hong Kong's status as an international financial centre",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T05:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Sinolink Financial Holding leverages cross-border synergies to deepen financial services, helping consolidate Hong Kong's status as an international financial centre",
+     "url": "https://www.prnewswire.com/news-releases/sinolink-financial-holding-leverages-cross-border-synergies-to-deepen-financial-services-helping-consolidate-hong-kongs-status-as-an-international-financial-centre-302970226.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e538b02ae18237b7",
    "titolo": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1074,7 +1280,7 @@
   {
    "id": "0711a83e7870274e",
    "titolo": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1091,28 +1297,30 @@
    ]
   },
   {
-   "id": "3f6bdd160cec0fc5",
-   "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "9c9a64761254d0b7",
+   "titolo": "SpaceX Announces Lock-Up Waiver for Elon Musk's Contribution of Class A Shares to Trump Accounts",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T04:22:00+00:00",
    "link": [
     {
-     "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-     "url": "https://www.thehindubusinessline.com/economy/rbi-may-hike-interest-rates-again-as-food-inflation-keeps-indias-retail-prices-above-6/article71820855.ece",
-     "fonte": "thehindubusinessline.com",
+     "titolo": "SpaceX Announces Lock-Up Waiver for Elon Musk's Contribution of Class A Shares to Trump Accounts",
+     "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "f3cfee553b4781a5",
    "titolo": "MetLife Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
-   "punteggio": 0.9,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1133,7 +1341,7 @@
   {
    "id": "95666718bfab9c12",
    "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-   "punteggio": 0.9,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1152,7 +1360,7 @@
   {
    "id": "a7e973c2c5293e12",
    "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
-   "punteggio": 0.9,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1171,7 +1379,7 @@
   {
    "id": "6d433ecec6a1d060",
    "titolo": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "punteggio": 0.8,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1188,9 +1396,28 @@
    ]
   },
   {
+   "id": "ceeec68face33d27",
+   "titolo": "North Yorkshire locals in line to pay tourist tax on stays in county, mayor confirms",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "North Yorkshire locals in line to pay tourist tax on stays in county, mayor confirms",
+     "url": "https://www.bbc.co.uk/news/articles/cq0k60m2ynn0o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4ddeb0a0b92f2e72",
    "titolo": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1202,227 +1429,6 @@
     {
      "titolo": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-samantha-lauritzen-as-a-pinnacle-professional-member-inner-circle-of-excellence-302969977.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "62804ea05a3a357a",
-   "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-dai-giornali-usa-nRC_16122026_1338_419214705.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8e7cd33bd3ea72ed",
-   "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T14:21:00+00:00",
-   "link": [
-    {
-     "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
-     "url": "https://www.prnewswire.com/news-releases/ga-group-announces-acquisition-of-nardella--taylor-field-examinations-302968834.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "49b298b7271fa7d1",
-   "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-     "url": "https://maharashtratimes.com/business/share-bazaar/nvidia-stock-crash-50-pc-from-all-time-high-after-jensen-huang-confess-sexual-relationships-with-multiple-foreign-women/articleshow/136775702.cms",
-     "fonte": "maharashtratimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ef558eea7384a4f4",
-   "titolo": "Crowe Global Accelerates Growth in Southeast Asia with New Member Firms in Singapore and Malaysia",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Crowe Global Accelerates Growth in Southeast Asia with New Member Firms in Singapore and Malaysia",
-     "url": "https://www.prnewswire.com/news-releases/crowe-global-accelerates-growth-in-southeast-asia-with-new-member-firms-in-singapore-and-malaysia-302969949.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "27759d9657e1c2b0",
-   "titolo": "JLL Income Property Trust Expands Allocation to Attractive Real Estate Debt Investments",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T23:41:00+00:00",
-   "link": [
-    {
-     "titolo": "JLL Income Property Trust Expands Allocation to Attractive Real Estate Debt Investments",
-     "url": "https://www.prnewswire.com/news-releases/jll-income-property-trust-expands-allocation-to-attractive-real-estate-debt-investments-302969965.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "00702fb6aea5a29b",
-   "titolo": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-   "punteggio": 0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-     "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a5c763ee6dfe4f3f",
-   "titolo": "Woolworths loses more than $7bn in market value as CEO hopes online shopping will be back 'well before Easter' | Woolworths",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Woolworths loses more than $7bn in market value as CEO hopes online shopping will be back 'well before Easter' | Woolworths",
-     "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "31f5ac8729c0a0f9",
-   "titolo": "Investar Holding Corporation Declares Quarterly Common and Preferred Stock Cash Dividends",
-   "punteggio": 0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Investar Holding Corporation Declares Quarterly Common and Preferred Stock Cash Dividends",
-     "url": "https://www.prnewswire.com/news-releases/investar-holding-corporation-declares-quarterly-common-and-preferred-stock-cash-dividends-302969929.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "4ab45493efae0927",
-   "titolo": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
-   "punteggio": 0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
-     "url": "https://www.prnewswire.com/news-releases/ssc-technologies-holdings-set-to-join-sp-midcap-400-kbr-and-miami-international-holdings-to-join-sp-smallcap-600-302969959.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "3984d79c1dc34570",
-   "titolo": "What SpaceX Expects to Pay Workers AI Data Center in Starbase, Texas",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "What SpaceX Expects to Pay Workers AI Data Center in Starbase, Texas",
-     "url": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6769fd6d60fa3ef6",
-   "titolo": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T22:59:00+00:00",
-   "link": [
-    {
-     "titolo": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
-     "url": "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
