@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-16T22:44:38.583648+00:00",
+ "aggiornato": "2026-12-17T03:10:37.405345+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 268,
+ "notizie_considerate": 242,
  "gruppi": [
   {
    "id": "b64aa035ad9d3bac",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-   "punteggio": 15.5,
+   "punteggio": 14.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 32,
@@ -102,7 +102,7 @@
   {
    "id": "a6ca8a7f0064e816",
    "titolo": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike – Winnipeg Free Press",
-   "punteggio": 13.1,
+   "punteggio": 12.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -149,7 +149,7 @@
   {
    "id": "1a9f2e3f0bd36db6",
    "titolo": "Why did inflation flatline and what does it mean for interest rates?",
-   "punteggio": 10.5,
+   "punteggio": 9.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -187,9 +187,28 @@
    ]
   },
   {
+   "id": "0f493dc56841a24e",
+   "titolo": "ECB to hike rates again as investors look ahead to 2027",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T02:45:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB to hike rates again as investors look ahead to 2027",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/17/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027",
+     "fonte": "thestar.com.my",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2ff7e9949ea5d310",
    "titolo": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-   "punteggio": 7.1,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -208,7 +227,7 @@
   {
    "id": "7667a8cc2832ce47",
    "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-   "punteggio": 6.5,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -239,9 +258,28 @@
    ]
   },
   {
+   "id": "a3ddd49f8ed63789",
+   "titolo": "BCE reports results of Series AK and AL preferred share conversions",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T03:00:00+00:00",
+   "link": [
+    {
+     "titolo": "BCE reports results of Series AK and AL preferred share conversions",
+     "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/bce-reports-results-of-series-ak-and-al-preferred-share-conversions/",
+     "fonte": "stratfordbeaconherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c470bb94e1394fb5",
    "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "punteggio": 5.5,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +298,7 @@
   {
    "id": "e662cb879d74f9d1",
    "titolo": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +317,7 @@
   {
    "id": "86bcf5082b5ddc05",
    "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies | Burnham and Highbridge Weekly News",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +336,7 @@
   {
    "id": "7a59b04d973d5135",
    "titolo": "S&P 500 correction: The S&P 500 is nearly 12% below its record. What does a market correction mean and why it isn't the same as a stock market crash?",
-   "punteggio": 5.1,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -315,19 +353,19 @@
    ]
   },
   {
-   "id": "a957349479ad276f",
-   "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-   "punteggio": 5.1,
+   "id": "60b957a8c61b92c1",
+   "titolo": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
+   "ultima_ora": "2026-12-17T03:00:00+00:00",
    "link": [
     {
-     "titolo": "Bitcoin crash vs rising stablecoin payments: Bitcoin (BTC USD) crashed 36%, yet stablecoin card spending hit a record $1.48 billion in November: What it means for crypto payments and the risks of sending crypto",
-     "url": "https://economictimes.indiatimes.com/world/business/bitcoin-btc-usd-crashed-36-yet-stablecoin-card-spending-hit-a-record-1-48-billion-in-november-what-it-means-for-crypto-payments-and-the-risks-of-sending-crypto/articleshow/136770659.cms",
-     "fonte": "indiatimes.com",
+     "titolo": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
+     "url": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?source=iedfolrf0000001",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -336,7 +374,7 @@
   {
    "id": "e2a61d5f62e541dc",
    "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
-   "punteggio": 4.9,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,7 +393,7 @@
   {
    "id": "0aaba27b8c5fabe2",
    "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
-   "punteggio": 4.5,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -374,7 +412,7 @@
   {
    "id": "09ee2c8cd4c12e54",
    "titolo": "Telangana rice inflation hits 33.42% in November, CPI data shows",
-   "punteggio": 4.5,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -393,7 +431,7 @@
   {
    "id": "8b974c5e30f277cf",
    "titolo": "Recovery Rates Move Into Focus for an Eight-Year New Zealand Gold-Antimony Mine Plan",
-   "punteggio": 4.4,
+   "punteggio": 3.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -419,7 +457,7 @@
   {
    "id": "142ea628ca787d09",
    "titolo": "Gold falls as sticky US inflation reinforces rate-hike outlook",
-   "punteggio": 4.3,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -438,7 +476,7 @@
   {
    "id": "e8d5dc4877bdc1e6",
    "titolo": "City watch: Bank of England rates face inflation pressure | East Anglian Daily Times",
-   "punteggio": 4.1,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,7 +495,7 @@
   {
    "id": "a60115f584a03d0b",
    "titolo": "Google urges Quebec's energy regulator to reject proposed data centre rate hike",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -476,7 +514,7 @@
   {
    "id": "6655361bf8d50316",
    "titolo": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -495,7 +533,7 @@
   {
    "id": "6ee2f573f88ac7d0",
    "titolo": "Wall Street bounces higher Wednesday; Nasdaq climbs 342 points",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -514,7 +552,7 @@
   {
    "id": "181cc41d2d6233ca",
    "titolo": "Bank Indonesia raises rates again as rupiah hits record low",
-   "punteggio": 3.5,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -533,7 +571,7 @@
   {
    "id": "ec70fc59916c8d33",
    "titolo": "Federal Reserve Releases Latest Industrial Production and Capacity Utilization Data",
-   "punteggio": 3.4,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -552,7 +590,7 @@
   {
    "id": "166b0d7b7b1091fc",
    "titolo": "US markets today: Oracle stocks rally 10% despite Dow Jones, Nasdaq crash; expert sees further upside | Here's why",
-   "punteggio": 3.3,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -571,7 +609,7 @@
   {
    "id": "390228ecdc5a3059",
    "titolo": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
-   "punteggio": 2.7,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -592,7 +630,7 @@
   {
    "id": "a6f5e51adbf0593e",
    "titolo": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
-   "punteggio": 2.5,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -618,7 +656,7 @@
   {
    "id": "76a0ad8ac139b701",
    "titolo": "Nvidia leads Wall Street higher a day after the Dow lost all of its gain for 2026",
-   "punteggio": 2.5,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -637,7 +675,7 @@
   {
    "id": "e538b02ae18237b7",
    "titolo": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -656,7 +694,7 @@
   {
    "id": "0711a83e7870274e",
    "titolo": "S&P 500, Nasdaq set for higher open as AI trade rebounds",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -675,7 +713,7 @@
   {
    "id": "de9c01082c5dc500",
    "titolo": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -701,7 +739,7 @@
   {
    "id": "3f6bdd160cec0fc5",
    "titolo": "RBI may hike rates again as food inflation keeps retail prices above 6%",
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -720,7 +758,7 @@
   {
    "id": "95666718bfab9c12",
    "titolo": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -739,7 +777,7 @@
   {
    "id": "a7e973c2c5293e12",
    "titolo": "FTSE 100 Retreats 0.77% On Rate Hike Caution, Sector Weakness",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -758,7 +796,7 @@
   {
    "id": "6d433ecec6a1d060",
    "titolo": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "punteggio": 2.0,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -775,9 +813,30 @@
    ]
   },
   {
+   "id": "4ddeb0a0b92f2e72",
+   "titolo": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T01:45:00+00:00",
+   "link": [
+    {
+     "titolo": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
+     "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-samantha-lauritzen-as-a-pinnacle-professional-member-inner-circle-of-excellence-302969977.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "62804ea05a3a357a",
    "titolo": "Economia e finanza dai giornali Usa - Borsa Italiana",
-   "punteggio": 1.4,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -794,9 +853,30 @@
    ]
   },
   {
+   "id": "ef558eea7384a4f4",
+   "titolo": "Crowe Global Accelerates Growth in Southeast Asia with New Member Firms in Singapore and Malaysia",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Crowe Global Accelerates Growth in Southeast Asia with New Member Firms in Singapore and Malaysia",
+     "url": "https://www.prnewswire.com/news-releases/crowe-global-accelerates-growth-in-southeast-asia-with-new-member-firms-in-singapore-and-malaysia-302969949.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "8e7cd33bd3ea72ed",
    "titolo": "GA GROUP ANNOUNCES ACQUISITION OF NARDELLA & TAYLOR FIELD EXAMINATIONS",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -817,7 +897,7 @@
   {
    "id": "49b298b7271fa7d1",
    "titolo": "Jensen Huang Nvidia Stock Crash; अफेअर, हेरगिरी अन् संपत्ती स्वाहा! Nvidia सीईओंच्या नव्या नात्यांचा खुलासा; दाणादाण आपटला स्टॉक, 105 अब्ज डॉलरचे नुकसान",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -834,28 +914,114 @@
    ]
   },
   {
-   "id": "c23d6976f47f75b3",
-   "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "27759d9657e1c2b0",
+   "titolo": "JLL Income Property Trust Expands Allocation to Attractive Real Estate Debt Investments",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T23:41:00+00:00",
    "link": [
     {
-     "titolo": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed fall. What to expect",
-     "url": "https://economictimes.indiatimes.com/world/business/us-bond-market-down-10-year-treasury-note-that-influences-mortgage-rates-2-year-yield-that-tracks-us-fed-fall-what-to-expect/articleshow/136771303.cms",
-     "fonte": "indiatimes.com",
+     "titolo": "JLL Income Property Trust Expands Allocation to Attractive Real Estate Debt Investments",
+     "url": "https://www.prnewswire.com/news-releases/jll-income-property-trust-expands-allocation-to-attractive-real-estate-debt-investments-302969965.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "31f5ac8729c0a0f9",
+   "titolo": "Investar Holding Corporation Declares Quarterly Common and Preferred Stock Cash Dividends",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T23:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Investar Holding Corporation Declares Quarterly Common and Preferred Stock Cash Dividends",
+     "url": "https://www.prnewswire.com/news-releases/investar-holding-corporation-declares-quarterly-common-and-preferred-stock-cash-dividends-302969929.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4ab45493efae0927",
+   "titolo": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T23:30:00+00:00",
+   "link": [
+    {
+     "titolo": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
+     "url": "https://www.prnewswire.com/news-releases/ssc-technologies-holdings-set-to-join-sp-midcap-400-kbr-and-miami-international-holdings-to-join-sp-smallcap-600-302969959.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6769fd6d60fa3ef6",
+   "titolo": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T22:59:00+00:00",
+   "link": [
+    {
+     "titolo": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
+     "url": "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "f69f6922b23bd886",
+   "titolo": "DarGlobal y FENDI Casa llevan la artesanía italiana a Diriyah con una colección exclusiva de siete mansiones",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-16T22:45:00+00:00",
+   "link": [
+    {
+     "titolo": "DarGlobal y FENDI Casa llevan la artesanía italiana a Diriyah con una colección exclusiva de siete mansiones",
+     "url": "https://www.prnewswire.com/news-releases/darglobal-y-fendi-casa-llevan-la-artesania-italiana-a-diriyah-con-una-coleccion-exclusiva-de-siete-mansiones-302969924.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "3d7892ba8f9ce950",
    "titolo": "LV Petroleum Surpasses 250 Restaurant Operations, Accelerating National Expansion with New Bojangles, Sbarro and Starbucks Locations",
-   "punteggio": 0.9,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -876,7 +1042,7 @@
   {
    "id": "9051d8b1b9b3d4ad",
    "titolo": "Keesler Federal's Susan Song Named The Financial Brand's 2026 Growth Marketing Executive of the Year, CMO Category",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -897,7 +1063,7 @@
   {
    "id": "fa46af29ed9a6bdf",
    "titolo": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -918,7 +1084,7 @@
   {
    "id": "00068c58ed1c060b",
    "titolo": "Lennar Reports Fourth Quarter and Fiscal 2026 Results",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -939,7 +1105,7 @@
   {
    "id": "759a0fc8da66a47b",
    "titolo": "Ralph A. LaRossa appointed to Truist Board of Directors",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -960,7 +1126,7 @@
   {
    "id": "b47cc402532fdc1b",
    "titolo": "Globe Life Inc. Announces CEO Transition and Retirement of Frank M. Svoboda",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -981,7 +1147,7 @@
   {
    "id": "ed5d639f8c22747a",
    "titolo": "Junction Appoints Luke Walker as Chief Financial Officer",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1002,7 +1168,7 @@
   {
    "id": "c0d600666198023e",
    "titolo": "Bank of America Declares Preferred Stock Dividends Payable in January and February 2027",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1023,7 +1189,7 @@
   {
    "id": "743d33373e70b13a",
    "titolo": "Allison Completes Partial Redemption of 4.750% Senior Notes due 2027",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1044,7 +1210,7 @@
   {
    "id": "a638acddc8eefab1",
    "titolo": "AAR to announce second quarter fiscal year 2027 results on January 6, 2027",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1065,7 +1231,7 @@
   {
    "id": "83ea8e623d8a298e",
    "titolo": "Happen, Inc. Appoints Jag Duggal to Board of Directors",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1086,7 +1252,7 @@
   {
    "id": "ba37beb2a2bfd33b",
    "titolo": "The Banker recognizes Banorte, led by Carlos Hank Gonzalez, as Bank of the Year in Mexico for its innovation and financial inclusion",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1107,7 +1273,7 @@
   {
    "id": "9981d27401911553",
    "titolo": "Collage sécurisé, décollement ciblé : tesa et TRUMPF associent leur expertise en matière d'adhésifs et de lasers pour les batteries de véhicules électriques (VE)",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1128,7 +1294,7 @@
   {
    "id": "0c5146e05efee697",
    "titolo": "Vanguard Claims Administration Partners with Latitude Subrogation Services to Help Clients Recover More",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1149,7 +1315,7 @@
   {
    "id": "590bd38b5f650835",
    "titolo": "Alliv Introduces a New Era of Intelligent Property and Community Management",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1170,7 +1336,7 @@
   {
    "id": "df69ef866787b240",
    "titolo": "La fintech philippine GCash et la blockchain Sui s'associent pour proposer des transferts quasi instantanés vers les Philippines, sans frais de gaz",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1185,164 +1351,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "d157ef43d62a994a",
-   "titolo": "Cirrus Social Club Holiday Event Raises $30,000 for Beleaguered Colfax Businesses Affected by Bus Rapid Transit Construction",
-   "punteggio": 0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T20:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Cirrus Social Club Holiday Event Raises $30,000 for Beleaguered Colfax Businesses Affected by Bus Rapid Transit Construction",
-     "url": "https://www.prnewswire.com/news-releases/cirrus-social-club-holiday-event-raises-30-000-for-beleaguered-colfax-businesses-affected-by-bus-rapid-transit-construction-302969755.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1231319c5722ed8c",
-   "titolo": "La fintech filipina GCash y la blockchain Sui se asocian",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T19:54:00+00:00",
-   "link": [
-    {
-     "titolo": "La fintech filipina GCash y la blockchain Sui se asocian",
-     "url": "https://www.prnewswire.com/news-releases/la-fintech-filipina-gcash-y-la-blockchain-sui-se-asocian-302969782.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "67cf55c4b4f8868e",
-   "titolo": "Spicewood Ventures Announces Successful Exit of Foxtrot Professional Services to Washington Harbour Partners",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T19:44:00+00:00",
-   "link": [
-    {
-     "titolo": "Spicewood Ventures Announces Successful Exit of Foxtrot Professional Services to Washington Harbour Partners",
-     "url": "https://www.prnewswire.com/news-releases/spicewood-ventures-announces-successful-exit-of-foxtrot-professional-services-to-washington-harbour-partners-302969557.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d083ec02f5c3e7fe",
-   "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-     "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "174be4f12c9d8de4",
-   "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "S&P 500 IT Sector Enters Technical Bear Market; Nvidia's 2026 Decline Exceeds 36%",
-     "url": "https://econotimes.com/S-P-500-IT-Sector-Enters-Technical-Bear-Market-Nvidia-s-2026-Decline-Exceeds-36-1787176",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8028c8f046e198b3",
-   "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Binance, 3iQ and Ethereum boost Abu Dhabi's digital finance ambitions",
-     "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3ebff25bc4d74528",
-   "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia's Huang confesses to more affairs despite security clearances",
-     "url": "https://fortune.com/2026/12/16/nvidia-jensen-huang-affairs-slovenian-taiwan-security-clearances/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c0c1c90c59e0d837",
-   "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-15T22:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries",
-     "url": "https://www.rttnews.com/story.aspx?Id=3723464",
-     "fonte": "rttnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
