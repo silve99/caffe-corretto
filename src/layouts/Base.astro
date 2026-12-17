@@ -1,5 +1,5 @@
 ---
-import { SITO, SOCIAL } from '../config';
+import { SITO, SOCIAL, NEWSLETTER } from '../config';
 import { SEZIONE_GUIDE } from '../lib/guide';
 import Spiegazioni from '../components/Spiegazioni.astro';
 import '../styles/global.css';
@@ -95,6 +95,7 @@ const anno = new Date().getFullYear();
           <a href="/chi-siamo/">Chi siamo</a>
           <a href="/contatti/">Contatti</a>
           <a href="/guide/">Le guide</a>
+          {NEWSLETTER.attiva && <a href="/newsletter/">Newsletter</a>}
           <a href="/glossario/">Glossario</a>
           <a href="/calcolatori/">Calcolatori</a>
           <a href="/come-lavoriamo/">Come lavoriamo</a>

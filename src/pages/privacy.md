@@ -4,14 +4,14 @@ titolo: Privacy e cookie
 descrizione: Informativa privacy e cookie di Caffè Corretto, ai sensi del GDPR (Regolamento UE 2016/679). Quali dati trattiamo, con quali servizi e quali sono i tuoi diritti.
 ---
 
-*Ultimo aggiornamento: 25 novembre 2026*
+*Ultimo aggiornamento: 17 dicembre 2026*
 
 ## In breve
 
 - Puoi leggere Caffè Corretto **senza registrarti** e senza darci alcun dato.
 - Oggi il sito **non usa cookie** di profilazione, di statistica o pubblicitari, e non ti segue da un sito all'altro.
 - Contiamo le visite con **Cloudflare Web Analytics**, in forma anonima e aggregata: senza cookie e senza riconoscerti.
-- Gli unici dati che riceviamo sono quelli tecnici che servono a far funzionare il sito (gestiti dal nostro hosting, Cloudflare) e quelli che ci mandi tu se ci scrivi un'email.
+- Gli unici dati che riceviamo sono quelli tecnici che servono a far funzionare il sito (gestiti dal nostro hosting, Cloudflare), quelli che ci mandi tu se ci scrivi un'email e il tuo indirizzo email **se scegli di iscriverti alla newsletter**.
 - Quando attiveremo la pubblicità (Google AdSense), **prima di usare qualsiasi cookie non necessario ti chiederemo il consenso** con un apposito avviso, e potrai rifiutare con un clic.
 
 ## Chi è il titolare del trattamento
@@ -43,9 +43,20 @@ Se ci scrivi un'email riceviamo il tuo indirizzo e quello che scegli di racconta
 
 La casella di posta è gestita con Gmail, un servizio di Google.
 
+### Iscrizione alla newsletter
+
+Se ti iscrivi alla newsletter ci dai il tuo **indirizzo email**. Lo usiamo **solo per mandarti il caffè** (dal lunedì al venerdì) e il riepilogo del sabato, e per qualche raro avviso sulla newsletter stessa. Non lo vendiamo, non lo cediamo e non lo usiamo per pubblicità di altri.
+
+- **Come funziona:** dopo l'iscrizione ricevi un'email di conferma. Finché non apri il link che contiene, non ti mandiamo nulla (doppia conferma).
+- **Chi gestisce gli invii:** la newsletter è spedita con **Kit** (Kit.com, Inc., Stati Uniti), che conserva l'elenco degli iscritti per nostro conto come responsabile del trattamento. Insieme all'indirizzo Kit registra la data di iscrizione e conferma e, come quasi tutti i servizi di newsletter, se apri le email e su quali link clicchi. Noi guardiamo queste informazioni solo come totali, per capire quali argomenti interessano di più.
+- **Base giuridica:** il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai iscrivendoti e confermando.
+- **Per quanto tempo:** finché resti iscritto. Puoi cancellarti in qualsiasi momento con il link in fondo a ogni email, con un clic e senza spiegazioni. Se vuoi che anche la traccia dell'iscrizione sia cancellata del tutto, scrivici.
+
+Il modulo di iscrizione passa il tuo indirizzo a Kit attraverso il nostro sito (ospitato su Cloudflare), che non lo conserva.
+
 ### Dati che non raccogliamo
 
-Non ci sono registrazioni, commenti, moduli o iscrizioni. Non chiediamo né conserviamo dati di pagamento. Non trattiamo dati "particolari" (salute, opinioni politiche e simili).
+Non ci sono registrazioni, account o commenti: l'unico modulo è quello della newsletter. Non chiediamo né conserviamo dati di pagamento. Non trattiamo dati "particolari" (salute, opinioni politiche e simili).
 
 ## Cookie e strumenti simili
 
@@ -83,6 +94,7 @@ Se in futuro aggiungeremo altri strumenti di statistica sulle visite, li elenche
 |---|---|---|
 | Cloudflare Pages (Cloudflare, Inc.) | Ospita il sito e lo protegge | [privacy di Cloudflare](https://www.cloudflare.com/it-it/privacypolicy/) |
 | Cloudflare Web Analytics (Cloudflare, Inc.) | Conta le visite in forma anonima, senza cookie | [privacy di Cloudflare](https://www.cloudflare.com/it-it/privacypolicy/) |
+| Kit (Kit.com, Inc.) | Spedisce la newsletter e conserva l'elenco degli iscritti | [privacy di Kit](https://kit.com/privacy) |
 | Gmail (Google) | Riceve le email che ci mandi | [privacy di Google](https://policies.google.com/privacy?hl=it) |
 | Google Search Console (Google) | Ci dice in forma aggregata come il sito appare nelle ricerche di Google. Non installa nulla sul tuo dispositivo | [privacy di Google](https://policies.google.com/privacy?hl=it) |
 | Google AdSense (Google), quando attivo | Mostra gli annunci pubblicitari | [privacy di Google](https://policies.google.com/technologies/ads?hl=it) |
@@ -91,7 +103,7 @@ Negli articoli trovi spesso link alle fonti (giornali, enti, siti finanziari). Q
 
 ## Trasferimento dei dati fuori dall'Unione europea
 
-Cloudflare e Google sono aziende con sede negli Stati Uniti. Entrambe aderiscono all'**EU-U.S. Data Privacy Framework**, riconosciuto dalla Commissione europea come garanzia adeguata, e usano anche le clausole contrattuali standard approvate dalla Commissione.
+Cloudflare, Google e Kit sono aziende con sede negli Stati Uniti. Tutte aderiscono all'**EU-U.S. Data Privacy Framework**, riconosciuto dalla Commissione europea come garanzia adeguata, e usano anche le clausole contrattuali standard approvate dalla Commissione.
 
 ## I tuoi diritti
 
@@ -103,7 +115,7 @@ In ogni momento puoi chiederci di:
 - limitarne l'uso;
 - riceverli in un formato leggibile (portabilità);
 - opporti al trattamento basato sul legittimo interesse;
-- revocare il consenso che hai dato, senza conseguenze su quanto fatto prima.
+- revocare il consenso che hai dato (per la newsletter basta il link in fondo a ogni email), senza conseguenze su quanto fatto prima.
 
 Basta scrivere a [caffecorretto.redazione@gmail.com](mailto:caffecorretto.redazione@gmail.com). Se pensi che i tuoi dati siano trattati in modo scorretto puoi anche fare reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/).
 
