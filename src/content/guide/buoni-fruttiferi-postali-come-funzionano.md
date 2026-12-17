@@ -1,7 +1,7 @@
 ---
 titolo: "Buoni fruttiferi postali: cosa sono, rendimento e bollo"
 descrizione: "Cosa sono i buoni fruttiferi postali, come si calcola il rendimento e l'imposta di bollo con esempi in euro. Tasse al 12,5%, ISEE, eredità e prescrizione."
-aggiornato: 2026-12-03T17:30:00+01:00
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-11-28T15:20:00+01:00
 tema: risparmio
 argomenti: ["buoni fruttiferi", "buoni postali", "poste italiane", "cassa depositi"]
@@ -80,7 +80,7 @@ Qualche esempio di pura matematica, non una previsione:
 
 Se tieni un buono da 20.000 euro per 5 anni e il suo valore cresce piano piano, il bollo di ogni anno si calcola sul valore di quell'anno: circa 40 euro il primo anno, un po' di più gli anni dopo. Al rimborso troverai trattenuti la somma dei bolli accumulati e il 12,5% sugli interessi.
 
-Per i vecchi buoni di carta emessi prima del 2009 ci sono regole particolari: il calcolo si fa buono per buono. In caso di dubbio, il valore esatto te lo dà l'ufficio postale.
+Per i vecchi buoni di carta emessi prima del 2009 ci sono regole particolari: il calcolo si fa buono per buono. Tutti i casi, con altri esempi, sono nella guida all'[imposta di bollo sui buoni postali](/guide/imposta-di-bollo-buoni-postali/).
 
 ## Tasse, ISEE e successione
 
@@ -88,13 +88,13 @@ Per i vecchi buoni di carta emessi prima del 2009 ci sono regole particolari: il
 - **[Imposta di bollo](/glossario/bollo/)**: lo 0,2% annuo sul valore di rimborso, solo se il totale dei buoni della stessa persona supera 5.000 euro (vedi sopra).
 - **Commissioni**: nessuna, né all'acquisto né al rimborso.
 - **[ISEE](/glossario/isee/)**: dal 2025 buoni, libretti postali e titoli di Stato sono esclusi dal calcolo fino a 50.000 euro complessivi.
-- **Successione**: i buoni sono esenti dall'imposta di successione. Gli eredi devono comunque presentare la documentazione richiesta da Poste per riscuoterli.
+- **Successione**: i buoni sono esenti dall'imposta di successione. Gli eredi devono comunque presentare la documentazione richiesta da Poste per riscuoterli: la procedura passo per passo è nella guida ai [buoni postali in eredità](/guide/buoni-postali-eredita-come-riscuoterli/).
 
 Le regole sono quelle in vigore nel 2026: controlla sempre che non siano cambiate.
 
 ## Attenzione alla prescrizione
 
-I buoni non durano per sempre. Dopo la scadenza finale, hai **10 anni** di tempo per chiedere il rimborso: passato quel termine il buono va in prescrizione e i soldi non si recuperano più. Succede più spesso di quanto si pensi, soprattutto con vecchi buoni di carta dimenticati in un cassetto. Se ne trovi uno, controlla subito la data di emissione e la serie.
+I buoni non durano per sempre. Dopo la scadenza finale, hai **10 anni** di tempo per chiedere il rimborso: passato quel termine il buono va in prescrizione e i soldi non si recuperano più. Succede più spesso di quanto si pensi, soprattutto con vecchi buoni di carta dimenticati in un cassetto. Se ne trovi uno, controlla subito la data di emissione e la serie: come fare lo spieghiamo nella guida ai [buoni postali scaduti](/guide/buoni-postali-scaduti-prescrizione/).
 
 ## I rischi, detti chiari
 

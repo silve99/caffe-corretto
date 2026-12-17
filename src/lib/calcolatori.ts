@@ -5,13 +5,13 @@ export const CALCOLATORI = [
     href: '/calcolatori/rendimento-buoni-fruttiferi-postali/',
     titolo: 'Quanto rende il mio buono postale',
     descrizione: 'Il valore finale di un buono fruttifero postale, già tolti il 12,5% di tasse e il bollo dello 0,2%. Anno per anno.',
-    argomenti: ['buoni-fruttiferi', 'investire-per-i-figli'],
+    argomenti: ['buoni-fruttiferi', 'buoni-postali', 'investire-per-i-figli'],
   },
   {
     href: '/calcolatori/interessi-libretto-postale/',
     titolo: 'Interessi del libretto postale',
     descrizione: 'Quanto guadagni davvero sul libretto, sulle somme libere o in un\'offerta vincolata, dopo il 26% di tasse e il bollo.',
-    argomenti: ['libretto-postale', 'investire-per-i-figli', 'fondo-di-emergenza'],
+    argomenti: ['libretto-postale', 'supersmart', 'investire-per-i-figli', 'fondo-di-emergenza'],
   },
   {
     href: '/calcolatori/imposta-di-bollo/',
