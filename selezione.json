@@ -1,18 +1,74 @@
 {
- "aggiornato": "2026-12-17T04:17:56.851135+00:00",
+ "aggiornato": "2026-12-17T04:22:31.015756+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 290,
+ "notizie_considerate": 299,
  "gruppi": [
   {
-   "id": "5edfcbd46143641d",
+   "id": "db943d7e3b76140f",
    "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
    "punteggio": 16.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 35,
+   "fonti_distinte": 43,
    "categorie": [],
-   "ultima_ora": "2026-12-17T04:15:00+00:00",
+   "ultima_ora": "2026-12-17T04:30:00+00:00",
    "link": [
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.dudleynews.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "dudleynews.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.thewestonmercury.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "thewestonmercury.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.bridgwatermercury.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "bridgwatermercury.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.hampshirechronicle.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "hampshirechronicle.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.kentonline.co.uk/news/national/bank-of-england-likely-to-raise-interest-rates-despite-steadier-inflation-175662/",
+     "fonte": "kentonline.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.sloughobserver.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "sloughobserver.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.eveningnews24.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "eveningnews24.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
+     "url": "https://www.asianimage.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
+     "fonte": "asianimage.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
      "url": "https://www.hexham-courant.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
@@ -38,62 +94,6 @@
      "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
      "url": "https://www.romfordrecorder.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
      "fonte": "romfordrecorder.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.london-now.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "london-now.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.stroudnewsandjournal.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "stroudnewsandjournal.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.countytimes.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "countytimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.wisbechstandard.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "wisbechstandard.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.hillingdontimes.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "hillingdontimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.northsomersettimes.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "northsomersettimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "braintreeandwithamtimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.thetottenhamindependent.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "thetottenhamindependent.co.uk",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -1310,6 +1310,25 @@
    ]
   },
   {
+   "id": "00702fb6aea5a29b",
+   "titolo": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+     "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a5c763ee6dfe4f3f",
    "titolo": "Woolworths loses more than $7bn in market value as CEO hopes online shopping will be back 'well before Easter' | Woolworths",
    "punteggio": -0.0,
@@ -1404,27 +1423,6 @@
     {
      "titolo": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
      "url": "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f69f6922b23bd886",
-   "titolo": "DarGlobal y FENDI Casa llevan la artesanía italiana a Diriyah con una colección exclusiva de siete mansiones",
-   "punteggio": -0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-16T22:45:00+00:00",
-   "link": [
-    {
-     "titolo": "DarGlobal y FENDI Casa llevan la artesanía italiana a Diriyah con una colección exclusiva de siete mansiones",
-     "url": "https://www.prnewswire.com/news-releases/darglobal-y-fendi-casa-llevan-la-artesania-italiana-a-diriyah-con-una-coleccion-exclusiva-de-siete-mansiones-302969924.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
