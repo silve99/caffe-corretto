@@ -108,6 +108,7 @@ Certificati di investimento: cosa sono e i rischi (13/12/2026) ·
 Obbligazioni societarie: come funzionano e i rischi (14/12/2026) ·
 Investire per i figli: libretto per minori, buoni e PAC (15/12/2026) ·
 Patrimoniale: cos'è e come funziona in Italia e nel mondo (16/12/2026) ·
+Come investire con pochi soldi, anche 50 euro al mese (17/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -123,21 +124,20 @@ Ogni guida di questi temi deve linkare almeno 2 guide dello stesso gruppo (per e
 `/guide/imposta-di-bollo-buoni-postali/`, `/guide/calcolo-pensione-inps-come-si-calcola/`) e il calcolatore
 giusto (sezione 9). Quando allunghi il piano, metà dei temi nuovi deve venire da questi gruppi.
 
-1. Come investire con pochi soldi, anche 50 euro al mese (risparmio)
-2. Libretto postale cointestato: chi può prelevare e cosa succede alla morte di un intestatario (risparmio)
-3. Buoni postali di carta: come sapere quanto vale un vecchio buono (risparmio)
-4. Buoni fruttiferi indicizzati all'inflazione: come funzionano (risparmio)
-5. Dichiarazione di successione: quando serve e come si presenta (tasse)
-6. Quattordicesima della pensione: a chi spetta e quanto vale (risparmio)
-7. Pensione di reversibilità: a chi spetta e quanto (risparmio)
-8. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
-9. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
+1. Libretto postale cointestato: chi può prelevare e cosa succede alla morte di un intestatario (risparmio)
+2. Buoni postali di carta: come sapere quanto vale un vecchio buono (risparmio)
+3. Buoni fruttiferi indicizzati all'inflazione: come funzionano (risparmio)
+4. Dichiarazione di successione: quando serve e come si presenta (tasse)
+5. Quattordicesima della pensione: a chi spetta e quanto vale (risparmio)
+6. Pensione di reversibilità: a chi spetta e quanto (risparmio)
+7. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
+8. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
    2027 è in Gazzetta Ufficiale (da gennaio 2027): prima i requisiti non sono definitivi.
-10. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
-11. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
-12. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-13. Come si legge il bilancio di un'azienda quotata (azioni)
-14. Successione: cosa succede a titoli e conto titoli (risparmio)
+9. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
+10. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
+11. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
+12. Come si legge il bilancio di un'azienda quotata (azioni)
+13. Successione: cosa succede a titoli e conto titoli (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".

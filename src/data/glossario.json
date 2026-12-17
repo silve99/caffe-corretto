@@ -55,6 +55,12 @@
       "approfondimento": "Il broker è l'intermediario che esegue per te gli ordini di acquisto e vendita in Borsa: tu decidi cosa comprare e a che prezzo, lui porta l'ordine sul mercato. Può essere la tua banca tradizionale o una piattaforma online, spesso con commissioni molto più basse.\n\nIn Italia un broker deve essere autorizzato e vigilato: dalla [Consob](/glossario/consob/) e dalla Banca d'Italia se è italiano, dall'autorità di un altro paese europeo se è straniero (e allora compare comunque negli elenchi della Consob). Diffida di chi propone investimenti senza comparire in questi registri.\n\n**Come scegliere.** Conta il costo per ogni operazione, gli eventuali canoni, i mercati disponibili (per i [BTP](/glossario/btp/) serve l'accesso al [MOT](/glossario/mot/)) e il regime fiscale. Con un broker italiano in regime amministrato le tasse le paga lui come [sostituto d'imposta](/glossario/sostituto-d-imposta/); con molti broker esteri devi dichiarare tutto tu e pagare l'[IVAFE](/glossario/ivafe/) al posto del bollo."
     },
     {
+      "id": "commissione-di-negoziazione",
+      "termine": "Commissione di negoziazione",
+      "spiegazione": "Il costo che paghi alla banca o al broker ogni volta che compri o vendi un titolo in Borsa: fisso, in percentuale o misto, con un minimo e un massimo.",
+      "approfondimento": "La commissione di negoziazione è il costo che la banca o il [broker](/glossario/broker/) ti chiede per eseguire un ordine di acquisto o di vendita in Borsa. È come il biglietto d'ingresso: lo paghi ogni volta che entri o esci, indipendentemente da come va l'investimento.\n\nPuò essere fissa (per esempio pochi euro a operazione), in percentuale sull'importo, oppure in percentuale con un minimo e un massimo. Un esempio di pura matematica: 2 euro su un acquisto di 10.000 euro sono lo 0,02%; gli stessi 2 euro su 50 euro sono il 4%. Per questo, con il [PAC](/glossario/pac/) e le piccole cifre, la commissione pesa moltissimo, mentre sulle somme grandi quasi non si nota.\n\n**Da sapere.** La commissione di negoziazione si aggiunge ai costi annui di fondi ed [ETF](/glossario/etf/), indicati nel [TER](/glossario/ter/) e nel [KID](/glossario/kid/), e al canone del [conto titoli](/glossario/conto-titoli/). Prima di aprire un piano di accumulo controlla il foglio informativo: alcuni intermediari prevedono commissioni ridotte per i versamenti periodici."
+    },
+    {
       "id": "btp",
       "termine": "BTP",
       "spiegazione": "Buono del Tesoro Poliennale: un prestito di più anni allo Stato italiano, che ti paga un interesse (cedola) ogni sei mesi.",
@@ -600,12 +606,14 @@
     {
       "id": "etc",
       "termine": "ETC",
-      "spiegazione": "Exchange Traded Commodity: titolo quotato in Borsa che segue il prezzo di una materia prima, come l'oro. Non è un fondo ma un titolo emesso da una società."
+      "spiegazione": "Exchange Traded Commodity: titolo quotato in Borsa che segue il prezzo di una materia prima, come l'oro. Non è un fondo ma un titolo emesso da una società.",
+      "approfondimento": "Un ETC (Exchange Traded Commodity) è un titolo quotato in Borsa che segue il prezzo di una materia prima, come l'oro, l'argento o il petrolio. Si compra e si vende come un'azione, attraverso il [conto titoli](/glossario/conto-titoli/), senza dover custodire lingotti o barili.\n\nLa differenza con un [ETF](/glossario/etf/) è importante: l'ETF è un fondo, con un patrimonio separato; l'ETC invece è un titolo di debito emesso da una società, che si impegna a restituirti il valore della materia prima. Per ridurre il [rischio di controparte](/glossario/rischio-controparte/), molti ETC sono garantiti da beni messi da parte, per esempio oro fisico depositato in un caveau. Un esempio di pura matematica: se l'ETC segue l'oro e l'oro sale del 10%, la quota sale più o meno del 10%, meno i costi annui.\n\n**Da sapere.** Prima di comprarlo leggi il [KID](/glossario/kid/): dice cosa segue, come è garantito e quanto costa. Sul piano fiscale i guadagni degli ETC sono in genere [redditi diversi](/glossario/redditi-diversi/), quindi possono compensare le [minusvalenze](/glossario/minusvalenza/) accumulate, a differenza dei guadagni degli ETF."
     },
     {
       "id": "oncia",
       "termine": "Oncia",
-      "spiegazione": "Unità di peso usata per i metalli preziosi: un'oncia troy vale circa 31,1 grammi. Il prezzo dell'oro si indica in dollari per oncia."
+      "spiegazione": "Unità di peso usata per i metalli preziosi: un'oncia troy vale circa 31,1 grammi. Il prezzo dell'oro si indica in dollari per oncia.",
+      "approfondimento": "L'oncia troy è l'unità di peso usata in tutto il mondo per i metalli preziosi: vale circa 31,1 grammi. È diversa dall'oncia usata in cucina nei paesi anglosassoni, che pesa circa 28,3 grammi. Quando leggi che l'oro \"vale tot dollari\", il prezzo si riferisce quasi sempre a un'oncia troy.\n\nPer passare dal prezzo all'oncia a quello al grammo basta dividere per 31,1. Un esempio di pura matematica: se un'oncia costasse 3.110 dollari, un grammo varrebbe circa 100 dollari; poi va convertito in euro con il cambio del giorno. Un lingotto da un chilo contiene poco più di 32 once.\n\n**Perché ti riguarda.** Se vendi gioielli o compri oro da investimento, il prezzo che ti propongono parte da quello all'oncia ma tiene conto della purezza (i [carati](/glossario/carati/)), del margine di chi compra o vende e delle spese. Per questo è utile fare sempre il conto al grammo prima di firmare, e ricordare che l'oro è considerato un [bene rifugio](/glossario/bene-rifugio/) ma il suo prezzo può scendere anche molto."
     },
     {
       "id": "recessione",
@@ -615,12 +623,14 @@
     {
       "id": "pil",
       "termine": "PIL (prodotto interno lordo)",
-      "spiegazione": "Valore di tutti i beni e servizi finali prodotti in un Paese in un periodo. È la misura principale della crescita di un'economia."
+      "spiegazione": "Valore di tutti i beni e servizi finali prodotti in un Paese in un periodo. È la misura principale della crescita di un'economia.",
+      "approfondimento": "Il PIL, prodotto interno lordo, è il valore di tutti i beni e servizi finali prodotti in un paese in un certo periodo. Pensa a uno scontrino gigante che somma il pane sfornato, le auto costruite, i tagli di capelli e le visite mediche dell'anno: il totale è il PIL. In Italia lo calcola l'[Istat](/glossario/istat/), ogni trimestre e ogni anno.\n\nSi guarda soprattutto la sua variazione: se il PIL cresce dell'1% in un anno, l'economia ha prodotto l'1% in più dell'anno prima. Esiste il PIL nominale, ai prezzi correnti, e quello reale, che toglie l'effetto dell'[inflazione](/glossario/inflazione/): è il secondo che dice se si produce davvero di più. Due trimestri di fila con il PIL in calo sono spesso chiamati \"recessione tecnica\".\n\n**Perché ti riguarda.** Quando il PIL cresce, di solito aumentano lavoro e redditi; quando scende, crescono i rischi per occupazione e conti pubblici. Il rapporto tra debito pubblico e PIL è uno dei numeri che guardano le agenzie di [rating](/glossario/rating/) e i mercati quando decidono lo [spread](/glossario/spread/) dei BTP."
     },
     {
       "id": "istat",
       "termine": "Istat",
-      "spiegazione": "Istituto nazionale di statistica: l'ente pubblico che in Italia misura PIL, inflazione, occupazione e molti altri dati ufficiali."
+      "spiegazione": "Istituto nazionale di statistica: l'ente pubblico che in Italia misura PIL, inflazione, occupazione e molti altri dati ufficiali.",
+      "approfondimento": "L'Istat, Istituto nazionale di statistica, è l'ente pubblico che in Italia misura l'economia e la società: quanta ricchezza produciamo, quanto aumentano i prezzi, quante persone lavorano, quante famiglie sono in difficoltà. I suoi numeri sono la base delle decisioni del governo e di molti contratti.\n\nTra i dati più seguiti ci sono il [PIL](/glossario/pil/), l'[inflazione](/glossario/inflazione/) (con indici come il [FOI](/glossario/foi/) e l'[IPCA](/glossario/iapc/)), la disoccupazione e la fiducia di famiglie e imprese. Molti dati escono prima in una stima rapida, detta \"preliminare\" o \"flash\", e poi in versione definitiva, che a volte corregge di qualche decimale la prima.\n\n**Perché ti riguarda.** Gli indici dell'Istat decidono quanto aumentano l'affitto con l'adeguamento annuale, quanto si rivaluta il [TFR](/glossario/tfr/) e quanto rendono i [BTP Italia](/glossario/indicizzazione/). Quando leggi \"l'Istat comunica\", spesso c'è di mezzo qualcosa che tocca direttamente il tuo portafoglio."
     },
     {
       "id": "ciclo-economico",
@@ -718,7 +728,8 @@
     {
       "id": "foi",
       "termine": "FOI",
-      "spiegazione": "Indice Istat dei prezzi al consumo per le famiglie di operai e impiegati. Nella versione senza tabacchi si usa per adeguare affitti e BTP Italia all'inflazione."
+      "spiegazione": "Indice Istat dei prezzi al consumo per le famiglie di operai e impiegati. Nella versione senza tabacchi si usa per adeguare affitti e BTP Italia all'inflazione.",
+      "approfondimento": "Il FOI è l'indice dei prezzi al consumo per le famiglie di operai e impiegati calcolato dall'[Istat](/glossario/istat/). Misura quanto cambiano i prezzi del paniere di spesa tipico di queste famiglie. Se ne usa soprattutto la versione \"senza tabacchi\", che esclude le sigarette dal calcolo.\n\nNon è l'indice che leggi nei titoli dei giornali sull'[inflazione](/glossario/inflazione/), ma è quello usato per legge in molti adeguamenti. Un esempio di pura matematica: se il FOI senza tabacchi sale del 2% in un anno, un affitto con adeguamento al 75% dell'indice aumenta dell'1,5%; 800 euro al mese diventano 812 euro.\n\n**Perché ti riguarda.** Il FOI senza tabacchi serve ad adeguare gli affitti, a rivalutare ogni anno il [TFR](/glossario/tfr/) (1,5% fisso più il 75% dell'aumento dei prezzi) e a calcolare l'[indicizzazione](/glossario/indicizzazione/) dei BTP Italia. Per i titoli legati all'inflazione europea si usa invece l'[IAPC](/glossario/iapc/)."
     },
     {
       "id": "iapc",
@@ -809,17 +820,20 @@
     {
       "id": "investment-grade",
       "termine": "Investment grade",
-      "spiegazione": "Fascia dei rating considerati più affidabili: da BBB- in su per S&P e Fitch, da Baa3 in su per Moody's."
+      "spiegazione": "Fascia dei rating considerati più affidabili: da BBB- in su per S&P e Fitch, da Baa3 in su per Moody's.",
+      "approfondimento": "Investment grade è la fascia dei [rating](/glossario/rating/) che indicano un debitore considerato affidabile: da AAA fino a BBB- per S&P e Fitch, da Aaa fino a Baa3 per Moody's. In parole semplici, è la \"serie A\" di chi prende soldi in prestito, Stati o aziende che siano.\n\nIl confine conta più di quanto sembri. Molti fondi pensione, assicurazioni e fondi comuni possono comprare per regolamento solo [obbligazioni](/glossario/obbligazione/) investment grade. Se un emittente scende sotto BBB-, quei grandi investitori possono essere costretti a vendere: i prezzi dei suoi titoli calano e il rendimento sale. Chi fa questo salto viene chiamato \"angelo caduto\".\n\n**Da sapere.** Investment grade non vuol dire senza rischio: anche un emittente con un buon voto può avere problemi, e i rating possono cambiare con un [downgrade](/glossario/downgrade/). Guarda anche l'[outlook](/glossario/outlook/), che segnala in che direzione potrebbe muoversi il voto."
     },
     {
       "id": "high-yield",
       "termine": "High yield",
-      "spiegazione": "Obbligazioni con rating sotto BBB- (o Baa3): pagano interessi più alti perché il rischio che l'emittente non paghi è maggiore."
+      "spiegazione": "Obbligazioni con rating sotto BBB- (o Baa3): pagano interessi più alti perché il rischio che l'emittente non paghi è maggiore.",
+      "approfondimento": "High yield, \"alto rendimento\", indica le [obbligazioni](/glossario/obbligazione/) con un [rating](/glossario/rating/) sotto BBB- per S&P e Fitch o sotto Baa3 per Moody's. Sono emesse da aziende o Stati considerati meno solidi, che per farsi prestare soldi devono offrire interessi più alti. In inglese si chiamano anche, senza giri di parole, \"junk bond\".\n\nIl rendimento più alto è il compenso per un rischio più alto: che l'emittente paghi in ritardo o non paghi affatto, cioè il [default](/glossario/default/). Un esempio di pura matematica: un'obbligazione che paga il 7% l'anno, se l'emittente fallisce dopo due anni, può restituire solo una parte del capitale, e le cedole incassate non bastano a coprire la perdita.\n\n**Da sapere.** I prezzi delle high yield si muovono spesso come le azioni: scendono quando l'economia rallenta. Per ridurre il rischio del singolo emittente molti risparmiatori le comprano tramite fondi o ETF, che offrono [diversificazione](/glossario/diversificazione/), ma il rischio di perdita resta. Leggi sempre il [KID](/glossario/kid/) prima di comprare."
     },
     {
       "id": "outlook",
       "termine": "Outlook",
-      "spiegazione": "L'indicazione di un'agenzia sulla direzione in cui potrebbe muoversi un rating nei mesi successivi: positivo, stabile o negativo."
+      "spiegazione": "L'indicazione di un'agenzia sulla direzione in cui potrebbe muoversi un rating nei mesi successivi: positivo, stabile o negativo.",
+      "approfondimento": "L'outlook è l'indicazione che accompagna un [rating](/glossario/rating/): dice in che direzione l'agenzia pensa che il voto potrebbe muoversi nei mesi successivi. Può essere positivo, stabile o negativo. È come il commento sotto il voto in pagella: \"sta migliorando\" oppure \"attenzione\".\n\nUn outlook non cambia il voto, ma prepara il terreno. Se un paese ha un rating BBB con outlook positivo, alla revisione successiva il voto potrebbe salire; con outlook negativo potrebbe arrivare un [downgrade](/glossario/downgrade/). Per gli Stati dell'Unione europea le agenzie pubblicano i giudizi in date fissate in un calendario annuale, e i mercati le aspettano con attenzione.\n\n**Perché ti riguarda.** Un cambio di outlook sull'Italia può muovere lo [spread](/glossario/spread/) e quindi il costo del debito pubblico e dei nuovi [BTP](/glossario/btp/). Per chi ha già titoli in portafoglio non cambia la cedola, ma può cambiare il prezzo a cui si possono vendere prima della scadenza."
     },
     {
       "id": "downgrade",
