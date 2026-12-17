@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-17T16:53:29.265377+00:00",
+ "aggiornato": "2026-12-17T21:06:58.381723+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 312,
+ "notizie_considerate": 305,
  "gruppi": [
   {
    "id": "b0d47588f6eedf5f",
    "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-   "punteggio": 14.7,
+   "punteggio": 13.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 47,
@@ -100,105 +100,37 @@
    ]
   },
   {
-   "id": "b64aa035ad9d3bac",
-   "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-   "punteggio": 11.9,
+   "id": "1c193128a486de4c",
+   "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "punteggio": 13.0,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 17,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 2,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
    "link": [
     {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.cambstimes.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "cambstimes.co.uk",
+     "titolo": "Federal Reserve Board Seeks Comment on Proposal to Update More Than 20 Fixed-Dollar Thresholds",
+     "url": "https://newsroomamerica.com/a/5moJvO0seKiN87xNBWZJJhcbVIJ/the_federal_reserve_board_is_inviting_public_comment_on_a_proposal_to_update_more_than_20_fixed_dollar_thresholds_across_its_banking_regulations_to_reflect_changes_in_the_economy.html",
+     "fonte": "newsroomamerica.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.wandsworthguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "wandsworthguardian.co.uk",
+     "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "fonte": "Federal Reserve",
      "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.greenocktelegraph.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "greenocktelegraph.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.newarkadvertiser.co.uk/national/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-175639/",
-     "fonte": "newarkadvertiser.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.yourlocalguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "yourlocalguardian.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.enfieldindependent.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "enfieldindependent.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "braintreeandwithamtimes.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.nwemail.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "nwemail.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.clydebankpost.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "clydebankpost.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.wimbledonguardian.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "wimbledonguardian.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.dailyecho.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "dailyecho.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Interest rate hike a 'close call' for Bank of England after inflation steadies",
-     "url": "https://www.oxfordmail.co.uk/news/national/26823966.interest-rate-hike-close-call-bank-england-inflation-steadies/",
-     "fonte": "oxfordmail.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "b195c7a14a9c238b",
    "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "punteggio": 10.8,
+   "punteggio": 10.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -219,7 +151,7 @@
   {
    "id": "0696aae906ab80ba",
    "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "punteggio": 10.8,
+   "punteggio": 10.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -240,7 +172,7 @@
   {
    "id": "54c3785e94d8715d",
    "titolo": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-   "punteggio": 9.4,
+   "punteggio": 8.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -259,9 +191,68 @@
    ]
   },
   {
+   "id": "4e87b775747c81e7",
+   "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+   "punteggio": 8.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.northkoreatimes.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "northkoreatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.pakistantelegraph.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "pakistantelegraph.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.hongkongherald.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "hongkongherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ca8cc5b1ce99fad1",
+   "titolo": "ECB Raises Interest Rates Again, More Tightening Likely Next Year",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB Raises Interest Rates Again, More Tightening Likely Next Year",
+     "url": "https://www.rttnews.com/3724205/ecb-raises-interest-rates-again-more-tightening-likely-next-year.aspx",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB Raises Interest Rates Again, More Tightening Likely Next Year",
+     "url": "https://www.rttnews.com/story.aspx?Id=3724205",
+     "fonte": "rttnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "15ada31f9c0da381",
    "titolo": "India's GDP Growth To Remain Strong At 7.2% In FY28 Despite Inflation Pressures As Further RBI Rate Hike Looms",
-   "punteggio": 8.7,
+   "punteggio": 7.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -280,7 +271,7 @@
   {
    "id": "7be1badf89674641",
    "titolo": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year",
-   "punteggio": 8.4,
+   "punteggio": 7.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -297,9 +288,163 @@
    ]
   },
   {
+   "id": "3366a2fd6c99c4e8",
+   "titolo": "Credit Card Interest Cap and the Fed's Rate Hike",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Credit Card Interest Cap and the Fed's Rate Hike",
+     "url": "https://wibc.com/905387/the-feds-rate-hike-and-a-10-credit-card-cap-explained/",
+     "fonte": "wibc.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c15702c4ef179ae4",
+   "titolo": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/17/opinion/credit-fed-chair-kevin-warsh-for-defying-donald-trumps-interest-rate-bluster/",
+     "fonte": "hawaiitribune-herald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cd76cb2acf1ff538",
+   "titolo": "European shares rally as tech stocks gain and investors digest ECB hike",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "European shares rally as tech stocks gain and investors digest ECB hike",
+     "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/",
+     "fonte": "irishtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0c58e620d021cc11",
+   "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+     "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+     "url": "https://www.aol.com/articles/stellantis-plans-idle-north-american-203601000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+     "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1b0f275ea25fbbe4",
+   "titolo": "S&P 500 leaps 3% toward one of Wall Street's best days of the year as Nvidia, other AI stocks jump",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500 leaps 3% toward one of Wall Street's best days of the year as Nvidia, other AI stocks jump",
+     "url": "https://krmg.com/2026/12/16/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+     "fonte": "krmg.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "127240984ac6b922",
+   "titolo": "Banks stick to rate cut forecasts despite falling unemployment",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Banks stick to rate cut forecasts despite falling unemployment",
+     "url": "https://www.realestatebusiness.com.au/sales/32883-banks-stick-to-rate-cut-forecasts-despite-falling-unemployment",
+     "fonte": "realestatebusiness.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Banks hold firm on rate cut calls despite falling unemployment",
+     "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment",
+     "fonte": "theadviser.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4abcee64b38b3c78",
+   "titolo": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again – KTBB News, Weather, Talk",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again – KTBB News, Weather, Talk",
+     "url": "https://ktbb.com/post/?p=1569649",
+     "fonte": "ktbb.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "47fc7b201c345890",
    "titolo": "BCE reports results of Series AK and AL preferred share conversions",
-   "punteggio": 6.5,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -330,9 +475,28 @@
    ]
   },
   {
+   "id": "ccaa017022e36778",
+   "titolo": "Pending home sales fall to fresh record low on high rates",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T20:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Pending home sales fall to fresh record low on high rates",
+     "url": "https://www.nationalmortgagenews.com/external-article/pending-home-sales-fall-to-fresh-record-low-on-high-rates",
+     "fonte": "nationalmortgagenews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "561057a8fc8aa0a0",
    "titolo": "Pablo Hernández de Cos é o próximo presidente do BCE",
-   "punteggio": 5.7,
+   "punteggio": 4.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -358,7 +522,7 @@
   {
    "id": "2a814c0da8dbf12d",
    "titolo": "Bce, è ufficiale: de Cos è il nuovo presidente – Padovanews",
-   "punteggio": 5.7,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -377,7 +541,7 @@
   {
    "id": "4682cde7371d5383",
    "titolo": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-   "punteggio": 5.4,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -396,7 +560,7 @@
   {
    "id": "0cd1d90b49fba0ba",
    "titolo": "Monetary policy decisions",
-   "punteggio": 5.3,
+   "punteggio": 4.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -417,7 +581,7 @@
   {
    "id": "0f493dc56841a24e",
    "titolo": "ECB to hike rates again as investors look ahead to 2027",
-   "punteggio": 5.2,
+   "punteggio": 4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -434,9 +598,47 @@
    ]
   },
   {
+   "id": "526ace6d90ef0b64",
+   "titolo": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
+     "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
+     "fonte": "prnewswire.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "726caaae5f3c618c",
+   "titolo": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+     "url": "https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html",
+     "fonte": "prnewswire.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "414af9618d4a43a5",
    "titolo": "Dollar holds near 21-month high as focus turns to ECB, BOE meetings",
-   "punteggio": 4.4,
+   "punteggio": 3.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -460,9 +662,30 @@
    ]
   },
   {
+   "id": "784725402548b113",
+   "titolo": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
+     "url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302971236.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a01c517c273687b0",
    "titolo": "Eurozone bond yields rise as markets brace for ECB rate decision",
-   "punteggio": 3.7,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -479,9 +702,30 @@
    ]
   },
   {
+   "id": "a586e34bfe27e6d9",
+   "titolo": "Direxion's ANTO and ANTD Rank #1 in Leveraged & Inverse Anthropic ETF Assets",
+   "punteggio": 2.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T20:03:00+00:00",
+   "link": [
+    {
+     "titolo": "Direxion's ANTO and ANTD Rank #1 in Leveraged & Inverse Anthropic ETF Assets",
+     "url": "https://www.prnewswire.com/news-releases/direxions-anto-and-antd-rank-1-in-leveraged--inverse-anthropic-etf-assets-302971201.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "c2dd72d3dfb58400",
    "titolo": "European shares rebound from three-week lows ahead of ECB policy decision",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -500,7 +744,7 @@
   {
    "id": "6d0a37947499a86b",
    "titolo": "European markets tick higher ahead of key ECB decision",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -519,7 +763,7 @@
   {
    "id": "09d022d89bb88d53",
    "titolo": "Stockholmsbörsen stiger inför ECB:s räntebesked",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -538,7 +782,7 @@
   {
    "id": "de86c14bf352e2da",
    "titolo": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -557,7 +801,7 @@
   {
    "id": "bfc91c3682fb9bdd",
    "titolo": "EU-Staats- und Regierungschefs bestätigen Hernández de Cos als neuen BCE-Präsidenten",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -576,7 +820,7 @@
   {
    "id": "2f889db7e8bda923",
    "titolo": "La UE ratifica el nombramiento de De Cos como presidente del BCE en una cumbre a medio gas",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -595,7 +839,7 @@
   {
    "id": "aa86206487fd06ef",
    "titolo": "El BCE subiría los tipos de interés al 2,75% | Noticias La Tribuna de Toledo",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -614,7 +858,7 @@
   {
    "id": "9ef432ecff8b68c1",
    "titolo": "BCE anuncia decisão sobre taxas de juro e deve terminar ano com subida",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -633,7 +877,7 @@
   {
    "id": "b7f8a0b39eba9f71",
    "titolo": "Vodenje ECB bo februarja prevzel Španec Hernandez de Cos",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -652,7 +896,7 @@
   {
    "id": "9f1197e1de27df13",
    "titolo": "US markets today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise after Wall Street rebound",
-   "punteggio": 3.5,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -671,7 +915,7 @@
   {
    "id": "cf388ce4ac5d6e19",
    "titolo": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
-   "punteggio": 3.2,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -690,7 +934,7 @@
   {
    "id": "3e43ef847631dc04",
    "titolo": "Spain's Hernandez de Cos confirmed as next ECB chief",
-   "punteggio": 3.2,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -709,7 +953,7 @@
   {
    "id": "289d7fb2c858333a",
    "titolo": "Private Advisor Group Celebrates Record Growth & Expanding Community Impact",
-   "punteggio": 2.9,
+   "punteggio": 2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -728,42 +972,9 @@
    ]
   },
   {
-   "id": "7667a8cc2832ce47",
-   "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-   "punteggio": 2.9,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-     "url": "https://www.dailyherald.com/2026/12/16/technology-stocks-wall-street/",
-     "fonte": "dailyherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
-     "url": "http://www.idahopress.com/ap_news/us/nvidia-leads-wall-street-higher-even-though-most-of-the-us-stock-market-is-falling/article_67facd31-fbf3-5cc5-a5dd-8527e0e712a2.html",
-     "fonte": "idahopress.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Nvidia leads Wall Street higher, though most of stock market is falling",
-     "url": "https://www.thetimes-tribune.com/2026/12/16/technology-stocks-wall-street/",
-     "fonte": "thetimes-tribune.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a82fdcd315ed2089",
    "titolo": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma.com",
-   "punteggio": 2.7,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -796,7 +1007,7 @@
   {
    "id": "695983eb2fa94714",
    "titolo": "Axis Bank sees India growing 7.2% in FY28, expects another 50-bps rate hike",
-   "punteggio": 2.7,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -815,7 +1026,7 @@
   {
    "id": "59bbe32fba85e923",
    "titolo": "Indian markets open lower as rising dollar, US rate hike concerns weigh on sentiment",
-   "punteggio": 2.7,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -834,7 +1045,7 @@
   {
    "id": "baf32b03a8600cba",
    "titolo": "Imperial Brands: rifiuta proposta acquisizione 34,5mld da Altria e Japan Tobacco",
-   "punteggio": 2.7,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -853,7 +1064,7 @@
   {
    "id": "f18df02011eb0a21",
    "titolo": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
-   "punteggio": 2.6,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -870,28 +1081,9 @@
    ]
   },
   {
-   "id": "ad58d22b02dc8bf1",
-   "titolo": "Banks hold firm on rate cut calls despite falling unemployment",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Banks hold firm on rate cut calls despite falling unemployment",
-     "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment",
-     "fonte": "theadviser.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "5c29466f38d7eacd",
    "titolo": "Strategy (NASDAQ: MSTR) Spent 13 Times More Buying Back Preferred Stock Than Bitcoin Last Week As IR Chief Admits $6B Issuance Error",
-   "punteggio": 2.4,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -910,7 +1102,7 @@
   {
    "id": "acf3c06587abefaa",
    "titolo": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same?",
-   "punteggio": 2.4,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -929,7 +1121,7 @@
   {
    "id": "fd405ea4b2d30273",
    "titolo": "Asian shares rise as Wall Street overnight rally lifts sentiment - Shafaqna English",
-   "punteggio": 2.2,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -948,7 +1140,7 @@
   {
    "id": "cf09347f57993732",
    "titolo": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-   "punteggio": 2.2,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -972,141 +1164,8 @@
    ]
   },
   {
-   "id": "c470bb94e1394fb5",
-   "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides",
-     "fonte": "businesstimes.com.sg",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3f7f59ab141b99d1",
-   "titolo": "Gold Rate Today, December 17: 18K Gold Falls Below ₹1 Lakh; Check 24K, 22K Rates In Mumbai, Delhi, Chennai, Hyderabad & Bengaluru",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Rate Today, December 17: 18K Gold Falls Below ₹1 Lakh; Check 24K, 22K Rates In Mumbai, Delhi, Chennai, Hyderabad & Bengaluru",
-     "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-december-17-18k-gold-falls-below-1-lakh-check-24k-22k-rates-in-mumbai-delhi-chennai-hyderabad-bengaluru-1820014924-1",
-     "fonte": "jagranjosh.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1d0ba5eea696e1f4",
-   "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-17-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14105743.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8c1c29ef9a342d65",
-   "titolo": "Asian stocks rise as Wall Street rally lifts regional markets",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Asian stocks rise as Wall Street rally lifts regional markets",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/asian-stocks-rise-as-wall-street-rally-lifts-regional-markets",
-     "fonte": "freemalaysiatoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f27819cace297ad6",
-   "titolo": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
-     "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e2a61d5f62e541dc",
-   "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T22:15:00+00:00",
-   "link": [
-    {
-     "titolo": "European Council appoints Pablo Hernandez de Cos as next ECB president",
-     "url": "http://www.bignewsnetwork.com/news/279508410/european-council-appoints-pablo-hernandez-de-cos-as-next-ecb-president",
-     "fonte": "bignewsnetwork.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "60b957a8c61b92c1",
-   "titolo": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-     "url": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "515219dee76bc601",
-   "titolo": "California home sales fall to lowest level since May 2020, C.A.R. reports",
+   "id": "17346100385475c4",
+   "titolo": "The Hanover Insurance Group, Inc. to Issue Fourth Quarter Financial Results on February 2",
    "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
@@ -1114,11 +1173,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T16:42:00+00:00",
+   "ultima_ora": "2026-12-17T21:05:00+00:00",
    "link": [
     {
-     "titolo": "California home sales fall to lowest level since May 2020, C.A.R. reports",
-     "url": "https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html",
+     "titolo": "The Hanover Insurance Group, Inc. to Issue Fourth Quarter Financial Results on February 2",
+     "url": "https://www.prnewswire.com/news-releases/the-hanover-insurance-group-inc-to-issue-fourth-quarter-financial-results-on-february-2-302971198.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1126,8 +1185,8 @@
    ]
   },
   {
-   "id": "7b4b0f7ffdfb97c1",
-   "titolo": "La Banque Royale du Canada finalise l'acquisition de Yarra Capital Management",
+   "id": "14bf10d298046a0d",
+   "titolo": "ERCOT Confirms Inclusion of Canaan's 1 GW Duval County Power Project in Batch Zero",
    "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
@@ -1135,11 +1194,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T07:07:00+00:00",
+   "ultima_ora": "2026-12-17T21:05:00+00:00",
    "link": [
     {
-     "titolo": "La Banque Royale du Canada finalise l'acquisition de Yarra Capital Management",
-     "url": "https://www.prnewswire.com/news-releases/la-banque-royale-du-canada-finalise-lacquisition-de-yarra-capital-management-302970417.html",
+     "titolo": "ERCOT Confirms Inclusion of Canaan's 1 GW Duval County Power Project in Batch Zero",
+     "url": "https://www.prnewswire.com/news-releases/ercot-confirms-inclusion-of-canaans-1-gw-duval-county-power-project-in-batch-zero-302971118.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1147,8 +1206,71 @@
    ]
   },
   {
-   "id": "4df771926cfea908",
-   "titolo": "Cashbook e ISPnext: conectar la automatización de cuentas por pagar y cuentas por cobrar",
+   "id": "9ba871f0f922fc08",
+   "titolo": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T21:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring",
+     "url": "https://www.prnewswire.com/news-releases/flyte-aviation-announces-16-million-financing-and-capital-restructuring-302971204.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2564186f8b01e4c4",
+   "titolo": "Scholastic Reports Fiscal 2027 Second Quarter Results",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T21:02:00+00:00",
+   "link": [
+    {
+     "titolo": "Scholastic Reports Fiscal 2027 Second Quarter Results",
+     "url": "https://www.prnewswire.com/news-releases/scholastic-reports-fiscal-2027-second-quarter-results-302971161.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6b82df9a66a625c8",
+   "titolo": "ZIEGLER CLOSES $70,250,000 FINANCING FOR THE WESTMINSTER-CANTERBURY OF THE BLUE RIDGE",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ZIEGLER CLOSES $70,250,000 FINANCING FOR THE WESTMINSTER-CANTERBURY OF THE BLUE RIDGE",
+     "url": "https://www.prnewswire.com/news-releases/ziegler-closes-70-250-000-financing-for-the-westminster-canterbury-of-the-blue-ridge-302970974.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c6585173c54e210c",
+   "titolo": "NJCC Supports Plan for 40 Affordable For-Sale Homes in Jersey City",
    "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
@@ -1156,11 +1278,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T16:38:00+00:00",
+   "ultima_ora": "2026-12-17T20:39:00+00:00",
    "link": [
     {
-     "titolo": "Cashbook e ISPnext: conectar la automatización de cuentas por pagar y cuentas por cobrar",
-     "url": "https://www.prnewswire.com/news-releases/cashbook-e-ispnext-conectar-la-automatizacion-de-cuentas-por-pagar-y-cuentas-por-cobrar-302971009.html",
+     "titolo": "NJCC Supports Plan for 40 Affordable For-Sale Homes in Jersey City",
+     "url": "https://www.prnewswire.com/news-releases/njcc-supports-plan-for-40-affordable-for-sale-homes-in-jersey-city-302971219.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1168,8 +1290,8 @@
    ]
   },
   {
-   "id": "868dec57ef884584",
-   "titolo": "Bank of South Carolina Corporation Declares Quarterly and Special Dividends",
+   "id": "c56adc9a834186d7",
+   "titolo": "NASB Financial, Inc. Announces Financial Results",
    "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
@@ -1177,11 +1299,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T16:30:00+00:00",
+   "ultima_ora": "2026-12-17T20:24:00+00:00",
    "link": [
     {
-     "titolo": "Bank of South Carolina Corporation Declares Quarterly and Special Dividends",
-     "url": "https://www.prnewswire.com/news-releases/bank-of-south-carolina-corporation-declares-quarterly-and-special-dividends-302968143.html",
+     "titolo": "NASB Financial, Inc. Announces Financial Results",
+     "url": "https://www.prnewswire.com/news-releases/nasb-financial-inc-announces-financial-results-302971215.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1189,116 +1311,8 @@
    ]
   },
   {
-   "id": "d62306c90d9455af",
-   "titolo": "o15 Capital Partners Provides Mezzanine Financing for Verstela, a Portfolio Company of Hastings Equity Partners",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T16:30:00+00:00",
-   "link": [
-    {
-     "titolo": "o15 Capital Partners Provides Mezzanine Financing for Verstela, a Portfolio Company of Hastings Equity Partners",
-     "url": "https://www.prnewswire.com/news-releases/o15-capital-partners-provides-mezzanine-financing-for-verstela-a-portfolio-company-of-hastings-equity-partners-302970970.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "35f26df0439acd7a",
-   "titolo": "North Island Credit Union Foundation Awards $5,000 in Grants to Local Teachers for Creative Classroom Projects",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T16:18:00+00:00",
-   "link": [
-    {
-     "titolo": "North Island Credit Union Foundation Awards $5,000 in Grants to Local Teachers for Creative Classroom Projects",
-     "url": "https://www.prnewswire.com/news-releases/north-island-credit-union-foundation-awards-5-000-in-grants-to-local-teachers-for-creative-classroom-projects-302969904.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "California Credit Union Foundation Awards $5,000 in Grants To Local Teachers For Creative Classroom Projects",
-     "url": "https://www.prnewswire.com/news-releases/california-credit-union-foundation-awards-5-000-in-grants-to-local-teachers-for-creative-classroom-projects-302969853.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "942f9dce1fa332db",
-   "titolo": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T16:12:00+00:00",
-   "link": [
-    {
-     "titolo": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
-     "url": "https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1a9f2e3f0bd36db6",
-   "titolo": "Why did inflation flatline and what does it mean for interest rates?",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Why did inflation flatline and what does it mean for interest rates?",
-     "url": "https://www.newarkadvertiser.co.uk/national/why-did-inflation-flatline-and-what-does-it-mean-for-interest-rates-175638/",
-     "fonte": "newarkadvertiser.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0aaba27b8c5fabe2",
-   "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-16T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed's Bowman Says Inflation Shows Signs of Broadening as U.S. Growth Strengthens",
-     "url": "https://econotimes.com/Fed-s-Bowman-Says-Inflation-Shows-Signs-of-Broadening-as-U-S-Growth-Strengthens-1787364",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "54c6d241f0030fad",
-   "titolo": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
+   "id": "2a1db61a6ef079ff",
+   "titolo": "A new era for markets, in motion. Here's to the community that made 2026 a great one.",
    "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
@@ -1306,11 +1320,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T16:02:00+00:00",
+   "ultima_ora": "2026-12-17T20:07:00+00:00",
    "link": [
     {
-     "titolo": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-     "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
+     "titolo": "A new era for markets, in motion. Here's to the community that made 2026 a great one.",
+     "url": "https://www.prnewswire.com/news-releases/a-new-era-for-markets-in-motion-heres-to-the-community-that-made-2026-a-great-one-302971206.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1318,8 +1332,8 @@
    ]
   },
   {
-   "id": "373402f04d2b8abc",
-   "titolo": "Hilco Global Strengthens Asset-Based Lending Origination Capabilities with Appointment of Victoria Levine",
+   "id": "bd09e20c1bdda7ca",
+   "titolo": "InfiniteWatch Launches an Insurance AI Agent That Serves Customers' Personal AI Agents",
    "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
@@ -1327,74 +1341,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-17T16:00:00+00:00",
+   "ultima_ora": "2026-12-17T19:58:00+00:00",
    "link": [
     {
-     "titolo": "Hilco Global Strengthens Asset-Based Lending Origination Capabilities with Appointment of Victoria Levine",
-     "url": "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d2c2e98eb1c72cbc",
-   "titolo": "More Native Californians Can Navigate Medi-Cal and Find Care Thanks to $400,000 Investment from Health Net",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "More Native Californians Can Navigate Medi-Cal and Find Care Thanks to $400,000 Investment from Health Net",
-     "url": "https://www.prnewswire.com/news-releases/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-to-400-000-investment-from-health-net-302969855.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "09f048db6124a2e6",
-   "titolo": "TROOPS, Inc. Announces Strategic Alliance with Blockbox LLC to Integrate Wield Money Digital Wallet Access for Eligible EFFORCE Platform Users and Secures Equity Call Option",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "TROOPS, Inc. Announces Strategic Alliance with Blockbox LLC to Integrate Wield Money Digital Wallet Access for Eligible EFFORCE Platform Users and Secures Equity Call Option",
-     "url": "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "834656f25b7b070a",
-   "titolo": "J.P. Morgan Private Bank Launches Latest AI Assistant",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T15:54:00+00:00",
-   "link": [
-    {
-     "titolo": "J.P. Morgan Private Bank Launches Latest AI Assistant",
-     "url": "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html",
+     "titolo": "InfiniteWatch Launches an Insurance AI Agent That Serves Customers' Personal AI Agents",
+     "url": "https://www.prnewswire.com/news-releases/infinitewatch-launches-an-insurance-ai-agent-that-serves-customers-personal-ai-agents-302971197.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
