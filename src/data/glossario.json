@@ -381,6 +381,54 @@
       "approfondimento": "Un fondo comune d'investimento raccoglie i soldi di tanti risparmiatori e li investe tutti insieme in un portafoglio di titoli: azioni, obbligazioni o entrambi. Ogni risparmiatore possiede delle quote, il cui valore cambia ogni giorno in base all'andamento dei titoli posseduti.\n\nA gestirlo è una società di gestione del risparmio (SGR), che decide cosa comprare e vendere seguendo la politica del fondo. Il patrimonio è separato da quello della SGR e custodito da una banca depositaria. Si compra di solito in banca, in posta o tramite piattaforme online; molti fondi sono soggetti alle regole [UCITS](/glossario/ucits/).\n\n**Fondi e ETF.** La maggior parte dei fondi tradizionali è \"attiva\": il gestore prova a fare meglio del mercato, in cambio di costi annui ([TER](/glossario/ter/)) spesso tra l'1% e il 2%, a volte con commissioni d'ingresso. Gli [ETF](/glossario/etf/) sono fondi quasi sempre \"passivi\" che copiano un indice e si comprano in Borsa, con costi molto più bassi. Tutti i fondi devono avere un [KID](/glossario/kid/)."
     },
     {
+      "id": "oicr",
+      "termine": "OICR",
+      "spiegazione": "Organismo di investimento collettivo del risparmio: il nome che la legge dà a fondi comuni, SICAV ed ETF, che investono insieme i soldi di molti risparmiatori.",
+      "approfondimento": "OICR è la sigla di organismo di investimento collettivo del risparmio. È il nome tecnico, usato da leggi e documenti fiscali, per tutti i veicoli che raccolgono i soldi di tanti risparmiatori e li investono insieme: i [fondi comuni](/glossario/fondo-comune/), le SICAV e gli [ETF](/glossario/etf/).\n\nL'idea è sempre la stessa: tu versi 1.000 euro, altri versano 5.000 o 50.000, e un gestore investe la somma totale in decine o centinaia di titoli. In cambio ricevi quote o azioni dell'organismo, che valgono quanto la tua parte del patrimonio. Gli OICR possono essere aperti, quando puoi entrare e uscire in ogni momento, o chiusi, quando il rimborso arriva solo a date prefissate.\n\n**Da sapere.** Quando leggi \"OICR armonizzati\" si parla di quelli che seguono le regole europee [UCITS](/glossario/ucits/), con limiti su rischio e [diversificazione](/glossario/diversificazione/). Per chi vive in Italia i guadagni degli OICR armonizzati sono [redditi di capitale](/glossario/redditi-di-capitale/) tassati al 26%, con il 12,5% sulla parte investita in titoli di Stato."
+    },
+    {
+      "id": "sgr",
+      "termine": "SGR",
+      "spiegazione": "Società di gestione del risparmio: l'azienda autorizzata a creare e gestire fondi comuni d'investimento, vigilata da Banca d'Italia e Consob.",
+      "approfondimento": "La SGR, società di gestione del risparmio, è l'azienda che crea un [fondo comune](/glossario/fondo-comune/) e lo gestisce: decide quali titoli comprare e vendere, calcola il valore delle quote e prepara i documenti per i risparmiatori. Per farlo deve essere autorizzata e resta sotto la vigilanza di Banca d'Italia e [Consob](/glossario/consob/).\n\nIl punto chiave è la separazione. I soldi che versi nel fondo non diventano della SGR: formano un patrimonio autonomo, distinto da quello della società, e i titoli sono custoditi da un altro soggetto, il [depositario](/glossario/depositario/). Se una SGR che gestisce fondi per 1 miliardo di euro andasse in crisi, quel miliardo resterebbe dei partecipanti ai fondi.\n\n**Da sapere.** La SGR si paga con le commissioni prelevate dal fondo, comprese nel [TER](/glossario/ter/). La separazione ti protegge dal fallimento della società, non dalle perdite dei mercati: se i titoli del fondo scendono, scende anche il valore delle tue quote."
+    },
+    {
+      "id": "depositario",
+      "termine": "Depositario",
+      "spiegazione": "Il soggetto, di solito una banca, che custodisce i titoli di un fondo e controlla che la società di gestione rispetti le regole.",
+      "approfondimento": "Il depositario (un tempo chiamato banca depositaria) è il custode di un [fondo comune](/glossario/fondo-comune/). Tiene i titoli e la liquidità del fondo, separati da quelli della società che lo gestisce, e controlla che ogni operazione rispetti la legge e il regolamento del fondo.\n\nFunziona come un doppio lucchetto. La [SGR](/glossario/sgr/) decide di comprare per 2 milioni di euro un certo titolo, ma i soldi e i titoli passano dal depositario, che verifica anche che il valore delle quote sia calcolato correttamente. Così chi gestisce non ha mai le mani libere sul patrimonio dei risparmiatori.\n\n**Perché ti riguarda.** Il depositario è una delle ragioni per cui il fallimento di una SGR non fa sparire i soldi dei fondi. Non elimina però il [rischio di mercato](/glossario/volatilita/): controlla le regole, non i risultati degli investimenti."
+    },
+    {
+      "id": "valore-della-quota",
+      "termine": "Valore della quota (NAV)",
+      "spiegazione": "Il prezzo di una quota di un fondo: il patrimonio del fondo, al netto dei costi, diviso per il numero di quote. Si chiama anche NAV.",
+      "approfondimento": "Il valore della quota, in inglese NAV (net asset value), è il prezzo a cui entri ed esci da un [fondo comune](/glossario/fondo-comune/). Si calcola sommando il valore di tutto ciò che il fondo possiede, togliendo costi e debiti e dividendo per il numero delle quote in circolazione.\n\nUn esempio di pura matematica: un fondo possiede titoli per 101 milioni di euro, ha 1 milione di costi da pagare e 10 milioni di quote. Il valore di ogni quota è (101 − 1) ÷ 10 = 10 euro. Se versi 1.000 euro ricevi 100 quote; se il patrimonio cresce e la quota passa a 11 euro, le tue 100 quote valgono 1.100 euro, prima delle tasse.\n\n**Da sapere.** I costi annui del fondo, il [TER](/glossario/ter/), sono già tolti dal valore della quota: non li vedi addebitati ma riducono il rendimento. Per gli [ETF](/glossario/etf/) esiste anche un NAV, ma in Borsa il prezzo cambia durante la giornata e può discostarsi un poco da quel valore."
+    },
+    {
+      "id": "commissione-di-ingresso",
+      "termine": "Commissione di ingresso",
+      "spiegazione": "Percentuale trattenuta sui soldi che versi quando entri in un fondo. Riduce subito la somma che viene davvero investita.",
+      "approfondimento": "La commissione di ingresso (o di sottoscrizione) è una percentuale trattenuta su quanto versi in un [fondo comune](/glossario/fondo-comune/). Di solito va al collocatore, cioè la banca o la rete che ti vende il fondo. Alcuni fondi non la prevedono, altri sì, e spesso è trattabile.\n\nUn esempio di pura matematica: versi 10.000 euro in un fondo con commissione di ingresso del 3%. Vengono trattenuti 300 euro e ne vengono investiti 9.700. Prima di andare in pari, il fondo deve guadagnare circa il 3,1% solo per recuperare quel costo, a cui si aggiungono ogni anno le spese correnti ([TER](/glossario/ter/)).\n\n**Da sapere.** La trovi nel [KID](/glossario/kid/) alla voce costi di ingresso. Con un [PAC](/glossario/pac/) può essere applicata a ogni rata oppure tutta all'inizio sull'intero piano: chiedi sempre come funziona prima di firmare."
+    },
+    {
+      "id": "commissione-di-performance",
+      "termine": "Commissione di performance",
+      "spiegazione": "Parte del guadagno di un fondo che va al gestore quando supera un obiettivo fissato, per esempio un indice di riferimento.",
+      "approfondimento": "La commissione di performance (o di incentivo) è un premio pagato al gestore di un [fondo comune](/glossario/fondo-comune/) quando i risultati superano un obiettivo, che può essere un [benchmark](/glossario/benchmark/) o un rendimento minimo prestabilito. Si aggiunge alle spese correnti ([TER](/glossario/ter/)).\n\nUn esempio di pura matematica: il fondo guadagna l'8% in un anno, il suo obiettivo era il 5% e la commissione di performance è il 20% dell'extra. L'extra è 3 punti, quindi al gestore va lo 0,6% del patrimonio. Su 10.000 euro sono 60 euro, prelevati dal fondo e già tolti dal [valore della quota](/glossario/valore-della-quota/).\n\n**Da sapere.** Le linee guida europee dell'[ESMA](/glossario/esma/) chiedono che il premio scatti solo con risultati positivi e, in genere, dopo aver recuperato le perdite degli anni precedenti. Il metodo di calcolo è spiegato nel prospetto del fondo e la stima dei costi è nel [KID](/glossario/kid/)."
+    },
+    {
+      "id": "benchmark",
+      "termine": "Benchmark",
+      "spiegazione": "Il parametro di riferimento di un fondo, di solito un indice di mercato, con cui si confrontano i suoi risultati.",
+      "approfondimento": "Il benchmark è il metro con cui si giudica un fondo. Di solito è un [indice](/glossario/indice/) di mercato o un mix di indici che rappresenta il tipo di titoli in cui il fondo investe: per un fondo di azioni europee può essere un indice delle principali Borse europee.\n\nServe a rispondere a una domanda semplice: il gestore ha fatto meglio o peggio del mercato in cui si muove? Se in un anno il benchmark sale del 10% e il fondo, dopo i costi, del 7%, il gestore ha fatto 3 punti peggio dell'alternativa più semplice. Un fondo a [gestione attiva](/glossario/gestione-attiva/) cerca di battere il benchmark; un [ETF](/glossario/etf/) che copia un indice cerca solo di replicarlo.\n\n**Da sapere.** Non tutti i fondi hanno un benchmark: alcuni, come molti flessibili, indicano solo un obiettivo di rischio. Quando c'è, il [KID](/glossario/kid/) e i documenti del fondo lo citano e i rendiconti mostrano il confronto anno per anno."
+    },
+    {
+      "id": "gestione-attiva",
+      "termine": "Gestione attiva",
+      "spiegazione": "Strategia in cui un gestore sceglie i titoli per cercare di fare meglio del mercato, invece di copiare un indice. Di solito costa di più.",
+      "approfondimento": "Un fondo a gestione attiva ha un gestore che sceglie quali titoli comprare, quando e in che quantità, con l'obiettivo di fare meglio del suo [benchmark](/glossario/benchmark/). Il contrario è la gestione passiva, quella di molti [ETF](/glossario/etf/) e dei fondi indicizzati, che si limitano a copiare un [indice](/glossario/indice/).\n\nIl lavoro di analisi si paga: i costi annui ([TER](/glossario/ter/)) di un fondo attivo sono in genere più alti di quelli di un fondo passivo. Un esempio di pura matematica: se il mercato rende il 6% e il fondo attivo costa l'1,5% all'anno, il gestore deve guadagnare il 7,5% lordo solo per pareggiare un prodotto passivo che costa lo 0,1%.\n\n**Da sapere.** Alcuni gestori attivi battono il mercato in certi periodi, ma riuscirci per molti anni di fila è difficile e i risultati passati non garantiscono quelli futuri. Confronta sempre il rendimento al netto dei costi con quello del benchmark."
+    },
+    {
       "id": "interesse-composto",
       "termine": "Interesse composto",
       "spiegazione": "Meccanismo per cui gli interessi guadagnati si sommano al capitale e producono a loro volta altri interessi.",
@@ -616,7 +664,8 @@
     {
       "id": "recessione",
       "termine": "Recessione",
-      "spiegazione": "Periodo in cui l'economia di un Paese si restringe. La regola più citata: due trimestri di fila con il PIL in calo (recessione tecnica)."
+      "spiegazione": "Periodo in cui l'economia di un Paese si restringe. La regola più citata: due trimestri di fila con il PIL in calo (recessione tecnica).",
+      "approfondimento": "La recessione è una fase in cui l'economia di un Paese si restringe: si produce meno, si vende meno, le aziende assumono meno. La definizione più citata è quella di recessione tecnica, cioè due trimestri di fila con il [PIL](/glossario/pil/) in calo rispetto al trimestre precedente.\n\nIn Italia i dati del PIL li pubblica l'[Istat](/glossario/istat/) ogni trimestre. Un esempio: se il PIL scende dello 0,2% tra gennaio e marzo e dello 0,1% tra aprile e giugno, si parla di recessione tecnica, anche se il calo è piccolo. Negli Stati Uniti invece un comitato di economisti guarda anche lavoro, redditi e produzione prima di dichiararla.\n\n**Perché ti riguarda.** In recessione cresce il rischio di perdere il lavoro e le aziende guadagnano meno, quindi le Borse spesso scendono. Le banche centrali possono reagire tagliando i [tassi](/glossario/tassi/), con effetti su mutui e conti deposito. Fa parte del normale [ciclo economico](/glossario/ciclo-economico/)."
     },
     {
       "id": "pil",
@@ -742,7 +791,8 @@
     {
       "id": "premio-fedelta",
       "termine": "Premio fedeltà",
-      "spiegazione": "Somma extra che il Tesoro paga a chi compra un titolo di Stato all'emissione e lo tiene fino alla scadenza. L'importo cambia a ogni emissione."
+      "spiegazione": "Somma extra che il Tesoro paga a chi compra un titolo di Stato all'emissione e lo tiene fino alla scadenza. L'importo cambia a ogni emissione.",
+      "approfondimento": "Il premio fedeltà è una somma extra che il Tesoro paga a chi compra un titolo di Stato pensato per i risparmiatori, come il [BTP](/glossario/btp/) Valore o il BTP Italia, durante il collocamento iniziale e lo tiene fino alla [scadenza](/glossario/scadenza/).\n\nFunziona come un bonus per chi resta. Un esempio di pura matematica: se il premio fissato per un'emissione è lo 0,8% del capitale e hai comprato 10.000 euro di [valore nominale](/glossario/valore-nominale/), a scadenza ricevi 80 euro lordi in più, oltre alle [cedole](/glossario/cedola/) e al rimborso. Se vendi prima, in Borsa, il premio lo perdi.\n\n**Da sapere.** L'importo cambia a ogni emissione e lo trovi nella scheda del titolo pubblicata dal MEF. Il premio è tassato al 12,5%, come gli interessi dei titoli di Stato, e spetta solo a chi ha comprato in fase di collocamento, non a chi compra dopo sul mercato."
     },
     {
       "id": "margin-call",
@@ -797,7 +847,8 @@
     {
       "id": "future",
       "termine": "Future",
-      "spiegazione": "Contratto che impegna a comprare o vendere un bene o un indice a un prezzo fissato oggi, per una data futura. Si usa per proteggersi o per speculare."
+      "spiegazione": "Contratto che impegna a comprare o vendere un bene o un indice a un prezzo fissato oggi, per una data futura. Si usa per proteggersi o per speculare.",
+      "approfondimento": "Un future è un contratto con cui due parti si impegnano a comprare e vendere qualcosa a un prezzo fissato oggi, per una data futura. Il \"qualcosa\" può essere un barile di petrolio, una tonnellata di grano, un titolo di Stato o un [indice](/glossario/indice/) di Borsa come il [FTSE MIB](/glossario/ftse-mib/).\n\nNon serve pagare subito tutto il valore: basta depositare un margine, una piccola parte, e questo crea [leva finanziaria](/glossario/leva-finanziaria/). Un esempio di pura matematica: con un margine di 5.000 euro controlli un contratto da 50.000. Se il prezzo sale del 4% guadagni 2.000 euro, il 40% del margine; se scende del 4% perdi la stessa cifra e può arrivare una [margin call](/glossario/margin-call/).\n\n**Da sapere.** I future si usano per proteggersi (un'azienda che fissa oggi il prezzo del carburante) o per speculare. Sono [derivati](/glossario/derivato/) complessi, adatti a investitori esperti. Nelle notizie, i \"future su Wall Street\" indicano dove potrebbe aprire la Borsa americana."
     },
     {
       "id": "merito-di-credito",
@@ -813,7 +864,8 @@
     {
       "id": "conflitto-di-interessi",
       "termine": "Conflitto di interessi",
-      "spiegazione": "Situazione in cui chi deve giudicare o consigliare ha anche un proprio interesse che potrebbe spingerlo a non essere imparziale."
+      "spiegazione": "Situazione in cui chi deve giudicare o consigliare ha anche un proprio interesse che potrebbe spingerlo a non essere imparziale.",
+      "approfondimento": "C'è un conflitto di interessi quando chi deve consigliarti, giudicare o decidere per te ha anche un interesse proprio che può spingerlo in un'altra direzione. Non vuol dire che sia disonesto, ma che il rischio esiste.\n\nNella finanza l'esempio classico è lo sportello: chi ti propone un [fondo comune](/glossario/fondo-comune/) può ricevere una parte delle commissioni. Se su un fondo incassa l'1% all'anno e su un altro lo 0,2%, ha una ragione in più per proporti il primo. Lo stesso vale per un'agenzia di [rating](/glossario/rating/) pagata da chi emette i titoli che valuta.\n\n**Da sapere.** Le regole europee [MiFID](/glossario/mifid/) chiedono a banche e consulenti di gestire i conflitti e di dirti quanto incassano dai prodotti che ti vendono. Leggi il riepilogo dei costi che ricevi prima di firmare e chiedi sempre chi paga chi."
     },
     {
       "id": "investment-grade",
@@ -856,7 +908,8 @@
     {
       "id": "opzione",
       "termine": "Opzione",
-      "spiegazione": "Contratto che dà il diritto, non l'obbligo, di comprare (call) o vendere (put) un'attività a un prezzo fissato entro una certa data, pagando un premio."
+      "spiegazione": "Contratto che dà il diritto, non l'obbligo, di comprare (call) o vendere (put) un'attività a un prezzo fissato entro una certa data, pagando un premio.",
+      "approfondimento": "Un'opzione è un contratto che dà il diritto, ma non l'obbligo, di comprare (opzione call) o vendere (opzione put) un'attività, come un'[azione](/glossario/azione/) o un indice, a un prezzo fissato e entro una certa data. Per avere questo diritto si paga un premio.\n\nUn esempio di pura matematica: paghi 2 euro per una call che ti permette di comprare un'azione a 50 euro tra tre mesi. Se a scadenza l'azione vale 60, eserciti e guadagni 10 euro meno i 2 di premio, cioè 8. Se vale 45, lasci perdere: perdi solo i 2 euro pagati. Chi vende l'opzione incassa il premio ma si prende il rischio opposto.\n\n**Da sapere.** Le opzioni sono [derivati](/glossario/derivato/) e il loro prezzo dipende molto dalla [volatilità](/glossario/volatilita/) attesa: il [VIX](/glossario/vix/) si calcola proprio dai prezzi delle opzioni. Sono strumenti complessi; molti [certificati](/glossario/certificato/) ne contengono al loro interno."
     },
     {
       "id": "vix",
@@ -881,7 +934,8 @@
     {
       "id": "rapporto-di-cambio",
       "termine": "Rapporto di cambio",
-      "spiegazione": "In una fusione, quante azioni della nuova società o di quella che incorpora ricevi per ogni azione che possiedi della società incorporata."
+      "spiegazione": "In una fusione, quante azioni della nuova società o di quella che incorpora ricevi per ogni azione che possiedi della società incorporata.",
+      "approfondimento": "Il rapporto di cambio dice quante azioni ricevi in una fusione o in un'offerta pagata con azioni, per ogni azione che possiedi della società che sparisce o viene comprata. È il \"tasso di conversione\" tra i due titoli.\n\nUn esempio: se il rapporto di cambio è 0,5, per ogni [azione](/glossario/azione/) della società incorporata ricevi mezza azione della società che la incorpora. Con 1.000 azioni ne ricevi 500. Se ne hai un numero dispari o frazioni, di solito i resti vengono liquidati in denaro o arrotondati secondo le regole dell'operazione.\n\n**Da sapere.** Il rapporto di cambio viene fissato dai consigli di amministrazione con l'aiuto di esperti e approvato dalle assemblee. Nelle offerte di scambio, come un'[OPAS](/glossario/opas/), il valore di quello che ricevi cambia ogni giorno con il prezzo in Borsa del titolo offerto: il rapporto resta fisso, il valore in euro no."
     },
     {
       "id": "carati",
@@ -1031,7 +1085,8 @@
     {
       "id": "aumento-di-capitale",
       "termine": "Aumento di capitale",
-      "spiegazione": "Operazione con cui una società crea nuove azioni e le offre a soci o investitori per raccogliere denaro."
+      "spiegazione": "Operazione con cui una società crea nuove azioni e le offre a soci o investitori per raccogliere denaro.",
+      "approfondimento": "Con un aumento di capitale una società crea nuove [azioni](/glossario/azione/) e le offre per raccogliere denaro: per investire, per ridurre i debiti o per rafforzarsi dopo delle perdite. Di solito i soci attuali hanno il diritto di comprarle per primi, in proporzione a quante ne hanno, con il cosiddetto diritto di opzione.\n\nUn esempio di pura matematica: una società ha 10 milioni di azioni e ne emette 5 milioni nuove a 4 euro, cioè 1 nuova ogni 2 vecchie. Se possiedi 1.000 azioni puoi comprarne 500, pagando 2.000 euro. Se non lo fai, puoi vendere i diritti in Borsa, ma la tua quota della società scende: è la diluizione.\n\n**Da sapere.** Le nuove azioni sono spesso offerte a sconto rispetto al prezzo di Borsa, per invogliare i sottoscrittori. Un aumento di capitale per coprire perdite è un segnale da leggere con attenzione nel [prospetto informativo](/glossario/prospetto-informativo/)."
     },
     {
       "id": "euronext-growth-milan",
@@ -1051,7 +1106,8 @@
     {
       "id": "prospetto-informativo",
       "termine": "Prospetto informativo",
-      "spiegazione": "Documento ufficiale che descrive una società e un'offerta di titoli al pubblico, con conti e fattori di rischio. In Italia lo approva la Consob."
+      "spiegazione": "Documento ufficiale che descrive una società e un'offerta di titoli al pubblico, con conti e fattori di rischio. In Italia lo approva la Consob.",
+      "approfondimento": "Il prospetto informativo è il documento ufficiale che accompagna un'offerta di titoli al pubblico: una [IPO](/glossario/ipo/), un [aumento di capitale](/glossario/aumento-di-capitale/), un'emissione di [obbligazioni](/glossario/obbligazione/). Descrive chi emette i titoli, i suoi conti, i fattori di rischio e le condizioni dell'offerta.\n\nPuò essere lungo centinaia di pagine, ma si apre sempre con una nota di sintesi di poche pagine, pensata per i risparmiatori. In Italia lo approva la [Consob](/glossario/consob/), che controlla che sia completo e comprensibile, non che l'investimento sia buono. Le regole sono europee: un prospetto approvato in un Paese dell'Unione vale anche negli altri.\n\n**Perché ti riguarda.** I fattori di rischio sono la sezione più utile: lì l'emittente deve dire cosa potrebbe andare storto. Per fondi ed ETF il documento sintetico da leggere è invece il [KID](/glossario/kid/), che riassume rischi e costi in tre pagine."
     },
     {
       "id": "bookbuilding",
