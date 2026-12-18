@@ -1,18 +1,32 @@
 {
- "aggiornato": "2026-12-18T08:26:51.797324+00:00",
+ "aggiornato": "2026-12-18T12:30:06.343624+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 306,
+ "notizie_considerate": 302,
  "gruppi": [
   {
-   "id": "3eaf0af7d2a6f80b",
+   "id": "7e77ceb91eebff5c",
    "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
-   "punteggio": 15.0,
+   "punteggio": 14.9,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 8,
+   "fonti_distinte": 10,
    "categorie": [],
-   "ultima_ora": "2026-12-18T08:30:00+00:00",
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
    "link": [
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.bruneinews.net/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "bruneinews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.orlandoecho.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "orlandoecho.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
      "url": "http://www.tucsonpost.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
@@ -74,7 +88,7 @@
   {
    "id": "c74d864819dbbd4f",
    "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
-   "punteggio": 14.0,
+   "punteggio": 13.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -140,9 +154,68 @@
    ]
   },
   {
+   "id": "18f496ca5c3c84b4",
+   "titolo": "ECB wage tracker at 2.7% in 2027",
+   "punteggio": 10.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-18T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB wage tracker at 2.7% in 2027",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "43ea808e217edf6d",
+   "titolo": "Tassi in aumento dalla Bce, CNA: «Ingiustificato nuovo rialzo, le imprese pagano due volte la crisi energetica»",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Tassi in aumento dalla Bce, CNA: «Ingiustificato nuovo rialzo, le imprese pagano due volte la crisi energetica»",
+     "url": "https://www.viveresanbenedetto.it/2026/12/18/tassi-in-aumento-dalla-bce-cna-ingiustificato-nuovo-rialzo-le-imprese-pagano-due-volte-la-crisi-energetica/234305/",
+     "fonte": "viveresanbenedetto.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d9c592edea4b5f1c",
+   "titolo": "La BCE alza di 25 punti base i tassi di interesse. Confesercenti: pessima notizia per i consumi",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "La BCE alza di 25 punti base i tassi di interesse. Confesercenti: pessima notizia per i consumi",
+     "url": "https://www.helpconsumatori.it/la-bce-alza-di-25-punti-base-i-tassi-di-interesse-confesercenti-pessima-notizia-per-i-consumi/",
+     "fonte": "helpconsumatori.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "1c193128a486de4c",
    "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "punteggio": 10.7,
+   "punteggio": 9.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 2,
@@ -170,7 +243,7 @@
   {
    "id": "dc36428a546eb035",
    "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-   "punteggio": 10.0,
+   "punteggio": 9.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -210,7 +283,7 @@
   {
    "id": "2d88d8fc70fd5b30",
    "titolo": "Terzo rialzo dei tassi Bce Così aumentano le rate",
-   "punteggio": 9.0,
+   "punteggio": 8.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -229,7 +302,7 @@
   {
    "id": "5d2ba518c347549a",
    "titolo": "Economists rate chance of 2027 recession at one in three thanks to high inflation, high interest rates and falling property prices",
-   "punteggio": 8.9,
+   "punteggio": 8.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -248,7 +321,7 @@
   {
    "id": "00c944f81a2f20f9",
    "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-   "punteggio": 8.0,
+   "punteggio": 7.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -279,28 +352,9 @@
    ]
   },
   {
-   "id": "e5791dc979796187",
-   "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
-   "punteggio": 8.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
-     "url": "https://www.currencynews.co.uk/forecast/20261218-48000_british-pound-to-euro-forecast-gbp-falls-as-ecb-raises-interest-rates.html",
-     "fonte": "currencynews.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "e47227e7a9926345",
    "titolo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027 | MUNDO",
-   "punteggio": 8.0,
+   "punteggio": 7.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,9 +371,28 @@
    ]
   },
   {
+   "id": "e5791dc979796187",
+   "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
+   "punteggio": 7.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
+     "url": "https://www.currencynews.co.uk/forecast/20261218-48000_british-pound-to-euro-forecast-gbp-falls-as-ecb-raises-interest-rates.html",
+     "fonte": "currencynews.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b195c7a14a9c238b",
    "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "punteggio": 7.7,
+   "punteggio": 6.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -340,7 +413,7 @@
   {
    "id": "0696aae906ab80ba",
    "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "punteggio": 7.7,
+   "punteggio": 6.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -359,40 +432,19 @@
    ]
   },
   {
-   "id": "b0d47588f6eedf5f",
-   "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-   "punteggio": 7.6,
-   "verificata": true,
+   "id": "dcb3fb31f2dd086f",
+   "titolo": "Mutui e BCE: rate in aumento fino a 73 euro",
+   "punteggio": 6.8,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 4,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-17T10:30:00+00:00",
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
    "link": [
     {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.standard.co.uk/business/business-news/bank-of-england-mpc-andrew-bailey-deutsche-bank-investec-b1309342.html",
-     "fonte": "standard.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.andoveradvertiser.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "andoveradvertiser.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England expected to hike interest rates despite inflation steadying",
-     "url": "https://www.lbc.co.uk/article/bank-of-england-expected-to-hike-interest-rates-despite-inflation-steadying-5HjdpbL_2/",
-     "fonte": "lbc.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "bromsgroveadvertiser.co.uk",
+     "titolo": "Mutui e BCE: rate in aumento fino a 73 euro",
+     "url": "https://www.comunicati-stampa.net/mutui-e-bce-rate-in-aumento-fino-a-73-euro/",
+     "fonte": "comunicati-stampa.net",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -401,7 +453,7 @@
   {
    "id": "b7d8cfb08f0e8cc5",
    "titolo": "GLOBAL MARKETS-Nasdaq Rises 4% as AI-Linked Shares Rally, Euro Up After ECB Hike",
-   "punteggio": 7.4,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -420,7 +472,7 @@
   {
    "id": "334c9f239e6b2eac",
    "titolo": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
-   "punteggio": 7.1,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -439,7 +491,7 @@
   {
    "id": "08d781e3d962a23c",
    "titolo": "ECB hikes interest rates by 25 basis points--China Economic Net",
-   "punteggio": 7.1,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -458,7 +510,7 @@
   {
    "id": "b1b2474a90307c51",
    "titolo": "International Business: ECB raises key rates again under 'cloud of uncertainty'",
-   "punteggio": 7.1,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -484,7 +536,7 @@
   {
    "id": "ebb05ac34f3d7800",
    "titolo": "Craignant une inflation durable, la BCE serre encore la vis monétaire",
-   "punteggio": 7.1,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -501,9 +553,47 @@
    ]
   },
   {
+   "id": "bc535521d434ff44",
+   "titolo": "The Fed's warnings about AI inflation are getting louder",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "The Fed's warnings about AI inflation are getting louder",
+     "url": "https://www.aol.com/articles/feds-warnings-ai-inflation-getting-110000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0043b0a4d77df8ae",
+   "titolo": "European Central Bank raises rates by a quarter point to contain inflation from Iran war",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "European Central Bank raises rates by a quarter point to contain inflation from Iran war",
+     "url": "https://jamaica-gleaner.com/article/business/20261218/european-central-bank-raises-rates-quarter-point-contain-inflation-iran",
+     "fonte": "jamaica-gleaner.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "23b6dc20d38b17f9",
    "titolo": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
-   "punteggio": 6.5,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -522,7 +612,7 @@
   {
    "id": "bc11389b4f0f1911",
    "titolo": "Mortgage blow for thousands of Irish homeowners as ECB hikes interest rates again",
-   "punteggio": 6.3,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -541,7 +631,7 @@
   {
    "id": "54c3785e94d8715d",
    "titolo": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "punteggio": 6.3,
+   "punteggio": 5.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -562,7 +652,7 @@
   {
    "id": "3c926d01c91efa1b",
    "titolo": "Gold Silver Price Today: सोना-चांदी हुए भयंकर सस्ते! अभी खरीदने का करेगा मन; फटाफट चेक करें रेट्स - gold silver price crash latest rates market trends today",
-   "punteggio": 6.2,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -581,7 +671,7 @@
   {
    "id": "410cd490d044d728",
    "titolo": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-   "punteggio": 6.1,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -600,7 +690,7 @@
   {
    "id": "7f827467676b7db6",
    "titolo": "BSP hikes rates amid inflation fight - BusinessWorld Online",
-   "punteggio": 6.0,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -619,7 +709,7 @@
   {
    "id": "a023c1e0da0d60b5",
    "titolo": "BOJ raises rates to 31-year-high to counter inflation",
-   "punteggio": 5.9,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -636,9 +726,85 @@
    ]
   },
   {
+   "id": "4b1039d41054354a",
+   "titolo": "Bitcoin, Dogecoin, Ethereum & Co. am Freitagmittag",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin, Dogecoin, Ethereum & Co. am Freitagmittag",
+     "url": "https://www.finanzen.ch/nachrichten/devisen/bitcoin-dogecoin-ethereum-&-co-am-freitagmittag-1036847230",
+     "fonte": "finanzen.ch",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2978e01a0d5533e2",
+   "titolo": "Crypto Daily Brief: Bitcoin Defies Five Days of ETF Outflows. Is a Recovery Brewing?",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Crypto Daily Brief: Bitcoin Defies Five Days of ETF Outflows. Is a Recovery Brewing?",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70424897-crypto-daily-brief-bitcoin-defies-five-days-of-etf-outflows-is-a-recovery-brewing-385.htm",
+     "fonte": "finanznachrichten.de",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "091f0ac181aeeef4",
+   "titolo": "P. Kažimír: Zvýšenie sadzieb ECB bolo nevyhnutné",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "P. Kažimír: Zvýšenie sadzieb ECB bolo nevyhnutné",
+     "url": "https://www.teraz.sk/ekonomika/p-kazimir-zvysenie-sadzieb-ecb-bol/1016511-clanok.html",
+     "fonte": "teraz.sk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ccc2168ae0a51adf",
+   "titolo": "Germania: Bundesbank alza stime inflazione tedesca per 2027 (3,2%) e 2028 (2,6%)",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Germania: Bundesbank alza stime inflazione tedesca per 2027 (3,2%) e 2028 (2,6%)",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/germania-bundesbank-alza-stime-inflazione-tedesca-per-2027-32-e-2028-26-nRC_18122026_1221_296617566.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ca8cc5b1ce99fad1",
    "titolo": "ECB Raises Interest Rates Again, More Tightening Likely Next Year",
-   "punteggio": 5.7,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -662,19 +828,19 @@
    ]
   },
   {
-   "id": "15ada31f9c0da381",
-   "titolo": "India's GDP Growth To Remain Strong At 7.2% In FY28 Despite Inflation Pressures As Further RBI Rate Hike Looms",
-   "punteggio": 5.6,
+   "id": "aa7542186843b3ea",
+   "titolo": "Utility in calo a Piazza Affari, Equita: articolo 78 su idroelettrico pesa poco sui conti, ma c'è incertezza",
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
    "link": [
     {
-     "titolo": "India's GDP Growth To Remain Strong At 7.2% In FY28 Despite Inflation Pressures As Further RBI Rate Hike Looms",
-     "url": "https://www.freepressjournal.in/business/indias-gdp-growth-to-remain-strong-at-72-in-fy28-despite-inflation-pressures-as-further-rbi-rate-hike-looms",
-     "fonte": "freepressjournal.in",
+     "titolo": "Utility in calo a Piazza Affari, Equita: articolo 78 su idroelettrico pesa poco sui conti, ma c'è incertezza",
+     "url": "https://www.teleborsa.it/News/2026/12/18/utility-in-calo-a-piazza-affari-equita-articolo-78-su-idroelettrico-pesa-poco-sui-conti-ma-c-e-incertezza-59.html",
+     "fonte": "Teleborsa",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -683,7 +849,7 @@
   {
    "id": "f258c46a99b9d79f",
    "titolo": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "punteggio": 5.5,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -702,7 +868,7 @@
   {
    "id": "b9f12426254669cc",
    "titolo": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -721,7 +887,7 @@
   {
    "id": "41c34374025df73d",
    "titolo": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -740,7 +906,7 @@
   {
    "id": "b7fe958a7603f60d",
    "titolo": "Japan Core CPI Rises to 2.6% as Energy Costs Surge, Underlying Inflation Steady",
-   "punteggio": 5.2,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -759,7 +925,7 @@
   {
    "id": "e59972ec08ad9b04",
    "titolo": "Trump criticizes Fed under Kevin Warsh for not cutting rates",
-   "punteggio": 5.1,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -778,7 +944,7 @@
   {
    "id": "08542e9d577665e2",
    "titolo": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline",
-   "punteggio": 4.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -797,7 +963,7 @@
   {
    "id": "f315e05b66c3f31b",
    "titolo": "ECB and NB More Hawkish Than Expected",
-   "punteggio": 4.9,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -814,9 +980,66 @@
    ]
   },
   {
+   "id": "cd72e8d0398b819b",
+   "titolo": "Micron earnings test tech-fueled stock market rally",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Micron earnings test tech-fueled stock market rally",
+     "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c98608d3054c8b50",
+   "titolo": "Nvidia predvodila snažan oporavak Wall Streeta, Nasdaq skočio više od četiri posto",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia predvodila snažan oporavak Wall Streeta, Nasdaq skočio više od četiri posto",
+     "url": "https://www.poslovni.hr/burze/nvidia-predvodila-snazan-oporavak-wall-streeta-nasdaq-skocio-vise-od-cetiri-posto-4569830",
+     "fonte": "poslovni.hr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "df6b06430957a7f2",
+   "titolo": "Japan-Interest-Rate-Hike : వడ్డీ రేట్లకు రెక్కలు..! Andhra Prabha Top News - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Japan-Interest-Rate-Hike : వడ్డీ రేట్లకు రెక్కలు..! Andhra Prabha Top News - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
+     "url": "https://prabhanews.com/japan-interest-rate-hike-1-5-percent-bank-of-japan/",
+     "fonte": "prabhanews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3366a2fd6c99c4e8",
    "titolo": "Credit Card Interest Cap and the Fed's Rate Hike",
-   "punteggio": 4.8,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -835,7 +1058,7 @@
   {
    "id": "c15702c4ef179ae4",
    "titolo": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "punteggio": 4.8,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -854,7 +1077,7 @@
   {
    "id": "cd76cb2acf1ff538",
    "titolo": "European shares rally as tech stocks gain and investors digest ECB hike",
-   "punteggio": 4.7,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -871,9 +1094,85 @@
    ]
   },
   {
+   "id": "a57a4c061b84410b",
+   "titolo": "Petrolio: Amendola (Pd), il governo nega alla Basilicata il 30% dell'ires - Notizie",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Petrolio: Amendola (Pd), il governo nega alla Basilicata il 30% dell'ires - Notizie",
+     "url": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-amendola-pd-il-governo-nega-alla-basilicata-il-30-dellires_646a45f1-ebc5-49b6-b6a0-1f1685014110.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "90600dec6502f8ca",
+   "titolo": "Eni: Acea Energia dal 1 gennaio diventa Plenitude",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Eni: Acea Energia dal 1 gennaio diventa Plenitude",
+     "url": "https://www.ilsole24ore.com/art/eni-acea-energia-1-gennaio-diventa-plenitude-AJ8IA4pC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9830c8c778e6f305",
+   "titolo": "Fideuram Intesa Sanpaolo Private Banking: 409 nuovi private banker nei primi undici mesi del 2026",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fideuram Intesa Sanpaolo Private Banking: 409 nuovi private banker nei primi undici mesi del 2026",
+     "url": "https://www.teleborsa.it/News/2026/12/18/fideuram-intesa-sanpaolo-private-banking-409-nuovi-private-banker-nei-primi-undici-mesi-del-2026-73.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b456fa7674427c42",
+   "titolo": "Antitrust: energia, avviata istruttoria nei confronti di Enel Energia",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Antitrust: energia, avviata istruttoria nei confronti di Enel Energia",
+     "url": "https://www.teleborsa.it/News/2026/12/18/antitrust-energia-avviata-istruttoria-nei-confronti-di-enel-energia-23.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ca93cbaf3657848c",
    "titolo": "La subida de la inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-   "punteggio": 4.4,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -892,7 +1191,7 @@
   {
    "id": "f4970b7e1f8ed420",
    "titolo": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: 'Disappointed'",
-   "punteggio": 4.4,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -911,7 +1210,7 @@
   {
    "id": "c210c4d36c622125",
    "titolo": "ECB Review - A Hike and Hawkish Projections",
-   "punteggio": 4.2,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -930,7 +1229,7 @@
   {
    "id": "4cb5da9ef94b56bd",
    "titolo": "ECB nâng lãi suất, BOE giữ nguyên giữa áp lực lạm phát",
-   "punteggio": 4.2,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -949,7 +1248,7 @@
   {
    "id": "48d4a67f9f14ada3",
    "titolo": "Tỷ giá USD hôm nay 18/12: USD ngân hàng đồng loạt tăng, ECB nâng lãi suất lần thứ ba trong năm",
-   "punteggio": 4.1,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -968,7 +1267,7 @@
   {
    "id": "e7759acb24396e87",
    "titolo": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995 - Ultima ora",
-   "punteggio": 4.1,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -994,374 +1293,42 @@
    ]
   },
   {
-   "id": "0c58e620d021cc11",
-   "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-   "punteggio": 3.8,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-     "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-     "url": "https://www.aol.com/articles/stellantis-plans-idle-north-american-203601000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-     "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1b0f275ea25fbbe4",
-   "titolo": "S&P 500 leaps 3% toward one of Wall Street's best days of the year as Nvidia, other AI stocks jump",
-   "punteggio": 3.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "S&P 500 leaps 3% toward one of Wall Street's best days of the year as Nvidia, other AI stocks jump",
-     "url": "https://krmg.com/2026/12/16/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
-     "fonte": "krmg.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "127240984ac6b922",
-   "titolo": "Banks stick to rate cut forecasts despite falling unemployment",
-   "punteggio": 3.7,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Banks stick to rate cut forecasts despite falling unemployment",
-     "url": "https://www.realestatebusiness.com.au/sales/32883-banks-stick-to-rate-cut-forecasts-despite-falling-unemployment",
-     "fonte": "realestatebusiness.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Banks hold firm on rate cut calls despite falling unemployment",
-     "url": "https://www.theadviser.com.au/growth/49429-banks-hold-firm-on-rate-cut-calls-despite-falling-unemployment",
-     "fonte": "theadviser.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4abcee64b38b3c78",
-   "titolo": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again – KTBB News, Weather, Talk",
-   "punteggio": 3.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again – KTBB News, Weather, Talk",
-     "url": "https://ktbb.com/post/?p=1569649",
-     "fonte": "ktbb.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3b70e50bc7fc4e26",
-   "titolo": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027",
-   "punteggio": 3.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T06:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027",
-     "url": "https://www.aol.com/articles/voo-still-best-p-500-042002000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e107ccbf5347b6c8",
-   "titolo": "Bravura Solutions Shares Rise 3.7% as Wealth Software Firm's Turnaround Rally Extends After Guidance Upgrade",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bravura Solutions Shares Rise 3.7% as Wealth Software Firm's Turnaround Rally Extends After Guidance Upgrade",
-     "url": "https://www.ibtimes.com.au/bravura-solutions-shares-12-month-high-guidance-upgrade-1880867",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0f84450f76bc4590",
-   "titolo": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
-     "url": "https://www.aol.com/articles/youd-invested-1-000-p-035002000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "379ccb5bc0a576b4",
-   "titolo": "Life360 Shares Jump 5% as Tech Rally Lifts ASX and Bell Potter Sees 59% Upside Ahead of Key 2027 Guidance",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Life360 Shares Jump 5% as Tech Rally Lifts ASX and Bell Potter Sees 59% Upside Ahead of Key 2027 Guidance",
-     "url": "https://www.ibtimes.com.au/life360-shares-rise-tech-rally-bell-potter-buy-rating-1880871",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e012859c573eed87",
-   "titolo": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
-     "url": "https://www.aol.com/articles/suze-orman-sees-nvidia-stock-003300000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1c9cc7eba6b971e4",
-   "titolo": "Nvidia Rally: Trump and Xi Agree to Cooperate on Chips",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Rally: Trump and Xi Agree to Cooperate on Chips",
-     "url": "https://www.livetradingnews.com/nvidia-rally-trump-and-xi-agree-to-cooperate-on-chips",
-     "fonte": "livetradingnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a3ae133959465f14",
-   "titolo": "బంగారం ధరలు ఈరోజు ఎలా ఉన్నాయంటే..?  | gold silver rates today hyderabad vijayawada december 18",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "బంగారం ధరలు ఈరోజు ఎలా ఉన్నాయంటే..?  | gold silver rates today hyderabad vijayawada december 18",
-     "url": "https://www.andhrajyothy.com/2026/business/gold-silver-rates-today-hyderabad-vijayawada-december-18-1586827.html",
-     "fonte": "andhrajyothy.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ccaa017022e36778",
-   "titolo": "Pending home sales fall to fresh record low on high rates",
-   "punteggio": 2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Pending home sales fall to fresh record low on high rates",
-     "url": "https://www.nationalmortgagenews.com/external-article/pending-home-sales-fall-to-fresh-record-low-on-high-rates",
-     "fonte": "nationalmortgagenews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "561057a8fc8aa0a0",
-   "titolo": "Pablo Hernández de Cos é o próximo presidente do BCE",
-   "punteggio": 2.6,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Pablo Hernández de Cos é o próximo presidente do BCE",
-     "url": "https://jornaleconomico.sapo.pt/noticias/lideres-da-ue-confirmam-pablo-hernandez-de-cos-como-proximo-presidente-do-bce/",
-     "fonte": "jornaleconomico.sapo.pt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "La UE ratifica a Pablo Hernández de Cos como próximo presidente del BCE",
-     "url": "https://www.mundiario.com/economia/ue-ratifica-pablo-hernandez-cos-como-proximo-presidente-bce-relevo-lagarde/20261217080924458896.html",
-     "fonte": "mundiario.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2a814c0da8dbf12d",
-   "titolo": "Bce, è ufficiale: de Cos è il nuovo presidente – Padovanews",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bce, è ufficiale: de Cos è il nuovo presidente – Padovanews",
-     "url": "https://www.padovanews.it/2026/12/17/bce-e-ufficiale-de-cos-e-il-nuovo-presidente/",
-     "fonte": "padovanews.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3ac5b4888d02253a",
-   "titolo": "Wall Street rebounds in spectacuar fashion, Nasdaq surges 972 points",
-   "punteggio": 2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T00:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street rebounds in spectacuar fashion, Nasdaq surges 972 points",
-     "url": "http://www.laosnews.net/news/279510418/wall-street-rebounds-in-spectacuar-fashion-nasdaq-surges-972-points",
-     "fonte": "laosnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "52876e8078b900ea",
-   "titolo": "Municipal and school budgets could trigger 25-cent rate hike in Montpelier",
-   "punteggio": 2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T00:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Municipal and school budgets could trigger 25-cent rate hike in Montpelier",
-     "url": "https://www.timesargus.com/news/local/municipal-and-school-budgets-could-trigger-25-cent-rate-hike-in-montpelier/article_eb7a422c-b4b4-570b-9681-c3f22f01fdf7.html",
-     "fonte": "timesargus.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "30ccfabd274235d5",
-   "titolo": "Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street",
-   "punteggio": 2.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street",
-     "url": "https://seekingalpha.com/article/4978800-micron-q1-earnings-the-most-dangerous-5x-pe-on-wall-street",
-     "fonte": "seekingalpha.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0cd1d90b49fba0ba",
-   "titolo": "Monetary policy decisions",
-   "punteggio": 2.2,
+   "id": "e50a33b55010999e",
+   "titolo": "E-Home Household Service Holdings Limited (Nasdaq: EJH) Announces Subsidiary Signs Three-Year RMB1.5 Billion Whole-Home Smart Sales and Service Agreement, Marking a Major Breakthrough in New Business",
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
-    "macro"
+    "azioni"
    ],
-   "ultima_ora": "2026-12-17T13:15:00+00:00",
+   "ultima_ora": "2026-12-18T12:15:00+00:00",
    "link": [
     {
-     "titolo": "Monetary policy decisions",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-     "fonte": "Banca Centrale Europea",
+     "titolo": "E-Home Household Service Holdings Limited (Nasdaq: EJH) Announces Subsidiary Signs Three-Year RMB1.5 Billion Whole-Home Smart Sales and Service Agreement, Marking a Major Breakthrough in New Business",
+     "url": "https://www.prnewswire.com/news-releases/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-three-year-rmb1-5-billion-whole-home-smart-sales-and-service-agreement-marking-a-major-breakthrough-in-new-business-302971706.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "2d952d8153389cd3",
+   "titolo": "Burnham spiega l'abolizione dei Lord: 'La Camera sarà democratica e ridotta della metà' - Notizie",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Burnham spiega l'abolizione dei Lord: 'La Camera sarà democratica e ridotta della metà' - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/burnham-spiega-labolizione-dei-lord-la-camera-sara-democratica-e-ridotta-della_b7590998-7caa-419e-97d1-76daa38e2cfb.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   }
