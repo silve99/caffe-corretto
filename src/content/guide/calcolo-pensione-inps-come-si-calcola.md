@@ -1,6 +1,7 @@
 ---
 titolo: "Calcolo pensione INPS: come si calcola, lorda e netta"
 descrizione: "Come si calcola la pensione INPS: retributivo, misto e contributivo, i coefficienti 2027, un esempio dal lordo al netto e il simulatore La mia pensione futura."
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-12-08T10:35:00+01:00
 tema: risparmio
 livello: intermedio
@@ -103,5 +104,7 @@ Il simulatore ufficiale richiede l'accesso con SPID, CIE o CNS, perché usa i tu
 
 **Quanto aumenta la pensione ogni anno dopo che la ricevi?**
 Ogni gennaio viene rivalutata in base all'inflazione: per il 2027 l'aumento provvisorio è del 3,2%. I dettagli sono nella guida sulla [rivalutazione delle pensioni 2027](/guide/rivalutazione-pensioni-2027/).
+
+Hai anni scoperti? Gli anni dell'università si possono coprire con il [riscatto della laurea](/guide/riscatto-laurea-come-funziona-quanto-costa/), quelli senza lavoro con i [contributi volontari INPS](/guide/contributi-volontari-inps-come-funzionano/).
 
 Vuoi capire cosa conviene fare del TFR mentre lavori? Leggi [TFR in azienda o nel fondo pensione](/guide/tfr-in-azienda-o-fondo-pensione/).

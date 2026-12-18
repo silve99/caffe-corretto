@@ -112,19 +112,32 @@ Come investire con pochi soldi, anche 50 euro al mese (17/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
+Lotto "rafforzare le ricerche dove già appariamo" (richiesta di Daniele, 17/12/2026, da Search Console:
+"imposta di bollo buoni postali", "libretto postale interessi", "buoni fruttiferi"): Imposta di bollo sui buoni
+postali · Buoni postali scaduti e prescrizione · Buoni postali in eredità · Offerte Supersmart del libretto ·
+Conto deposito libero o vincolato · Riscatto della laurea · Contributi volontari INPS.
 
-Prossime guide automatiche, in ordine. Dalla 4 in poi: domande molto cercate su Google in Italia
-(dai suggerimenti di ricerca, 28/11/2026), con concorrenza gestibile:
+Prossime guide automatiche, in ordine. **Dal 17/12/2026 (richiesta di Daniele) la coda dà la precedenza ai
+temi dove il sito appare già su Google**: buoni postali, libretti, conti deposito, pensioni, tasse sul risparmio.
+Ogni guida di questi temi deve linkare almeno 2 guide dello stesso gruppo (per esempio
+`/guide/buoni-fruttiferi-postali-come-funzionano/`, `/guide/libretto-postale-come-funziona/`,
+`/guide/imposta-di-bollo-buoni-postali/`, `/guide/calcolo-pensione-inps-come-si-calcola/`) e il calcolatore
+giusto (sezione 9). Quando allunghi il piano, metà dei temi nuovi deve venire da questi gruppi.
 
-1. Conto deposito: come funziona, libero o vincolato (risparmio)
-2. Contributi volontari INPS: come funzionano (risparmio)
-3. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
-4. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
-5. Riscatto della laurea: come funziona e quanto costa (risparmio)
-6. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
-7. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-8. Come si legge il bilancio di un'azienda quotata (azioni)
-9. Successione: cosa succede a titoli e conto titoli (risparmio)
+1. Libretto postale cointestato: chi può prelevare e cosa succede alla morte di un intestatario (risparmio)
+2. Buoni postali di carta: come sapere quanto vale un vecchio buono (risparmio)
+3. Buoni fruttiferi indicizzati all'inflazione: come funzionano (risparmio)
+4. Dichiarazione di successione: quando serve e come si presenta (tasse)
+5. Quattordicesima della pensione: a chi spetta e quanto vale (risparmio)
+6. Pensione di reversibilità: a chi spetta e quanto (risparmio)
+7. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
+8. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
+   2027 è in Gazzetta Ufficiale (da gennaio 2027): prima i requisiti non sono definitivi.
+9. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
+10. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
+11. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
+12. Come si legge il bilancio di un'azienda quotata (azioni)
+13. Successione: cosa succede a titoli e conto titoli (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".

@@ -1,7 +1,7 @@
 ---
 titolo: "Libretto postale: interessi, come funziona, costi e tasse"
 descrizione: "Interessi del libretto postale: come si calcolano, quando arrivano e quanto resta dopo tasse e bollo. Poi tipi di libretto, garanzia, ISEE e dormienti."
-aggiornato: 2026-12-15T20:30:00+01:00
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-11-28T15:15:00+01:00
 tema: risparmio
 argomenti: ["libretto", "poste"]
@@ -43,7 +43,7 @@ Il libretto può essere intestato a una persona sola o cointestato. Se è cointe
 
 ## Quanto rende
 
-Il tasso base dei libretti è di solito modesto e viene deciso da CDP, che lo aggiorna nel tempo. Le offerte più alte riguardano in genere somme vincolate per qualche mese o "nuova liquidità" portata da fuori. Per questo non ti diamo cifre qui: invecchierebbero in poche settimane.
+Il tasso base dei libretti è di solito modesto e viene deciso da CDP, che lo aggiorna nel tempo. Le offerte più alte riguardano in genere somme vincolate per qualche mese o "nuova liquidità" portata da fuori. Per questo non ti diamo cifre qui: invecchierebbero in poche settimane. Come funzionano queste offerte, svincoli compresi, lo spieghiamo nella guida alle [offerte Supersmart](/guide/libretto-postale-supersmart-come-funziona/).
 
 Per sapere il tasso di oggi bisogna guardare il **foglio informativo** del libretto, pubblicato sui siti di Poste e CDP. Come per ogni prodotto, conta il rendimento **netto**: dal tasso lordo vanno tolte le tasse al 26% e, sopra la soglia, l'imposta di bollo.
 

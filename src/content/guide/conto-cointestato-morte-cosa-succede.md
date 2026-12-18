@@ -1,6 +1,7 @@
 ---
 titolo: "Conto cointestato: cosa succede se uno dei due muore"
 descrizione: "Conto cointestato e morte di un intestatario: di chi sono i soldi, firma disgiunta o congiunta, cosa blocca la banca, eredi e successione."
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-11-28T15:25:00+01:00
 tema: risparmio
 argomenti: ["cointestat", "successione", "eredit"]
@@ -83,4 +84,4 @@ No, non automaticamente. Gli spetta la sua quota, di regola metà, più la parte
 **Si pagano tasse sul conto cointestato in successione?**
 La quota del defunto entra nell'eredità. Per coniuge e figli l'imposta si paga solo sopra 1 milione di euro per erede, quindi nella maggior parte dei casi non c'è imposta da versare.
 
-Per capire come è protetto il conto se è la banca a fallire, c'è la guida al [fondo di garanzia dei depositi](/guide/fondo-garanzia-depositi-100000-euro/).
+Se tra i risparmi ci sono buoni postali, le regole cambiano: le trovi nella guida ai [buoni postali in eredità](/guide/buoni-postali-eredita-come-riscuoterli/). Per capire come è protetto il conto se è la banca a fallire, c'è la guida al [fondo di garanzia dei depositi](/guide/fondo-garanzia-depositi-100000-euro/).

@@ -1,6 +1,7 @@
 ---
 titolo: "Conto deposito o BTP: differenze, tasse e rischi"
 descrizione: "Conto deposito o BTP? Le differenze spiegate semplici: tasse al 26% o al 12,5%, garanzia dei 100.000 euro, vincoli e cosa succede se ritiri prima."
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-11-24T21:30:00+01:00
 tema: risparmio
 argomenti: ["conto deposito", "conti deposito", "btp"]
@@ -71,7 +72,7 @@ In entrambi i casi c'è poi l'[imposta di bollo](/glossario/bollo/) dello 0,2% a
 
 Qui le due strade si separano davvero.
 
-**Con il conto deposito vincolato** devi leggere il contratto. Alcune banche permettono di svincolare in anticipo con un preavviso, ma riconoscono un tasso più basso o nessun interesse. Altre non permettono proprio lo svincolo prima della scadenza. Il capitale versato, in ogni caso, non si tocca.
+**Con il conto deposito vincolato** devi leggere il contratto. Alcune banche permettono di svincolare in anticipo con un preavviso, ma riconoscono un tasso più basso o nessun interesse. Altre non permettono proprio lo svincolo prima della scadenza. Il capitale versato, in ogni caso, non si tocca. Le differenze tra le formule sono nella guida [conto deposito libero o vincolato](/guide/conto-deposito-libero-o-vincolato/).
 
 **Con il BTP** non c'è nessun vincolo: lo vendi in Borsa in qualsiasi giorno di mercato aperto. Però lo vendi al **prezzo del momento**. Se nel frattempo i tassi di mercato sono saliti, il tuo BTP vale meno e potresti incassare meno di quanto avevi speso. Se i tassi sono scesi, può valere di più. Più è lunga la scadenza, più l'altalena è ampia.
 
