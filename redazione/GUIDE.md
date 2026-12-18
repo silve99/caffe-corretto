@@ -109,6 +109,7 @@ Obbligazioni societarie: come funzionano e i rischi (14/12/2026) ·
 Investire per i figli: libretto per minori, buoni e PAC (15/12/2026) ·
 Patrimoniale: cos'è e come funziona in Italia e nel mondo (16/12/2026) ·
 Come investire con pochi soldi, anche 50 euro al mese (17/12/2026) ·
+Fondi comuni di investimento: come funzionano e quanto costano (18/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -118,13 +119,12 @@ Prossime guide automatiche, in ordine. Dalla 4 in poi: domande molto cercate su 
 
 1. Conto deposito: come funziona, libero o vincolato (risparmio)
 2. Contributi volontari INPS: come funzionano (risparmio)
-3. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
-4. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
-5. Riscatto della laurea: come funziona e quanto costa (risparmio)
-6. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
-7. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-8. Come si legge il bilancio di un'azienda quotata (azioni)
-9. Successione: cosa succede a titoli e conto titoli (risparmio)
+3. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
+4. Riscatto della laurea: come funziona e quanto costa (risparmio)
+5. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
+6. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
+7. Come si legge il bilancio di un'azienda quotata (azioni)
+8. Successione: cosa succede a titoli e conto titoli (risparmio)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
