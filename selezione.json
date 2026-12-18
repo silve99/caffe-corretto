@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-18T04:18:32.105242+00:00",
+ "aggiornato": "2026-12-18T04:23:30.419237+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 319,
+ "notizie_considerate": 328,
  "gruppi": [
   {
    "id": "b0d47588f6eedf5f",
@@ -350,6 +350,25 @@
    ]
   },
   {
+   "id": "3c926d01c91efa1b",
+   "titolo": "Gold Silver Price Today: सोना-चांदी हुए भयंकर सस्ते! अभी खरीदने का करेगा मन; फटाफट चेक करें रेट्स - gold silver price crash latest rates market trends today",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Silver Price Today: सोना-चांदी हुए भयंकर सस्ते! अभी खरीदने का करेगा मन; फटाफट चेक करें रेट्स - gold silver price crash latest rates market trends today",
+     "url": "https://www.jagran.com/business/commodity-gold-silver-price-crash-latest-rates-market-trends-today-40472672.html",
+     "fonte": "jagran.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "410cd490d044d728",
    "titolo": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
    "punteggio": 6.9,
@@ -504,6 +523,25 @@
    ]
   },
   {
+   "id": "b7fe958a7603f60d",
+   "titolo": "Japan Core CPI Rises to 2.6% as Energy Costs Surge, Underlying Inflation Steady",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Japan Core CPI Rises to 2.6% as Energy Costs Surge, Underlying Inflation Steady",
+     "url": "https://www.actionforex.com/live-comments/664545-japan-core-cpi-rises-to-2-6-as-energy-costs-surge-underlying-inflation-steady/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e59972ec08ad9b04",
    "titolo": "Trump criticizes Fed under Kevin Warsh for not cutting rates",
    "punteggio": 5.9,
@@ -593,6 +631,44 @@
      "titolo": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: 'Disappointed'",
      "url": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
      "fonte": "nypost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c210c4d36c622125",
+   "titolo": "ECB Review - A Hike and Hawkish Projections",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB Review - A Hike and Hawkish Projections",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/664529-ecb-review-a-hike-and-hawkish-projections/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4cb5da9ef94b56bd",
+   "titolo": "ECB nâng lãi suất, BOE giữ nguyên giữa áp lực lạm phát",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB nâng lãi suất, BOE giữ nguyên giữa áp lực lạm phát",
+     "url": "https://vneconomy.vn/ecb-tang-lai-suat-boe-an-binh-bat-dong.htm",
+     "fonte": "vneconomy.vn",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -770,6 +846,82 @@
      "titolo": "BCE reports results of Series AK and AL preferred share conversions",
      "url": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/bce-reports-results-of-series-ak-and-al-preferred-share-conversions/",
      "fonte": "stratfordbeaconherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e107ccbf5347b6c8",
+   "titolo": "Bravura Solutions Shares Rise 3.7% as Wealth Software Firm's Turnaround Rally Extends After Guidance Upgrade",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Bravura Solutions Shares Rise 3.7% as Wealth Software Firm's Turnaround Rally Extends After Guidance Upgrade",
+     "url": "https://www.ibtimes.com.au/bravura-solutions-shares-12-month-high-guidance-upgrade-1880867",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0f84450f76bc4590",
+   "titolo": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
+     "url": "https://www.aol.com/articles/youd-invested-1-000-p-035002000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "379ccb5bc0a576b4",
+   "titolo": "Life360 Shares Jump 5% as Tech Rally Lifts ASX and Bell Potter Sees 59% Upside Ahead of Key 2027 Guidance",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Life360 Shares Jump 5% as Tech Rally Lifts ASX and Bell Potter Sees 59% Upside Ahead of Key 2027 Guidance",
+     "url": "https://www.ibtimes.com.au/life360-shares-rise-tech-rally-bell-potter-buy-rating-1880871",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e012859c573eed87",
+   "titolo": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
+     "url": "https://www.aol.com/articles/suze-orman-sees-nvidia-stock-003300000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -1100,7 +1252,7 @@
   {
    "id": "784725402548b113",
    "titolo": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
-   "punteggio": 1.6,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1170,160 +1322,6 @@
      "titolo": "European markets tick higher ahead of key ECB decision",
      "url": "https://www.businesspost.ie/markets/european-markets-tick-higher-ahead-of-key-ecb-decision/",
      "fonte": "businesspost.ie",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "09d022d89bb88d53",
-   "titolo": "Stockholmsbörsen stiger inför ECB:s räntebesked",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Stockholmsbörsen stiger inför ECB:s räntebesked",
-     "url": "https://www.privataaffarer.se/alla-nyheter/borstelegram/stark-uppstuds-pa-borsen-camurus-mot-strommen/",
-     "fonte": "privataaffarer.se",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "de86c14bf352e2da",
-   "titolo": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
-     "fonte": "europapress.es",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a586e34bfe27e6d9",
-   "titolo": "Direxion's ANTO and ANTD Rank #1 in Leveraged & Inverse Anthropic ETF Assets",
-   "punteggio": 1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T20:03:00+00:00",
-   "link": [
-    {
-     "titolo": "Direxion's ANTO and ANTD Rank #1 in Leveraged & Inverse Anthropic ETF Assets",
-     "url": "https://www.prnewswire.com/news-releases/direxions-anto-and-antd-rank-1-in-leveraged--inverse-anthropic-etf-assets-302971201.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bfc91c3682fb9bdd",
-   "titolo": "EU-Staats- und Regierungschefs bestätigen Hernández de Cos als neuen BCE-Präsidenten",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "EU-Staats- und Regierungschefs bestätigen Hernández de Cos als neuen BCE-Präsidenten",
-     "url": "https://de.euronews.com/2026/12/17/eu-staats-und-regierungschefs-bestatigen-hernandez-de-cos-als-neuen-bce-prasidenten",
-     "fonte": "euronews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2f889db7e8bda923",
-   "titolo": "La UE ratifica el nombramiento de De Cos como presidente del BCE en una cumbre a medio gas",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "La UE ratifica el nombramiento de De Cos como presidente del BCE en una cumbre a medio gas",
-     "url": "https://www.elnortedecastilla.es/economia/ue-ratifica-nombramiento-cos-presidente-bce-cumbre-20261216225530-ntrc.html",
-     "fonte": "elnortedecastilla.es",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "aa86206487fd06ef",
-   "titolo": "El BCE subiría los tipos de interés al 2,75% | Noticias La Tribuna de Toledo",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "El BCE subiría los tipos de interés al 2,75% | Noticias La Tribuna de Toledo",
-     "url": "https://www.latribunadetoledo.es/noticia/ze461550b-d816-4f89-9141d7c8dd8fdd9c/202612/el-bce-subiria-los-tipos-de-interes-al-2-75",
-     "fonte": "latribunadetoledo.es",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9ef432ecff8b68c1",
-   "titolo": "BCE anuncia decisão sobre taxas de juro e deve terminar ano com subida",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "BCE anuncia decisão sobre taxas de juro e deve terminar ano com subida",
-     "url": "https://sapo.pt/artigo/bce-anuncia-decisao-sobre-taxas-de-juro-e-deve-terminar-ano-com-subida-6b23a79efe173f2a74ca9e3b",
-     "fonte": "sapo.pt",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b7f8a0b39eba9f71",
-   "titolo": "Vodenje ECB bo februarja prevzel Španec Hernandez de Cos",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Vodenje ECB bo februarja prevzel Španec Hernandez de Cos",
-     "url": "https://primorske.si/svet/vodenje-ecb-bo-februarja-prevzel-spanec-hernandez-de-cos/",
-     "fonte": "primorske.si",
      "solo_verifica": false,
      "via": "GDELT"
     }
