@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17T21:07:03.859451+00:00",
- "aggiornato_roma": "17/12/2026 22:07",
+ "aggiornato": "2026-12-18T00:29:01.603038+00:00",
+ "aggiornato_roma": "18/12/2026 01:29",
  "errori": [],
  "cambi_bce": {
   "fonte": "Banca Centrale Europea",
@@ -37,51 +37,51 @@
   "dati": {
    "BTC": {
     "nome": "Bitcoin",
-    "prezzo_eur": 43031,
-    "variazione_24h_pct": 4.93,
-    "capitalizzazione_eur": 865963393455
+    "prezzo_eur": 42174,
+    "variazione_24h_pct": 2.06,
+    "capitalizzazione_eur": 848535027317
    },
    "ETH": {
     "nome": "Ethereum",
-    "prezzo_eur": 1391.69,
-    "variazione_24h_pct": 9.81,
-    "capitalizzazione_eur": 170219656691
+    "prezzo_eur": 1351.65,
+    "variazione_24h_pct": 5.91,
+    "capitalizzazione_eur": 165306830239
    },
    "BNB": {
     "nome": "BNB",
-    "prezzo_eur": 416.9,
-    "variazione_24h_pct": 4.32,
-    "capitalizzazione_eur": 54825415647
+    "prezzo_eur": 408.43,
+    "variazione_24h_pct": 1.36,
+    "capitalizzazione_eur": 53696960060
    },
    "XRP": {
     "nome": "XRP",
-    "prezzo_eur": 0.737271,
-    "variazione_24h_pct": 7.96,
-    "capitalizzazione_eur": 46998498637
+    "prezzo_eur": 0.718261,
+    "variazione_24h_pct": 4.76,
+    "capitalizzazione_eur": 45781660515
    },
    "SOL": {
     "nome": "Solana",
-    "prezzo_eur": 54.13,
-    "variazione_24h_pct": 7.24,
-    "capitalizzazione_eur": 32242950002
+    "prezzo_eur": 52.63,
+    "variazione_24h_pct": 3.61,
+    "capitalizzazione_eur": 31348936328
    },
    "DOGE": {
     "nome": "Dogecoin",
-    "prezzo_eur": 0.04416667,
-    "variazione_24h_pct": 8.11,
-    "capitalizzazione_eur": 6942842299
+    "prezzo_eur": 0.04306165,
+    "variazione_24h_pct": 4.3,
+    "capitalizzazione_eur": 6768734782
    },
    "ADA": {
     "nome": "Cardano",
-    "prezzo_eur": 0.121673,
-    "variazione_24h_pct": 8.66,
-    "capitalizzazione_eur": 4576060489
+    "prezzo_eur": 0.120207,
+    "variazione_24h_pct": 6.54,
+    "capitalizzazione_eur": 4520843552
    }
   }
  },
  "cripto_globale": {
-  "capitalizzazione_totale_eur": 1618178430769.942,
-  "variazione_24h_pct": 1.78,
-  "dominanza_btc_pct": 53.3
+  "capitalizzazione_totale_eur": 1597173520686.9058,
+  "variazione_24h_pct": -0.12,
+  "dominanza_btc_pct": 53.2
  }
 }
