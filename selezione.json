@@ -1,15 +1,370 @@
 {
- "aggiornato": "2026-12-18T05:50:34.472950+00:00",
+ "aggiornato": "2026-12-18T08:26:51.797324+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 313,
+ "notizie_considerate": 306,
  "gruppi": [
+  {
+   "id": "3eaf0af7d2a6f80b",
+   "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+   "punteggio": 15.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 8,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.tucsonpost.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "tucsonpost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.cincinnatisun.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "cincinnatisun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.shanghainews.net/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.jamaicantimes.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "jamaicantimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.britainnews.net/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "britainnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.utahindependent.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "utahindependent.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.sandiegosun.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "sandiegosun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
+     "url": "http://www.israelherald.com/news/279511024/economic-watch-is-ecb-tightening-cycle-nearing-an-end-as-leadership-change-looms",
+     "fonte": "israelherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c74d864819dbbd4f",
+   "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+   "punteggio": 14.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 8,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.tucsonpost.com/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "tucsonpost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.cincinnatisun.com/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "cincinnatisun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "https://www.businessday.co.za/markets/2026-12-18-gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+     "fonte": "businessday.co.za",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.theusnews.com/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "theusnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.shanghainews.net/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "shanghainews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.sandiegosun.com/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "sandiegosun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.britainnews.net/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "britainnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
+     "url": "http://www.israelherald.com/news/279511020/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom",
+     "fonte": "israelherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1c193128a486de4c",
+   "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "punteggio": 10.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 2,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-17T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve Board Seeks Comment on Proposal to Update More Than 20 Fixed-Dollar Thresholds",
+     "url": "https://newsroomamerica.com/a/5moJvO0seKiN87xNBWZJJhcbVIJ/the_federal_reserve_board_is_inviting_public_comment_on_a_proposal_to_update_more_than_20_fixed_dollar_thresholds_across_its_banking_regulations_to_reflect_changes_in_the_economy.html",
+     "fonte": "newsroomamerica.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "dc36428a546eb035",
+   "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+   "punteggio": 10.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "https://timesofoman.com/article/180522-us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "timesofoman.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.northkoreatimes.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "northkoreatimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.pakistantelegraph.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "pakistantelegraph.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+     "url": "http://www.hongkongherald.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
+     "fonte": "hongkongherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2d88d8fc70fd5b30",
+   "titolo": "Terzo rialzo dei tassi Bce Così aumentano le rate",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T03:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Terzo rialzo dei tassi Bce Così aumentano le rate",
+     "url": "https://www.zazoom.it/2026-12-18/terzo-rialzo-dei-tassi-bce-cosi-aumentano-le-rate/20071639/",
+     "fonte": "zazoom.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5d2ba518c347549a",
+   "titolo": "Economists rate chance of 2027 recession at one in three thanks to high inflation, high interest rates and falling property prices",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Economists rate chance of 2027 recession at one in three thanks to high inflation, high interest rates and falling property prices",
+     "url": "https://www.afr.com/policy/economy/one-in-three-chance-of-recession-in-2027-20261218-p61nh5",
+     "fonte": "afr.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "00c944f81a2f20f9",
+   "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+   "punteggio": 8.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+     "url": "http://www.dailyadvance.com/news/world/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/article_deb33093-d79d-5f71-be53-e874792e5e60.html",
+     "fonte": "dailyadvance.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+     "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+     "fonte": "wsls.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+     "url": "http://www.reflector.com/news/national/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/article_bfdc0161-2b31-5562-9257-3cecfd0a9ff9.html",
+     "fonte": "reflector.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e5791dc979796187",
+   "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
+     "url": "https://www.currencynews.co.uk/forecast/20261218-48000_british-pound-to-euro-forecast-gbp-falls-as-ecb-raises-interest-rates.html",
+     "fonte": "currencynews.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e47227e7a9926345",
+   "titolo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027 | MUNDO",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T03:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027 | MUNDO",
+     "url": "https://gestion.pe/mundo/internacional/lagarde-muestra-que-el-bce-no-tiene-prisa-por-volver-a-subir-los-tipos-de-interes-en-2027-noticia/",
+     "fonte": "gestion.pe",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b195c7a14a9c238b",
+   "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "punteggio": 7.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-17T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0696aae906ab80ba",
+   "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "punteggio": 7.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-17T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
   {
    "id": "b0d47588f6eedf5f",
    "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-   "punteggio": 12.1,
+   "punteggio": 7.6,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 34,
+   "fonti_distinte": 4,
    "categorie": [],
    "ultima_ora": "2026-12-17T10:30:00+00:00",
    "link": [
@@ -40,177 +395,13 @@
      "fonte": "bromsgroveadvertiser.co.uk",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.dudleynews.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "dudleynews.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.thewestonmercury.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "thewestonmercury.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.bridgwatermercury.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "bridgwatermercury.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.hampshirechronicle.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "hampshirechronicle.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.kentonline.co.uk/news/national/bank-of-england-likely-to-raise-interest-rates-despite-steadier-inflation-175662/",
-     "fonte": "kentonline.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.sloughobserver.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "sloughobserver.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.eveningnews24.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "eveningnews24.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Bank of England likely to raise interest rates despite steadier inflation",
-     "url": "https://www.asianimage.co.uk/news/national/26825464.bank-england-likely-raise-interest-rates-despite-steadier-inflation/",
-     "fonte": "asianimage.co.uk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1c193128a486de4c",
-   "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "punteggio": 11.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 2,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Board Seeks Comment on Proposal to Update More Than 20 Fixed-Dollar Thresholds",
-     "url": "https://newsroomamerica.com/a/5moJvO0seKiN87xNBWZJJhcbVIJ/the_federal_reserve_board_is_inviting_public_comment_on_a_proposal_to_update_more_than_20_fixed_dollar_thresholds_across_its_banking_regulations_to_reflect_changes_in_the_economy.html",
-     "fonte": "newsroomamerica.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2d88d8fc70fd5b30",
-   "titolo": "Terzo rialzo dei tassi Bce Così aumentano le rate",
-   "punteggio": 9.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T03:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Terzo rialzo dei tassi Bce Così aumentano le rate",
-     "url": "https://www.zazoom.it/2026-12-18/terzo-rialzo-dei-tassi-bce-cosi-aumentano-le-rate/20071639/",
-     "fonte": "zazoom.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e47227e7a9926345",
-   "titolo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027 | MUNDO",
-   "punteggio": 8.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T03:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027 | MUNDO",
-     "url": "https://gestion.pe/mundo/internacional/lagarde-muestra-que-el-bce-no-tiene-prisa-por-volver-a-subir-los-tipos-de-interes-en-2027-noticia/",
-     "fonte": "gestion.pe",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b195c7a14a9c238b",
-   "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "punteggio": 8.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-17T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0696aae906ab80ba",
-   "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "punteggio": 8.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-17T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   },
   {
    "id": "b7d8cfb08f0e8cc5",
    "titolo": "GLOBAL MARKETS-Nasdaq Rises 4% as AI-Linked Shares Rally, Euro Up After ECB Hike",
-   "punteggio": 7.9,
+   "punteggio": 7.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -229,7 +420,7 @@
   {
    "id": "334c9f239e6b2eac",
    "titolo": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
-   "punteggio": 7.6,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -248,7 +439,7 @@
   {
    "id": "08d781e3d962a23c",
    "titolo": "ECB hikes interest rates by 25 basis points--China Economic Net",
-   "punteggio": 7.6,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -267,7 +458,7 @@
   {
    "id": "b1b2474a90307c51",
    "titolo": "International Business: ECB raises key rates again under 'cloud of uncertainty'",
-   "punteggio": 7.6,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,7 +484,7 @@
   {
    "id": "ebb05ac34f3d7800",
    "titolo": "Craignant une inflation durable, la BCE serre encore la vis monétaire",
-   "punteggio": 7.6,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -312,7 +503,7 @@
   {
    "id": "23b6dc20d38b17f9",
    "titolo": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
-   "punteggio": 7.0,
+   "punteggio": 6.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -331,7 +522,7 @@
   {
    "id": "bc11389b4f0f1911",
    "titolo": "Mortgage blow for thousands of Irish homeowners as ECB hikes interest rates again",
-   "punteggio": 6.8,
+   "punteggio": 6.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -350,7 +541,7 @@
   {
    "id": "54c3785e94d8715d",
    "titolo": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "punteggio": 6.8,
+   "punteggio": 6.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -371,7 +562,7 @@
   {
    "id": "3c926d01c91efa1b",
    "titolo": "Gold Silver Price Today: सोना-चांदी हुए भयंकर सस्ते! अभी खरीदने का करेगा मन; फटाफट चेक करें रेट्स - gold silver price crash latest rates market trends today",
-   "punteggio": 6.7,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -390,7 +581,7 @@
   {
    "id": "410cd490d044d728",
    "titolo": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-   "punteggio": 6.6,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -407,33 +598,38 @@
    ]
   },
   {
-   "id": "4e87b775747c81e7",
-   "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-   "punteggio": 6.3,
-   "verificata": true,
+   "id": "7f827467676b7db6",
+   "titolo": "BSP hikes rates amid inflation fight - BusinessWorld Online",
+   "punteggio": 6.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 3,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-17T21:15:00+00:00",
+   "ultima_ora": "2026-12-18T08:30:00+00:00",
    "link": [
     {
-     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-     "url": "http://www.northkoreatimes.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
-     "fonte": "northkoreatimes.com",
+     "titolo": "BSP hikes rates amid inflation fight - BusinessWorld Online",
+     "url": "http://bworldonline.com/top-stories/2026/12/17/802043/bsp-hikes-rates-amid-inflation-fight/",
+     "fonte": "bworldonline.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
+    }
+   ]
+  },
+  {
+   "id": "a023c1e0da0d60b5",
+   "titolo": "BOJ raises rates to 31-year-high to counter inflation",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:00:00+00:00",
+   "link": [
     {
-     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-     "url": "http://www.pakistantelegraph.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
-     "fonte": "pakistantelegraph.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-     "url": "http://www.hongkongherald.com/news/279510054/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-273-dow-gains-over-465-points",
-     "fonte": "hongkongherald.com",
+     "titolo": "BOJ raises rates to 31-year-high to counter inflation",
+     "url": "https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation",
+     "fonte": "japantoday.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -442,7 +638,7 @@
   {
    "id": "ca8cc5b1ce99fad1",
    "titolo": "ECB Raises Interest Rates Again, More Tightening Likely Next Year",
-   "punteggio": 6.2,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -468,7 +664,7 @@
   {
    "id": "15ada31f9c0da381",
    "titolo": "India's GDP Growth To Remain Strong At 7.2% In FY28 Despite Inflation Pressures As Further RBI Rate Hike Looms",
-   "punteggio": 6.1,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -487,7 +683,7 @@
   {
    "id": "f258c46a99b9d79f",
    "titolo": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "punteggio": 6.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -506,7 +702,7 @@
   {
    "id": "b9f12426254669cc",
    "titolo": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-   "punteggio": 5.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -525,7 +721,7 @@
   {
    "id": "41c34374025df73d",
    "titolo": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
-   "punteggio": 5.9,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -542,28 +738,9 @@
    ]
   },
   {
-   "id": "7be1badf89674641",
-   "titolo": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year",
-   "punteggio": 5.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/16/federal-reserve-rate-hike-fears-and-insider-filings-pile-pressure-on-sofi-technologies-nasdaq-sofi-down-54-this-year/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b7fe958a7603f60d",
    "titolo": "Japan Core CPI Rises to 2.6% as Energy Costs Surge, Underlying Inflation Steady",
-   "punteggio": 5.7,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -582,7 +759,7 @@
   {
    "id": "e59972ec08ad9b04",
    "titolo": "Trump criticizes Fed under Kevin Warsh for not cutting rates",
-   "punteggio": 5.6,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -599,9 +776,47 @@
    ]
   },
   {
+   "id": "08542e9d577665e2",
+   "titolo": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline",
+     "url": "https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-plunges-105-bps-as-ai-debt-concerns-ease-oracle-nvidia-spreads-decline-14106937.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f315e05b66c3f31b",
+   "titolo": "ECB and NB More Hawkish Than Expected",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB and NB More Hawkish Than Expected",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/664575-ecb-and-nb-more-hawkish-than-expected/",
+     "fonte": "actionforex.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3366a2fd6c99c4e8",
    "titolo": "Credit Card Interest Cap and the Fed's Rate Hike",
-   "punteggio": 5.3,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -620,7 +835,7 @@
   {
    "id": "c15702c4ef179ae4",
    "titolo": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "punteggio": 5.3,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -639,7 +854,7 @@
   {
    "id": "cd76cb2acf1ff538",
    "titolo": "European shares rally as tech stocks gain and investors digest ECB hike",
-   "punteggio": 5.2,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -658,7 +873,7 @@
   {
    "id": "ca93cbaf3657848c",
    "titolo": "La subida de la inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-   "punteggio": 4.9,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -677,7 +892,7 @@
   {
    "id": "f4970b7e1f8ed420",
    "titolo": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: 'Disappointed'",
-   "punteggio": 4.9,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -696,7 +911,7 @@
   {
    "id": "c210c4d36c622125",
    "titolo": "ECB Review - A Hike and Hawkish Projections",
-   "punteggio": 4.7,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -715,7 +930,7 @@
   {
    "id": "4cb5da9ef94b56bd",
    "titolo": "ECB nâng lãi suất, BOE giữ nguyên giữa áp lực lạm phát",
-   "punteggio": 4.7,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -734,7 +949,7 @@
   {
    "id": "48d4a67f9f14ada3",
    "titolo": "Tỷ giá USD hôm nay 18/12: USD ngân hàng đồng loạt tăng, ECB nâng lãi suất lần thứ ba trong năm",
-   "punteggio": 4.6,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -753,7 +968,7 @@
   {
    "id": "e7759acb24396e87",
    "titolo": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995 - Ultima ora",
-   "punteggio": 4.6,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -781,7 +996,7 @@
   {
    "id": "0c58e620d021cc11",
    "titolo": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
-   "punteggio": 4.3,
+   "punteggio": 3.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -814,7 +1029,7 @@
   {
    "id": "1b0f275ea25fbbe4",
    "titolo": "S&P 500 leaps 3% toward one of Wall Street's best days of the year as Nvidia, other AI stocks jump",
-   "punteggio": 4.2,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -833,7 +1048,7 @@
   {
    "id": "127240984ac6b922",
    "titolo": "Banks stick to rate cut forecasts despite falling unemployment",
-   "punteggio": 4.2,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -859,7 +1074,7 @@
   {
    "id": "4abcee64b38b3c78",
    "titolo": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again – KTBB News, Weather, Talk",
-   "punteggio": 4.2,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -878,7 +1093,7 @@
   {
    "id": "3b70e50bc7fc4e26",
    "titolo": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -897,7 +1112,7 @@
   {
    "id": "e107ccbf5347b6c8",
    "titolo": "Bravura Solutions Shares Rise 3.7% as Wealth Software Firm's Turnaround Rally Extends After Guidance Upgrade",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -916,7 +1131,7 @@
   {
    "id": "0f84450f76bc4590",
    "titolo": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -935,7 +1150,7 @@
   {
    "id": "379ccb5bc0a576b4",
    "titolo": "Life360 Shares Jump 5% as Tech Rally Lifts ASX and Bell Potter Sees 59% Upside Ahead of Key 2027 Guidance",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -954,7 +1169,7 @@
   {
    "id": "e012859c573eed87",
    "titolo": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -973,7 +1188,7 @@
   {
    "id": "1c9cc7eba6b971e4",
    "titolo": "Nvidia Rally: Trump and Xi Agree to Cooperate on Chips",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -992,7 +1207,7 @@
   {
    "id": "a3ae133959465f14",
    "titolo": "బంగారం ధరలు ఈరోజు ఎలా ఉన్నాయంటే..?  | gold silver rates today hyderabad vijayawada december 18",
-   "punteggio": 3.6,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1011,7 +1226,7 @@
   {
    "id": "ccaa017022e36778",
    "titolo": "Pending home sales fall to fresh record low on high rates",
-   "punteggio": 3.2,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1030,7 +1245,7 @@
   {
    "id": "561057a8fc8aa0a0",
    "titolo": "Pablo Hernández de Cos é o próximo presidente do BCE",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -1056,7 +1271,7 @@
   {
    "id": "2a814c0da8dbf12d",
    "titolo": "Bce, è ufficiale: de Cos è il nuovo presidente – Padovanews",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1075,7 +1290,7 @@
   {
    "id": "3ac5b4888d02253a",
    "titolo": "Wall Street rebounds in spectacuar fashion, Nasdaq surges 972 points",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1094,7 +1309,7 @@
   {
    "id": "52876e8078b900ea",
    "titolo": "Municipal and school budgets could trigger 25-cent rate hike in Montpelier",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1113,7 +1328,7 @@
   {
    "id": "30ccfabd274235d5",
    "titolo": "Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street",
-   "punteggio": 2.8,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1130,28 +1345,9 @@
    ]
   },
   {
-   "id": "4682cde7371d5383",
-   "titolo": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-   "punteggio": 2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T04:00:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-     "url": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
-     "fonte": "investinglive.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0cd1d90b49fba0ba",
    "titolo": "Monetary policy decisions",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1166,143 +1362,6 @@
      "fonte": "Banca Centrale Europea",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "526ace6d90ef0b64",
-   "titolo": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "FRHC Investigation: Hagens Berman Examines Freedom Holding Corp. (NASDAQ: FRHC) After $4 Billion SEC Fraud Charges and Governance Scrutiny Around FIDE Leadership",
-     "url": "https://www.prnewswire.com/news-releases/frhc-investigation-hagens-berman-examines-freedom-holding-corp-nasdaq-frhc-after-4-billion-sec-fraud-charges-and-governance-scrutiny-around-fide-leadership-302971108.html",
-     "fonte": "prnewswire.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "726caaae5f3c618c",
-   "titolo": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
-     "url": "https://www.prnewswire.com/news-releases/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302971130.html",
-     "fonte": "prnewswire.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ee27f4b830573f83",
-   "titolo": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c43fdf09c7ca6fd5",
-   "titolo": "Cboe Global Markets Announces Date of Fourth-Quarter 2026 Earnings Release and Conference Call",
-   "punteggio": 1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cboe Global Markets Announces Date of Fourth-Quarter 2026 Earnings Release and Conference Call",
-     "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-date-of-fourth-quarter-2026-earnings-release-and-conference-call-302971231.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "784725402548b113",
-   "titolo": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
-   "punteggio": 1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-17T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
-     "url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302971236.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a01c517c273687b0",
-   "titolo": "Eurozone bond yields rise as markets brace for ECB rate decision",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Eurozone bond yields rise as markets brace for ECB rate decision",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/eurozone-bond-yields-rise-as-markets-brace-for-ecb-rate-decision/articleshow/136817046.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c2dd72d3dfb58400",
-   "titolo": "European shares rebound from three-week lows ahead of ECB policy decision",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-17T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "European shares rebound from three-week lows ahead of ECB policy decision",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-rebound-from-three-week-lows-ahead-of-ecb-policy-decision/articleshow/136816659.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
