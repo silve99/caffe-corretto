@@ -1,18 +1,58 @@
 {
- "aggiornato": "2026-12-19T04:18:12.304202+00:00",
+ "aggiornato": "2026-12-19T04:22:52.474693+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 258,
+ "notizie_considerate": 264,
  "gruppi": [
   {
-   "id": "267117ef371e56fa",
+   "id": "a4d9d5908b9f86c5",
+   "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
+   "punteggio": 15.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
+     "url": "http://www.myanmarnews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
+     "fonte": "myanmarnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
+     "url": "http://www.laosnews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
+     "fonte": "laosnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
+     "url": "http://www.afghanistannews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
+     "fonte": "afghanistannews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c3f321e699a704e1",
    "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
    "punteggio": 15.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 18,
+   "fonti_distinte": 19,
    "categorie": [],
-   "ultima_ora": "2026-12-19T04:15:00+00:00",
+   "ultima_ora": "2026-12-19T04:30:00+00:00",
    "link": [
+    {
+     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
+     "url": "http://www.nashvilleherald.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
+     "fonte": "nashvilleherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
      "url": "http://www.singaporestar.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
@@ -87,13 +127,6 @@
      "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
      "url": "http://www.brazilsun.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
      "fonte": "brazilsun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.mexicostar.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "mexicostar.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -278,25 +311,6 @@
    ]
   },
   {
-   "id": "d0dfac0f56d56daf",
-   "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-   "punteggio": 11.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-     "url": "http://www.afghanistannews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
-     "fonte": "afghanistannews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "36a4e1939d4090b9",
    "titolo": "ECB raises rates again as Iran war keeps inflation high",
    "punteggio": 10.9,
@@ -310,6 +324,46 @@
      "titolo": "ECB raises rates again as Iran war keeps inflation high",
      "url": "http://www.bignewsnetwork.com/news/279510125/ecb-raises-rates-again-as-iran-war-keeps-inflation-high",
      "fonte": "bignewsnetwork.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "20f250d927f26d94",
+   "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
+   "punteggio": 10.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
+     "url": "http://www.laosnews.net/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
+     "fonte": "laosnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
+     "url": "http://www.myanmarnews.net/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
+     "fonte": "myanmarnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
+     "url": "http://www.afghanistannews.net/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
+     "fonte": "afghanistannews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
+     "url": "http://www.shanghaisun.com/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
+     "fonte": "shanghaisun.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -456,32 +510,6 @@
      "titolo": "La BCE alza di 25 punti base i tassi di interesse. Confesercenti: pessima notizia per i consumi",
      "url": "https://www.helpconsumatori.it/la-bce-alza-di-25-punti-base-i-tassi-di-interesse-confesercenti-pessima-notizia-per-i-consumi/",
      "fonte": "helpconsumatori.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0f4e9193644cbe33",
-   "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-   "punteggio": 6.0,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-     "url": "http://www.afghanistannews.net/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
-     "fonte": "afghanistannews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-     "url": "http://www.shanghaisun.com/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
-     "fonte": "shanghaisun.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
