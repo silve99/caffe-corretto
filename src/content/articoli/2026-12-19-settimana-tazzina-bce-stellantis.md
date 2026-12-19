@@ -102,7 +102,7 @@ fonti:
 bozza: false
 ---
 
-Lunedì Nvidia perdeva ancora terreno. Martedì il suo valore in Borsa risultava dimezzato rispetto ai massimi. Giovedì Wall Street ha spiccato il volo, proprio nel giorno in cui la BCE alzava i tassi. In mezzo, Stellantis è scesa dove non era mai stata. Il caffè di questa settimana è corretto, e parecchio.
+Lunedì Nvidia perdeva ancora terreno. Martedì il suo valore in Borsa risultava dimezzato rispetto ai massimi. Giovedì Wall Street è ripartita di corsa, proprio nel giorno in cui la BCE alzava i tassi. In mezzo, Stellantis è scesa dove non era mai stata. Il caffè di questa settimana è corretto, e parecchio.
 
 > **In 30 secondi.**
 > - **La BCE alza i tassi al 2,75%** e non promette nulla per il 2027. Londra resta ferma al 4%, Tokyo sale all'1,50% (BCE, ANSA).
