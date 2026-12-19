@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-19T06:53:39.629749+00:00",
+ "aggiornato": "2026-12-19T08:03:44.933214+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 258,
+ "notizie_considerate": 251,
  "gruppi": [
   {
    "id": "f46d3bac26790b0f",
    "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-   "punteggio": 19.0,
+   "punteggio": 18.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -53,7 +53,7 @@
   {
    "id": "dbf814d10d996f5a",
    "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-   "punteggio": 15.0,
+   "punteggio": 14.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 31,
@@ -149,7 +149,7 @@
   {
    "id": "23196ed4468b27df",
    "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-   "punteggio": 11.9,
+   "punteggio": 11.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -196,7 +196,7 @@
   {
    "id": "1be8d76eadc4e010",
    "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 11.4,
+   "punteggio": 11.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 9,
@@ -271,7 +271,7 @@
   {
    "id": "7e77ceb91eebff5c",
    "titolo": "Economic Watch: Is ECB's tightening cycle nearing an end as leadership change looms?",
-   "punteggio": 11.3,
+   "punteggio": 11.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 10,
@@ -353,7 +353,7 @@
   {
    "id": "1064fcc43b54d1f9",
    "titolo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "punteggio": 10.6,
+   "punteggio": 10.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -374,7 +374,7 @@
   {
    "id": "36a4e1939d4090b9",
    "titolo": "ECB raises rates again as Iran war keeps inflation high",
-   "punteggio": 10.4,
+   "punteggio": 10.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -393,7 +393,7 @@
   {
    "id": "c74d864819dbbd4f",
    "titolo": "Gold set for second weekly fall as Fed rate concerns loom",
-   "punteggio": 9.5,
+   "punteggio": 9.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -461,7 +461,7 @@
   {
    "id": "18f496ca5c3c84b4",
    "titolo": "ECB wage tracker at 2.7% in 2027",
-   "punteggio": 6.6,
+   "punteggio": 6.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -482,7 +482,7 @@
   {
    "id": "83280b40a8fcb6fe",
    "titolo": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "punteggio": 6.5,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -501,7 +501,7 @@
   {
    "id": "43ea808e217edf6d",
    "titolo": "Tassi in aumento dalla Bce, CNA: «Ingiustificato nuovo rialzo, le imprese pagano due volte la crisi energetica»",
-   "punteggio": 6.3,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -520,7 +520,7 @@
   {
    "id": "d9c592edea4b5f1c",
    "titolo": "La BCE alza di 25 punti base i tassi di interesse. Confesercenti: pessima notizia per i consumi",
-   "punteggio": 6.2,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -539,7 +539,7 @@
   {
    "id": "f25b9100ab25d61f",
    "titolo": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
-   "punteggio": 4.4,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -558,7 +558,7 @@
   {
    "id": "5d2ba518c347549a",
    "titolo": "Economists rate chance of 2027 recession at one in three thanks to high inflation, high interest rates and falling property prices",
-   "punteggio": 4.4,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -577,7 +577,7 @@
   {
    "id": "608eb751d4edb318",
    "titolo": "Gold and Silver Prices Today, December 19, 2026: Check City-Wise Rates",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -596,7 +596,7 @@
   {
    "id": "db037faf0fcd3ffe",
    "titolo": "European shares gain as investors digest ECB rate decision",
-   "punteggio": 3.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -615,7 +615,7 @@
   {
    "id": "00c944f81a2f20f9",
    "titolo": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-   "punteggio": 3.5,
+   "punteggio": 3.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -648,7 +648,7 @@
   {
    "id": "e5791dc979796187",
    "titolo": "British Pound to Euro Forecast: GBP Falls as ECB Raises Interest Rates",
-   "punteggio": 3.5,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -667,7 +667,7 @@
   {
    "id": "dcb3fb31f2dd086f",
    "titolo": "Mutui e BCE: rate in aumento fino a 73 euro",
-   "punteggio": 3.2,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -686,7 +686,7 @@
   {
    "id": "4207edf1bde1e8f0",
    "titolo": "S&P 500 and Nasdaq open subdued as Micron warns on demand",
-   "punteggio": 2.8,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -705,7 +705,7 @@
   {
    "id": "061f6dc8254cae7f",
    "titolo": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
-   "punteggio": 2.8,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -724,7 +724,7 @@
   {
    "id": "bc535521d434ff44",
    "titolo": "The Fed's warnings about AI inflation are getting louder",
-   "punteggio": 2.3,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -743,7 +743,7 @@
   {
    "id": "0043b0a4d77df8ae",
    "titolo": "European Central Bank raises rates by a quarter point to contain inflation from Iran war",
-   "punteggio": 2.3,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -760,28 +760,9 @@
    ]
   },
   {
-   "id": "23b6dc20d38b17f9",
-   "titolo": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T06:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
-     "url": "https://www.aol.com/articles/wars-fed-hikes-3-negative-045002000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1fd69b4943f7e9e2",
    "titolo": "RSM Survey: U.S. Middle Market Companies Gear up for Growth in 2027 Amid Persistent Inflation",
-   "punteggio": 1.6,
+   "punteggio": 1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -802,7 +783,7 @@
   {
    "id": "7f827467676b7db6",
    "titolo": "BSP hikes rates amid inflation fight - BusinessWorld Online",
-   "punteggio": 1.5,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -821,7 +802,7 @@
   {
    "id": "b104b51f8f0a8f59",
    "titolo": "Rupee Drops 8 Paise to 92.35 Against US Dollar Amid Crude Oil and Fed Pressure",
-   "punteggio": 1.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -840,7 +821,7 @@
   {
    "id": "fa6d8a5823e07a25",
    "titolo": "Anthropic stock ANT price rally today: Why is Anthropic stock surging today? ANT hits record high, gains 73% from IPO as market cap approaches $1.9 trillion",
-   "punteggio": 1.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -859,7 +840,7 @@
   {
    "id": "b7386b551457054a",
    "titolo": "Nvidia Has Rebounded Nearly 17% in Three Days, but the Stock Is Still Far Below Its Record: What Comes Next",
-   "punteggio": 1.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -876,9 +857,28 @@
    ]
   },
   {
+   "id": "a023c1e0da0d60b5",
+   "titolo": "BOJ raises rates to 31-year-high to counter inflation",
+   "punteggio": 1.2,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "BOJ raises rates to 31-year-high to counter inflation",
+     "url": "https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation",
+     "fonte": "japantoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ef3d0cf29e61fec9",
    "titolo": "Dow Surges 1,057 Points as Nvidia Leads AI Rally; Micron, Yields Threaten Gains",
-   "punteggio": 1.4,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -897,7 +897,7 @@
   {
    "id": "bae2f85c4ddd65ac",
    "titolo": "Microsoft Shares Extend Rebound Friday as Wall Street Names It a 2027 Favorite Despite Citi's Lower Target",
-   "punteggio": 1.4,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -914,28 +914,9 @@
    ]
   },
   {
-   "id": "a023c1e0da0d60b5",
-   "titolo": "BOJ raises rates to 31-year-high to counter inflation",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "BOJ raises rates to 31-year-high to counter inflation",
-     "url": "https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation",
-     "fonte": "japantoday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4b1039d41054354a",
    "titolo": "Bitcoin, Dogecoin, Ethereum & Co. am Freitagmittag",
-   "punteggio": 1.3,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -954,7 +935,7 @@
   {
    "id": "2978e01a0d5533e2",
    "titolo": "Crypto Daily Brief: Bitcoin Defies Five Days of ETF Outflows. Is a Recovery Brewing?",
-   "punteggio": 1.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -973,7 +954,7 @@
   {
    "id": "091f0ac181aeeef4",
    "titolo": "P. Kažimír: Zvýšenie sadzieb ECB bolo nevyhnutné",
-   "punteggio": 1.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -992,7 +973,7 @@
   {
    "id": "ccc2168ae0a51adf",
    "titolo": "Germania: Bundesbank alza stime inflazione tedesca per 2027 (3,2%) e 2028 (2,6%)",
-   "punteggio": 1.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1011,7 +992,7 @@
   {
    "id": "aa7542186843b3ea",
    "titolo": "Utility in calo a Piazza Affari, Equita: articolo 78 su idroelettrico pesa poco sui conti, ma c'è incertezza",
-   "punteggio": 1.2,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1028,28 +1009,9 @@
    ]
   },
   {
-   "id": "f258c46a99b9d79f",
-   "titolo": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T06:00:00+00:00",
-   "link": [
-    {
-     "titolo": "China seen holding lending rates for 19th month as Fed tightening looms",
-     "url": "https://www.aol.com/articles/china-seen-holding-lending-rates-051929000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4dc310a278e55471",
    "titolo": "In HelloNation, Credit Union Expert Valena Alexander Explains How Credit Scores Affect Auto Loan Rates",
-   "punteggio": 0.8,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1070,7 +1032,7 @@
   {
    "id": "08542e9d577665e2",
    "titolo": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1089,7 +1051,7 @@
   {
    "id": "f315e05b66c3f31b",
    "titolo": "ECB and NB More Hawkish Than Expected",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1108,7 +1070,7 @@
   {
    "id": "cd72e8d0398b819b",
    "titolo": "Micron earnings test tech-fueled stock market rally",
-   "punteggio": 0.3,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1127,7 +1089,7 @@
   {
    "id": "c98608d3054c8b50",
    "titolo": "Nvidia predvodila snažan oporavak Wall Streeta, Nasdaq skočio više od četiri posto",
-   "punteggio": 0.2,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1146,7 +1108,7 @@
   {
    "id": "df6b06430957a7f2",
    "titolo": "Japan-Interest-Rate-Hike : వడ్డీ రేట్లకు రెక్కలు..! Andhra Prabha Top News - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
-   "punteggio": 0.2,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1165,7 +1127,7 @@
   {
    "id": "a57a4c061b84410b",
    "titolo": "Petrolio: Amendola (Pd), il governo nega alla Basilicata il 30% dell'ires - Notizie",
-   "punteggio": 0.2,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1184,7 +1146,7 @@
   {
    "id": "90600dec6502f8ca",
    "titolo": "Eni: Acea Energia dal 1 gennaio diventa Plenitude",
-   "punteggio": 0.2,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1203,7 +1165,7 @@
   {
    "id": "9830c8c778e6f305",
    "titolo": "Fideuram Intesa Sanpaolo Private Banking: 409 nuovi private banker nei primi undici mesi del 2026",
-   "punteggio": 0.2,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1222,7 +1184,7 @@
   {
    "id": "b456fa7674427c42",
    "titolo": "Antitrust: energia, avviata istruttoria nei confronti di Enel Energia",
-   "punteggio": 0.2,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1241,7 +1203,7 @@
   {
    "id": "a3ce14a65e8f8fe6",
    "titolo": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1260,7 +1222,7 @@
   {
    "id": "bfa20bd4521700c1",
    "titolo": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1279,7 +1241,7 @@
   {
    "id": "354819b6125695a7",
    "titolo": "Roy Brett's recipe for monkfish in peppercorn sauce | Food",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1298,7 +1260,7 @@
   {
    "id": "8fd1550484b10029",
    "titolo": "Aleksandr Pritsker Brings New Jersey's Luxury Real Estate, Lifestyle and Entrepreneurial Spirit to REAL Shows Network with Black Star Living - Built Different",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1317,28 +1279,9 @@
    ]
   },
   {
-   "id": "ca93cbaf3657848c",
-   "titolo": "La subida de la inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T05:30:00+00:00",
-   "link": [
-    {
-     "titolo": "La subida de la inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-respalda-nuevas-alzas-tipos-2027-que-encareceran-mas-las-hipotecas_7075053_0.html",
-     "fonte": "20minutos.es",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "2a3a98fa568bbdc5",
    "titolo": "Stonepeak and Bernhard Complete Acquisition of Cleco",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1359,7 +1302,7 @@
   {
    "id": "516f7a69117d17b3",
    "titolo": "FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin",
-   "punteggio": -0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1380,7 +1323,7 @@
   {
    "id": "e654abfd792c35e2",
    "titolo": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
-   "punteggio": -0.3,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1401,7 +1344,7 @@
   {
    "id": "8368a1218a0e9743",
    "titolo": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
-   "punteggio": -0.4,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1422,7 +1365,7 @@
   {
    "id": "dc36428a546eb035",
    "titolo": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
-   "punteggio": -0.5,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1439,9 +1382,30 @@
    ]
   },
   {
+   "id": "0b2ce6287c23593e",
+   "titolo": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
+   "punteggio": -1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-18T22:01:00+00:00",
+   "link": [
+    {
+     "titolo": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
+     "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-haalt-vier-miljard-dollar-op-voor-overtekend-fonds-vii-302972064.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e50a33b55010999e",
    "titolo": "E-Home Household Service Holdings Limited (Nasdaq: EJH) Announces Subsidiary Signs Three-Year RMB1.5 Billion Whole-Home Smart Sales and Service Agreement, Marking a Major Breakthrough in New Business",
-   "punteggio": -0.7,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1460,23 +1424,68 @@
    ]
   },
   {
-   "id": "0b2ce6287c23593e",
-   "titolo": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
-   "punteggio": -0.8,
+   "id": "2d952d8153389cd3",
+   "titolo": "Burnham spiega l'abolizione dei Lord: 'La Camera sarà democratica e ridotta della metà' - Notizie",
+   "punteggio": -1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T12:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Burnham spiega l'abolizione dei Lord: 'La Camera sarà democratica e ridotta della metà' - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/burnham-spiega-labolizione-dei-lord-la-camera-sara-democratica-e-ridotta-della_b7590998-7caa-419e-97d1-76daa38e2cfb.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6e9b4540850d8ce4",
+   "titolo": "Markel Completes Previously Announced Transaction with Enstar",
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-18T22:01:00+00:00",
+   "ultima_ora": "2026-12-18T21:20:00+00:00",
    "link": [
     {
-     "titolo": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
-     "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-haalt-vier-miljard-dollar-op-voor-overtekend-fonds-vii-302972064.html",
+     "titolo": "Markel Completes Previously Announced Transaction with Enstar",
+     "url": "https://www.prnewswire.com/news-releases/markel-completes-previously-announced-transaction-with-enstar-302971848.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    },
+    {
+     "titolo": "Markel Completes Previously Announced Transaction with Enstar",
+     "url": "https://www.prnewswire.com/news-releases/markel-completes-previously-announced-transaction-with-enstar-302971838.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3deb2d9532f7db1b",
+   "titolo": "Borsa: frena la riscossa del tech, Milano (-0,2%) debole con le tre streghe",
+   "punteggio": -1.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-18T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: frena la riscossa del tech, Milano (-0,2%) debole con le tre streghe",
+     "url": "https://www.ilsole24ore.com/art/borsa-frena-riscossa-tech-milano-02percento-debole-le-tre-streghe-AJRqtzpC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   }
