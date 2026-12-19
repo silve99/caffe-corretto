@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-19T17:35:14.644143+00:00",
+ "aggiornato": "2026-12-19T20:29:34.619657+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 158,
+ "notizie_considerate": 118,
  "gruppi": [
   {
    "id": "f46d3bac26790b0f",
    "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-   "punteggio": 16.8,
+   "punteggio": 16.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -53,7 +53,7 @@
   {
    "id": "dbf814d10d996f5a",
    "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-   "punteggio": 12.9,
+   "punteggio": 12.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 31,
@@ -149,7 +149,7 @@
   {
    "id": "23196ed4468b27df",
    "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-   "punteggio": 9.8,
+   "punteggio": 9.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -194,84 +194,9 @@
    ]
   },
   {
-   "id": "1be8d76eadc4e010",
-   "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 9.3,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 9,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.zimbabwestar.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "zimbabwestar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.israelherald.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "israelherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.iranherald.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "iranherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.shanghainews.net/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "shanghainews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.greekherald.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "greekherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.britainnews.net/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "britainnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.utahindependent.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "utahindependent.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.sandiegosun.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "sandiegosun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.africaleader.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "36a4e1939d4090b9",
    "titolo": "ECB raises rates again as Iran war keeps inflation high",
-   "punteggio": 8.3,
+   "punteggio": 7.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -288,9 +213,66 @@
    ]
   },
   {
+   "id": "0bf9876a310867e5",
+   "titolo": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T20:15:00+00:00",
+   "link": [
+    {
+     "titolo": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
+     "url": "https://www.aol.com/articles/fed-raises-interest-rates-again-193502000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "41c68c7ab3ee4728",
+   "titolo": "The More Gold And Silver Crash, The More I Buy",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T20:30:00+00:00",
+   "link": [
+    {
+     "titolo": "The More Gold And Silver Crash, The More I Buy",
+     "url": "https://seekingalpha.com/article/4979188-the-more-gold-and-silver-crash-the-more-i-buy",
+     "fonte": "seekingalpha.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "65027eca82ac9152",
+   "titolo": "Gold, Central Banks and Real Rates | Daily Reckoning",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T20:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, Central Banks and Real Rates | Daily Reckoning",
+     "url": "http://dailyreckoning.com/post/gold-central-banks-and-real-rates",
+     "fonte": "dailyreckoning.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "83280b40a8fcb6fe",
    "titolo": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "punteggio": 4.3,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +291,7 @@
   {
    "id": "54f433179cbda16b",
    "titolo": "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu",
-   "punteggio": 4.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -328,7 +310,7 @@
   {
    "id": "aa357798e2ca1a82",
    "titolo": "Esplosione nella notte a Isernia, assaltato il bancomat Unicredit - Notizie",
-   "punteggio": 3.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -347,7 +329,7 @@
   {
    "id": "e81cda91296980ae",
    "titolo": "Fiumicino verso un nuovo record: 3 milioni di passeggeri tra Natale e Befana",
-   "punteggio": 3.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -364,28 +346,9 @@
    ]
   },
   {
-   "id": "f25b9100ab25d61f",
-   "titolo": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
-   "punteggio": 2.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
-     "url": "https://www.dailymail.com/yourmoney/article-16379371/trump-fed-chair-kevin-warsh-rates.html",
-     "fonte": "dailymail.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "608eb751d4edb318",
    "titolo": "Gold and Silver Prices Today, December 19, 2026: Check City-Wise Rates",
-   "punteggio": 1.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -404,7 +367,7 @@
   {
    "id": "db037faf0fcd3ffe",
    "titolo": "European shares gain as investors digest ECB rate decision",
-   "punteggio": 1.7,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -423,7 +386,7 @@
   {
    "id": "71a595b4d8bb667e",
    "titolo": "Incendio in uno stabilimento aerospaziale vicino Strasburgo, tre feriti - Notizie",
-   "punteggio": 1.0,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -442,7 +405,7 @@
   {
    "id": "c5ea56af8aae3957",
    "titolo": "Rottamazione quinquies, nuova finestra per Regioni e Comuni: le date",
-   "punteggio": 1.0,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -461,7 +424,7 @@
   {
    "id": "3bffc83bd50d769f",
    "titolo": "Consob e consumatori, nasce il tavolo permanente: cosa cambia contro truffe e finfluencer",
-   "punteggio": 1.0,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -480,7 +443,7 @@
   {
    "id": "2245750a1fc83519",
    "titolo": "Cartelle e multe, perché Poste e Entrate negano lo stop dal 1° gennaio",
-   "punteggio": 1.0,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -499,7 +462,7 @@
   {
    "id": "4207edf1bde1e8f0",
    "titolo": "S&P 500 and Nasdaq open subdued as Micron warns on demand",
-   "punteggio": 0.6,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -518,7 +481,7 @@
   {
    "id": "061f6dc8254cae7f",
    "titolo": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
-   "punteggio": 0.6,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -537,7 +500,7 @@
   {
    "id": "1fd69b4943f7e9e2",
    "titolo": "RSM Survey: U.S. Middle Market Companies Gear up for Growth in 2027 Amid Persistent Inflation",
-   "punteggio": -0.6,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -556,104 +519,9 @@
    ]
   },
   {
-   "id": "b104b51f8f0a8f59",
-   "titolo": "Rupee Drops 8 Paise to 92.35 Against US Dollar Amid Crude Oil and Fed Pressure",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Rupee Drops 8 Paise to 92.35 Against US Dollar Amid Crude Oil and Fed Pressure",
-     "url": "https://dailypioneer.com/business/rupee-falls-8-paise-to-9235-against-us-dollar-for-third-straight-session",
-     "fonte": "dailypioneer.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fa6d8a5823e07a25",
-   "titolo": "Anthropic stock ANT price rally today: Why is Anthropic stock surging today? ANT hits record high, gains 73% from IPO as market cap approaches $1.9 trillion",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Anthropic stock ANT price rally today: Why is Anthropic stock surging today? ANT hits record high, gains 73% from IPO as market cap approaches $1.9 trillion",
-     "url": "https://economictimes.indiatimes.com/world/business/why-is-anthropic-stock-surging-today-ant-hits-record-high-gains-73-from-ipo-as-market-cap-approaches-1-9-trillion/articleshow/136859177.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b7386b551457054a",
-   "titolo": "Nvidia Has Rebounded Nearly 17% in Three Days, but the Stock Is Still Far Below Its Record: What Comes Next",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Has Rebounded Nearly 17% in Three Days, but the Stock Is Still Far Below Its Record: What Comes Next",
-     "url": "https://www.ibtimes.com.au/nvidia-shares-rebound-after-steep-selloff-1880970",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ef3d0cf29e61fec9",
-   "titolo": "Dow Surges 1,057 Points as Nvidia Leads AI Rally; Micron, Yields Threaten Gains",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Dow Surges 1,057 Points as Nvidia Leads AI Rally; Micron, Yields Threaten Gains",
-     "url": "https://www.latintimes.com/wall-street-nvidia-ai-rally-micron-slides-603009",
-     "fonte": "latintimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bae2f85c4ddd65ac",
-   "titolo": "Microsoft Shares Extend Rebound Friday as Wall Street Names It a 2027 Favorite Despite Citi's Lower Target",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Microsoft Shares Extend Rebound Friday as Wall Street Names It a 2027 Favorite Despite Citi's Lower Target",
-     "url": "https://www.ibtimes.com.au/microsoft-shares-rebound-despite-citi-price-target-cut-1880978",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0c49eafaaccead47",
    "titolo": "Why Warren Buffett's Will Annoyed Elon Musk and Caused Online Uproar",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -672,7 +540,7 @@
   {
    "id": "d9c0c1cab0cbdeb2",
    "titolo": "We Followed 7 Computer Science Graduates Job Hunting in the AI Era",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -691,7 +559,7 @@
   {
    "id": "b0d575644a78c98b",
    "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -710,7 +578,7 @@
   {
    "id": "406083827e3e845e",
    "titolo": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-   "punteggio": -0.9,
+   "punteggio": -1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -729,7 +597,7 @@
   {
    "id": "a3ce14a65e8f8fe6",
    "titolo": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-   "punteggio": -2.2,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -748,7 +616,7 @@
   {
    "id": "bfa20bd4521700c1",
    "titolo": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-   "punteggio": -2.2,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -767,7 +635,7 @@
   {
    "id": "354819b6125695a7",
    "titolo": "Roy Brett's recipe for monkfish in peppercorn sauce | Food",
-   "punteggio": -2.2,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -786,7 +654,7 @@
   {
    "id": "8fd1550484b10029",
    "titolo": "Aleksandr Pritsker Brings New Jersey's Luxury Real Estate, Lifestyle and Entrepreneurial Spirit to REAL Shows Network with Black Star Living - Built Different",
-   "punteggio": -2.2,
+   "punteggio": -2.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -807,7 +675,7 @@
   {
    "id": "e654abfd792c35e2",
    "titolo": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
-   "punteggio": -2.4,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -828,7 +696,7 @@
   {
    "id": "8368a1218a0e9743",
    "titolo": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
-   "punteggio": -2.6,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -849,7 +717,7 @@
   {
    "id": "0b2ce6287c23593e",
    "titolo": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
-   "punteggio": -2.9,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -870,7 +738,7 @@
   {
    "id": "6e9b4540850d8ce4",
    "titolo": "Markel Completes Previously Announced Transaction with Enstar",
-   "punteggio": -3.1,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -898,7 +766,7 @@
   {
    "id": "7ba890559cfad09c",
    "titolo": "Starwood Property Trust Announces $0.33 Per Share Dividend for Fourth Quarter 2026",
-   "punteggio": -3.1,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -919,7 +787,7 @@
   {
    "id": "a9d9f0976b69537f",
    "titolo": "NXG Cushing® Energy Infrastructure Fund (formerly NXG Cushing® Midstream Energy Fund) Announces Effectiveness of Fund Name and Investment Policy Changes",
-   "punteggio": -3.1,
+   "punteggio": -3.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -940,7 +808,7 @@
   {
    "id": "657a24af12e0dc0b",
    "titolo": "THE RESIDENCES AT THE NASHVILLE EDITION PARTNERS WITH THE TENNESSEE TITANS",
-   "punteggio": -3.2,
+   "punteggio": -3.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -959,9 +827,28 @@
    ]
   },
   {
+   "id": "743895b7207ae228",
+   "titolo": "Jim Cramer's guide to investing: anger is one of an investor's worst enemies",
+   "punteggio": -3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-19T00:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Jim Cramer's guide to investing: anger is one of an investor's worst enemies",
+     "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-anger-is-one-of-an-investors-worst-enemies.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e28c86b49cad36a9",
    "titolo": "CAPITOL FEDERAL FINANCIAL, INC.® ANNOUNCES SPECIAL DIVIDEND AND STOCK BUYBACK UPDATE",
-   "punteggio": -3.3,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -980,28 +867,9 @@
    ]
   },
   {
-   "id": "743895b7207ae228",
-   "titolo": "Jim Cramer's guide to investing: anger is one of an investor's worst enemies",
-   "punteggio": -3.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T00:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Jim Cramer's guide to investing: anger is one of an investor's worst enemies",
-     "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-anger-is-one-of-an-investors-worst-enemies.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "7b688e9c65291870",
    "titolo": "J.F. Lehman & Company wirbt 4 Milliarden US-Dollar für überzeichneten Fund VII ein",
-   "punteggio": -3.5,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1022,7 +890,7 @@
   {
    "id": "2e69723a5f5a0634",
    "titolo": "3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience",
-   "punteggio": -3.6,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1043,7 +911,7 @@
   {
    "id": "a2e5939c0e0efc2d",
    "titolo": "3,800-Plus Passengers, Zero Carry-Ons: Race for Life Rescue's Biggest Year Yet",
-   "punteggio": -3.6,
+   "punteggio": -4.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1058,282 +926,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "8bd42b9b7e664c3e",
-   "titolo": "Tres de cada cuatro agentes de Texas Realtors prevén un mercado de compradores en su área en 2027",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Tres de cada cuatro agentes de Texas Realtors prevén un mercado de compradores en su área en 2027",
-     "url": "https://www.prnewswire.com/news-releases/tres-de-cada-cuatro-agentes-de-texas-realtors-preven-un-mercado-de-compradores-en-su-area-en-2027-881568215.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9caf54c8119cde31",
-   "titolo": "/UPDATE - Mill Creek Residential/",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:59:00+00:00",
-   "link": [
-    {
-     "titolo": "/UPDATE - Mill Creek Residential/",
-     "url": "https://www.prnewswire.com/news-releases/mill-creek-promotes-kellie-hughes-to-chief-marketing-officer-302971273.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "12e51560ca8da1a0",
-   "titolo": "Hilco Global Launches Store Closing Sales at All Party WOW! Locations in Alabama and Mississippi",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:57:00+00:00",
-   "link": [
-    {
-     "titolo": "Hilco Global Launches Store Closing Sales at All Party WOW! Locations in Alabama and Mississippi",
-     "url": "https://www.prnewswire.com/news-releases/hilco-global-launches-store-closing-sales-at-all-party-wow-locations-in-alabama-and-mississippi-302971943.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0b67d9a1b33e514d",
-   "titolo": "Clearway Capital: creditor rights upheld at GZO, focus now on maximum recovery",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:51:00+00:00",
-   "link": [
-    {
-     "titolo": "Clearway Capital: creditor rights upheld at GZO, focus now on maximum recovery",
-     "url": "https://www.prnewswire.com/news-releases/clearway-capital-creditor-rights-upheld-at-gzo-focus-now-on-maximum-recovery-302971939.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Clearway Capital: creditor rights upheld at GZO, focus now on maximum recovery",
-     "url": "https://www.prnewswire.com/news-releases/clearway-capital-creditor-rights-upheld-at-gzo-focus-now-on-maximum-recovery-302971931.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1e0037f0c073520b",
-   "titolo": "Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments",
-     "url": "https://www.prnewswire.com/news-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-banking-payments-302971923.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "90049f3d931a74c7",
-   "titolo": "Qtonic Quantum Corp Releases The Quantum Almanac 2027-2028 With 10 Findings on Post-Quantum Cybersecurity",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:21:00+00:00",
-   "link": [
-    {
-     "titolo": "Qtonic Quantum Corp Releases The Quantum Almanac 2027-2028 With 10 Findings on Post-Quantum Cybersecurity",
-     "url": "https://www.prnewswire.com/news-releases/qtonic-quantum-corp-releases-the-quantum-almanac-20272028-with-10-findings-on-post-quantum-cybersecurity-302971915.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9e5f236d59a79d6d",
-   "titolo": "EVS Launches AssureFaceMatch to Help Prevent Account Takeover Through Biometric Authentication",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "EVS Launches AssureFaceMatch to Help Prevent Account Takeover Through Biometric Authentication",
-     "url": "https://www.prnewswire.com/news-releases/evs-launches-assurefacematch-to-help-prevent-account-takeover-through-biometric-authentication-302971369.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b78b5b84f4dc5f6e",
-   "titolo": "In HelloNation, Real Estate Experts Jim Savas and Mike Savas Outline Home Inspection and Other Closing Steps",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T16:31:00+00:00",
-   "link": [
-    {
-     "titolo": "In HelloNation, Real Estate Experts Jim Savas and Mike Savas Outline Home Inspection and Other Closing Steps",
-     "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-experts-jim-savas-and-mike-savas-outline-home-inspection-and-other-closing-steps-302971874.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f1d90e46cd4d3b89",
-   "titolo": "Andover Lending Surpasses $1 Billion in Originations",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T16:08:00+00:00",
-   "link": [
-    {
-     "titolo": "Andover Lending Surpasses $1 Billion in Originations",
-     "url": "https://www.prnewswire.com/news-releases/andover-lending-surpasses-1-billion-in-originations-302971841.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c60b8cdf041adfdb",
-   "titolo": "Insurance Expert Mike Stone Examines Homeowners Insurance Deductible Rules for Storm Claims",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Insurance Expert Mike Stone Examines Homeowners Insurance Deductible Rules for Storm Claims",
-     "url": "https://www.prnewswire.com/news-releases/insurance-expert-mike-stone-examines-homeowners-insurance-deductible-rules-for-storm-claims-302970987.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "fe2ba34739488a8c",
-   "titolo": "Jencap Group to Acquire Tysers Live",
-   "punteggio": -4.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-18T15:47:00+00:00",
-   "link": [
-    {
-     "titolo": "Jencap Group to Acquire Tysers Live",
-     "url": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aac77e8276e86394",
-   "titolo": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
-   "punteggio": -4.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T18:00:00+00:00",
-   "link": [
-    {
-     "titolo": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
-     "url": "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d09aa3507b145619",
-   "titolo": "Bitget Secures Dubai License for Spot and Margin Trading",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-18T17:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitget Secures Dubai License for Spot and Margin Trading",
-     "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
