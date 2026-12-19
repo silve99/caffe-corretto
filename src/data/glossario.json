@@ -837,7 +837,8 @@
     {
       "id": "liquidazione-coatta",
       "termine": "Liquidazione coatta amministrativa",
-      "spiegazione": "La procedura con cui le autorità chiudono una banca o una compagnia di assicurazione in crisi grave, vendendone i beni per pagare i creditori."
+      "spiegazione": "La procedura con cui le autorità chiudono una banca o una compagnia di assicurazione in crisi grave, vendendone i beni per pagare i creditori.",
+      "approfondimento": "La liquidazione coatta amministrativa è la procedura con cui le autorità chiudono un'impresa vigilata in crisi grave, come una banca o un'assicurazione. È l'equivalente del fallimento per queste società: si nominano dei commissari che vendono i beni e con il ricavato pagano i creditori, in un ordine stabilito dalla legge.\n\nL'ordine conta. Prima i creditori privilegiati, poi i [creditori chirografari](/glossario/creditore-chirografario/), poi i titolari di [obbligazioni subordinate](/glossario/obbligazione-subordinata/), infine gli azionisti. Se dalla vendita dei beni si ricavano 80 euro per ogni 100 di debiti ordinari, chi è in fondo alla fila spesso non riceve nulla.\n\n**Perché ti riguarda.** Per le banche esiste anche la [risoluzione bancaria](/glossario/risoluzione-bancaria/), che cerca di salvare le attività essenziali. In ogni caso i depositi fino a 100.000 euro sono protetti dal fondo di garanzia, e nessun creditore può finire peggio di come sarebbe finito in una liquidazione."
     },
     {
       "id": "unit-linked",
@@ -990,7 +991,8 @@
     {
       "id": "mifid",
       "termine": "MiFID",
-      "spiegazione": "Le regole europee sui servizi d'investimento: stabiliscono come banche e broker devono informare e tutelare chi investe."
+      "spiegazione": "Le regole europee sui servizi d'investimento: stabiliscono come banche e broker devono informare e tutelare chi investe.",
+      "approfondimento": "MiFID è la sigla della direttiva europea sui mercati degli strumenti finanziari: l'insieme di regole che dice come banche, [broker](/glossario/broker/) e consulenti devono comportarsi con chi investe. La versione in vigore è la MiFID II, applicata dal 2018. In Italia le regole sono nel testo unico della finanza e le fa rispettare la [Consob](/glossario/consob/).\n\nIn pratica, quando apri un [conto titoli](/glossario/conto-titoli/) ti fanno compilare un questionario su esperienza, obiettivi e situazione economica. Serve a capire se un prodotto è adatto a te. La banca deve anche mostrarti in anticipo tutti i costi, per esempio quanto pagherai in un anno su 10.000 euro investiti, e consegnarti i documenti come il [KID](/glossario/kid/).\n\n**Perché ti riguarda.** Rispondi al questionario in modo sincero: è la base su cui la banca valuta i prodotti che ti propone. Prodotti complessi come le [obbligazioni subordinate](/glossario/obbligazione-subordinata/) o i [certificati](/glossario/certificato/) richiedono più attenzione."
     },
     {
       "id": "opas",
@@ -1187,27 +1189,68 @@
     {
       "id": "bail-in",
       "termine": "Bail-in",
-      "spiegazione": "Regola europea sulle crisi bancarie: le perdite ricadono su azionisti e creditori della banca, esclusi i depositi fino a 100.000 euro."
+      "spiegazione": "Regola europea sulle crisi bancarie: le perdite ricadono su azionisti e creditori della banca, esclusi i depositi fino a 100.000 euro.",
+      "approfondimento": "Il bail-in è la regola europea che decide chi paga quando una banca va in crisi. Prima toccava spesso agli Stati, con soldi pubblici: era il \"bail-out\", il salvataggio dall'esterno. Con la direttiva BRRD, applicata in Italia dal 1° gennaio 2016, il salvataggio avviene \"dall'interno\": le perdite ricadono su chi ha investito nella banca.\n\nL'ordine è fisso: prima gli azionisti, poi i titolari di altri titoli di capitale e di [obbligazioni subordinate](/glossario/obbligazione-subordinata/), poi i [creditori chirografari](/glossario/creditore-chirografario/) come chi ha [obbligazioni senior](/glossario/obbligazione-senior/), infine i depositi oltre 100.000 euro di famiglie e piccole imprese. Il fondo di risoluzione o un aiuto pubblico possono arrivare solo dopo perdite pari almeno all'8% del passivo della banca.\n\n**Perché ti riguarda.** I depositi fino a 100.000 euro per banca sono esclusi, come i [covered bond](/glossario/covered-bond/) e i titoli che la banca custodisce per te nel [conto titoli](/glossario/conto-titoli/), per esempio BTP o ETF. Un'obbligazione emessa dalla tua banca, invece, è un prestito alla banca ed è esposta al bail-in."
     },
     {
       "id": "spread-di-credito",
       "termine": "Spread di credito",
-      "spiegazione": "Differenza di rendimento tra un'obbligazione di un'azienda e un titolo di Stato con la stessa durata: misura quanto il mercato considera rischioso quel debitore."
+      "spiegazione": "Differenza di rendimento tra un'obbligazione di un'azienda e un titolo di Stato con la stessa durata: misura quanto il mercato considera rischioso quel debitore.",
+      "approfondimento": "Lo spread di credito è il \"sovrapprezzo\" che un'azienda paga per farsi prestare soldi rispetto a uno Stato. Si misura come differenza tra il rendimento di una sua [obbligazione](/glossario/obbligazione/) e quello di un titolo di Stato con la stessa durata. Più il mercato teme che l'azienda non paghi, più lo spread si allarga.\n\nUn esempio di pura matematica: se un titolo di Stato a 5 anni rende il 3% e un'obbligazione societaria a 5 anni rende il 4,5%, lo spread di credito è di 1,5 punti, cioè 150 [punti base](/glossario/punti-base/). Su 10.000 euro sono 150 euro lordi l'anno in più, il compenso per il rischio aggiuntivo.\n\n**Da sapere.** Uno spread molto ampio segnala un debitore fragile: spesso coincide con un [rating](/glossario/rating/) basso o con un [downgrade](/glossario/downgrade/). Le [obbligazioni subordinate](/glossario/obbligazione-subordinata/) hanno spread più alti delle senior della stessa banca perché in caso di crisi perdono prima. Da non confondere con lo [spread](/glossario/spread/) BTP-Bund, che confronta due Stati."
     },
     {
       "id": "obbligazione-senior",
       "termine": "Obbligazione senior",
-      "spiegazione": "Obbligazione ordinaria: in caso di crisi dell'emittente viene rimborsata prima delle obbligazioni subordinate e dopo i creditori privilegiati."
+      "spiegazione": "Obbligazione ordinaria: in caso di crisi dell'emittente viene rimborsata prima delle obbligazioni subordinate e dopo i creditori privilegiati.",
+      "approfondimento": "Un'obbligazione senior è un prestito ordinario a un'azienda o a una banca, senza clausole che la mettano in fondo alla fila. Senior vuol dire \"più anziano\", cioè con la precedenza: in caso di crisi dell'[emittente](/glossario/emittente/) viene rimborsata prima delle [obbligazioni subordinate](/glossario/obbligazione-subordinata/) e, ovviamente, prima degli azionisti.\n\nChi la possiede è di solito un [creditore chirografario](/glossario/creditore-chirografario/): non ha garanzie speciali e viene pagato dopo i creditori privilegiati, come i dipendenti. Proprio perché rischia meno di una subordinata, rende un po' meno: se una subordinata della stessa banca paga il 5%, la senior paga di solito meno.\n\n**Da sapere.** Senior non vuol dire senza rischio. Con il [bail-in](/glossario/bail-in/) anche le senior bancarie possono subire perdite, dopo azioni e subordinate. Esistono poi le [senior non preferred](/glossario/senior-non-preferred/), che perdono prima delle senior ordinarie."
     },
     {
       "id": "obbligazione-subordinata",
       "termine": "Obbligazione subordinata",
-      "spiegazione": "Obbligazione rimborsata solo dopo i creditori ordinari: rende di più perché, se l'emittente va in crisi, è tra le prime a subire perdite."
+      "spiegazione": "Obbligazione rimborsata solo dopo i creditori ordinari: rende di più perché, se l'emittente va in crisi, è tra le prime a subire perdite.",
+      "approfondimento": "Un'obbligazione subordinata è un prestito che viene rimborsato \"dopo\": se l'[emittente](/glossario/emittente/) fallisce, chi la possiede riceve qualcosa solo quando tutti i creditori ordinari sono stati pagati per intero. Immagina una fila davanti a una cassa con pochi contanti: le subordinate sono in fondo, subito prima degli azionisti.\n\nIn cambio pagano una [cedola](/glossario/cedola/) più alta. Se un'obbligazione ordinaria della stessa banca rende il 3%, una subordinata può rendere uno o due punti in più: quella differenza è il prezzo del rischio. Le banche le emettono perché possono contarle nel proprio patrimonio di vigilanza: le principali famiglie sono i [Tier 2](/glossario/tier-2/) e gli [Additional Tier 1](/glossario/additional-tier-1/).\n\n**Da sapere.** Con il [bail-in](/glossario/bail-in/) una subordinata può essere azzerata, come successe nel 2015 a migliaia di risparmiatori di quattro banche italiane. Dalla fine del 2021 le nuove subordinate bancarie hanno in Italia un [taglio minimo](/glossario/taglio-minimo/) di 200.000 euro. Non sono coperte dal fondo di garanzia dei depositi."
+    },
+    {
+      "id": "tier-2",
+      "termine": "Tier 2",
+      "spiegazione": "Obbligazioni subordinate che una banca può contare nel proprio patrimonio di vigilanza: durata iniziale di almeno 5 anni e perdite prima dei creditori ordinari.",
+      "approfondimento": "Tier 2 è il nome tecnico di una famiglia di [obbligazioni subordinate](/glossario/obbligazione-subordinata/) emesse dalle banche. Il nome viene dalle regole europee sul capitale: il \"livello 2\" del patrimonio che una banca deve tenere per assorbire le perdite. Pensa a un cuscinetto: prima si consumano le azioni, poi gli strumenti come questi.\n\nUn titolo Tier 2 ha di solito una scadenza, che per regola europea (Regolamento UE 575/2013) deve essere di almeno 5 anni dall'emissione. Se presti 10.000 euro a una banca con un Tier 2 al 5%, ricevi 500 euro lordi l'anno di [cedola](/glossario/cedola/) e il capitale alla scadenza, a patto che la banca resti in buona salute. Molti Tier 2 sono [callable](/glossario/callable/): la banca può rimborsarli prima.\n\n**Da sapere.** In una crisi con [bail-in](/glossario/bail-in/) i Tier 2 perdono subito dopo azioni e [Additional Tier 1](/glossario/additional-tier-1/), prima delle [obbligazioni senior](/glossario/obbligazione-senior/). Il rendimento più alto è il compenso per questo rischio, non un regalo."
+    },
+    {
+      "id": "additional-tier-1",
+      "termine": "Additional Tier 1 (AT1)",
+      "spiegazione": "Titoli bancari perpetui, senza scadenza: le cedole possono essere cancellate e il capitale ridotto o convertito in azioni se la banca è in difficoltà.",
+      "approfondimento": "Gli Additional Tier 1, in breve AT1, sono gli strumenti di debito più rischiosi che una banca possa emettere. Stanno nel patrimonio di vigilanza subito dopo le [azioni](/glossario/azione/): sono a metà strada tra un prestito e una quota di proprietà. Per questo nel mondo anglosassone li chiamano anche \"CoCo\", obbligazioni convertibili contingenti.\n\nNon hanno una scadenza: sono perpetui. La banca può rimborsarli a date fissate, ma non è obbligata. Le cedole possono essere cancellate senza che questo sia un [default](/glossario/default/), e se il capitale della banca scende sotto una soglia prevista nel [prospetto informativo](/glossario/prospetto-informativo/) il valore del titolo può essere ridotto o trasformato in azioni. Su 10.000 euro investiti, in uno scenario estremo, si può perdere tutto.\n\n**Da sapere.** Nell'ordine del [bail-in](/glossario/bail-in/) gli AT1 perdono prima dei [Tier 2](/glossario/tier-2/) e di tutte le altre obbligazioni. Sono strumenti pensati per investitori professionali: i rendimenti elevati riflettono rischi elevati."
+    },
+    {
+      "id": "risoluzione-bancaria",
+      "termine": "Risoluzione bancaria",
+      "spiegazione": "Procedura con cui le autorità gestiscono una banca in dissesto senza chiuderla di colpo: ne salvano le funzioni essenziali e fanno pagare le perdite ad azionisti e creditori.",
+      "approfondimento": "La risoluzione è l'alternativa alla chiusura di una banca in crisi. Invece di liquidarla e vendere tutto, come succede con la [liquidazione coatta](/glossario/liquidazione-coatta/), le autorità intervengono per tenere in vita i servizi essenziali: conti, pagamenti, prestiti. In Italia l'autorità di risoluzione è la Banca d'Italia; per le banche più grandi decide il Comitato di risoluzione unico europeo.\n\nGli strumenti sono diversi: vendere la banca o una parte, creare una \"banca ponte\", separare i crediti deteriorati in una \"bad bank\" e applicare il [bail-in](/glossario/bail-in/). Nel novembre 2015 quattro banche italiane sono state messe in risoluzione: [azioni](/glossario/azione/) e [obbligazioni subordinate](/glossario/obbligazione-subordinata/) sono state azzerate, mentre conti correnti e obbligazioni senior sono stati salvati.\n\n**Perché ti riguarda.** Una regola protegge tutti i creditori: nessuno può perdere più di quanto avrebbe perso in una normale liquidazione. E i depositi fino a 100.000 euro per banca restano sempre esclusi dalle perdite."
+    },
+    {
+      "id": "creditore-chirografario",
+      "termine": "Creditore chirografario",
+      "spiegazione": "Creditore senza garanzie né privilegi: in caso di fallimento del debitore viene pagato solo dopo i creditori privilegiati e garantiti.",
+      "approfondimento": "La parola viene dal greco e significa \"scritto a mano\": in origine indicava un credito provato solo da un documento firmato, senza pegno o ipoteca. Oggi il creditore chirografario è chi ha prestato soldi senza alcuna garanzia speciale. Chi ha un'[obbligazione senior](/glossario/obbligazione-senior/) ordinaria di una banca o di un'azienda è, di solito, un creditore chirografario.\n\nQuando un debitore fallisce, i soldi rimasti si distribuiscono in fila. Prima i creditori con garanzie o privilegi (per esempio stipendi e alcune tasse), poi i chirografari, poi i subordinati, infine i soci. Se restano 100 euro per 200 euro di crediti chirografari, ognuno riceve metà di quanto gli spetta.\n\n**Da sapere.** Nel [bail-in](/glossario/bail-in/) bancario i creditori chirografari perdono dopo azionisti e titolari di [obbligazioni subordinate](/glossario/obbligazione-subordinata/), ma prima dei depositi oltre 100.000 euro di famiglie e piccole imprese. Più indietro sei nella fila, più alto è il [rendimento](/glossario/rendimento-a-scadenza/) che chiedi."
+    },
+    {
+      "id": "senior-non-preferred",
+      "termine": "Senior non preferred",
+      "spiegazione": "Obbligazione bancaria che in una crisi perde dopo le subordinate ma prima delle senior ordinarie. In Italia le nuove hanno un taglio minimo di 150.000 euro.",
+      "approfondimento": "Le senior non preferred sono un gradino intermedio nella fila dei creditori di una banca. Sono state introdotte dalle regole europee per aiutare le banche a costruire un cuscinetto di debito che possa assorbire le perdite senza toccare i creditori ordinari. In Italia il testo unico bancario le chiama \"strumenti di debito chirografario di secondo livello\".\n\nIn caso di [bail-in](/glossario/bail-in/) perdono dopo azioni e [obbligazioni subordinate](/glossario/obbligazione-subordinata/), ma prima delle [obbligazioni senior](/glossario/obbligazione-senior/) ordinarie. Per questo pagano di solito un interesse un po' più alto delle senior. Dalla fine del 2021 le nuove emissioni hanno un [taglio minimo](/glossario/taglio-minimo/) di 150.000 euro: sono pensate per investitori istituzionali.\n\n**Da sapere.** Il nome \"senior\" può trarre in inganno: non vuol dire che il titolo sia tra i più sicuri. Il posto in fila si legge sempre nel [prospetto informativo](/glossario/prospetto-informativo/)."
+    },
+    {
+      "id": "covered-bond",
+      "termine": "Covered bond",
+      "spiegazione": "Obbligazione bancaria garantita da un insieme di mutui o altri crediti separati dal resto della banca: è esclusa dal bail-in.",
+      "approfondimento": "Un covered bond, in italiano obbligazione bancaria garantita, è un prestito a una banca con una doppia protezione. Chi lo possiede è creditore della banca, come per una normale [obbligazione](/glossario/obbligazione/). In più ha una garanzia: un \"paniere\" di attivi di qualità, di solito mutui sulla casa o prestiti allo Stato, tenuto separato e destinato prima di tutto a rimborsare i covered bond.\n\nSe la banca fa [default](/glossario/default/), chi ha il covered bond può contare su quel paniere. Proprio perché sono garantiti, sono esclusi dal [bail-in](/glossario/bail-in/): Banca d'Italia li cita tra le passività che le autorità non possono ridurre. In cambio rendono di solito meno delle [obbligazioni senior](/glossario/obbligazione-senior/) della stessa banca.\n\n**Da sapere.** Più protezione non vuol dire zero rischio: il valore del titolo sul mercato può scendere se salgono i tassi o se peggiora la qualità dei mutui in garanzia. Il [rating](/glossario/rating/) aiuta a capirne la solidità."
     },
     {
       "id": "callable",
       "termine": "Callable",
-      "spiegazione": "Obbligazione che l'emittente può rimborsare in anticipo, a date e prezzi fissati nel prospetto, prima della scadenza naturale."
+      "spiegazione": "Obbligazione che l'emittente può rimborsare in anticipo, a date e prezzi fissati nel prospetto, prima della scadenza naturale.",
+      "approfondimento": "Un'obbligazione callable dà all'[emittente](/glossario/emittente/) il diritto di rimborsarla prima della [scadenza](/glossario/scadenza/), a date e prezzi scritti nel [prospetto informativo](/glossario/prospetto-informativo/). È un'opzione nelle mani di chi ha preso i soldi in prestito, non di chi li ha prestati.\n\nDi solito l'emittente la usa quando i tassi sono scesi: se si era impegnato a pagare il 6% e oggi può finanziarsi al 3%, ha interesse a rimborsarti e indebitarsi di nuovo spendendo meno. Tu riavrai i tuoi 1.000 euro proprio quando reinvestirli renderà meno. Se invece i tassi salgono, il titolo resta in vita fino alla scadenza.\n\n**Da sapere.** Per un titolo callable conta anche il rendimento \"al primo rimborso possibile\", non solo il [rendimento a scadenza](/glossario/rendimento-a-scadenza/). Molte [obbligazioni subordinate](/glossario/obbligazione-subordinata/) bancarie sono callable, ma il rimborso anticipato non è mai garantito."
     },
     {
       "id": "obbligazione-convertibile",
@@ -1217,7 +1260,8 @@
     {
       "id": "default",
       "termine": "Default",
-      "spiegazione": "Insolvenza: quando un debitore non paga interessi o capitale alle scadenze previste. Chi gli ha prestato soldi rischia di perderne una parte o tutti."
+      "spiegazione": "Insolvenza: quando un debitore non paga interessi o capitale alle scadenze previste. Chi gli ha prestato soldi rischia di perderne una parte o tutti.",
+      "approfondimento": "Default è la parola inglese per insolvenza: succede quando un debitore non paga gli interessi o il capitale alla data prevista. Può capitare a un'azienda, a una banca o a uno Stato. Per chi ha prestato soldi, cioè chi ha comprato un'[obbligazione](/glossario/obbligazione/) di quell'[emittente](/glossario/emittente/), è il rischio principale.\n\nDopo un default non sempre si perde tutto. Spesso si apre una trattativa o una procedura con cui i creditori recuperano una parte: per esempio 40 euro ogni 100 prestati. Quanto si recupera dipende dal posto in fila: chi ha [obbligazioni senior](/glossario/obbligazione-senior/) viene pagato prima di chi ha [obbligazioni subordinate](/glossario/obbligazione-subordinata/), che a loro volta vengono prima degli azionisti.\n\n**Da sapere.** Il [rating](/glossario/rating/) è il voto che le agenzie danno proprio al rischio di default: la lettera D lo indica quando è già avvenuto. Un rendimento molto più alto della media è spesso il segnale che il mercato considera il default possibile. Per le banche c'è anche la via del [bail-in](/glossario/bail-in/)."
     },
     {
       "id": "responsabilita-genitoriale",
