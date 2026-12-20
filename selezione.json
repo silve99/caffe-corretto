@@ -1,90 +1,67 @@
 {
- "aggiornato": "2026-12-20T08:41:19.468183+00:00",
+ "aggiornato": "2026-12-20T15:11:53.360717+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 63,
+ "notizie_considerate": 49,
  "gruppi": [
   {
-   "id": "dbf814d10d996f5a",
-   "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-   "punteggio": 9.9,
+   "id": "ad303e5e695a0c3e",
+   "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
+   "punteggio": 6.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 8,
+   "fonti_distinte": 2,
    "categorie": [],
-   "ultima_ora": "2026-12-19T07:00:00+00:00",
+   "ultima_ora": "2026-12-20T15:00:00+00:00",
    "link": [
     {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.philippinetimes.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "philippinetimes.com",
+     "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
+     "url": "https://www.aol.com/articles/her-social-security-check-based-140922000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.neworleanssun.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "neworleanssun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.trinidadtimes.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "trinidadtimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.birminghamstar.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "birminghamstar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.northkoreatimes.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "northkoreatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.orlandoecho.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "orlandoecho.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.cambodiantimes.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "cambodiantimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.austinglobe.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "austinglobe.com",
+     "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
+     "url": "https://247wallst.com/personal-finance/2026/12/20/her-social-security-check-is-based-on-the-earnings-record-the-government-keeps-a-missing-year-can-shrink-it-and-she-has-a-time-limit-to-fix-it/",
+     "fonte": "247wallst.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "f46d3bac26790b0f",
-   "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-   "punteggio": 5.8,
+   "id": "aa25ff00a92f548d",
+   "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-19T06:45:00+00:00",
+   "ultima_ora": "2026-12-20T15:00:00+00:00",
    "link": [
     {
-     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-     "url": "http://www.calcuttanews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
-     "fonte": "calcuttanews.net",
+     "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
+     "url": "https://bworldonline.com/corporate/2026/12/20/802427/areit-dips-on-planned-acen-share-sale-bsp-rate-hike/",
+     "fonte": "bworldonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a11871b08601dd18",
+   "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
+     "url": "http://www.europesun.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
+     "fonte": "europesun.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -93,7 +70,7 @@
   {
    "id": "0bf9876a310867e5",
    "titolo": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
-   "punteggio": 3.5,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -112,7 +89,7 @@
   {
    "id": "cfe40b00580fe481",
    "titolo": "Tesla (NASDAQ: TSLA) Needs 20 Million Robotaxis To Justify Ark Invest's $4,400 Price Target — It Currently Has 1,450",
-   "punteggio": 2.7,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -131,7 +108,7 @@
   {
    "id": "bdde4a1f2a7e69cf",
    "titolo": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
-   "punteggio": 2.7,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -150,7 +127,7 @@
   {
    "id": "41c68c7ab3ee4728",
    "titolo": "The More Gold And Silver Crash, The More I Buy",
-   "punteggio": 1.6,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -169,7 +146,7 @@
   {
    "id": "65027eca82ac9152",
    "titolo": "Gold, Central Banks and Real Rates | Daily Reckoning",
-   "punteggio": 1.6,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,9 +163,47 @@
    ]
   },
   {
+   "id": "1a2f38482c60d207",
+   "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e93e5691cca4721c",
+   "titolo": "Winter illnesses hit blood donations across West Midlands",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Winter illnesses hit blood donations across West Midlands",
+     "url": "https://www.bbc.co.uk/news/articles/c64gglpxj7l8o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4f390f201549a83c",
    "titolo": "The new 'trend pace' for payrolls will be losses as net migration could hit -200,000 a year",
-   "punteggio": 1.1,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -205,28 +220,30 @@
    ]
   },
   {
-   "id": "54f433179cbda16b",
-   "titolo": "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "e2f3d894f01a9080",
+   "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
+   "punteggio": -0.3,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-20T08:41:00+00:00",
    "link": [
     {
-     "titolo": "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu",
-     "url": "https://www.tanjug.rs/ekonomija/svet/307816/lagard-nagovestila-mogucnost-povecanja-kamatnih-stopa-ecb-a-u-martu/vest",
-     "fonte": "tanjug.rs",
+     "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
+     "url": "https://www.prnewswire.com/news-releases/usbekistans-prasident-stellt-auf-dem-g20-gipfel-die-agenda-der-mittelmachte-vor-302972305.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "dbc8aad3729dfd0e",
    "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-   "punteggio": 0.9,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -247,7 +264,7 @@
   {
    "id": "d28a0a503eb1ce44",
    "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": 0.8,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -268,7 +285,7 @@
   {
    "id": "662039e5cd9e1e9b",
    "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": 0.8,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -287,66 +304,9 @@
    ]
   },
   {
-   "id": "aa357798e2ca1a82",
-   "titolo": "Esplosione nella notte a Isernia, assaltato il bancomat Unicredit - Notizie",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Esplosione nella notte a Isernia, assaltato il bancomat Unicredit - Notizie",
-     "url": "https://www.ansa.it/molise/notizie/2026/12/19/esplosione-nella-notte-a-isernia-assaltato-il-bancomat-unicredit_2bc2612c-c9c1-4c55-85bc-0af7791fffc8.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e81cda91296980ae",
-   "titolo": "Fiumicino verso un nuovo record: 3 milioni di passeggeri tra Natale e Befana",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fiumicino verso un nuovo record: 3 milioni di passeggeri tra Natale e Befana",
-     "url": "https://www.soldionline.it/notizie/economia-politica/fiumicino-verso-un-nuovo-record-3-milioni-di-passeggeri-tra-natale-e-befana",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "608eb751d4edb318",
-   "titolo": "Gold and Silver Prices Today, December 19, 2026: Check City-Wise Rates",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T07:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and Silver Prices Today, December 19, 2026: Check City-Wise Rates",
-     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-today-december-19-2026-check-city-wise-rates-484202",
-     "fonte": "sakshipost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ebdd32cb73e5924f",
    "titolo": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "punteggio": -1.4,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -365,7 +325,7 @@
   {
    "id": "3b31e72f20208f04",
    "titolo": "Vance pitches populist message to divided young conservatives",
-   "punteggio": -1.9,
+   "punteggio": -3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -384,7 +344,7 @@
   {
    "id": "ae0f3d807c48faad",
    "titolo": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
-   "punteggio": -1.9,
+   "punteggio": -3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -401,85 +361,9 @@
    ]
   },
   {
-   "id": "71a595b4d8bb667e",
-   "titolo": "Incendio in uno stabilimento aerospaziale vicino Strasburgo, tre feriti - Notizie",
-   "punteggio": -2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Incendio in uno stabilimento aerospaziale vicino Strasburgo, tre feriti - Notizie",
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/incendio-in-uno-stabilimento-aerospaziale-vicino-strasburgo-tre-feriti_f68850bd-f4a3-421c-8996-6d5e3330acda.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c5ea56af8aae3957",
-   "titolo": "Rottamazione quinquies, nuova finestra per Regioni e Comuni: le date",
-   "punteggio": -2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Rottamazione quinquies, nuova finestra per Regioni e Comuni: le date",
-     "url": "https://www.soldionline.it/notizie/economia-politica/rottamazione-quinquies-nuova-finestra-per-regioni-e-comuni-le-date",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3bffc83bd50d769f",
-   "titolo": "Consob e consumatori, nasce il tavolo permanente: cosa cambia contro truffe e finfluencer",
-   "punteggio": -2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Consob e consumatori, nasce il tavolo permanente: cosa cambia contro truffe e finfluencer",
-     "url": "https://www.soldionline.it/notizie/economia-politica/consob-e-consumatori-nasce-il-tavolo-permanente-cosa-cambia-contro-truffe-e-finf",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2245750a1fc83519",
-   "titolo": "Cartelle e multe, perché Poste e Entrate negano lo stop dal 1° gennaio",
-   "punteggio": -2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cartelle e multe, perché Poste e Entrate negano lo stop dal 1° gennaio",
-     "url": "https://www.soldionline.it/notizie/economia-politica/cartelle-e-multe-perche-poste-e-entrate-negano-lo-stop-dal-1-gennaio",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0c49eafaaccead47",
    "titolo": "Why Warren Buffett's Will Annoyed Elon Musk and Caused Online Uproar",
-   "punteggio": -3.9,
+   "punteggio": -5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -498,7 +382,7 @@
   {
    "id": "d9c0c1cab0cbdeb2",
    "titolo": "We Followed 7 Computer Science Graduates Job Hunting in the AI Era",
-   "punteggio": -3.9,
+   "punteggio": -5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -517,7 +401,7 @@
   {
    "id": "b0d575644a78c98b",
    "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
-   "punteggio": -3.9,
+   "punteggio": -5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -528,25 +412,6 @@
      "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
      "url": "https://www.businessinsider.com/single-women-homebuyers-outpace-single-men-2026-12",
      "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "406083827e3e845e",
-   "titolo": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-   "punteggio": -3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T13:00:00+00:00",
-   "link": [
-    {
-     "titolo": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-     "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
