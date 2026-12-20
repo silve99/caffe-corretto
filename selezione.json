@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-20T08:21:18.734154+00:00",
+ "aggiornato": "2026-12-20T08:41:19.468183+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 71,
+ "notizie_considerate": 63,
  "gruppi": [
   {
    "id": "dbf814d10d996f5a",
@@ -9,7 +9,7 @@
    "punteggio": 9.9,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 12,
+   "fonti_distinte": 8,
    "categorie": [],
    "ultima_ora": "2026-12-19T07:00:00+00:00",
    "link": [
@@ -68,44 +68,16 @@
      "fonte": "austinglobe.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.dallassun.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "dallassun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.arabherald.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "arabherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.afghanistansun.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "afghanistansun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "ECB lifts deposit rate to 2.75%, says outlook uncertain",
-     "url": "http://www.albuquerqueexpress.com/news/279510125/ecb-lifts-deposit-rate-to-2-75-says-outlook-uncertain",
-     "fonte": "albuquerqueexpress.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "f46d3bac26790b0f",
    "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-   "punteggio": 7.9,
-   "verificata": true,
+   "punteggio": 5.8,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 2,
+   "fonti_distinte": 1,
    "categorie": [],
    "ultima_ora": "2026-12-19T06:45:00+00:00",
    "link": [
@@ -115,20 +87,13 @@
      "fonte": "calcuttanews.net",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "ECB hikes rates by a quarter point to fight energy-driven inflation",
-     "url": "http://www.bruneinews.net/news/279510125/ecb-hikes-rates-by-a-quarter-point-to-fight-energy-driven-inflation",
-     "fonte": "bruneinews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "0bf9876a310867e5",
    "titolo": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
-   "punteggio": 3.6,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -147,7 +112,7 @@
   {
    "id": "cfe40b00580fe481",
    "titolo": "Tesla (NASDAQ: TSLA) Needs 20 Million Robotaxis To Justify Ark Invest's $4,400 Price Target — It Currently Has 1,450",
-   "punteggio": 2.8,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -166,7 +131,7 @@
   {
    "id": "bdde4a1f2a7e69cf",
    "titolo": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
-   "punteggio": 2.8,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -259,9 +224,30 @@
    ]
   },
   {
+   "id": "dbc8aad3729dfd0e",
+   "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-20T08:21:00+00:00",
+   "link": [
+    {
+     "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
+     "url": "https://www.prnewswire.com/news-releases/le-president-de-louzbekistan-presente-le-programme-des-puissances-moyennes-au-sommet-du-g20-302972300.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "d28a0a503eb1ce44",
    "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -303,7 +289,7 @@
   {
    "id": "aa357798e2ca1a82",
    "titolo": "Esplosione nella notte a Isernia, assaltato il bancomat Unicredit - Notizie",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -322,7 +308,7 @@
   {
    "id": "e81cda91296980ae",
    "titolo": "Fiumicino verso un nuovo record: 3 milioni di passeggeri tra Natale e Befana",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -358,28 +344,9 @@
    ]
   },
   {
-   "id": "23196ed4468b27df",
-   "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T06:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump",
-     "url": "http://www.bruneinews.net/news/279512139/us-markets-trade-higher-dow-jones-surges-over-470-points-nasdaq-sp-500-gain-despite-chip-stocks-slump",
-     "fonte": "bruneinews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ebdd32cb73e5924f",
    "titolo": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "punteggio": -1.3,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -398,7 +365,7 @@
   {
    "id": "3b31e72f20208f04",
    "titolo": "Vance pitches populist message to divided young conservatives",
-   "punteggio": -1.8,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -436,7 +403,7 @@
   {
    "id": "71a595b4d8bb667e",
    "titolo": "Incendio in uno stabilimento aerospaziale vicino Strasburgo, tre feriti - Notizie",
-   "punteggio": -1.9,
+   "punteggio": -2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -512,7 +479,7 @@
   {
    "id": "0c49eafaaccead47",
    "titolo": "Why Warren Buffett's Will Annoyed Elon Musk and Caused Online Uproar",
-   "punteggio": -3.8,
+   "punteggio": -3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -531,7 +498,7 @@
   {
    "id": "d9c0c1cab0cbdeb2",
    "titolo": "We Followed 7 Computer Science Graduates Job Hunting in the AI Era",
-   "punteggio": -3.8,
+   "punteggio": -3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -550,7 +517,7 @@
   {
    "id": "b0d575644a78c98b",
    "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
-   "punteggio": -3.8,
+   "punteggio": -3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -579,63 +546,6 @@
     {
      "titolo": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
      "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a3ce14a65e8f8fe6",
-   "titolo": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T06:30:00+00:00",
-   "link": [
-    {
-     "titolo": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-     "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bfa20bd4521700c1",
-   "titolo": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T06:30:00+00:00",
-   "link": [
-    {
-     "titolo": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "354819b6125695a7",
-   "titolo": "Roy Brett's recipe for monkfish in peppercorn sauce | Food",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T06:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Roy Brett's recipe for monkfish in peppercorn sauce | Food",
-     "url": "https://www.theguardian.com/food/2026/dec/19/monkfish-in-peppercorn-sauce-recipe-roy-brett",
      "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
