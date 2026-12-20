@@ -1,12 +1,45 @@
 {
- "aggiornato": "2026-12-20T15:11:53.360717+00:00",
+ "aggiornato": "2026-12-20T19:32:49.069243+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 49,
+ "notizie_considerate": 43,
  "gruppi": [
+  {
+   "id": "6d7af9667625a5f8",
+   "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+   "punteggio": 7.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+     "url": "https://www.aol.com/articles/wall-streets-shadow-banks-quietly-183701000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+     "url": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+     "url": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "ad303e5e695a0c3e",
    "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -30,9 +63,66 @@
    ]
   },
   {
+   "id": "04fcd8a5b571420e",
+   "titolo": "THE LAST TIME THE WORLD HIKED LIKE THIS, NASDAQ CRASHED 33%. 14 OF 20 MAJOR CENTRAL BANKS RAISED INTEREST RATES THIS YEAR.",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "THE LAST TIME THE WORLD HIKED LIKE THIS, NASDAQ CRASHED 33%. 14 OF 20 MAJOR CENTRAL BANKS RAISED INTEREST RATES THIS YEAR.",
+     "url": "https://www.investmentwatchblog.com/the-last-time-the-world-hiked-like-this-nasdaq-crashed-33-14-of-20-major-central-banks-raised-interest-rates-this-year/",
+     "fonte": "investmentwatchblog.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2968cf905c0bb8b4",
+   "titolo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+     "url": "https://www.aol.com/articles/holiday-lights-wall-street-eyes-182942000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ffce1dc41b00cf45",
+   "titolo": "A 63-Year-Old Will Put $400,000 Into Goldman's Nasdaq-100 Premium Income ETF. Here's Her Monthly Check at Its Latest Payout",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "A 63-Year-Old Will Put $400,000 Into Goldman's Nasdaq-100 Premium Income ETF. Here's Her Monthly Check at Its Latest Payout",
+     "url": "https://247wallst.com/investing/etf/2026/12/20/a-63-year-old-will-put-400000-into-goldmans-nasdaq-100-premium-income-etf-heres-her-monthly-check-at-its-latest-payout/",
+     "fonte": "247wallst.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "aa25ff00a92f548d",
    "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -51,7 +141,7 @@
   {
    "id": "a11871b08601dd18",
    "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -70,7 +160,7 @@
   {
    "id": "0bf9876a310867e5",
    "titolo": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make",
-   "punteggio": 2.2,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +179,7 @@
   {
    "id": "cfe40b00580fe481",
    "titolo": "Tesla (NASDAQ: TSLA) Needs 20 Million Robotaxis To Justify Ark Invest's $4,400 Price Target — It Currently Has 1,450",
-   "punteggio": 1.4,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,7 +198,7 @@
   {
    "id": "bdde4a1f2a7e69cf",
    "titolo": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
-   "punteggio": 1.4,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -125,9 +215,68 @@
    ]
   },
   {
+   "id": "a90724660e09c731",
+   "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-20T16:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
+     "url": "https://www.prnewswire.com/news-releases/insurance-expert-ben-buenzow-shows-homeowners-how-to-document-windstorm-damage-for-insurance-claims-302971856.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "dedbc8b16bdfd34f",
+   "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
+     "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "583964678885c35f",
+   "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-20T19:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "41c68c7ab3ee4728",
    "titolo": "The More Gold And Silver Crash, The More I Buy",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,7 +295,7 @@
   {
    "id": "65027eca82ac9152",
    "titolo": "Gold, Central Banks and Real Rates | Daily Reckoning",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,7 +314,7 @@
   {
    "id": "1a2f38482c60d207",
    "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-   "punteggio": 0.0,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -184,7 +333,7 @@
   {
    "id": "e93e5691cca4721c",
    "titolo": "Winter illnesses hit blood donations across West Midlands",
-   "punteggio": -0.1,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -203,7 +352,7 @@
   {
    "id": "4f390f201549a83c",
    "titolo": "The new 'trend pace' for payrolls will be losses as net migration could hit -200,000 a year",
-   "punteggio": -0.2,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -222,7 +371,7 @@
   {
    "id": "e2f3d894f01a9080",
    "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
-   "punteggio": -0.3,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -243,7 +392,7 @@
   {
    "id": "dbc8aad3729dfd0e",
    "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-   "punteggio": -0.4,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -264,7 +413,7 @@
   {
    "id": "d28a0a503eb1ce44",
    "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": -0.5,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -285,7 +434,7 @@
   {
    "id": "662039e5cd9e1e9b",
    "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": -0.5,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -306,7 +455,7 @@
   {
    "id": "ebdd32cb73e5924f",
    "titolo": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "punteggio": -2.7,
+   "punteggio": -3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -325,7 +474,7 @@
   {
    "id": "3b31e72f20208f04",
    "titolo": "Vance pitches populist message to divided young conservatives",
-   "punteggio": -3.2,
+   "punteggio": -4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -344,7 +493,7 @@
   {
    "id": "ae0f3d807c48faad",
    "titolo": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
-   "punteggio": -3.2,
+   "punteggio": -4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,63 +504,6 @@
      "titolo": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
      "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
      "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0c49eafaaccead47",
-   "titolo": "Why Warren Buffett's Will Annoyed Elon Musk and Caused Online Uproar",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Why Warren Buffett's Will Annoyed Elon Musk and Caused Online Uproar",
-     "url": "https://www.businessinsider.com/warren-buffett-will-wealth-family-inheritance-estate-musk-berkshire-stock-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d9c0c1cab0cbdeb2",
-   "titolo": "We Followed 7 Computer Science Graduates Job Hunting in the AI Era",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "We Followed 7 Computer Science Graduates Job Hunting in the AI Era",
-     "url": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12",
-     "fonte": "Business Insider",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b0d575644a78c98b",
-   "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
-   "punteggio": -5.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-19T13:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Single Women Outpace Single Men As First-Time Buyers, in Homeownership",
-     "url": "https://www.businessinsider.com/single-women-homebuyers-outpace-single-men-2026-12",
-     "fonte": "Business Insider",
      "solo_verifica": false,
      "via": "GDELT"
     }
