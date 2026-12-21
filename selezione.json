@@ -1,12 +1,33 @@
 {
- "aggiornato": "2026-12-21T09:07:45.397805+00:00",
+ "aggiornato": "2026-12-21T18:50:50.226447+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 101,
+ "notizie_considerate": 146,
  "gruppi": [
+  {
+   "id": "581f8a5eca31037f",
+   "titolo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "punteggio": 9.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-21T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
   {
    "id": "2f220eebcf76ec47",
    "titolo": "ESR | The Federal Reserve's incoherent rate hike",
-   "punteggio": 8.9,
+   "punteggio": 7.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +44,54 @@
    ]
   },
   {
+   "id": "295331e68bbaf097",
+   "titolo": "FTSE 100 ends higher as Wall Street extends rally",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "FTSE 100 ends higher as Wall Street extends rally",
+     "url": "https://www.standard.co.uk/business/business-news/imperial-brands-wall-street-stocks-deutsche-bank-dow-jones-industrial-average-b1309849.html",
+     "fonte": "standard.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "FTSE 100 ends higher as Wall Street extends rally",
+     "url": "https://www.aol.co.uk/articles/ftse-100-ends-higher-wall-172833000.html",
+     "fonte": "aol.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2da6b678b5ab88df",
+   "titolo": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases   – NaturalNews.com",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases   – NaturalNews.com",
+     "url": "https://www.naturalnews.com/2026-12-21-gold-fall-second-week-federal-reserve-rate-increases.html",
+     "fonte": "naturalnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "08251af496ccf0aa",
    "titolo": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "punteggio": 7.6,
+   "punteggio": 5.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -58,7 +124,7 @@
   {
    "id": "66628038a5232366",
    "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
-   "punteggio": 7.1,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -77,7 +143,7 @@
   {
    "id": "cb1e22291c534d30",
    "titolo": "India inflation broadens, raising odds of another RBI rate hike",
-   "punteggio": 6.9,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -96,7 +162,7 @@
   {
    "id": "a9244acd9c80b930",
    "titolo": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "punteggio": 6.9,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -113,9 +179,68 @@
    ]
   },
   {
+   "id": "1dcb016c67bb3342",
+   "titolo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "punteggio": 4.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-21T11:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+     "fonte": "Banca Centrale Europea",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "28ec92c6ac55b132",
+   "titolo": "Stock Market Today: Dow rises 150 points, S&P 500 set to climb for 4th day and Nasdaq wavers",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Stock Market Today: Dow rises 150 points, S&P 500 set to climb for 4th day and Nasdaq wavers",
+     "url": "https://cedarnews.net/newstasks/1317338/stock-market-today-dow-rises-150-points/",
+     "fonte": "cedarnews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2077cacd93487cd5",
+   "titolo": "Nvidia and Alphabet price actions are telling different technical stories.",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia and Alphabet price actions are telling different technical stories.",
+     "url": "https://investinglive.com/stocks/nvidia-and-alphabet-price-actions-are-telling-different-technical-stories/",
+     "fonte": "investinglive.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9b4a7bc5593ad356",
    "titolo": "ESR | The Fed is fighting inflation with one hand and fueling it with the other",
-   "punteggio": 5.9,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -134,7 +259,7 @@
   {
    "id": "f2d4f59c479331c1",
    "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-   "punteggio": 5.1,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -160,7 +285,7 @@
   {
    "id": "76391ea6d28b0afd",
    "titolo": "Bitcoin and Nvidia have both halved, but that's where the similarity ends – The Irish Times",
-   "punteggio": 4.9,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -179,7 +304,7 @@
   {
    "id": "6efe8a9f37fc5ecb",
    "titolo": "The US bond market is at odds with the Federal Reserve",
-   "punteggio": 4.8,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -198,7 +323,7 @@
   {
    "id": "ea68605545ff171d",
    "titolo": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?",
-   "punteggio": 4.6,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -217,7 +342,7 @@
   {
    "id": "fb1b48872e374eba",
    "titolo": "Inflation cools, but Fed's rate hikes on track - The Economic Times",
-   "punteggio": 4.6,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -236,7 +361,7 @@
   {
    "id": "6d7af9667625a5f8",
    "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-   "punteggio": 4.3,
+   "punteggio": 2.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -267,28 +392,30 @@
    ]
   },
   {
-   "id": "019cd7584a01b368",
-   "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
-   "punteggio": 4.0,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "c438aed445cd4222",
+   "titolo": "Philip R. Lane: The December 2026 monetary policy decision",
+   "punteggio": 2.2,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T09:00:00+00:00",
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-21T00:00:00+00:00",
    "link": [
     {
-     "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-outlook-this-week-bullion-braces-for-us-pce-inflation-amid-thin-christmas-week-trading-14108380.html",
-     "fonte": "moneycontrol.com",
+     "titolo": "Philip R. Lane: The December 2026 monetary policy decision",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+     "fonte": "Banca Centrale Europea",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "f82e60b96e735628",
    "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
-   "punteggio": 4.0,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -305,9 +432,28 @@
    ]
   },
   {
+   "id": "019cd7584a01b368",
+   "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-outlook-this-week-bullion-braces-for-us-pce-inflation-amid-thin-christmas-week-trading-14108380.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8a2fd61e42ebe420",
    "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
-   "punteggio": 3.8,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -328,7 +474,7 @@
   {
    "id": "7bba3a3684172f13",
    "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
-   "punteggio": 3.8,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -347,7 +493,7 @@
   {
    "id": "de9517677b4b3a05",
    "titolo": "Gold and silver price today, December 21: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.0,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -366,7 +512,7 @@
   {
    "id": "a291e7a88435e41e",
    "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
-   "punteggio": 3.0,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -383,9 +529,114 @@
    ]
   },
   {
+   "id": "512fb642c947e729",
+   "titolo": "Vaughn College Receives Grants to Improve Education and Safety",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Vaughn College Receives Grants to Improve Education and Safety",
+     "url": "https://www.prnewswire.com/news-releases/vaughn-college-receives-grants-to-improve-education-and-safety-302972856.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "da7fd7ae2fdd243c",
+   "titolo": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T18:29:00+00:00",
+   "link": [
+    {
+     "titolo": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+     "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "46913c42b9bfc12c",
+   "titolo": "LVREP Announces 2027 Board of Directors, Welcomes New Regional Leaders",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T18:26:00+00:00",
+   "link": [
+    {
+     "titolo": "LVREP Announces 2027 Board of Directors, Welcomes New Regional Leaders",
+     "url": "https://www.prnewswire.com/news-releases/lvrep-announces-2027-board-of-directors-welcomes-new-regional-leaders-302973043.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "73754cafadbdf72e",
+   "titolo": "CoreNet Global India Conference Spotlights India's Shift From Emerging to Essential Corporate Real Estate Market",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T18:22:00+00:00",
+   "link": [
+    {
+     "titolo": "CoreNet Global India Conference Spotlights India's Shift From Emerging to Essential Corporate Real Estate Market",
+     "url": "https://www.prnewswire.com/news-releases/corenet-global-india-conference-spotlights-indias-shift-from-emerging-to-essential-corporate-real-estate-market-302972884.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "bf4b909a3cd3ac3c",
+   "titolo": "HelloNation Examines Customized Retirement Planning With Financial Expert Donna Wallace",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T18:19:00+00:00",
+   "link": [
+    {
+     "titolo": "HelloNation Examines Customized Retirement Planning With Financial Expert Donna Wallace",
+     "url": "https://www.prnewswire.com/news-releases/hellonation-examines-customized-retirement-planning-with-financial-expert-donna-wallace-302917857.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "215f84b54c28a19c",
    "titolo": "Mortgage rates today, Dec. 21, 2026",
-   "punteggio": 2.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,7 +669,7 @@
   {
    "id": "0ac98f9aec016103",
    "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
-   "punteggio": 2.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -437,7 +688,7 @@
   {
    "id": "7e3fe5ac64016f42",
    "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
-   "punteggio": 2.8,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,9 +705,114 @@
    ]
   },
   {
+   "id": "076c92cd70a7593c",
+   "titolo": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T17:16:00+00:00",
+   "link": [
+    {
+     "titolo": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
+     "url": "https://www.prnewswire.com/news-releases/stocks-surge-into-year-end-as-volatility-gauges-tumble-and-chipmakers-lead-302972981.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "aba4a8f3a3dc3136",
+   "titolo": "Northeast Delta Receives $4 Million Federal Grant to Transform Behavioral Health Care in Northeast Louisiana",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T17:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Northeast Delta Receives $4 Million Federal Grant to Transform Behavioral Health Care in Northeast Louisiana",
+     "url": "https://www.prnewswire.com/news-releases/northeast-delta-receives-4-million-federal-grant-to-transform-behavioral-health-care-in-northeast-louisiana-302972819.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d91924dbdb7063f5",
+   "titolo": "ChainUp Named Double Finalist at 2026 US FinTech Awards in Crypto and Digital Assets Categories",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ChainUp Named Double Finalist at 2026 US FinTech Awards in Crypto and Digital Assets Categories",
+     "url": "https://www.prnewswire.com/news-releases/chainup-named-double-finalist-at-2026-us-fintech-awards-in-crypto-and-digital-assets-categories-302972643.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "39bcbfca647c6ba7",
+   "titolo": "Nearly Half of Workers Ages 50 and Older Expect Debt to Delay or Prevent Their Retirement",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:42:00+00:00",
+   "link": [
+    {
+     "titolo": "Nearly Half of Workers Ages 50 and Older Expect Debt to Delay or Prevent Their Retirement",
+     "url": "https://www.prnewswire.com/news-releases/nearly-half-of-workers-ages-50-and-older-expect-debt-to-delay-or-prevent-their-retirement-302972955.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "41d1417f6b922102",
+   "titolo": "Life Insurance Rockland County Coverage Options Examined in HelloNation Featuring Insurance Agent Eric Jaslow",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:37:00+00:00",
+   "link": [
+    {
+     "titolo": "Life Insurance Rockland County Coverage Options Examined in HelloNation Featuring Insurance Agent Eric Jaslow",
+     "url": "https://www.prnewswire.com/news-releases/life-insurance-rockland-county-coverage-options-examined-in-hellonation-featuring-insurance-agent-eric-jaslow-302972949.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "76d92ef413b080ad",
    "titolo": "Billionaire Ray Dalio Called Gold 'Risk-Reducing and Return-Enhancing' in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
-   "punteggio": 2.5,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -475,7 +831,7 @@
   {
    "id": "b9b737b054e76607",
    "titolo": "Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group",
-   "punteggio": 2.5,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -492,35 +848,156 @@
    ]
   },
   {
-   "id": "ad303e5e695a0c3e",
-   "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-   "punteggio": 2.4,
+   "id": "7a1bdc2add43202a",
+   "titolo": "Finseca Names Jim MacGregor Senior Director of Political Affairs to Strengthen Its Voice in Washington",
+   "punteggio": 0.5,
    "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T15:00:00+00:00",
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:31:00+00:00",
    "link": [
     {
-     "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-     "url": "https://www.aol.com/articles/her-social-security-check-based-140922000.html",
-     "fonte": "aol.com",
+     "titolo": "Finseca Names Jim MacGregor Senior Director of Political Affairs to Strengthen Its Voice in Washington",
+     "url": "https://www.prnewswire.com/news-releases/finseca-names-jim-macgregor-senior-director-of-political-affairs-to-strengthen-its-voice-in-washington-302972940.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    },
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "6b975537a95aecce",
+   "titolo": "ISO Claims Services, Inc. Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:30:00+00:00",
+   "link": [
     {
-     "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-     "url": "https://247wallst.com/personal-finance/2026/12/20/her-social-security-check-is-based-on-the-earnings-record-the-government-keeps-a-missing-year-can-shrink-it-and-she-has-a-time-limit-to-fix-it/",
-     "fonte": "247wallst.com",
+     "titolo": "ISO Claims Services, Inc. Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+     "url": "https://www.prnewswire.com/news-releases/iso-claims-services-inc-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed-302972937.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "146ca1637de3a832",
+   "titolo": "California Credit Union Donates Holiday Toys & Gifts to Los Angeles Boys & Girls Club",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:11:00+00:00",
+   "link": [
+    {
+     "titolo": "California Credit Union Donates Holiday Toys & Gifts to Los Angeles Boys & Girls Club",
+     "url": "https://www.prnewswire.com/news-releases/california-credit-union-donates-holiday-toys--gifts-to-los-angeles-boys--girls-club-302972013.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2582a26d8e979bef",
+   "titolo": "Civitas Capital Group Announces Full Repayment of $27.4 Million Loan for Third Street Promenade Project in Santa Monica",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T16:03:00+00:00",
+   "link": [
+    {
+     "titolo": "Civitas Capital Group Announces Full Repayment of $27.4 Million Loan for Third Street Promenade Project in Santa Monica",
+     "url": "https://www.prnewswire.com/news-releases/civitas-capital-group-announces-full-repayment-of-27-4-million-loan-for-third-street-promenade-project-in-santa-monica-302972907.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d674e7aa420091c6",
+   "titolo": "Real Estate Expert Kim Odegard explains buying a house before selling and how to coordinate both transactions in HelloNation",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T15:39:00+00:00",
+   "link": [
+    {
+     "titolo": "Real Estate Expert Kim Odegard explains buying a house before selling and how to coordinate both transactions in HelloNation",
+     "url": "https://www.prnewswire.com/news-releases/real-estate-expert-kim-odegard-explains-buying-a-house-before-selling-and-how-to-coordinate-both-transactions-in-hellonation-302972883.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0f6be724dac6fdea",
+   "titolo": "Real Estate Expert Ninetta Wandler Explains How to Prepare Your Home Before Listing It for Sale in HelloNation",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T15:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Real Estate Expert Ninetta Wandler Explains How to Prepare Your Home Before Listing It for Sale in HelloNation",
+     "url": "https://www.prnewswire.com/news-releases/real-estate-expert-ninetta-wandler-explains-how-to-prepare-your-home-before-listing-it-for-sale-in-hellonation-302969384.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "ee549176c029ce2b",
+   "titolo": "NexPoint Capital, Inc. Announces Tender Offer for Common Stock",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T15:21:00+00:00",
+   "link": [
+    {
+     "titolo": "NexPoint Capital, Inc. Announces Tender Offer for Common Stock",
+     "url": "https://www.prnewswire.com/news-releases/nexpoint-capital-inc-announces-tender-offer-for-common-stock-302972866.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "04fcd8a5b571420e",
    "titolo": "THE LAST TIME THE WORLD HIKED LIKE THIS, NASDAQ CRASHED 33%. 14 OF 20 MAJOR CENTRAL BANKS RAISED INTEREST RATES THIS YEAR.",
-   "punteggio": 2.3,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -537,9 +1014,72 @@
    ]
   },
   {
+   "id": "dc2fef1959b6c19a",
+   "titolo": "Northwind Group Provides a $77.5 Million Predevelopment Loan for 146 Biscayne, a Planned Waterfront Tower in Downtown Miami",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Northwind Group Provides a $77.5 Million Predevelopment Loan for 146 Biscayne, a Planned Waterfront Tower in Downtown Miami",
+     "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0f72caf5ef63c613",
+   "titolo": "Boxwood Partners Advises HYVE Brand Concierge on its Sale to Concord, a Portfolio Company of Riverarch Equity Partners",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T14:49:00+00:00",
+   "link": [
+    {
+     "titolo": "Boxwood Partners Advises HYVE Brand Concierge on its Sale to Concord, a Portfolio Company of Riverarch Equity Partners",
+     "url": "https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "40fae93b36bfd139",
+   "titolo": "LongueVue Capital Announces the Successful Exit of ECA Medical, a Pioneer in Single-Use Surgical Instrumentation and Procedural Kits",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T14:49:00+00:00",
+   "link": [
+    {
+     "titolo": "LongueVue Capital Announces the Successful Exit of ECA Medical, a Pioneer in Single-Use Surgical Instrumentation and Procedural Kits",
+     "url": "https://www.prnewswire.com/news-releases/longuevue-capital-announces-the-successful-exit-of-eca-medical-a-pioneer-in-single-use-surgical-instrumentation-and-procedural-kits-302972836.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "e05846d4d8576559",
    "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "punteggio": 2.0,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -563,9 +1103,28 @@
    ]
   },
   {
+   "id": "5640e83828fcf886",
+   "titolo": "Manchester City owners received £110m in taxpayer-funded property loans",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Manchester City owners received £110m in taxpayer-funded property loans",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2968cf905c0bb8b4",
    "titolo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "punteggio": 1.3,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -584,7 +1143,7 @@
   {
    "id": "ffce1dc41b00cf45",
    "titolo": "A 63-Year-Old Will Put $400,000 Into Goldman's Nasdaq-100 Premium Income ETF. Here's Her Monthly Check at Its Latest Payout",
-   "punteggio": 1.2,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -603,7 +1162,7 @@
   {
    "id": "6412b1cc84f58a55",
    "titolo": "Penetron Crystalline Waterproofing Specified for Below-Grade Concrete at New Ritz-Carlton Tower in Florida",
-   "punteggio": 1.0,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -624,7 +1183,7 @@
   {
    "id": "58b366a0f29e42c8",
    "titolo": "Borussia Dortmund re-admitted to the SDAX",
-   "punteggio": 0.9,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -645,7 +1204,7 @@
   {
    "id": "0449c3cbfe227591",
    "titolo": "Hodler's Digest 2026: AI Apocalypse, Bitcoin Cycle Vindicated, Trump Trumps Everything",
-   "punteggio": 0.9,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -664,7 +1223,7 @@
   {
    "id": "3b0f2aa28be2db73",
    "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
-   "punteggio": 0.8,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -713,7 +1272,7 @@
   {
    "id": "5fdfe399c97f66a4",
    "titolo": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Merger - CCC, TRMK, BWIN and RXO - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 0.5,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -725,458 +1284,6 @@
     {
      "titolo": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Merger - CCC, TRMK, BWIN and RXO - IS IT A FAIR DEAL FOR YOU?",
      "url": "https://www.prnewswire.com/news-releases/equity-alert---the-ma-class-action-firm-continues-to-investigate-the-merger--ccc-trmk-bwin-and-rxo---is-it-a-fair-deal-for-you-302972335.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "aa25ff00a92f548d",
-   "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
-   "punteggio": 0.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
-     "url": "https://bworldonline.com/corporate/2026/12/20/802427/areit-dips-on-planned-acen-share-sale-bsp-rate-hike/",
-     "fonte": "bworldonline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c78ec0b9fc926379",
-   "titolo": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T05:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
-     "url": "https://www.prnewswire.com/news-releases/die-adecco-group-schlagt-detlef-trefzger-als-nachsten-vorsitzenden-des-verwaltungsrats-vor-302972377.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "003d920f6b5b13f2",
-   "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
-   "punteggio": 0.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T05:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
-     "url": "https://www.prnewswire.com/news-releases/adecco-group-proposes-detlef-trefzger-as-next-chair-of-the-board-of-directors-302972345.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
-     "url": "https://www.prnewswire.com/news-releases/adecco-group-proposes-detlef-trefzger-as-next-chair-of-the-board-of-directors-302972346.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a11871b08601dd18",
-   "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-     "url": "http://www.europesun.com/news/279511755/rbi-december-repo-rate-hike-of-50-bps-could-reduce-need-for-further-sharp-rate-increases-deputy-governor-poonam-gupta",
-     "fonte": "europesun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "42cac23183c23588",
-   "titolo": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T05:01:00+00:00",
-   "link": [
-    {
-     "titolo": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
-     "url": "https://www.prnewswire.com/news-releases/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents-302972576.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "098e60bc3a7ae27e",
-   "titolo": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T22:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle",
-     "url": "https://fortune.com/2026/12/20/housing-market-outlook-contrarian-prediction-new-homebuying-cycle-mortgage-rates-pent-up-demand/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "832b862e8a190db4",
-   "titolo": "Bond market outlook 2027: Why managers favor bonds",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bond market outlook 2027: Why managers favor bonds",
-     "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "512fba02f69d84ce",
-   "titolo": "U.S. Treasury yields: holiday-shortened week begins",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. Treasury yields: holiday-shortened week begins",
-     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "15fbee7cd6ba4431",
-   "titolo": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T23:35:00+00:00",
-   "link": [
-    {
-     "titolo": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-     "url": "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - ARX, BRZE, ADT and CBNK - IS IT A FAIR DEAL FOR YOU?",
-     "url": "https://www.prnewswire.com/news-releases/equity-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--arx-brze-adt-and-cbnk---is-it-a-fair-deal-for-you-302972336.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1f38ab934a767563",
-   "titolo": "We're optimistic about the new Spanish government",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "We're optimistic about the new Spanish government",
-     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "508dbb2204b164dc",
-   "titolo": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T20:02:00+00:00",
-   "link": [
-    {
-     "titolo": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
-     "url": "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "972bf65418253e80",
-   "titolo": "For the first time, Congress may fail to pass a defense bill—stalling Hegseth's $1 trillion budget",
-   "punteggio": -2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T22:30:00+00:00",
-   "link": [
-    {
-     "titolo": "For the first time, Congress may fail to pass a defense bill—stalling Hegseth's $1 trillion budget",
-     "url": "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "23b1e063234f147d",
-   "titolo": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-   "punteggio": -2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T22:15:00+00:00",
-   "link": [
-    {
-     "titolo": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-     "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a90724660e09c731",
-   "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
-   "punteggio": -2.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T16:22:00+00:00",
-   "link": [
-    {
-     "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
-     "url": "https://www.prnewswire.com/news-releases/insurance-expert-ben-buenzow-shows-homeowners-how-to-document-windstorm-damage-for-insurance-claims-302971856.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "dedbc8b16bdfd34f",
-   "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
-     "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "583964678885c35f",
-   "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
-     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1a2f38482c60d207",
-   "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-   "punteggio": -3.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e93e5691cca4721c",
-   "titolo": "Winter illnesses hit blood donations across West Midlands",
-   "punteggio": -3.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Winter illnesses hit blood donations across West Midlands",
-     "url": "https://www.bbc.co.uk/news/articles/c64gglpxj7l8o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e2f3d894f01a9080",
-   "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T08:41:00+00:00",
-   "link": [
-    {
-     "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
-     "url": "https://www.prnewswire.com/news-releases/usbekistans-prasident-stellt-auf-dem-g20-gipfel-die-agenda-der-mittelmachte-vor-302972305.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "dbc8aad3729dfd0e",
-   "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T08:21:00+00:00",
-   "link": [
-    {
-     "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-     "url": "https://www.prnewswire.com/news-releases/le-president-de-louzbekistan-presente-le-programme-des-puissances-moyennes-au-sommet-du-g20-302972300.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d28a0a503eb1ce44",
-   "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T07:40:00+00:00",
-   "link": [
-    {
-     "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-     "url": "https://www.prnewswire.com/news-releases/clearway-capital--les-droits-des-creanciers-confirmes-chez-gzo-priorite-desormais-au-recouvrement-maximal-302972298.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "662039e5cd9e1e9b",
-   "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-20T07:34:00+00:00",
-   "link": [
-    {
-     "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-     "url": "https://www.prnewswire.com/news-releases/clearway-capital-glaubigerrechte-bei-gzo-gewahrt-fokus-nun-auf-hochstmoglicher-ruckzahlungsquote-302972297.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
