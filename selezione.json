@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-21T01:58:04.153242+00:00",
+ "aggiornato": "2026-12-21T04:18:30.482898+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 51,
+ "notizie_considerate": 54,
  "gruppi": [
   {
    "id": "08251af496ccf0aa",
    "titolo": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "punteggio": 9.0,
+   "punteggio": 8.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -39,7 +39,7 @@
   {
    "id": "ea68605545ff171d",
    "titolo": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?",
-   "punteggio": 6.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -58,7 +58,7 @@
   {
    "id": "fb1b48872e374eba",
    "titolo": "Inflation cools, but Fed's rate hikes on track - The Economic Times",
-   "punteggio": 6.0,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -77,7 +77,7 @@
   {
    "id": "6d7af9667625a5f8",
    "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-   "punteggio": 5.7,
+   "punteggio": 5.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -108,9 +108,85 @@
    ]
   },
   {
+   "id": "f82e60b96e735628",
+   "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
+     "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-crude-oil-rises-gold-steadies-ahead-of-key-us-inflation-data-14107742.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "de9517677b4b3a05",
+   "titolo": "Gold and silver price today, December 21: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and silver price today, December 21: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-21-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14108104.html",
+     "fonte": "moneycontrol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a291e7a88435e41e",
+   "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
+     "url": "https://www.repubblica.it/en/economy/2026/12/14/news/once_upon_a_time_there_was_mirafiori_the_relaunch_is_losing_momentum_of_the_iconic_factory-425788637/",
+     "fonte": "la Repubblica",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c51f4858ac2800eb",
+   "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+     "url": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "76d92ef413b080ad",
    "titolo": "Billionaire Ray Dalio Called Gold 'Risk-Reducing and Return-Enhancing' in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -129,7 +205,7 @@
   {
    "id": "b9b737b054e76607",
    "titolo": "Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -148,7 +224,7 @@
   {
    "id": "ad303e5e695a0c3e",
    "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-   "punteggio": 3.8,
+   "punteggio": 3.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -174,7 +250,7 @@
   {
    "id": "04fcd8a5b571420e",
    "titolo": "THE LAST TIME THE WORLD HIKED LIKE THIS, NASDAQ CRASHED 33%. 14 OF 20 MAJOR CENTRAL BANKS RAISED INTEREST RATES THIS YEAR.",
-   "punteggio": 3.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -191,9 +267,35 @@
    ]
   },
   {
+   "id": "e05846d4d8576559",
+   "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+     "url": "https://www.bbc.com/news/articles/cw4gn17l4yyro",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2968cf905c0bb8b4",
    "titolo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -212,7 +314,7 @@
   {
    "id": "ffce1dc41b00cf45",
    "titolo": "A 63-Year-Old Will Put $400,000 Into Goldman's Nasdaq-100 Premium Income ETF. Here's Her Monthly Check at Its Latest Payout",
-   "punteggio": 2.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -231,7 +333,7 @@
   {
    "id": "0449c3cbfe227591",
    "titolo": "Hodler's Digest 2026: AI Apocalypse, Bitcoin Cycle Vindicated, Trump Trumps Everything",
-   "punteggio": 2.3,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -250,7 +352,7 @@
   {
    "id": "5fdfe399c97f66a4",
    "titolo": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Merger - CCC, TRMK, BWIN and RXO - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 1.9,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -271,7 +373,7 @@
   {
    "id": "aa25ff00a92f548d",
    "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
-   "punteggio": 1.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -290,7 +392,7 @@
   {
    "id": "a11871b08601dd18",
    "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 1.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +411,7 @@
   {
    "id": "098e60bc3a7ae27e",
    "titolo": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle",
-   "punteggio": 1.3,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -326,28 +428,9 @@
    ]
   },
   {
-   "id": "d944f8c593bf7926",
-   "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-     "url": "https://www.bbc.com/news/articles/cw4gn17l4yyro",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "15fbee7cd6ba4431",
    "titolo": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 0.5,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -373,9 +456,28 @@
    ]
   },
   {
+   "id": "1f38ab934a767563",
+   "titolo": "We're optimistic about the new Spanish government",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "We're optimistic about the new Spanish government",
+     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "508dbb2204b164dc",
    "titolo": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
-   "punteggio": -0.2,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -396,7 +498,7 @@
   {
    "id": "972bf65418253e80",
    "titolo": "For the first time, Congress may fail to pass a defense bill—stalling Hegseth's $1 trillion budget",
-   "punteggio": -0.7,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -415,7 +517,7 @@
   {
    "id": "23b1e063234f147d",
    "titolo": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-   "punteggio": -0.7,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -432,47 +534,9 @@
    ]
   },
   {
-   "id": "cfe40b00580fe481",
-   "titolo": "Tesla (NASDAQ: TSLA) Needs 20 Million Robotaxis To Justify Ark Invest's $4,400 Price Target — It Currently Has 1,450",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Tesla (NASDAQ: TSLA) Needs 20 Million Robotaxis To Justify Ark Invest's $4,400 Price Target — It Currently Has 1,450",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/19/tesla-nasdaq-tsla-needs-20-million-robotaxis-to-justify-ark-invests-4400-price-target-it-currently-has-1450/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bdde4a1f2a7e69cf",
-   "titolo": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T02:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/19/microsoft-nasdaq-msft-stock-price-trades-at-a-five-year-valuation-low-even-as-citi-sees-44-upside-to-650/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a90724660e09c731",
    "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -493,7 +557,7 @@
   {
    "id": "dedbc8b16bdfd34f",
    "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "punteggio": -1.3,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -512,7 +576,7 @@
   {
    "id": "583964678885c35f",
    "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
-   "punteggio": -1.4,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -531,7 +595,7 @@
   {
    "id": "1a2f38482c60d207",
    "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-   "punteggio": -2.1,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -550,7 +614,7 @@
   {
    "id": "e93e5691cca4721c",
    "titolo": "Winter illnesses hit blood donations across West Midlands",
-   "punteggio": -2.2,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -569,7 +633,7 @@
   {
    "id": "e2f3d894f01a9080",
    "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
-   "punteggio": -2.5,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -590,7 +654,7 @@
   {
    "id": "dbc8aad3729dfd0e",
    "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-   "punteggio": -2.5,
+   "punteggio": -3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -611,7 +675,7 @@
   {
    "id": "d28a0a503eb1ce44",
    "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": -2.7,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -632,7 +696,7 @@
   {
    "id": "662039e5cd9e1e9b",
    "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": -2.7,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -647,25 +711,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "ebdd32cb73e5924f",
-   "titolo": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-20T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
