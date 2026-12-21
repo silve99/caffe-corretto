@@ -575,7 +575,7 @@
       "id": "buono-fruttifero-postale",
       "termine": "Buono fruttifero postale",
       "spiegazione": "Titolo di risparmio emesso da Cassa Depositi e Prestiti e garantito dallo Stato: gli interessi maturano col tempo e si incassano al rimborso.",
-      "approfondimento": "Il buono fruttifero postale è un prestito che fai a Cassa Depositi e Prestiti ([CDP](/glossario/cdp/)), collocato da Poste Italiane e garantito dallo Stato italiano. Lo sottoscrivi in ufficio postale, in app o online e non ha costi di sottoscrizione né di rimborso: è uno dei prodotti di risparmio più conosciuti dalle famiglie italiane.\n\nGli interessi maturano col passare del tempo e li incassi tutti insieme quando chiedi il rimborso. Ogni tipo di buono ha le sue regole, scritte nel foglio informativo: durata, tassi per ogni anno, penalità se rimborsi prima. Un esempio ipotetico: metti 1.000 euro in un buono a 4 anni; a scadenza ricevi il capitale più gli interessi maturati, al netto delle tasse.\n\n**Da sapere.** Gli interessi sono tassati al 12,5%, come i titoli di Stato, e i buoni non entrano nel calcolo dell'[imposta di successione](/glossario/imposta-di-successione/). Il [bollo](/glossario/bollo/) dello 0,2% non si paga se il valore complessivo dei buoni non supera 5.000 euro. Attenzione alla [scadenza](/glossario/scadenza/): dopo 10 anni dalla fine, un buono non riscosso si prescrive e i soldi sono persi."
+      "approfondimento": "Un buono fruttifero postale è un prestito che fai allo Stato passando dalla Posta. Lo emette [Cassa Depositi e Prestiti](/glossario/cdp/), lo garantisce lo Stato italiano e lo vende Poste. Versi una somma, da 50 euro in su, e alla fine ritiri capitale più interessi: non ci sono cedole intermedie.\n\nGli interessi sono di solito composti e seguono una tabella scritta nel foglio informativo: per ogni periodo di possesso dice quanto vale il buono. Un esempio di pura matematica: 10.000 euro al 3% lordo annuo composto diventano circa 11.255 euro lordi in 4 anni. Puoi chiedere il rimborso prima, ma nei primi mesi spesso ricevi solo il capitale.\n\n**Da sapere.** Gli interessi sono tassati al 12,5%, come i titoli di Stato. C'è il [bollo](/glossario/bollo/) dello 0,2% l'anno se tutti i tuoi buoni superano 5.000 euro. Sono esenti dall'[imposta di successione](/glossario/imposta-di-successione/) ed esclusi dall'[ISEE](/glossario/isee/) fino a 50.000 euro. Attenzione alla [prescrizione](/glossario/prescrizione/): 10 anni dopo la scadenza il buono non si può più incassare."
     },
     {
       "id": "firma-disgiunta",
@@ -585,7 +585,8 @@
     {
       "id": "dichiarazione-di-successione",
       "termine": "Dichiarazione di successione",
-      "spiegazione": "Documento che gli eredi presentano all'Agenzia delle Entrate entro 12 mesi dalla morte, con l'elenco dei beni ereditati."
+      "spiegazione": "Documento che gli eredi presentano all'Agenzia delle Entrate entro 12 mesi dalla morte, con l'elenco dei beni ereditati.",
+      "approfondimento": "La dichiarazione di successione è il documento con cui gli eredi comunicano all'Agenzia delle Entrate cosa ha lasciato una persona scomparsa: case, conti, titoli, quote di società. Va presentata online entro 12 mesi dalla data della morte. Serve a calcolare le imposte dovute e a trasferire i beni agli eredi, anche nei registri immobiliari.\n\nNon sempre è obbligatoria. Non serve se l'eredità va al coniuge e ai parenti in linea retta, non contiene immobili e vale in tutto non più di 100.000 euro. In quel caso banche e Poste chiedono agli eredi una dichiarazione di esonero e un [atto notorio](/glossario/atto-notorio/) o una dichiarazione sostitutiva che indichi chi sono gli eredi.\n\n**Da sapere.** Anche i beni esenti dall'[imposta di successione](/glossario/imposta-di-successione/), come titoli di Stato e [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/), vanno indicati nella dichiarazione quando questa è obbligatoria. In ritardo si pagano sanzioni, ridotte se si rimedia presto."
     },
     {
       "id": "emittente",
@@ -1005,7 +1006,8 @@
     {
       "id": "montante-contributivo",
       "termine": "Montante contributivo",
-      "spiegazione": "Somma di tutti i contributi versati per la pensione, rivalutati ogni anno: moltiplicata per il coefficiente di trasformazione dà la pensione."
+      "spiegazione": "Somma di tutti i contributi versati per la pensione, rivalutati ogni anno: moltiplicata per il coefficiente di trasformazione dà la pensione.",
+      "approfondimento": "Il montante contributivo è il salvadanaio della tua pensione. Ogni anno ci finiscono i contributi versati per te (di solito il 33% della retribuzione lorda per un dipendente) e tutto il salvadanaio viene rivalutato in base alla crescita dell'economia italiana, cioè alla media quinquennale del PIL nominale.\n\nQuando vai in pensione, l'INPS moltiplica il montante per il [coefficiente di trasformazione](/glossario/coefficiente-di-trasformazione/), che dipende dall'età: più tardi esci, più alto è il coefficiente. Esempio di pura matematica: un montante di 300.000 euro per un coefficiente del 5% dà 15.000 euro lordi l'anno di pensione, divisi in 13 mensilità.\n\n**Perché ti riguarda.** Nel sistema contributivo la pensione dipende quasi solo da quanto è cresciuto il montante. Periodi senza contributi lo fermano; il [riscatto della laurea](/glossario/riscatto-laurea/) e i [contributi volontari](/glossario/contributi-volontari/) servono proprio a riempire i buchi."
     },
     {
       "id": "perequazione",
@@ -1345,13 +1347,14 @@
     {
       "id": "familiare-a-carico",
       "termine": "Familiare fiscalmente a carico",
-      "spiegazione": "Familiare, come un figlio, con un reddito annuo sotto la soglia fissata dalla legge: chi lo mantiene può usare alcune detrazioni e deduzioni per lui."
+      "spiegazione": "Familiare, come un figlio, con un reddito annuo sotto la soglia fissata dalla legge: chi lo mantiene può usare alcune detrazioni e deduzioni per lui.",
+      "approfondimento": "Un familiare è fiscalmente a carico quando ha un reddito troppo basso per mantenersi da solo secondo il fisco. La soglia generale è di 2.840,51 euro lordi l'anno; per i figli fino a 24 anni sale a 4.000 euro. Chi lo mantiene può usare per lui alcune detrazioni e deduzioni nella propria dichiarazione dei redditi.\n\nEsempio: un genitore che paga le spese mediche o le tasse universitarie di un figlio a carico può detrarne il 19%. Lo stesso vale per il [riscatto della laurea](/glossario/riscatto-laurea/) di un figlio che non lavora: il genitore detrae il 19% di quanto versa ogni anno. Per i figli sotto i 21 anni le detrazioni dirette sono state sostituite dall'assegno unico INPS.\n\n**Da sapere.** La soglia si guarda sull'intero anno: se il figlio supera i 4.000 euro anche solo di poco, per quell'anno non è più a carico e il genitore perde i benefici. Le regole cambiano spesso con le leggi di bilancio: controlla sempre quelle in vigore."
     },
     {
       "id": "deduzione",
       "termine": "Deduzione",
       "spiegazione": "Somma che si sottrae dal reddito prima di calcolare l'IRPEF: abbassa il reddito tassato, quindi il risparmio dipende dalla propria aliquota.",
-      "approfondimento": "Una deduzione è una somma che togli dal tuo reddito prima che su quel reddito si calcoli l'[IRPEF](/glossario/irpef/). Abbassa la base su cui paghi le tasse. È diversa dalla detrazione, che invece si sottrae dall'imposta già calcolata.\n\nIl risparmio dipende dalla tua [aliquota](/glossario/aliquota/) più alta. Un esempio: se deduci 1.000 euro e il tuo ultimo scaglione IRPEF è al 33%, risparmi 330 euro di tasse; con aliquota al 23% ne risparmi 230. Per questo la stessa deduzione vale di più per chi guadagna di più.\n\n**Perché ti riguarda.** La deduzione più usata da chi risparmia è quella dei versamenti al [fondo pensione](/glossario/fondo-pensione/): dal 2026 fino a 5.300 euro l'anno. Le regole cambiano con le leggi di bilancio, quindi controlla sempre i limiti aggiornati prima della dichiarazione."
+      "approfondimento": "Una deduzione è una spesa che puoi togliere dal tuo reddito prima che su di esso si calcoli l'[IRPEF](/glossario/irpef/). Non riduce direttamente le tasse: riduce la base su cui si calcolano. Per questo vale di più per chi ha un reddito alto, perché l'ultima parte del reddito è tassata con l'[aliquota](/glossario/aliquota/) più alta.\n\nEsempio: se hai un reddito di 40.000 euro e deduci 2.000 euro di versamenti a un [fondo pensione](/glossario/fondo-pensione/), le tasse si calcolano su 38.000 euro. Con un'aliquota marginale del 33%, il risparmio è di 660 euro. Chi ha un'aliquota del 23% risparmierebbe 460 euro.\n\n**Da sapere.** Non va confusa con la detrazione, che si toglie dall'imposta già calcolata e vale uguale per tutti (per esempio il 19% delle spese mediche). Tra le deduzioni più usate ci sono i fondi pensione, i [contributi volontari](/glossario/contributi-volontari/) e il [riscatto della laurea](/glossario/riscatto-laurea/). Serve però un reddito tassato su cui farle valere."
     },
     {
       "id": "patrimoniale",
@@ -1418,6 +1421,48 @@
       "termine": "Tokenizzazione",
       "spiegazione": "Rappresentare un bene, come un'azione, un'obbligazione o una quota di un fondo, con un token digitale registrato su una blockchain.",
       "approfondimento": "Tokenizzare vuol dire creare una copia digitale di un diritto su un bene. Invece di registrare un titolo solo nei sistemi tradizionali di banche e depositari, lo si rappresenta con un token su una [blockchain](/glossario/blockchain/), che si può trasferire in modo rapido e tracciabile.\n\nSi possono tokenizzare obbligazioni, quote di fondi, [ETF](/glossario/etf/), immobili o perfino opere d'arte, anche in frazioni piccole. Un esempio: un immobile da 1 milione diviso in 10.000 token da 100 euro ciascuno. Nell'Unione europea esiste un regime di sperimentazione, il DLT Pilot Regime (Regolamento UE 2022/858), che permette a mercati autorizzati di negoziare strumenti finanziari tokenizzati.\n\n**Da sapere.** Un token vale quanto il diritto che rappresenta e quanto è affidabile chi lo emette e custodisce il bene. Le [stablecoin](/glossario/stablecoin/) sono una forma di tokenizzazione della moneta. Diffida di chi vende token \"garantiti\" fuori dai canali autorizzati."
+    },
+    {
+      "id": "prescrizione",
+      "termine": "Prescrizione",
+      "spiegazione": "Perdita di un diritto perché non lo si è esercitato entro il tempo fissato dalla legge. Un buono postale si prescrive 10 anni dopo la scadenza.",
+      "approfondimento": "La prescrizione è il modo in cui il diritto mette un limite al tempo: se per un certo numero di anni non chiedi ciò che ti spetta, perdi il diritto di ottenerlo. È come un biglietto con la data di validità: finché è valido lo usi, dopo resta solo un pezzo di carta.\n\nNel risparmio il caso più noto è quello dei [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/): dopo la [scadenza](/glossario/scadenza/) il buono smette di produrre interessi e hai 10 anni per incassarlo. Se un buono a 4 anni è scaduto nel 2016, l'ultimo anno utile è il 2026; dal giorno dopo non ricevi più né gli interessi né il capitale.\n\n**Da sapere.** Il termine di solito decorre dalla scadenza, non dall'acquisto. Per i vecchi buoni di carta controlla serie e data di emissione, perché le durate sono molto diverse tra un tipo e l'altro. In caso di dubbi chiedi all'ufficio postale prima che il tempo finisca."
+    },
+    {
+      "id": "pari-facolta-di-rimborso",
+      "termine": "Pari facoltà di rimborso",
+      "spiegazione": "Clausola dei buoni postali cointestati: ciascun intestatario può incassare il buono da solo, senza la firma degli altri.",
+      "approfondimento": "La pari facoltà di rimborso (spesso abbreviata PFR) è una clausola che si può scegliere quando un [buono fruttifero postale](/glossario/buono-fruttifero-postale/) è intestato a più persone. Con la clausola, ciascun cointestatario può chiedere il rimborso dell'intero buono da solo. È l'equivalente, per i buoni, della [firma disgiunta](/glossario/firma-disgiunta/) sui conti.\n\nIl caso delicato è la morte di uno dei cointestatari. Per anni Poste ha chiesto anche la firma degli eredi. La Corte di Cassazione, con la sentenza n. 24639 del 2021 e con un'ordinanza del 2024, ha invece riconosciuto al cointestatario superstite il diritto di incassare l'intera somma, fermo restando che la quota del defunto spetta agli eredi.\n\n**Da sapere.** Senza la clausola, per il rimborso servono le firme di tutti gli intestatari o dei loro eredi. Se Poste rifiuta il rimborso a un cointestatario superstite, si può fare un reclamo scritto e poi rivolgersi all'Arbitro Bancario Finanziario."
+    },
+    {
+      "id": "atto-notorio",
+      "termine": "Atto notorio",
+      "spiegazione": "Dichiarazione giurata, davanti a un notaio, a un cancelliere o in Comune, che attesta fatti come chi sono gli eredi di una persona.",
+      "approfondimento": "L'atto notorio (o atto di notorietà) è una dichiarazione con cui alcune persone, di solito due testimoni, confermano davanti a un pubblico ufficiale fatti che conoscono direttamente. Nelle successioni serve soprattutto a stabilire **chi sono gli eredi**: se c'era un testamento, chi sono il coniuge e i figli, se qualcuno ha rinunciato.\n\nBanche e Poste lo chiedono per sbloccare conti, libretti e [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) del defunto. Per importi piccoli spesso basta una dichiarazione sostitutiva firmata dall'erede; sopra certe cifre serve l'atto davanti al notaio. Poste, per esempio, lo richiede quando c'è l'esonero dalla [dichiarazione di successione](/glossario/dichiarazione-di-successione/) e il rimborso supera i 150.000 euro.\n\n**Da sapere.** Un errore nell'elenco degli eredi blocca tutta la pratica. Prima di firmare controlla che ci siano tutti, compresi i figli di un erede già scomparso."
+    },
+    {
+      "id": "contributi-volontari",
+      "termine": "Contributi volontari",
+      "spiegazione": "Contributi per la pensione che una persona versa di tasca propria all'INPS nei periodi senza lavoro, dopo un'autorizzazione.",
+      "approfondimento": "I contributi volontari (in termini tecnici, prosecuzione volontaria) permettono a chi ha smesso o interrotto il lavoro di continuare a versare i contributi per la pensione. In pratica paghi tu quello che prima pagavano te e il datore di lavoro, e il tuo [montante contributivo](/glossario/montante-contributivo/) continua a crescere.\n\nServe un'autorizzazione dell'INPS, che si ottiene con almeno 5 anni di contributi in tutta la vita oppure 3 anni negli ultimi 5. Per un ex dipendente il costo è il 33% della retribuzione media dell'ultimo anno: con 30.000 euro lordi sono circa 9.900 euro l'anno. I pagamenti sono trimestrali.\n\n**Da sapere.** Sono interamente deducibili dal reddito, quindi abbassano l'[IRPEF](/glossario/irpef/) se hai altri redditi tassati. Ma una scadenza trimestrale saltata non si recupera: quel periodo resta scoperto."
+    },
+    {
+      "id": "riscatto-laurea",
+      "termine": "Riscatto della laurea",
+      "spiegazione": "Pagamento all'INPS dei contributi per gli anni del corso di laurea, che così contano per la pensione.",
+      "approfondimento": "Il riscatto della laurea trasforma gli anni passati all'università in anni di contributi. Paghi all'INPS una somma e la durata legale del tuo corso di studi entra nella tua storia contributiva, come se in quegli anni avessi lavorato.\n\nCi sono due strade. Il riscatto **agevolato** ha un costo fisso per anno, uguale per tutti: nel 2026 è di 6.206,64 euro. Vale per gli anni che ricadono nel sistema contributivo. Il riscatto **ordinario** costa in base allo stipendio, quindi in genere di più, ma aumenta di più l'assegno. In entrambi i casi si può pagare fino in 120 rate mensili senza interessi.\n\n**Da sapere.** Quanto paghi è deducibile dal reddito: con un'aliquota [IRPEF](/glossario/irpef/) del 33% lo Stato te ne restituisce circa un terzo sotto forma di minori tasse. Gli anni riscattati contano soprattutto per andare in pensione prima; l'effetto sull'importo dipende da quanto hai versato nel tuo [montante contributivo](/glossario/montante-contributivo/)."
+    },
+    {
+      "id": "deposito-vincolato",
+      "termine": "Deposito vincolato",
+      "spiegazione": "Somma lasciata in banca o in Posta per un periodo fisso, in cambio di un tasso più alto di quello delle somme libere.",
+      "approfondimento": "Un deposito vincolato è una somma che prometti di non toccare per un certo periodo, per esempio 6, 12 o 36 mesi. In cambio la banca o la Posta ti paga un tasso più alto e fisso. Lo trovi nei [conti deposito](/glossario/conto-deposito/) delle banche e, sul libretto postale, nelle offerte Supersmart.\n\nEsempio: 10.000 euro vincolati per un anno al 3% lordo danno 300 euro di interessi lordi, 222 dopo il 26% di tasse, e circa 202 dopo il [bollo](/glossario/bollo/) dello 0,2%. Se invece i soldi restassero liberi, a un tasso dello 0,5% renderebbero 50 euro lordi.\n\n**Da sapere.** Conta la clausola di svincolo. Se il vincolo è svincolabile puoi uscire prima, ma perdi tutto o parte degli interessi; se non è svincolabile i soldi restano bloccati fino alla [scadenza](/glossario/scadenza/). Per questo non va mai vincolato il denaro che potrebbe servirti per un'emergenza."
+    },
+    {
+      "id": "gestione-separata-inps",
+      "termine": "Gestione separata INPS",
+      "spiegazione": "Cassa dell'INPS per chi non ha una cassa propria: collaboratori, professionisti senza ordine, alcuni lavoratori autonomi.",
+      "approfondimento": "La Gestione separata è una cassa dell'INPS nata nel 1996 per dare una pensione a chi prima non ne aveva una: collaboratori coordinati, professionisti senza un ordine con cassa propria, amministratori, dottorandi con borsa e alcuni lavoratori occasionali sopra una certa soglia. Non va confusa con la gestione separata delle polizze vita, che è tutt'altra cosa.\n\nFunziona interamente con il sistema contributivo: i contributi versati formano il [montante contributivo](/glossario/montante-contributivo/), che alla pensione viene trasformato in assegno. Le aliquote cambiano a seconda della figura: nel 2026 il 25% per i professionisti con partita IVA e il 33% per i collaboratori, con una parte a carico del committente.\n\n**Da sapere.** Per avere un anno intero di contributi bisogna raggiungere un reddito minimo (18.808 euro nel 2026): sotto, l'anno conta solo in parte. Chi smette di lavorare può proseguire con i [contributi volontari](/glossario/contributi-volontari/)."
     }
   ]
 }

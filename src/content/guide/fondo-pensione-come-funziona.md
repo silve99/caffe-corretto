@@ -1,6 +1,7 @@
 ---
 titolo: "Fondo pensione: come funziona e i vantaggi fiscali"
 descrizione: "Il fondo pensione spiegato semplice: tipi di fondo, deduzione fino a 5.300 euro dal 2026, tasse sui rendimenti e sulla pensione, anticipazioni e rischi."
+aggiornato: 2026-12-17T11:30:00+01:00
 data: 2026-11-26T08:00:00+01:00
 tema: risparmio
 argomenti: ["pension", "previdenza", "tfr"]
@@ -93,4 +94,4 @@ No. La posizione resta tua: puoi lasciarla dov'è, trasferirla nel fondo del nuo
 **Il fondo pensione può fallire?**
 I fondi sono vigilati dalla COVIP e il patrimonio è separato da quello della società che li gestisce. Il rischio vero non è il fallimento, ma l'andamento dei mercati in cui il fondo investe.
 
-Per capire perché il tempo è il miglior alleato di chi risparmia per la pensione, leggi la guida sull'[interesse composto](/guide/interesse-composto-spiegato-semplice/).
+Se ti mancano anni di contributi INPS, guarda anche il [riscatto della laurea](/guide/riscatto-laurea-come-funziona-quanto-costa/) e i [contributi volontari](/guide/contributi-volontari-inps-come-funzionano/). Per capire perché il tempo è il miglior alleato di chi risparmia per la pensione, leggi la guida sull'[interesse composto](/guide/interesse-composto-spiegato-semplice/).
