@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-21T04:18:30.482898+00:00",
+ "aggiornato": "2026-12-21T04:24:24.765662+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 54,
+ "notizie_considerate": 56,
  "gruppi": [
   {
    "id": "08251af496ccf0aa",
@@ -31,6 +31,51 @@
      "titolo": "Shares rise in Asia, inflation and Nvidia remain a risk",
      "url": "https://www.aol.com/articles/shares-rise-asia-inflation-nvidia-004434000.html",
      "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "66628038a5232366",
+   "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
+     "url": "https://www.thailand-business-news.com/markets/346845-gold-prices-fall-in-thailand-as-fed-rate-hike-bets-lift-the-dollar",
+     "fonte": "thailand-business-news.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f2d4f59c479331c1",
+   "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+     "url": "https://www.aol.com/articles/7-spikes-wall-streets-fear-025002000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+     "url": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -159,25 +204,6 @@
      "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
      "url": "https://www.repubblica.it/en/economy/2026/12/14/news/once_upon_a_time_there_was_mirafiori_the_relaunch_is_losing_momentum_of_the_iconic_factory-425788637/",
      "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c51f4858ac2800eb",
-   "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-     "url": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/",
-     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -428,9 +454,28 @@
    ]
   },
   {
+   "id": "1f38ab934a767563",
+   "titolo": "We're optimistic about the new Spanish government",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "We're optimistic about the new Spanish government",
+     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "15fbee7cd6ba4431",
    "titolo": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 0.1,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -452,25 +497,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "1f38ab934a767563",
-   "titolo": "We're optimistic about the new Spanish government",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "We're optimistic about the new Spanish government",
-     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
@@ -696,7 +722,7 @@
   {
    "id": "662039e5cd9e1e9b",
    "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": -3.1,
+   "punteggio": -3.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
