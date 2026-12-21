@@ -528,7 +528,8 @@
     {
       "id": "stop-loss",
       "termine": "Stop loss",
-      "spiegazione": "Ordine che scatta in automatico quando il prezzo scende fino a una soglia scelta, per limitare una perdita. Non garantisce il prezzo di uscita."
+      "spiegazione": "Ordine che scatta in automatico quando il prezzo scende fino a una soglia scelta, per limitare una perdita. Non garantisce il prezzo di uscita.",
+      "approfondimento": "Lo stop-loss è un ordine che dai in anticipo al tuo broker: \"se il prezzo di questo titolo scende fino a questa soglia, vendi\". Serve a limitare una perdita senza dover stare tutto il giorno davanti allo schermo, come una rete di sicurezza.\n\nUn esempio: compri un'[azione](/glossario/azione/) a 50 euro e imposti uno stop-loss a 45. Se il prezzo scende a 45, l'ordine si attiva e il titolo viene venduto. Esistono due versioni principali: lo stop che diventa un [ordine al meglio](/glossario/ordine-al-meglio/), che vende al primo prezzo disponibile, e lo stop che diventa un [ordine limite](/glossario/ordine-limite/), che vende solo a un prezzo minimo scelto da te.\n\n**Da sapere.** Lo stop-loss non garantisce il prezzo di uscita. Se un titolo apre la mattina molto più in basso della soglia, per esempio dopo una brutta notizia, la vendita può avvenire ben sotto i 45 euro. Con l'ordine limite, invece, rischi di non vendere affatto. E con titoli molto volatili lo stop può scattare per un calo di pochi minuti."
     },
     {
       "id": "regolamento",
@@ -719,7 +720,8 @@
     {
       "id": "value-investing",
       "termine": "Value investing",
-      "spiegazione": "Metodo che cerca azioni quotate in Borsa a un prezzo più basso del valore reale dell'azienda, per tenerle finché il mercato non se ne accorge."
+      "spiegazione": "Metodo che cerca azioni quotate in Borsa a un prezzo più basso del valore reale dell'azienda, per tenerle finché il mercato non se ne accorge.",
+      "approfondimento": "Il value investing, in italiano investimento \"di valore\", è un metodo che cerca [azioni](/glossario/azione/) quotate a un prezzo più basso di quanto valga davvero l'azienda. L'idea è comprare un euro pagandolo meno di un euro, come chi compra un buon cappotto in saldo, e aspettare che il mercato se ne accorga.\n\nIl punto di partenza è stimare il [valore intrinseco](/glossario/valore-intrinseco/) dell'azienda, guardando bilanci, utili e debiti. Strumenti come il [P/E](/glossario/p-e/) aiutano a individuare i titoli che il mercato paga poco. Se un'azienda solida vale, secondo i calcoli, 40 euro per azione e in Borsa ne costa 28, chi segue questo metodo vede un [margine di sicurezza](/glossario/margine-di-sicurezza/) di 12 euro. Il metodo nasce con Benjamin Graham ed è stato reso celebre da Warren Buffett.\n\n**Da sapere.** Un prezzo basso a volte è basso per buoni motivi: utili in calo, settore in crisi, debiti pesanti. È la cosiddetta \"trappola del valore\". Inoltre il mercato può impiegare anni a riconoscere il valore, e nel frattempo il titolo può scendere ancora: serve pazienza e un orizzonte lungo."
     },
     {
       "id": "conglomerata",
@@ -729,7 +731,38 @@
     {
       "id": "valore-intrinseco",
       "termine": "Valore intrinseco",
-      "spiegazione": "Quanto vale davvero un'azienda in base ai soldi che produrrà negli anni. È una stima: può essere sopra o sotto il prezzo di Borsa."
+      "spiegazione": "Quanto vale davvero un'azienda in base ai soldi che produrrà negli anni. È una stima: può essere sopra o sotto il prezzo di Borsa.",
+      "approfondimento": "Il valore intrinseco è quanto vale davvero un'azienda in base ai soldi che riuscirà a produrre negli anni, indipendentemente da quanto la paga la Borsa oggi. Il prezzo è quello che paghi; il valore è quello che ottieni.\n\nPer stimarlo gli analisti partono dagli utili e dai flussi di cassa attesi e li \"riportano a oggi\", tenendo conto che un euro tra dieci anni vale meno di un euro adesso. Un esempio semplice: se un'azienda, secondo una stima, vale 500 milioni di euro e ha 10 milioni di [azioni](/glossario/azione/), il valore intrinseco è circa 50 euro per azione. Se in Borsa ne costa 35, per chi segue il [value investing](/glossario/value-investing/) c'è un [margine di sicurezza](/glossario/margine-di-sicurezza/).\n\n**Da sapere.** Il valore intrinseco è sempre una stima: basta cambiare un'ipotesi sulla crescita o sui [tassi](/glossario/tassi/) per ottenere numeri molto diversi. Due analisti seri possono arrivare a cifre lontane. Per questo multipli come il [P/E](/glossario/p-e/) si usano come controllo, non come verità."
+    },
+    {
+      "id": "p-e",
+      "termine": "P/E (prezzo/utili)",
+      "spiegazione": "Rapporto tra il prezzo di un'azione e l'utile per azione: dice quanti euro si pagano in Borsa per ogni euro di utile annuo dell'azienda.",
+      "approfondimento": "Il P/E, dall'inglese *Price/Earnings*, è il rapporto tra il prezzo di un'[azione](/glossario/azione/) e l'[utile per azione](/glossario/utile-per-azione/). In italiano si chiama anche prezzo/utili o P/U. È il più usato dei multipli di Borsa: un modo rapido per capire quanto il mercato sta pagando i guadagni di un'azienda.\n\nSi calcola in due modi equivalenti. Se un'azione costa 30 euro e l'azienda guadagna 2 euro per azione, il P/E è 15. Lo stesso numero esce dividendo la [capitalizzazione](/glossario/capitalizzazione/) per l'[utile netto](/glossario/utile-netto/): 300 milioni diviso 20 milioni. Il P/E storico usa gli utili degli ultimi 12 mesi; quello stimato usa le previsioni degli analisti per i 12 mesi successivi.\n\n**Da sapere.** Un P/E basso non vuol dire per forza affare, e uno alto non vuol dire per forza caro: dipende dalla crescita attesa degli utili, dal settore e dai [tassi](/glossario/tassi/). Con le aziende in perdita il P/E non ha senso. Per tenere conto della crescita esiste il [PEG](/glossario/peg/), per i mercati interi il [CAPE](/glossario/cape/)."
+    },
+    {
+      "id": "utile-per-azione",
+      "termine": "Utile per azione (EPS)",
+      "spiegazione": "L'utile netto di una società diviso il numero delle sue azioni: la quota di guadagno che spetta a ogni singola azione.",
+      "approfondimento": "L'utile per azione, in inglese *Earnings per Share* o EPS, è la parte dell'[utile netto](/glossario/utile-netto/) di una società che corrisponde a ogni [azione](/glossario/azione/) ordinaria. È il numero che i giornali citano quando un'azienda presenta i conti e \"batte\" o \"delude\" le attese degli analisti.\n\nIl calcolo è semplice: se un'azienda guadagna 20 milioni di euro in un anno e ha 10 milioni di azioni, l'utile per azione è 2 euro. Se l'azienda emette nuove azioni, per esempio con un [aumento di capitale](/glossario/aumento-di-capitale/), a parità di utile l'EPS scende, perché la torta si divide in più fette.\n\n**Perché ti riguarda.** L'utile per azione è la base del [P/E](/glossario/p-e/): il prezzo dell'azione diviso l'EPS. Non è però denaro che arriva sul tuo conto: solo la parte distribuita come [dividendo](/glossario/dividendo/) viene pagata agli azionisti, il resto resta nell'azienda."
+    },
+    {
+      "id": "utile-netto",
+      "termine": "Utile netto",
+      "spiegazione": "Quello che resta a un'azienda dopo aver tolto dai ricavi tutti i costi, gli interessi sui debiti e le tasse: è il guadagno finale dell'anno.",
+      "approfondimento": "L'utile netto è l'ultima riga del conto economico di un'azienda, quella che dice quanto ha guadagnato davvero in un anno o in un trimestre. Si parte dai ricavi, cioè da tutto quello che l'azienda ha incassato vendendo prodotti e servizi, e si tolgono via via i costi: materie prime, stipendi, affitti, ammortamenti, interessi sui debiti e infine le tasse.\n\nUn esempio: un'azienda vende per 100 milioni di euro, spende 70 milioni per produrre e gestire l'attività, paga 5 milioni di interessi e 5 milioni di tasse. L'utile netto è 20 milioni. Se il risultato è negativo, si parla di perdita. L'assemblea dei soci decide se distribuirne una parte come [dividendo](/glossario/dividendo/) o tenerlo per investire.\n\n**Da sapere.** L'utile netto può essere gonfiato o ridotto da voci una tantum, come la vendita di una partecipazione o una svalutazione. Per questo gli analisti guardano anche gli utili \"ricorrenti\". Diviso per il numero di azioni dà l'[utile per azione](/glossario/utile-per-azione/), base del [P/E](/glossario/p-e/)."
+    },
+    {
+      "id": "cape",
+      "termine": "CAPE (P/E di Shiller)",
+      "spiegazione": "Variante del P/E che divide il prezzo per la media degli utili degli ultimi dieci anni, corretti per l'inflazione. Si usa soprattutto per interi mercati.",
+      "approfondimento": "Il CAPE, sigla inglese di *Cyclically Adjusted Price/Earnings*, è una versione del [P/E](/glossario/p-e/) resa famosa dall'economista americano Robert Shiller, premio Nobel per l'economia nel 2013. Invece di usare gli utili di un solo anno, usa la media degli utili degli ultimi dieci anni, corretti per l'[inflazione](/glossario/inflazione/).\n\nIl motivo è semplice: gli utili delle aziende salgono e scendono con il [ciclo economico](/glossario/ciclo-economico/). In una [recessione](/glossario/recessione/) crollano e il P/E normale schizza in alto proprio quando i prezzi sono già scesi; negli anni d'oro succede il contrario. Facendo la media su dieci anni, l'effetto altalena si attenua. Si calcola soprattutto per interi [indici](/glossario/indice/), in particolare per l'[S&P 500](/glossario/s-p-500/).\n\n**Da sapere.** Un CAPE alto indica un mercato valutato più del solito rispetto ai suoi utili, ma non dice quando arriverà un ribasso: la Borsa può restare \"cara\" anche per molti anni. È uno strumento per capire il contesto, non un segnale per entrare o uscire."
+    },
+    {
+      "id": "peg",
+      "termine": "PEG",
+      "spiegazione": "Il P/E diviso il tasso di crescita atteso degli utili: prova a tenere conto della crescita. Si basa su stime degli analisti, quindi non è un dato certo.",
+      "approfondimento": "Il PEG, sigla di *Price/Earnings to Growth*, è il [P/E](/glossario/p-e/) diviso il tasso di crescita annuo atteso degli utili, espresso come numero. Nasce per correggere un difetto del P/E: le aziende che crescono in fretta hanno quasi sempre un P/E alto, e confrontarle con aziende ferme porta fuori strada.\n\nUn esempio di pura matematica: un'azienda con P/E 30 di cui si prevede una crescita degli utili del 15% all'anno ha un PEG di 2 (30 diviso 15). Un'altra con P/E 12 e crescita del 3% ha un PEG di 4. Guardando solo il P/E la prima sembra più cara; con il PEG il quadro si ribalta. Borsa Italiana lo cita come utile per le società in forte sviluppo.\n\n**Da sapere.** La crescita usata nel calcolo è una stima degli analisti, non un dato: se le previsioni si rivelano sbagliate, anche il PEG lo è. Con utili in calo o in perdita il numero perde significato. Come tutti i multipli, va usato insieme ad altre informazioni e mai da solo."
     },
     {
       "id": "margine-di-sicurezza",
@@ -739,7 +772,8 @@
     {
       "id": "vantaggio-competitivo",
       "termine": "Vantaggio competitivo",
-      "spiegazione": "Ciò che protegge un'azienda dai concorrenti, come un marchio famoso o costi più bassi. Buffett lo chiamava \"fossato\" (moat)."
+      "spiegazione": "Ciò che protegge un'azienda dai concorrenti, come un marchio famoso o costi più bassi. Buffett lo chiamava \"fossato\" (moat).",
+      "approfondimento": "Il vantaggio competitivo è ciò che protegge un'azienda dai concorrenti e le permette di guadagnare bene per molti anni. Warren Buffett lo chiamava \"fossato\" (in inglese *moat*): come l'acqua intorno a un castello, tiene lontani gli assalitori.\n\nPuò avere molte forme: un marchio così famoso che la gente paga di più pur di averlo; costi di produzione più bassi di tutti; brevetti; una rete di clienti che rende difficile cambiare fornitore, come succede con certi software o sistemi di pagamento. Un'azienda con un fossato largo riesce ad alzare i prezzi senza perdere clienti e a mantenere utili stabili.\n\n**Perché ti riguarda.** Quando leggi che un'azienda ha un [P/E](/glossario/p-e/) alto, una delle spiegazioni possibili è che il mercato creda nel suo vantaggio competitivo e nella durata dei suoi utili. Ma i fossati si possono prosciugare: una nuova tecnologia o una legge diversa possono cancellarli. Per questo la [diversificazione](/glossario/diversificazione/) resta importante."
     },
     {
       "id": "circolo-di-competenza",
@@ -916,12 +950,14 @@
     {
       "id": "volatilita-storica",
       "termine": "Volatilità storica",
-      "spiegazione": "La volatilità calcolata sui prezzi passati di un titolo o di un fondo: dice quanto ha oscillato finora, non quanto oscillerà."
+      "spiegazione": "La volatilità calcolata sui prezzi passati di un titolo o di un fondo: dice quanto ha oscillato finora, non quanto oscillerà.",
+      "approfondimento": "La volatilità storica misura quanto ha oscillato in passato il prezzo di un titolo, di un fondo o di un indice. Si calcola sui prezzi già registrati, di solito con la [deviazione standard](/glossario/deviazione-standard/) delle variazioni giornaliere o settimanali, ed è espressa in percentuale annua.\n\nUn esempio: un fondo con volatilità storica del 5% si è mosso poco, come un lago calmo; uno con il 25% ha avuto onde alte, con salite e discese ampie. È il dato usato, insieme al rischio di credito, per costruire l'indicatore di rischio [SRI](/glossario/sri/) da 1 a 7 che trovi nel [KID](/glossario/kid/) dei prodotti d'investimento.\n\n**Da sapere.** La volatilità storica guarda indietro: dice quanto un investimento ha ballato finora, non quanto ballerà. Periodi calmi possono finire all'improvviso. Per avere un'idea di cosa si aspetta il mercato per il futuro si guarda la [volatilità implicita](/glossario/volatilita-implicita/)."
     },
     {
       "id": "volatilita-implicita",
       "termine": "Volatilità implicita",
-      "spiegazione": "La volatilità futura che il mercato si aspetta, ricavata dai prezzi delle opzioni. Sale quando cresce la paura di grandi movimenti."
+      "spiegazione": "La volatilità futura che il mercato si aspetta, ricavata dai prezzi delle opzioni. Sale quando cresce la paura di grandi movimenti.",
+      "approfondimento": "La volatilità implicita è la volatilità futura che il mercato si aspetta, ricavata dai prezzi delle [opzioni](/glossario/opzione/). Le opzioni sono contratti che proteggono o scommettono su grandi movimenti: quando cresce la paura di scossoni, chi le compra è disposto a pagarle di più, e la volatilità implicita sale.\n\nÈ una specie di termometro dell'ansia degli investitori. Il suo indicatore più famoso è il [VIX](/glossario/vix/), calcolato dalla Cboe sulle opzioni dell'[S&P 500](/glossario/s-p-500/); per le Borse europee c'è il VSTOXX, sull'Euro Stoxx 50. Nei giorni di panico questi indici salgono di colpo, mentre nelle fasi tranquille restano bassi.\n\n**Da sapere.** A differenza della [volatilità storica](/glossario/volatilita-storica/), guarda avanti, ma resta un'aspettativa: il mercato può sbagliarsi. Una volatilità implicita alta non dice in che direzione si muoveranno i prezzi, solo che si aspettano movimenti ampi."
     },
     {
       "id": "opzione",
@@ -932,7 +968,8 @@
     {
       "id": "vix",
       "termine": "VIX",
-      "spiegazione": "Indice calcolato dalla Cboe con le opzioni sull'S&P 500: misura la volatilità attesa dal mercato nei 30 giorni successivi. È detto \"indice della paura\"."
+      "spiegazione": "Indice calcolato dalla Cboe con le opzioni sull'S&P 500: misura la volatilità attesa dal mercato nei 30 giorni successivi. È detto \"indice della paura\".",
+      "approfondimento": "Il VIX è un indice calcolato dalla Cboe, la Borsa delle opzioni di Chicago, che misura la volatilità che il mercato si aspetta per l'[S&P 500](/glossario/s-p-500/) nei 30 giorni successivi. Viene ricavato dai prezzi delle [opzioni](/glossario/opzione/) su quell'indice ed è soprannominato \"indice della paura\".\n\nFunziona come un termometro: quando gli investitori temono un forte ribasso comprano protezione, le opzioni rincarano e il VIX sale. Nelle fasi tranquille resta su valori bassi; nelle crisi, come nel 2008 o all'inizio della pandemia nel 2020, è balzato a livelli molto alti in pochi giorni. Di solito si muove al contrario della Borsa americana.\n\n**Da sapere.** Il VIX è una misura di [volatilità implicita](/glossario/volatilita-implicita/), non una previsione della direzione dei prezzi. Non si compra direttamente: esistono prodotti legati ai suoi [future](/glossario/future/), ma sono strumenti complessi che nel tempo possono perdere valore anche se il VIX non scende. Sono adatti solo a investitori esperti."
     },
     {
       "id": "euro-stoxx-50",
@@ -1122,7 +1159,8 @@
     {
       "id": "flottante",
       "termine": "Flottante",
-      "spiegazione": "La parte delle azioni di una società quotata che è in mano al mercato, cioè non posseduta dai soci di controllo."
+      "spiegazione": "La parte delle azioni di una società quotata che è in mano al mercato, cioè non posseduta dai soci di controllo.",
+      "approfondimento": "Il flottante è la parte delle [azioni](/glossario/azione/) di una società quotata che circola davvero sul mercato, cioè che non è in mano ai soci di controllo o ad altri azionisti stabili. Se una famiglia possiede il 60% di un'azienda e lo tiene stretto, il flottante è il restante 40%.\n\nConta per due motivi. Il primo è la facilità di scambio: più flottante c'è, più è facile comprare e vendere senza muovere troppo il prezzo. Il secondo riguarda gli [indici](/glossario/indice/): molti indici, come il [FTSE MIB](/glossario/ftse-mib/), pesano le società in base alla [capitalizzazione](/glossario/capitalizzazione/) corretta per il flottante, cioè contano solo le azioni davvero disponibili. Anche per entrare in Borsa con un'[IPO](/glossario/ipo/) serve un flottante minimo fissato dalle regole del mercato.\n\n**Da sapere.** Con poco flottante bastano pochi ordini per far salire o scendere molto il prezzo: le oscillazioni possono essere più forti. E quando un azionista importante vende un grosso pacchetto, il flottante cresce e il prezzo può risentirne."
     },
     {
       "id": "ribilanciamento",
