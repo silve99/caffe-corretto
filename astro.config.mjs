@@ -31,12 +31,16 @@ const GLOSSARIO_SOTTILE = new Set(
   TERMINI.filter((t) => (t.approfondimento ?? '').trim().length < 400).map((t) => `/glossario/${t.id}/`),
 );
 
+// Pagine della newsletter fuori dalla mappa: la conferma sempre, la pagina d'iscrizione finché non è attiva.
+const SITO_DATI = JSON.parse(readFileSync(new URL('./src/data/sito.json', import.meta.url), 'utf8'));
+const FUORI_MAPPA = new Set(['/newsletter/confermata/', ...(SITO_DATI.newsletter?.attiva ? [] : ['/newsletter/'])]);
+
 export default defineConfig({
   site: SITE,
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (pagina) => !GLOSSARIO_SOTTILE.has(new URL(pagina).pathname),
+      filter: (pagina) => !GLOSSARIO_SOTTILE.has(new URL(pagina).pathname) && !FUORI_MAPPA.has(new URL(pagina).pathname),
       serialize(voce) {
         const quando = DATE.get(new URL(voce.url).pathname);
         if (quando) voce.lastmod = quando.toISOString();

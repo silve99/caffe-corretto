@@ -10,5 +10,8 @@
   },
   "social": {
     "telegram": "https://t.me/caffecorrettomercati"
+  },
+  "newsletter": {
+    "attiva": true
   }
 }

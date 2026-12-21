@@ -1,0 +1,76 @@
+name: Email
+
+# Newsletter email: manda agli iscritti (Kit, piano gratuito) il caffè del mattino e la settimana
+# in un caffè del sabato, appena sono online. Configurazione: secret KIT_API_KEY
+# (Settings → Secrets and variables → Actions). Senza il secret il workflow non invia e non dà errore.
+# Prove a mano: Actions → Email → Run workflow → "anteprima" (solo testo nei log e file da scaricare)
+# oppure "bozza su Kit" (crea su Kit una bozza dell'ultimo caffè, da guardare e mandarsi come prova).
+on:
+  schedule:
+    - cron: "31,45 4,5 * * *"  # intorno alle 06:30 italiane (ora solare e legale)
+    - cron: "15 6-11 * * *"    # rete di sicurezza in mattinata
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Cosa fare"
+        type: choice
+        options: [invia, anteprima, bozza su Kit]
+        default: invia
+  pull_request:
+    paths: ["email/**", ".github/workflows/email.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: email
+  cancel-in-progress: false
+
+jobs:
+  invia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prendi l'elenco dei caffè già inviati (branch dati)
+        run: |
+          git clone --depth 1 --branch dati "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dati
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Anteprima dell'email
+        if: github.event_name == 'pull_request' || inputs.modo == 'anteprima'
+        run: python email/invia.py --stato dati/email/inviati.json --prova --ultimo --html anteprima-email.html
+
+      - name: Salva l'anteprima da scaricare
+        if: github.event_name == 'pull_request' || inputs.modo == 'anteprima'
+        uses: actions/upload-artifact@v4
+        with:
+          name: anteprima-email
+          path: anteprima-email.html
+
+      - name: Crea una bozza su Kit
+        if: inputs.modo == 'bozza su Kit'
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python email/invia.py --stato dati/email/inviati.json --bozza --ultimo
+
+      - name: Invia la newsletter
+        if: github.event_name == 'schedule' || inputs.modo == 'invia'
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python email/invia.py --stato dati/email/inviati.json
+
+      - name: Ricorda cosa è stato inviato
+        if: always() && (github.event_name == 'schedule' || inputs.modo == 'invia')
+        run: |
+          cd dati
+          git config user.name "caffe-corretto-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add email 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
+          git commit -qm "[CF-Pages-Skip] email $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do git push -q origin dati && break; sleep $((i*5)); git pull -q --rebase origin dati || true; done
