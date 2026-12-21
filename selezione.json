@@ -1,12 +1,31 @@
 {
- "aggiornato": "2026-12-21T04:24:24.765662+00:00",
+ "aggiornato": "2026-12-21T08:44:55.471767+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 56,
+ "notizie_considerate": 98,
  "gruppi": [
+  {
+   "id": "2f220eebcf76ec47",
+   "titolo": "ESR | The Federal Reserve's incoherent rate hike",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "ESR | The Federal Reserve's incoherent rate hike",
+     "url": "http://www.enterstageright.com/archive/articles/1226/incoherentratehike.html",
+     "fonte": "enterstageright.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "08251af496ccf0aa",
    "titolo": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "punteggio": 8.5,
+   "punteggio": 7.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -39,7 +58,7 @@
   {
    "id": "66628038a5232366",
    "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
-   "punteggio": 8.0,
+   "punteggio": 7.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -56,9 +75,66 @@
    ]
   },
   {
+   "id": "cb1e22291c534d30",
+   "titolo": "India inflation broadens, raising odds of another RBI rate hike",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "India inflation broadens, raising odds of another RBI rate hike",
+     "url": "https://www.businesstimes.com.sg/international/global/indias-inflation-broadens-raising-odds-another-rbi-rate-hike",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a9244acd9c80b930",
+   "titolo": "Gold holds steady as markets await inflation data for Fed rate clues",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold holds steady as markets await inflation data for Fed rate clues",
+     "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-steady-markets-await-inflation-data-fed-rate-clues",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9b4a7bc5593ad356",
+   "titolo": "ESR | The Fed is fighting inflation with one hand and fueling it with the other",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "ESR | The Fed is fighting inflation with one hand and fueling it with the other",
+     "url": "http://www.enterstageright.com/archive/articles/1226/fedandinflation.html",
+     "fonte": "enterstageright.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f2d4f59c479331c1",
    "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-   "punteggio": 6.0,
+   "punteggio": 5.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -82,9 +158,47 @@
    ]
   },
   {
+   "id": "76391ea6d28b0afd",
+   "titolo": "Bitcoin and Nvidia have both halved, but that's where the similarity ends – The Irish Times",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin and Nvidia have both halved, but that's where the similarity ends – The Irish Times",
+     "url": "https://www.irishtimes.com/your-money/2026/12/21/bitcoin-and-nvidia-have-both-halved-but-thats-where-the-similarity-ends/",
+     "fonte": "irishtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6efe8a9f37fc5ecb",
+   "titolo": "The US bond market is at odds with the Federal Reserve",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "The US bond market is at odds with the Federal Reserve",
+     "url": "https://www.aol.com/articles/us-bond-market-odds-federal-060000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ea68605545ff171d",
    "titolo": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?",
-   "punteggio": 5.5,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -103,7 +217,7 @@
   {
    "id": "fb1b48872e374eba",
    "titolo": "Inflation cools, but Fed's rate hikes on track - The Economic Times",
-   "punteggio": 5.5,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -122,7 +236,7 @@
   {
    "id": "6d7af9667625a5f8",
    "titolo": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-   "punteggio": 5.2,
+   "punteggio": 4.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -155,7 +269,7 @@
   {
    "id": "f82e60b96e735628",
    "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -172,9 +286,49 @@
    ]
   },
   {
+   "id": "8a2fd61e42ebe420",
+   "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
+   "punteggio": 3.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T08:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
+     "url": "https://www.prnewswire.com/news-releases/metalpha-eyes-encore-success-with-launch-of-flagship-fund-ii-reaffirming-bitcoin-conviction-302972648.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7bba3a3684172f13",
+   "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
+     "url": "https://en.dailypakistan.com.pk/21-Dec-2026/gold-rates-in-pakistan-today-price-update-21-december-2026",
+     "fonte": "dailypakistan.com.pk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "de9517677b4b3a05",
    "titolo": "Gold and silver price today, December 21: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -193,7 +347,7 @@
   {
    "id": "a291e7a88435e41e",
    "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -210,9 +364,80 @@
    ]
   },
   {
+   "id": "215f84b54c28a19c",
+   "titolo": "Mortgage rates today, Dec. 21, 2026",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Mortgage rates today, Dec. 21, 2026",
+     "url": "https://fortune.com/article/current-mortgage-rates-12-21-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Current ARM mortgage rates report for Dec. 21, 2026",
+     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-21-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Current refi mortgage rates report for Dec. 21, 2026",
+     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-21-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0ac98f9aec016103",
+   "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
+     "url": "https://fortune.com/article/home-equity-rates-12-21-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7e3fe5ac64016f42",
+   "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
+     "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "76d92ef413b080ad",
    "titolo": "Billionaire Ray Dalio Called Gold 'Risk-Reducing and Return-Enhancing' in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
-   "punteggio": 3.5,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -231,7 +456,7 @@
   {
    "id": "b9b737b054e76607",
    "titolo": "Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group",
-   "punteggio": 3.5,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -250,7 +475,7 @@
   {
    "id": "ad303e5e695a0c3e",
    "titolo": "Her Social Security Check Is Based on the Earnings Record the Government Keeps. A Missing Year Can Shrink It, and She Has a Time Limit to Fix It",
-   "punteggio": 3.3,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -276,7 +501,7 @@
   {
    "id": "04fcd8a5b571420e",
    "titolo": "THE LAST TIME THE WORLD HIKED LIKE THIS, NASDAQ CRASHED 33%. 14 OF 20 MAJOR CENTRAL BANKS RAISED INTEREST RATES THIS YEAR.",
-   "punteggio": 3.2,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -295,7 +520,7 @@
   {
    "id": "e05846d4d8576559",
    "titolo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "punteggio": 3.0,
+   "punteggio": 2.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -321,7 +546,7 @@
   {
    "id": "2968cf905c0bb8b4",
    "titolo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-   "punteggio": 2.2,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -340,7 +565,7 @@
   {
    "id": "ffce1dc41b00cf45",
    "titolo": "A 63-Year-Old Will Put $400,000 Into Goldman's Nasdaq-100 Premium Income ETF. Here's Her Monthly Check at Its Latest Payout",
-   "punteggio": 2.2,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -357,9 +582,30 @@
    ]
   },
   {
+   "id": "58b366a0f29e42c8",
+   "titolo": "Borussia Dortmund re-admitted to the SDAX",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T08:40:00+00:00",
+   "link": [
+    {
+     "titolo": "Borussia Dortmund re-admitted to the SDAX",
+     "url": "https://www.prnewswire.com/news-releases/borussia-dortmund-re-admitted-to-the-sdax-302972660.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0449c3cbfe227591",
    "titolo": "Hodler's Digest 2026: AI Apocalypse, Bitcoin Cycle Vindicated, Trump Trumps Everything",
-   "punteggio": 1.8,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -376,9 +622,58 @@
    ]
   },
   {
+   "id": "3b0f2aa28be2db73",
+   "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+     "url": "https://www.prnewswire.com/news-releases/huawei-appgallery-editors-choice-awards-2026-302970309.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+     "url": "https://www.prnewswire.com/news-releases/huawei-appgallery-editors-choice-awards-2026-302971106.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+     "url": "https://www.prnewswire.com/news-releases/huawei-appgallery-editors-choice-awards-2026-302969769.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+     "url": "https://www.prnewswire.com/news-releases/huawei-appgallery-editors-choice-awards-2026-302969212.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "HUAWEI AppGallery Editors' Choice Awards 2026",
+     "url": "https://www.prnewswire.com/news-releases/huawei-appgallery-editors-choice-awards-2026-302969203.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "5fdfe399c97f66a4",
    "titolo": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Merger - CCC, TRMK, BWIN and RXO - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 1.5,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -399,7 +694,7 @@
   {
    "id": "aa25ff00a92f548d",
    "titolo": "AREIT dips on planned ACEN share sale, BSP rate hike - BusinessWorld Online",
-   "punteggio": 1.3,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -416,9 +711,58 @@
    ]
   },
   {
+   "id": "c78ec0b9fc926379",
+   "titolo": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T05:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
+     "url": "https://www.prnewswire.com/news-releases/die-adecco-group-schlagt-detlef-trefzger-als-nachsten-vorsitzenden-des-verwaltungsrats-vor-302972377.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "003d920f6b5b13f2",
+   "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T05:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/adecco-group-proposes-detlef-trefzger-as-next-chair-of-the-board-of-directors-302972345.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
+     "url": "https://www.prnewswire.com/news-releases/adecco-group-proposes-detlef-trefzger-as-next-chair-of-the-board-of-directors-302972346.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a11871b08601dd18",
    "titolo": "RBI's December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -435,9 +779,30 @@
    ]
   },
   {
+   "id": "42cac23183c23588",
+   "titolo": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-21T05:01:00+00:00",
+   "link": [
+    {
+     "titolo": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
+     "url": "https://www.prnewswire.com/news-releases/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents-302972576.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "098e60bc3a7ae27e",
    "titolo": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle",
-   "punteggio": 0.8,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,19 +819,38 @@
    ]
   },
   {
-   "id": "1f38ab934a767563",
-   "titolo": "We're optimistic about the new Spanish government",
-   "punteggio": -0.0,
+   "id": "832b862e8a190db4",
+   "titolo": "Bond market outlook 2027: Why managers favor bonds",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "ultima_ora": "2026-12-21T08:15:00+00:00",
    "link": [
     {
-     "titolo": "We're optimistic about the new Spanish government",
-     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-     "fonte": "BBC",
+     "titolo": "Bond market outlook 2027: Why managers favor bonds",
+     "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "512fba02f69d84ce",
+   "titolo": "U.S. Treasury yields: holiday-shortened week begins",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Treasury yields: holiday-shortened week begins",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+     "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -475,7 +859,7 @@
   {
    "id": "15fbee7cd6ba4431",
    "titolo": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-   "punteggio": 0.0,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -501,9 +885,28 @@
    ]
   },
   {
+   "id": "1f38ab934a767563",
+   "titolo": "We're optimistic about the new Spanish government",
+   "punteggio": -0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-21T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "We're optimistic about the new Spanish government",
+     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "508dbb2204b164dc",
    "titolo": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
-   "punteggio": -0.7,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -524,7 +927,7 @@
   {
    "id": "972bf65418253e80",
    "titolo": "For the first time, Congress may fail to pass a defense bill—stalling Hegseth's $1 trillion budget",
-   "punteggio": -1.2,
+   "punteggio": -2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -543,7 +946,7 @@
   {
    "id": "23b1e063234f147d",
    "titolo": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-   "punteggio": -1.2,
+   "punteggio": -2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -562,7 +965,7 @@
   {
    "id": "a90724660e09c731",
    "titolo": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
-   "punteggio": -1.4,
+   "punteggio": -2.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -583,7 +986,7 @@
   {
    "id": "dedbc8b16bdfd34f",
    "titolo": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "punteggio": -1.8,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -602,7 +1005,7 @@
   {
    "id": "583964678885c35f",
    "titolo": "Anthropic to block Claude from being used to pretrain new AI models",
-   "punteggio": -1.9,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -621,7 +1024,7 @@
   {
    "id": "1a2f38482c60d207",
    "titolo": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-   "punteggio": -2.6,
+   "punteggio": -3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -640,7 +1043,7 @@
   {
    "id": "e93e5691cca4721c",
    "titolo": "Winter illnesses hit blood donations across West Midlands",
-   "punteggio": -2.7,
+   "punteggio": -3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -659,7 +1062,7 @@
   {
    "id": "e2f3d894f01a9080",
    "titolo": "Usbekistans Präsident stellt auf dem G20-Gipfel die Agenda der Mittelmächte vor",
-   "punteggio": -2.9,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -680,7 +1083,7 @@
   {
    "id": "dbc8aad3729dfd0e",
    "titolo": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
-   "punteggio": -3.0,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -701,7 +1104,7 @@
   {
    "id": "d28a0a503eb1ce44",
    "titolo": "Clearway Capital : Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-   "punteggio": -3.1,
+   "punteggio": -4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -722,7 +1125,7 @@
   {
    "id": "662039e5cd9e1e9b",
    "titolo": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-   "punteggio": -3.2,
+   "punteggio": -4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
