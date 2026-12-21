@@ -157,3 +157,11 @@ Dal 01/12/2026 l'unione la fa il workflow GitHub **Pubblica** (`.github/workflow
    - **Se c'è qualcosa di pubblicabile**, aprila normale (non bozza): il workflow Pubblica rifà la build e la unisce da solo in 2-3 minuti. Cloudflare pubblica 1-2 minuti dopo.
    - **Se non resta nulla di pubblicabile**, aprila come bozza (`-F draft=true`) con il motivo: non viene pubblicata e Daniele la vedrà.
 4. Dopo circa 5 minuti controlla che la pull request risulti unita (`merged`) e che `https://caffecorrettofinanza.com/` mostri il nuovo caffè (se il sito è raggiungibile). Non unire tu e non cercare altre strade: se non è unita, dillo nel riepilogo.
+
+## 7. Correzioni e Google News
+
+Il sito è preparato per Google News e Discover (dal 17/12/2026): la pagina [Come lavoriamo](/come-lavoriamo/) promette ai lettori regole precise, e vanno rispettate.
+
+- **Correggere un articolo già pubblicato**: correggi il testo, imposta `aggiornato:` con data e ora della correzione e aggiungi in fondo al testo, prima delle fonti, una riga `*Correzione del GG/MM: ...*` che dice cosa è cambiato. Non cancellare errori in silenzio. Il sito mostra da solo "Aggiornato ..." sotto il titolo.
+- **Non cambiare `data:`** di un articolo già uscito: Google News la usa per capire quando è uscita la notizia (la mappa `news-sitemap.xml` contiene solo le notizie degli ultimi 2 giorni).
+- **Titoli**: il titolo deve dire il fatto. Gancio sì, ma niente domande vuote ("Cosa succede?"), niente "incredibile", "shock", promesse di guadagno: Discover penalizza i titoli acchiappaclic.

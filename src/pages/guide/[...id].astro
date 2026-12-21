@@ -77,7 +77,7 @@ const jsonLd = {
     <h1>{titolo}</h1>
     <p class="meta">
       {minutiLettura(guida.body)} min di lettura{' · '}{aggiornato ? 'Aggiornata' : 'Pubblicata'} il{' '}
-      <time datetime={ultimaModifica.toISOString()}>{formatoData(ultimaModifica)}</time>{' · '}Redazione {SITO.nome}
+      <time datetime={ultimaModifica.toISOString()}>{formatoData(ultimaModifica)}</time>{' · '}<a href="/chi-siamo/" rel="author">Redazione {SITO.nome}</a>
     </p>
     <Content />
     <ParoleArticolo testo={guida.body} etichetta="Le parole di questa guida" />

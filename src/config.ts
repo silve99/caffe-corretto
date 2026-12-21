@@ -28,10 +28,20 @@ export const SOCIAL = Object.entries(dati.social ?? {})
   .filter((s) => /^https?:\/\//.test(s.url));
 
 // Chi pubblica, per i dati strutturati di Google (schema.org). Serve l'indirizzo del sito.
+// NewsMediaOrganization con le pagine di trasparenza: Google News e Discover premiano i siti
+// che dicono chiaramente chi scrive, come lavora e come corregge gli errori.
 export const editore = (site: URL | undefined) => ({
-  '@type': 'Organization',
+  '@type': 'NewsMediaOrganization',
   name: SITO.nome,
   url: new URL('/', site).toString(),
+  foundingDate: '2026-11-23',
+  description: SITO.descrizione,
+  publishingPrinciples: new URL('/come-lavoriamo/', site).toString(),
+  correctionsPolicy: new URL('/come-lavoriamo/#correzioni', site).toString(),
+  verificationFactCheckingPolicy: new URL('/come-lavoriamo/#come-verifichiamo-le-notizie', site).toString(),
+  ethicsPolicy: new URL('/come-lavoriamo/#i-nostri-principi', site).toString(),
+  actionableFeedbackPolicy: new URL('/contatti/', site).toString(),
+  masthead: new URL('/chi-siamo/', site).toString(),
   logo: { '@type': 'ImageObject', url: new URL(SITO.logo, site).toString(), width: 512, height: 512 },
   ...(SITO.emailContatti ? { email: SITO.emailContatti } : {}),
   ...(SOCIAL.length ? { sameAs: SOCIAL.map((s) => s.url) } : {}),
