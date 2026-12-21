@@ -109,6 +109,10 @@ Obbligazioni societarie: come funzionano e i rischi (14/12/2026) ·
 Investire per i figli: libretto per minori, buoni e PAC (15/12/2026) ·
 Patrimoniale: cos'è e come funziona in Italia e nel mondo (16/12/2026) ·
 Come investire con pochi soldi, anche 50 euro al mese (17/12/2026) ·
+Fondi comuni di investimento: come funzionano e quanto costano (18/12/2026) ·
+Obbligazioni subordinate e bail-in: cosa rischi davvero (19/12/2026) ·
+Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (20/12/2026) ·
+Rapporto P/E: cos'è e come si legge il prezzo/utili (21/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -130,14 +134,17 @@ giusto (sezione 9). Quando allunghi il piano, metà dei temi nuovi deve venire d
 4. Dichiarazione di successione: quando serve e come si presenta (tasse)
 5. Quattordicesima della pensione: a chi spetta e quanto vale (risparmio)
 6. Pensione di reversibilità: a chi spetta e quanto (risparmio)
-7. Fondi comuni di investimento: come funzionano e quanto costano (etf-fondi)
+7. Detrazioni e deduzioni: la differenza con esempi (tasse)
 8. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
    2027 è in Gazzetta Ufficiale (da gennaio 2027): prima i requisiti non sono definitivi.
-9. Obbligazioni subordinate e bail-in: cosa rischia chi presta a una banca (obbligazioni)
-10. Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (azioni)
-11. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-12. Come si legge il bilancio di un'azienda quotata (azioni)
-13. Successione: cosa succede a titoli e conto titoli (risparmio)
+9. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
+10. Successione: cosa succede a titoli e conto titoli (risparmio)
+11. Come si legge il bilancio di un'azienda quotata (azioni)
+12. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
+13. Vendita allo scoperto: cos'è e come funziona (azioni)
+14. Opzioni call e put spiegate semplici (azioni)
+15. Staking cripto: come funziona e come si tassa (cripto)
+16. Asset allocation: cos'è e come si divide il portafoglio (basi)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
