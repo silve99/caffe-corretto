@@ -112,6 +112,7 @@ Come investire con pochi soldi, anche 50 euro al mese (17/12/2026) ·
 Fondi comuni di investimento: come funzionano e quanto costano (18/12/2026) ·
 Obbligazioni subordinate e bail-in: cosa rischi davvero (19/12/2026) ·
 Nasdaq: cos'è e cosa c'è dentro l'indice tecnologico (20/12/2026) ·
+Rapporto P/E: cos'è e come si legge il prezzo/utili (21/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -122,16 +123,15 @@ Prossime guide automatiche, in ordine. Dalla 4 in poi: domande molto cercate su 
 1. Conto deposito: come funziona, libero o vincolato (risparmio)
 2. Contributi volontari INPS: come funzionano (risparmio)
 3. Riscatto della laurea: come funziona e quanto costa (risparmio)
-4. Rapporto prezzo/utili (P/E): cos'è e come si legge (azioni)
-5. Come si legge il bilancio di un'azienda quotata (azioni)
-6. Successione: cosa succede a titoli e conto titoli (risparmio)
-7. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
-8. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
-9. Detrazioni e deduzioni: la differenza con esempi (tasse)
-10. Vendita allo scoperto: cos'è e come funziona (azioni)
-11. Opzioni call e put spiegate semplici (azioni)
-12. Staking cripto: come funziona e come si tassa (cripto)
-13. Asset allocation: cos'è e come si divide il portafoglio (basi)
+4. Come si legge il bilancio di un'azienda quotata (azioni)
+5. Successione: cosa succede a titoli e conto titoli (risparmio)
+6. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
+7. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
+8. Detrazioni e deduzioni: la differenza con esempi (tasse)
+9. Vendita allo scoperto: cos'è e come funziona (azioni)
+10. Opzioni call e put spiegate semplici (azioni)
+11. Staking cripto: come funziona e come si tassa (cripto)
+12. Asset allocation: cos'è e come si divide il portafoglio (basi)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
