@@ -1,12 +1,52 @@
 {
- "aggiornato": "2026-12-22T07:54:30.456940+00:00",
+ "aggiornato": "2026-12-22T09:07:52.292384+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 155,
+ "notizie_considerate": 189,
  "gruppi": [
+  {
+   "id": "1292182976a8d26f",
+   "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce • Vivere San Benedetto",
+   "punteggio": 13.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 4,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce • Vivere San Benedetto",
+     "url": "https://www.viveresanbenedetto.it/altrigiornali/14/236744-2026",
+     "fonte": "viveresanbenedetto.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce",
+     "url": "https://www.sanremonews.it/2026/12/22/leggi-notizia/argomenti/ultimora/articolo/tenete-contanti-a-portata-di-mano-in-caso-di-attacchi-informatici-alle-banche-il-consiglio-della.html",
+     "fonte": "sanremonews.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce",
+     "url": "https://www.laprovinciapavese.it/ultimora-adnkronos/tenete-contanti-a-portata-di-mano-in-caso-di-attacchi-informatici-alle-banche-il-consiglio-della-bce-ndf2jv80",
+     "fonte": "laprovinciapavese.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce",
+     "url": "https://www.savonanews.it/2026/12/22/leggi-notizia/argomenti/ultimora/articolo/tenete-contanti-a-portata-di-mano-in-caso-di-attacchi-informatici-alle-banche-il-consiglio-della.html",
+     "fonte": "savonanews.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "47626c65cf297ab2",
    "titolo": "British Pound to Euro Forecast: ECB March Rate Hike Bets Support EUR",
-   "punteggio": 8.9,
+   "punteggio": 8.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +65,7 @@
   {
    "id": "6a79377e088e3e3b",
    "titolo": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "punteggio": 8.8,
+   "punteggio": 8.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -44,9 +84,66 @@
    ]
   },
   {
+   "id": "caa45e2e15b57c20",
+   "titolo": "Il rialzo dei tassi non spaventi Il vero pericolo è l'inflazione · Quotidiano Nazionale",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Il rialzo dei tassi non spaventi Il vero pericolo è l'inflazione · Quotidiano Nazionale",
+     "url": "https://www.quotidiano.net/economia/il-rialzo-dei-tassi-non-8d70ca88",
+     "fonte": "quotidiano.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "76a30c232571ca5c",
+   "titolo": "Imperia: Bitcoin ed Ethereum non dichiarati, scoperto dalla Guardia di Finanza un patrimonio da 350mila euro - Imperiapost",
+   "punteggio": 7.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Imperia: Bitcoin ed Ethereum non dichiarati, scoperto dalla Guardia di Finanza un patrimonio da 350mila euro - Imperiapost",
+     "url": "https://imperiapost.it/840929/imperia-bitcoin-ed-ethereum-non-dichiarati-scoperto-dalla-guardia-di-finanza-un-patrimonio-da-350mila-euro",
+     "fonte": "imperiapost.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f7b115e68d87549f",
+   "titolo": "Imperia, evasione fiscale internazionale: la Guardia di Finanza scopre oltre 350 mila euro in Bitcoin ed Ethereum non dichiarati",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Imperia, evasione fiscale internazionale: la Guardia di Finanza scopre oltre 350 mila euro in Bitcoin ed Ethereum non dichiarati",
+     "url": "https://www.sanremonews.it/2026/12/22/leggi-notizia/argomenti/cronaca/articolo/imperia-evasione-fiscale-internazionale-la-guardia-di-finanza-scopre-oltre-350-mila-euro-in-bitcoi.html",
+     "fonte": "sanremonews.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "78b2db562a6eefb5",
    "titolo": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
-   "punteggio": 7.2,
+   "punteggio": 6.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -65,7 +162,7 @@
   {
    "id": "581f8a5eca31037f",
    "titolo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "punteggio": 6.8,
+   "punteggio": 6.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -84,9 +181,123 @@
    ]
   },
   {
+   "id": "63b2a35b06e00c30",
+   "titolo": "US Tariffs Set To Test Global Markets In 2027, Morgan Stanley Flags Fresh Inflation Risks",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "US Tariffs Set To Test Global Markets In 2027, Morgan Stanley Flags Fresh Inflation Risks",
+     "url": "https://www.freepressjournal.in/business/us-tariffs-set-to-test-global-markets-in-2027-morgan-stanley-flags-fresh-inflation-risks",
+     "fonte": "freepressjournal.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a4b0cd0a92f759b9",
+   "titolo": "Avertisment BCE: populația să păstreze bani cash acasă, în contextul creșterii atacurilor cibernetice",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Avertisment BCE: populația să păstreze bani cash acasă, în contextul creșterii atacurilor cibernetice",
+     "url": "https://cursdeguvernare.ro/avertisment-bce-populatia-sa-pastreze-bani-cash-acasa-in-contextul-cresterii-atacurilor-cibernetice.html",
+     "fonte": "cursdeguvernare.ro",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b1097aba3dc4dcd2",
+   "titolo": "El BCE pide guardar efectivo en casa ante más ciberataques",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "El BCE pide guardar efectivo en casa ante más ciberataques",
+     "url": "https://www.euribor.com.es/2026/12/22/el-bce-pide-guardar-efectivo-en-casa-ante-mas-ciberataques/",
+     "fonte": "euribor.com.es",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "257504e1985ae81e",
+   "titolo": "Une responsable de la BCE conseille de garder un peu d'argent liquide chez soi, alors que les incidents cyber signalés par les banques ont doublé en 2026",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Une responsable de la BCE conseille de garder un peu d'argent liquide chez soi, alors que les incidents cyber signalés par les banques ont doublé en 2026",
+     "url": "https://www.clubic.com/actualite-645466-bce-argent-liquide-chez-soi-cyberattaques-banques.html",
+     "fonte": "clubic.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "756e15fc968632ab",
+   "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
+     "url": "https://www.metrotvnews.com/read/KdZCPW4m-arus-keluar-etf-berlanjut-bitcoin-anjlok-ke-level-usd45-009",
+     "fonte": "metrotvnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ce77c39d99369ae3",
+   "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
+     "url": "https://news.yam.md/ro/story/99921406",
+     "fonte": "news.yam.md",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f7ef8b94ea38784a",
    "titolo": "Gold holds loss as crude rally revives inflation risks",
-   "punteggio": 4.7,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -105,7 +316,7 @@
   {
    "id": "2f220eebcf76ec47",
    "titolo": "ESR | The Federal Reserve's incoherent rate hike",
-   "punteggio": 4.4,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -122,9 +333,47 @@
    ]
   },
   {
+   "id": "c04055b78265a6bd",
+   "titolo": "Gold and Silver Prices Fall Today, December 22, 2026: Check City-Wise Rates",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and Silver Prices Fall Today, December 22, 2026: Check City-Wise Rates",
+     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-fall-today-december-22-2026-check-city-wise-rates-484276",
+     "fonte": "sakshipost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cb9bd241df1f3c81",
+   "titolo": "Gold Market Outlook: इस हफ्ते सोना-चांदी में आ सकता है बड़ा उतार-चढ़ाव, अमेरिका से आने वाली 1 खबर से तय होगी कीमतों की दिशा | Gold Silver Price Outlook Us Inflation Data December 2026",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold Market Outlook: इस हफ्ते सोना-चांदी में आ सकता है बड़ा उतार-चढ़ाव, अमेरिका से आने वाली 1 खबर से तय होगी कीमतों की दिशा | Gold Silver Price Outlook Us Inflation Data December 2026",
+     "url": "https://www.patrika.com/business-news/gold-silver-price-outlook-us-inflation-data-december-2026-21269844",
+     "fonte": "patrika.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b9f3e5a20457ceac",
    "titolo": "Bank Cyberattacks Double in 2026 as ECB Flags AI, Crypto Risks",
-   "punteggio": 4.2,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -141,9 +390,47 @@
    ]
   },
   {
+   "id": "6a314c79825dd30f",
+   "titolo": "Wall Street extends rally as AI, tech stocks swing | The Arkansas Democrat-Gazette",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street extends rally as AI, tech stocks swing | The Arkansas Democrat-Gazette",
+     "url": "https://www.arkansasonline.com/news/2026/dec/22/wall-street-extends-rally-as-ai-tech-stocks-swing/",
+     "fonte": "arkansasonline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "30d61ca04bdd92bc",
+   "titolo": "Il campo largo trova l'intesa sul programma.  Schlein: \"Grande risultato politico, ora battiamo la destra\" - Notizie",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Il campo largo trova l'intesa sul programma.  Schlein: \"Grande risultato politico, ora battiamo la destra\" - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma.-schlein-grande-risultato-politico_e11ae75e-44d3-4648-b098-7846714b8904.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "295331e68bbaf097",
    "titolo": "FTSE 100 ends higher as Wall Street extends rally",
-   "punteggio": 3.4,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -169,7 +456,7 @@
   {
    "id": "2da6b678b5ab88df",
    "titolo": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases   – NaturalNews.com",
-   "punteggio": 3.4,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,9 +473,28 @@
    ]
   },
   {
+   "id": "beabd7d7fa7bd3f1",
+   "titolo": "U.S. Treasury yields: Investors look ahead to key inflation gauge",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Treasury yields: Investors look ahead to key inflation gauge",
+     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "580f0eae59f05407",
    "titolo": "Gold and silver price today, December 22: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.2,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -207,7 +513,7 @@
   {
    "id": "7fcbd671a317ee75",
    "titolo": "Dow Adds 225, Nasdaq Climbs 129, S&P 500 Gains 48",
-   "punteggio": 2.6,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -226,7 +532,7 @@
   {
    "id": "cb1e22291c534d30",
    "titolo": "India inflation broadens, raising odds of another RBI rate hike",
-   "punteggio": 2.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -245,7 +551,7 @@
   {
    "id": "a9244acd9c80b930",
    "titolo": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "punteggio": 2.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -264,7 +570,7 @@
   {
    "id": "d9f25cf0c0734220",
    "titolo": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
-   "punteggio": 2.2,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -281,9 +587,28 @@
    ]
   },
   {
+   "id": "09e3de36afc4318a",
+   "titolo": "Aprite i regali prima che lo faccia un agente AI (- 3 giorni a Natale)",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Aprite i regali prima che lo faccia un agente AI (- 3 giorni a Natale)",
+     "url": "https://www.infodata.ilsole24ore.com/2026/12/22/aprite-i-regali-prima-che-lo-faccia-un-agente-ai-3-giorni-a-natale/",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3c20a353fcfc230b",
    "titolo": "In HelloNation, Insurance Expert Kirk Goodnight Breaks Down Auto Insurance Rates",
-   "punteggio": 1.9,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -304,7 +629,7 @@
   {
    "id": "1dcb016c67bb3342",
    "titolo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "punteggio": 1.8,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -325,7 +650,7 @@
   {
    "id": "28ec92c6ac55b132",
    "titolo": "Stock Market Today: Dow rises 150 points, S&P 500 set to climb for 4th day and Nasdaq wavers",
-   "punteggio": 1.4,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -344,7 +669,7 @@
   {
    "id": "2077cacd93487cd5",
    "titolo": "Nvidia and Alphabet price actions are telling different technical stories.",
-   "punteggio": 1.4,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -363,7 +688,7 @@
   {
    "id": "9b4a7bc5593ad356",
    "titolo": "ESR | The Fed is fighting inflation with one hand and fueling it with the other",
-   "punteggio": 1.4,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -380,9 +705,37 @@
    ]
   },
   {
+   "id": "4d79358761cc65de",
+   "titolo": "Markel appoints Grant Smith as Chief Underwriting Officer - Asia Pacific",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Markel appoints Grant Smith as Chief Underwriting Officer - Asia Pacific",
+     "url": "https://www.prnewswire.com/news-releases/markel-appoints-grant-smith-as-chief-underwriting-officer--asia-pacific-302973309.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Markel appoints Grant Smith as Chief Underwriting Officer - Asia Pacific",
+     "url": "https://www.prnewswire.com/news-releases/markel-appoints-grant-smith-as-chief-underwriting-officer--asia-pacific-302973298.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "451a5187447d58b8",
    "titolo": "Galaxy Digital Ordered to Pay BitGo $100M Over Failed Merger",
-   "punteggio": 1.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -399,9 +752,37 @@
    ]
   },
   {
+   "id": "d105d8e3889d1fbf",
+   "titolo": "China's Annual Commercial Factoring Industry Report, Co-Compiled by VTeam Group Founder Typhoon Wen",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T08:50:00+00:00",
+   "link": [
+    {
+     "titolo": "China's Annual Commercial Factoring Industry Report, Co-Compiled by VTeam Group Founder Typhoon Wen",
+     "url": "https://www.prnewswire.com/news-releases/chinas-annual-commercial-factoring-industry-report-co-compiled-by-vteam-group-founder-typhoon-wen-302973495.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "China's Annual Commercial Factoring Industry Report, Co-Compiled by VTeam Group Founder Typhoon Wen",
+     "url": "https://www.prnewswire.com/news-releases/chinas-annual-commercial-factoring-industry-report-co-compiled-by-vteam-group-founder-typhoon-wen-302973489.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a8d70b62c42da0c8",
    "titolo": "Atrium Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
-   "punteggio": 1.2,
+   "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -420,9 +801,51 @@
    ]
   },
   {
+   "id": "b604ae88426faead",
+   "titolo": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass sich der ETH-Bestand auf 6,116 Millionen Token beläuft und die Gesamtbestände an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren 9,8 Milliarden US-Dollar betragen",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass sich der ETH-Bestand auf 6,116 Millionen Token beläuft und die Gesamtbestände an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren 9,8 Milliarden US-Dollar betragen",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-sich-der-eth-bestand-auf-6-116-millionen-token-belauft-und-die-gesamtbestande-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-9-8-milliarden-us-dollar-b-302973470.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c2eb77105c0cd37b",
+   "titolo": "Bizcap strengthens Polish presence with Krakow office and charity partnership",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T08:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bizcap strengthens Polish presence with Krakow office and charity partnership",
+     "url": "https://www.prnewswire.com/news-releases/bizcap-strengthens-polish-presence-with-krakow-office-and-charity-partnership-302973224.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "3e5fa46ff7421e89",
    "titolo": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
-   "punteggio": 0.9,
+   "punteggio": 0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -450,7 +873,7 @@
   {
    "id": "890bec7a4b616728",
    "titolo": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
-   "punteggio": 0.9,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -471,7 +894,7 @@
   {
    "id": "4cad528a607a3478",
    "titolo": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information",
-   "punteggio": 0.8,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -492,7 +915,7 @@
   {
    "id": "a19cf2dde86f62ed",
    "titolo": "DIAMONDROCK HOSPITALITY ANNOUNCES FOURTH QUARTER AND FULL YEAR 2026 EARNINGS RELEASE AND CONFERENCE CALL",
-   "punteggio": 0.8,
+   "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -513,7 +936,7 @@
   {
    "id": "d74f47a594949459",
    "titolo": "Elliott Management Statement on Amrize Ltd",
-   "punteggio": 0.7,
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -534,7 +957,7 @@
   {
    "id": "465ff81a7507bdb4",
    "titolo": "Tesla's Cybertruck is getting a second life as a potential collector's item with used prices up 18%",
-   "punteggio": 0.7,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -553,7 +976,7 @@
   {
    "id": "1e58dcc99b3b0835",
    "titolo": "Microsoft CEO warns AI cyberattacks risk imposing a 'permanent tax on the world' as costs mount",
-   "punteggio": 0.7,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -572,7 +995,7 @@
   {
    "id": "76391ea6d28b0afd",
    "titolo": "Bitcoin and Nvidia have both halved, but that's where the similarity ends – The Irish Times",
-   "punteggio": 0.3,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -589,9 +1012,47 @@
    ]
   },
   {
+   "id": "a53ede3f6ed48ed5",
+   "titolo": "Iran wakes up to third national shutdown in a month",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Iran wakes up to third national shutdown in a month",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ea3b0d10a1d2dc5a",
+   "titolo": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+     "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6efe8a9f37fc5ecb",
    "titolo": "The US bond market is at odds with the Federal Reserve",
-   "punteggio": 0.3,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -610,7 +1071,7 @@
   {
    "id": "d457d51340673c68",
    "titolo": "Corgi Named Y Combinator's 18th Most Valuable Private Company",
-   "punteggio": -0.0,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -631,7 +1092,7 @@
   {
    "id": "ea87eff6050ffc01",
    "titolo": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
-   "punteggio": -0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -659,7 +1120,7 @@
   {
    "id": "019cd7584a01b368",
    "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
-   "punteggio": -0.6,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -676,49 +1137,9 @@
    ]
   },
   {
-   "id": "8a2fd61e42ebe420",
-   "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T08:22:00+00:00",
-   "link": [
-    {
-     "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
-     "url": "https://www.prnewswire.com/news-releases/metalpha-eyes-encore-success-with-launch-of-flagship-fund-ii-reaffirming-bitcoin-conviction-302972648.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "7bba3a3684172f13",
-   "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
-   "punteggio": -0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
-     "url": "https://en.dailypakistan.com.pk/21-Dec-2026/gold-rates-in-pakistan-today-price-update-21-december-2026",
-     "fonte": "dailypakistan.com.pk",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "50810a679249d8d8",
    "titolo": "Bangladesh Banks Restore Online Services After Cyber Scare",
-   "punteggio": -0.8,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -737,7 +1158,7 @@
   {
    "id": "7a6452ffd12c0e50",
    "titolo": "DEFSEC Technologies Announces Issuance of Shares in Payment of Certain Debts",
-   "punteggio": -0.8,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -758,7 +1179,7 @@
   {
    "id": "cb64fc8f7c334cf2",
    "titolo": "Brookdale Senior Living Inc. Provides Notice of Cybersecurity Incident",
-   "punteggio": -0.8,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -777,20 +1198,20 @@
    ]
   },
   {
-   "id": "8d8e9e42f72b9e15",
-   "titolo": "John Hancock Closed-End Fund Preferred Income Fund Declares Monthly Distribution",
-   "punteggio": -1.1,
+   "id": "8a2fd61e42ebe420",
+   "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-21T21:10:00+00:00",
+   "ultima_ora": "2026-12-21T08:22:00+00:00",
    "link": [
     {
-     "titolo": "John Hancock Closed-End Fund Preferred Income Fund Declares Monthly Distribution",
-     "url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302973118.html",
+     "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
+     "url": "https://www.prnewswire.com/news-releases/metalpha-eyes-encore-success-with-launch-of-flagship-fund-ii-reaffirming-bitcoin-conviction-302972648.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -798,408 +1219,9 @@
    ]
   },
   {
-   "id": "661673d8d919262b",
-   "titolo": "Patelco Credit Union Launches Buy Now, Pay Later",
-   "punteggio": -1.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "Patelco Credit Union Launches Buy Now, Pay Later",
-     "url": "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "5d7a66957362bfa6",
-   "titolo": "Fannie Mae Releases November 2026 Monthly Summary",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T21:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Fannie Mae Releases November 2026 Monthly Summary",
-     "url": "https://www.prnewswire.com/news-releases/fannie-mae-releases-november-2026-monthly-summary-302972914.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0138695b6925149d",
-   "titolo": "Northern Virginia Housing Market Forecast Projects More Inventory and Modest Price Changes in 2027",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T21:03:00+00:00",
-   "link": [
-    {
-     "titolo": "Northern Virginia Housing Market Forecast Projects More Inventory and Modest Price Changes in 2027",
-     "url": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-forecast-projects-more-inventory-and-modest-price-changes-in-2027-302973131.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "20db55c454891d64",
-   "titolo": "STACY BALLARD JOINS GULF CAPITAL BANK AS DIRECTOR OF RETAIL BANKING",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "STACY BALLARD JOINS GULF CAPITAL BANK AS DIRECTOR OF RETAIL BANKING",
-     "url": "https://www.prnewswire.com/news-releases/stacy-ballard-joins-gulf-capital-bank-as-director-of-retail-banking-302973117.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "c2c32e1dcb274826",
-   "titolo": "Meet the cattle rancher whose business model is being probed for potential securities law violations",
-   "punteggio": -1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Meet the cattle rancher whose business model is being probed for potential securities law violations",
-     "url": "https://fortune.com/2026/12/21/oklahoma-cattle-rancher-securities-investigation-herd-share-business-model/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d9ff4aed42b365b5",
-   "titolo": "Sony to receive $500 million in tariff refunds but judge says it won't have to give any to customers",
-   "punteggio": -1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Sony to receive $500 million in tariff refunds but judge says it won't have to give any to customers",
-     "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c94eda1cf31e6229",
-   "titolo": "Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?",
-   "punteggio": -1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?",
-     "url": "https://fortune.com/2026/12/21/elon-musk-spacex-stock-gift-kids-trump-accounts-unclaimed-how-to-claim/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "82a7d990da721670",
-   "titolo": "Valor Capital Group and DFC Launch Growth Investment Vehicle for Critical Technologies Across Latin America",
-   "punteggio": -1.3,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T20:38:00+00:00",
-   "link": [
-    {
-     "titolo": "Valor Capital Group and DFC Launch Growth Investment Vehicle for Critical Technologies Across Latin America",
-     "url": "https://www.prnewswire.com/news-releases/valor-capital-group-and-dfc-launch-growth-investment-vehicle-for-critical-technologies-across-latin-america-302973120.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2e76f08258893580",
-   "titolo": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-   "punteggio": -1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T00:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-     "url": "https://www.bbc.com/news/articles/ckddd7d41nljo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3aaba3ac842c7502",
-   "titolo": "AI could 'blow £110bn hole' in Britain's public finances by 2036, impact study shows | AI (artificial intelligence)",
-   "punteggio": -1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T00:45:00+00:00",
-   "link": [
-    {
-     "titolo": "AI could 'blow £110bn hole' in Britain's public finances by 2036, impact study shows | AI (artificial intelligence)",
-     "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bba19731ff9d82bc",
-   "titolo": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T20:07:00+00:00",
-   "link": [
-    {
-     "titolo": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
-     "url": "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bc58e804e58a6c8e",
-   "titolo": "Real Estate Expert Andrea Peters Compares Seller Concessions and Price Reductions for Buyers",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:55:00+00:00",
-   "link": [
-    {
-     "titolo": "Real Estate Expert Andrea Peters Compares Seller Concessions and Price Reductions for Buyers",
-     "url": "https://www.prnewswire.com/news-releases/real-estate-expert-andrea-peters-compares-seller-concessions-and-price-reductions-for-buyers-302973061.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "512fb642c947e729",
-   "titolo": "Vaughn College Receives Grants to Improve Education and Safety",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Vaughn College Receives Grants to Improve Education and Safety",
-     "url": "https://www.prnewswire.com/news-releases/vaughn-college-receives-grants-to-improve-education-and-safety-302972856.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "da7fd7ae2fdd243c",
-   "titolo": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:29:00+00:00",
-   "link": [
-    {
-     "titolo": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
-     "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "46913c42b9bfc12c",
-   "titolo": "LVREP Announces 2027 Board of Directors, Welcomes New Regional Leaders",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:26:00+00:00",
-   "link": [
-    {
-     "titolo": "LVREP Announces 2027 Board of Directors, Welcomes New Regional Leaders",
-     "url": "https://www.prnewswire.com/news-releases/lvrep-announces-2027-board-of-directors-welcomes-new-regional-leaders-302973043.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "73754cafadbdf72e",
-   "titolo": "CoreNet Global India Conference Spotlights India's Shift From Emerging to Essential Corporate Real Estate Market",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:22:00+00:00",
-   "link": [
-    {
-     "titolo": "CoreNet Global India Conference Spotlights India's Shift From Emerging to Essential Corporate Real Estate Market",
-     "url": "https://www.prnewswire.com/news-releases/corenet-global-india-conference-spotlights-indias-shift-from-emerging-to-essential-corporate-real-estate-market-302972884.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bf4b909a3cd3ac3c",
-   "titolo": "HelloNation Examines Customized Retirement Planning With Financial Expert Donna Wallace",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T18:19:00+00:00",
-   "link": [
-    {
-     "titolo": "HelloNation Examines Customized Retirement Planning With Financial Expert Donna Wallace",
-     "url": "https://www.prnewswire.com/news-releases/hellonation-examines-customized-retirement-planning-with-financial-expert-donna-wallace-302917857.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "215f84b54c28a19c",
-   "titolo": "Mortgage rates today, Dec. 21, 2026",
-   "punteggio": -1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Mortgage rates today, Dec. 21, 2026",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-21-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current ARM mortgage rates report for Dec. 21, 2026",
-     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-21-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current refi mortgage rates report for Dec. 21, 2026",
-     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-21-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0ac98f9aec016103",
-   "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
-   "punteggio": -1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
-     "url": "https://fortune.com/article/home-equity-rates-12-21-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7e3fe5ac64016f42",
-   "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
-   "punteggio": -1.7,
+   "id": "7bba3a3684172f13",
+   "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1207,32 +1229,11 @@
    "ultima_ora": "2026-12-21T08:15:00+00:00",
    "link": [
     {
-     "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
-     "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
-     "fonte": "Cointelegraph",
+     "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
+     "url": "https://en.dailypakistan.com.pk/21-Dec-2026/gold-rates-in-pakistan-today-price-update-21-december-2026",
+     "fonte": "dailypakistan.com.pk",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "076c92cd70a7593c",
-   "titolo": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-   "punteggio": -1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-21T17:16:00+00:00",
-   "link": [
-    {
-     "titolo": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-     "url": "https://www.prnewswire.com/news-releases/stocks-surge-into-year-end-as-volatility-gauges-tumble-and-chipmakers-lead-302972981.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
