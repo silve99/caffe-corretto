@@ -1,12 +1,31 @@
 {
- "aggiornato": "2026-12-22T04:23:22.630434+00:00",
+ "aggiornato": "2026-12-22T07:54:30.456940+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 156,
+ "notizie_considerate": 155,
  "gruppi": [
+  {
+   "id": "47626c65cf297ab2",
+   "titolo": "British Pound to Euro Forecast: ECB March Rate Hike Bets Support EUR",
+   "punteggio": 8.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T07:30:00+00:00",
+   "link": [
+    {
+     "titolo": "British Pound to Euro Forecast: ECB March Rate Hike Bets Support EUR",
+     "url": "https://www.currencynews.co.uk/forecast/20261222-48032_british-pound-to-euro-forecast-ecb-march-rate-hike-bets-support-eur.html",
+     "fonte": "currencynews.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "6a79377e088e3e3b",
    "titolo": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "punteggio": 9.5,
+   "punteggio": 8.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -27,7 +46,7 @@
   {
    "id": "78b2db562a6eefb5",
    "titolo": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
-   "punteggio": 7.9,
+   "punteggio": 7.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -46,7 +65,7 @@
   {
    "id": "581f8a5eca31037f",
    "titolo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "punteggio": 7.5,
+   "punteggio": 6.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -67,7 +86,7 @@
   {
    "id": "f7ef8b94ea38784a",
    "titolo": "Gold holds loss as crude rally revives inflation risks",
-   "punteggio": 5.4,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -86,7 +105,7 @@
   {
    "id": "2f220eebcf76ec47",
    "titolo": "ESR | The Federal Reserve's incoherent rate hike",
-   "punteggio": 5.1,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -105,7 +124,7 @@
   {
    "id": "b9f3e5a20457ceac",
    "titolo": "Bank Cyberattacks Double in 2026 as ECB Flags AI, Crypto Risks",
-   "punteggio": 4.9,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -124,7 +143,7 @@
   {
    "id": "295331e68bbaf097",
    "titolo": "FTSE 100 ends higher as Wall Street extends rally",
-   "punteggio": 4.1,
+   "punteggio": 3.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -150,7 +169,7 @@
   {
    "id": "2da6b678b5ab88df",
    "titolo": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases   – NaturalNews.com",
-   "punteggio": 4.1,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -169,7 +188,7 @@
   {
    "id": "580f0eae59f05407",
    "titolo": "Gold and silver price today, December 22: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.9,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -182,20 +201,13 @@
      "fonte": "moneycontrol.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
-    {
-     "titolo": "Gold and silver price today, December 21: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-21-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14108104.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   },
   {
    "id": "7fcbd671a317ee75",
    "titolo": "Dow Adds 225, Nasdaq Climbs 129, S&P 500 Gains 48",
-   "punteggio": 3.3,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -212,28 +224,9 @@
    ]
   },
   {
-   "id": "66628038a5232366",
-   "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Prices Fall in Thailand as Fed Rate Hike Bets Lift the Dollar – Thailand Business News",
-     "url": "https://www.thailand-business-news.com/markets/346845-gold-prices-fall-in-thailand-as-fed-rate-hike-bets-lift-the-dollar",
-     "fonte": "thailand-business-news.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "cb1e22291c534d30",
    "titolo": "India inflation broadens, raising odds of another RBI rate hike",
-   "punteggio": 3.1,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,7 +245,7 @@
   {
    "id": "a9244acd9c80b930",
    "titolo": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "punteggio": 3.1,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -271,7 +264,7 @@
   {
    "id": "d9f25cf0c0734220",
    "titolo": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
-   "punteggio": 2.9,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -290,7 +283,7 @@
   {
    "id": "3c20a353fcfc230b",
    "titolo": "In HelloNation, Insurance Expert Kirk Goodnight Breaks Down Auto Insurance Rates",
-   "punteggio": 2.6,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -311,7 +304,7 @@
   {
    "id": "1dcb016c67bb3342",
    "titolo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "punteggio": 2.5,
+   "punteggio": 1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -332,7 +325,7 @@
   {
    "id": "28ec92c6ac55b132",
    "titolo": "Stock Market Today: Dow rises 150 points, S&P 500 set to climb for 4th day and Nasdaq wavers",
-   "punteggio": 2.1,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -351,7 +344,7 @@
   {
    "id": "2077cacd93487cd5",
    "titolo": "Nvidia and Alphabet price actions are telling different technical stories.",
-   "punteggio": 2.1,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -370,7 +363,7 @@
   {
    "id": "9b4a7bc5593ad356",
    "titolo": "ESR | The Fed is fighting inflation with one hand and fueling it with the other",
-   "punteggio": 2.1,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -389,7 +382,7 @@
   {
    "id": "451a5187447d58b8",
    "titolo": "Galaxy Digital Ordered to Pay BitGo $100M Over Failed Merger",
-   "punteggio": 1.9,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -408,7 +401,7 @@
   {
    "id": "a8d70b62c42da0c8",
    "titolo": "Atrium Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
-   "punteggio": 1.9,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -427,9 +420,58 @@
    ]
   },
   {
+   "id": "3e5fa46ff7421e89",
+   "titolo": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T07:24:00+00:00",
+   "link": [
+    {
+     "titolo": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+     "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973439.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Copenhagen Infrastructure Partners acquires 50% stake in 1.4 GW Scottish offshore wind project from SSE",
+     "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse-302973432.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "890bec7a4b616728",
+   "titolo": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T07:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Care Options for Kids Acquires Home to Stay, Expanding Home Nursing for Adults and Children",
+     "url": "https://www.prnewswire.com/news-releases/care-options-for-kids-acquires-home-to-stay-expanding-home-nursing-for-adults-and-children-302972786.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "4cad528a607a3478",
    "titolo": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information",
-   "punteggio": 1.5,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -450,7 +492,7 @@
   {
    "id": "a19cf2dde86f62ed",
    "titolo": "DIAMONDROCK HOSPITALITY ANNOUNCES FOURTH QUARTER AND FULL YEAR 2026 EARNINGS RELEASE AND CONFERENCE CALL",
-   "punteggio": 1.5,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -469,9 +511,30 @@
    ]
   },
   {
+   "id": "d74f47a594949459",
+   "titolo": "Elliott Management Statement on Amrize Ltd",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-22T06:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Elliott Management Statement on Amrize Ltd",
+     "url": "https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "465ff81a7507bdb4",
    "titolo": "Tesla's Cybertruck is getting a second life as a potential collector's item with used prices up 18%",
-   "punteggio": 1.4,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -490,7 +553,7 @@
   {
    "id": "1e58dcc99b3b0835",
    "titolo": "Microsoft CEO warns AI cyberattacks risk imposing a 'permanent tax on the world' as costs mount",
-   "punteggio": 1.4,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -507,35 +570,9 @@
    ]
   },
   {
-   "id": "f2d4f59c479331c1",
-   "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-   "punteggio": 1.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-     "url": "https://www.aol.com/articles/7-spikes-wall-streets-fear-025002000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-     "url": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "76391ea6d28b0afd",
    "titolo": "Bitcoin and Nvidia have both halved, but that's where the similarity ends – The Irish Times",
-   "punteggio": 1.0,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -554,7 +591,7 @@
   {
    "id": "6efe8a9f37fc5ecb",
    "titolo": "The US bond market is at odds with the Federal Reserve",
-   "punteggio": 1.0,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -573,7 +610,7 @@
   {
    "id": "d457d51340673c68",
    "titolo": "Corgi Named Y Combinator's 18th Most Valuable Private Company",
-   "punteggio": 0.7,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -594,7 +631,7 @@
   {
    "id": "ea87eff6050ffc01",
    "titolo": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
-   "punteggio": 0.6,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -620,28 +657,9 @@
    ]
   },
   {
-   "id": "f82e60b96e735628",
-   "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
-     "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-crude-oil-rises-gold-steadies-ahead-of-key-us-inflation-data-14107742.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "019cd7584a01b368",
    "titolo": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
-   "punteggio": 0.1,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -660,7 +678,7 @@
   {
    "id": "8a2fd61e42ebe420",
    "titolo": "Metalpha Eyes Encore Success with Launch of Flagship Fund II, Reaffirming Bitcoin Conviction",
-   "punteggio": -0.0,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -681,7 +699,7 @@
   {
    "id": "7bba3a3684172f13",
    "titolo": "Gold Rates in Pakistan Today – 21 December 2026",
-   "punteggio": -0.0,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -700,7 +718,7 @@
   {
    "id": "50810a679249d8d8",
    "titolo": "Bangladesh Banks Restore Online Services After Cyber Scare",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -719,7 +737,7 @@
   {
    "id": "7a6452ffd12c0e50",
    "titolo": "DEFSEC Technologies Announces Issuance of Shares in Payment of Certain Debts",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -740,7 +758,7 @@
   {
    "id": "cb64fc8f7c334cf2",
    "titolo": "Brookdale Senior Living Inc. Provides Notice of Cybersecurity Incident",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -761,7 +779,7 @@
   {
    "id": "8d8e9e42f72b9e15",
    "titolo": "John Hancock Closed-End Fund Preferred Income Fund Declares Monthly Distribution",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -782,7 +800,7 @@
   {
    "id": "661673d8d919262b",
    "titolo": "Patelco Credit Union Launches Buy Now, Pay Later",
-   "punteggio": -0.4,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -803,7 +821,7 @@
   {
    "id": "5d7a66957362bfa6",
    "titolo": "Fannie Mae Releases November 2026 Monthly Summary",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -824,7 +842,7 @@
   {
    "id": "0138695b6925149d",
    "titolo": "Northern Virginia Housing Market Forecast Projects More Inventory and Modest Price Changes in 2027",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -845,7 +863,7 @@
   {
    "id": "20db55c454891d64",
    "titolo": "STACY BALLARD JOINS GULF CAPITAL BANK AS DIRECTOR OF RETAIL BANKING",
-   "punteggio": -0.5,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -866,7 +884,7 @@
   {
    "id": "c2c32e1dcb274826",
    "titolo": "Meet the cattle rancher whose business model is being probed for potential securities law violations",
-   "punteggio": -0.6,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -885,7 +903,7 @@
   {
    "id": "d9ff4aed42b365b5",
    "titolo": "Sony to receive $500 million in tariff refunds but judge says it won't have to give any to customers",
-   "punteggio": -0.6,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -904,7 +922,7 @@
   {
    "id": "c94eda1cf31e6229",
    "titolo": "Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?",
-   "punteggio": -0.6,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -923,7 +941,7 @@
   {
    "id": "82a7d990da721670",
    "titolo": "Valor Capital Group and DFC Launch Growth Investment Vehicle for Critical Technologies Across Latin America",
-   "punteggio": -0.6,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -944,7 +962,7 @@
   {
    "id": "2e76f08258893580",
    "titolo": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-   "punteggio": -0.7,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -963,7 +981,7 @@
   {
    "id": "3aaba3ac842c7502",
    "titolo": "AI could 'blow £110bn hole' in Britain's public finances by 2036, impact study shows | AI (artificial intelligence)",
-   "punteggio": -0.7,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -982,7 +1000,7 @@
   {
    "id": "bba19731ff9d82bc",
    "titolo": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
-   "punteggio": -0.7,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1001,28 +1019,9 @@
    ]
   },
   {
-   "id": "a291e7a88435e41e",
-   "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-21T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Stellantis Cuts Shifts and Jobs at Mirafiori: Fiat's Fading Icon",
-     "url": "https://www.repubblica.it/en/economy/2026/12/14/news/once_upon_a_time_there_was_mirafiori_the_relaunch_is_losing_momentum_of_the_iconic_factory-425788637/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "bc58e804e58a6c8e",
    "titolo": "Real Estate Expert Andrea Peters Compares Seller Concessions and Price Reductions for Buyers",
-   "punteggio": -0.9,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1043,7 +1042,7 @@
   {
    "id": "512fb642c947e729",
    "titolo": "Vaughn College Receives Grants to Improve Education and Safety",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1064,7 +1063,7 @@
   {
    "id": "da7fd7ae2fdd243c",
    "titolo": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1085,7 +1084,7 @@
   {
    "id": "46913c42b9bfc12c",
    "titolo": "LVREP Announces 2027 Board of Directors, Welcomes New Regional Leaders",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1106,7 +1105,7 @@
   {
    "id": "73754cafadbdf72e",
    "titolo": "CoreNet Global India Conference Spotlights India's Shift From Emerging to Essential Corporate Real Estate Market",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1127,7 +1126,7 @@
   {
    "id": "bf4b909a3cd3ac3c",
    "titolo": "HelloNation Examines Customized Retirement Planning With Financial Expert Donna Wallace",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1148,7 +1147,7 @@
   {
    "id": "215f84b54c28a19c",
    "titolo": "Mortgage rates today, Dec. 21, 2026",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1181,7 +1180,7 @@
   {
    "id": "0ac98f9aec016103",
    "titolo": "Home equity loan and HELOC rates: Dec. 21, 2026",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1200,7 +1199,7 @@
   {
    "id": "7e3fe5ac64016f42",
    "titolo": "Michael Saylor Opposes Forced Bitcoin Quantum Migration",
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1219,7 +1218,7 @@
   {
    "id": "076c92cd70a7593c",
    "titolo": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-   "punteggio": -1.2,
+   "punteggio": -1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
