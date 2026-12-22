@@ -507,7 +507,8 @@
     {
       "id": "book",
       "termine": "Book di negoziazione",
-      "spiegazione": "Registro elettronico della Borsa che mostra in tempo reale le proposte di acquisto e di vendita di un titolo, con prezzi e quantità."
+      "spiegazione": "Registro elettronico della Borsa che mostra in tempo reale le proposte di acquisto e di vendita di un titolo, con prezzi e quantità.",
+      "approfondimento": "Il book, o libro degli ordini, è la lavagna della Borsa: mostra chi vuole comprare e chi vuole vendere un titolo, a quale prezzo e in che quantità. Da una parte ci sono le proposte di acquisto, dalla più alta in giù. Dall'altra quelle di vendita, dalla più bassa in su.\n\nUn esempio inventato: per un'azione il miglior acquisto è 9,98 euro per 500 pezzi, la migliore vendita è 10,02 euro per 300 pezzi. La differenza di 4 centesimi è lo spread [denaro-lettera](/glossario/denaro-lettera/). Se compri 300 azioni [al meglio](/glossario/ordine-al-meglio/) paghi 10,02 euro. Se ne compri 1.000, i primi 300 pezzi finiscono e gli altri li paghi ai prezzi successivi, più alti.\n\n**Perché ti riguarda.** Un book pieno, con tante proposte vicine tra loro, indica buona [liquidità](/glossario/liquidita/): si compra e si vende con poca differenza di prezzo. Un book quasi vuoto significa che un ordine anche piccolo può spostare il prezzo. In quei casi un [ordine limite](/glossario/ordine-limite/) fissa il prezzo massimo che accetti di pagare."
     },
     {
       "id": "denaro-lettera",
@@ -518,12 +519,14 @@
     {
       "id": "asta-di-apertura",
       "termine": "Asta di apertura",
-      "spiegazione": "Fase prima dell'inizio degli scambi in cui la Borsa raccoglie gli ordini e calcola un unico prezzo di partenza per ogni titolo."
+      "spiegazione": "Fase prima dell'inizio degli scambi in cui la Borsa raccoglie gli ordini e calcola un unico prezzo di partenza per ogni titolo.",
+      "approfondimento": "L'asta di apertura è il momento in cui la Borsa accorda gli strumenti prima del concerto. Per un certo tempo gli ordini si raccolgono ma non si eseguono. Poi il sistema calcola un solo prezzo, quello che permette di scambiare il maggior numero di titoli, e tutti gli ordini compatibili passano a quel prezzo.\n\nServe perché di notte succedono cose: conti di un'azienda, notizie dall'estero, decisioni politiche. Un esempio inventato: un'azione chiude a 10 euro, in serata arrivano utili deludenti e al mattino l'asta fissa l'apertura a 9,40 euro. Nessuno ha potuto scambiare a 9,80 in Borsa: il prezzo è saltato direttamente. A fine giornata c'è un'asta simile, quella di chiusura, da cui nasce il prezzo ufficiale di chiusura.\n\n**Da sapere.** Un [ordine al meglio](/glossario/ordine-al-meglio/) inserito la sera viene eseguito al prezzo dell'asta, qualunque sia. Anche uno [stop loss](/glossario/stop-loss/) può scattare a un prezzo molto diverso da quello indicato. Un [ordine limite](/glossario/ordine-limite/) mette invece un tetto o un minimo."
     },
     {
       "id": "ordine-al-meglio",
       "termine": "Ordine al meglio",
-      "spiegazione": "Ordine di Borsa senza limite di prezzo: viene eseguito al miglior prezzo disponibile in quel momento, qualunque sia."
+      "spiegazione": "Ordine di Borsa senza limite di prezzo: viene eseguito al miglior prezzo disponibile in quel momento, qualunque sia.",
+      "approfondimento": "Un ordine al meglio dice alla Borsa: \"eseguilo subito, al prezzo che trovi\". È come entrare al mercato e prendere le arance dal primo banco che ne ha, senza guardare il cartellino. L'esecuzione è quasi certa sui titoli molto scambiati, il prezzo no.\n\nUn esempio inventato: vuoi 1.000 azioni e nel [book](/glossario/book/) ce ne sono 400 in vendita a 5,00 euro e 600 a 5,05 euro. L'ordine al meglio le prende tutte: 2.000 euro per le prime e 3.030 per le altre, cioè 5,03 euro in media. Con un [ordine limite](/glossario/ordine-limite/) a 5,00 euro ne avresti comprate solo 400, e le altre sarebbero rimaste in attesa.\n\n**Da sapere.** La differenza conta soprattutto sui titoli poco scambiati, dove lo spread [denaro-lettera](/glossario/denaro-lettera/) è largo, e nei momenti di forte [volatilità](/glossario/volatilita/). Anche un ordine inserito a mercato chiuso passa al prezzo dell'[asta di apertura](/glossario/asta-di-apertura/), che può essere lontano dall'ultima chiusura."
     },
     {
       "id": "stop-loss",
@@ -534,7 +537,8 @@
     {
       "id": "regolamento",
       "termine": "Regolamento (Borsa)",
-      "spiegazione": "Passaggio effettivo di denaro e titoli tra compratore e venditore, che avviene alcuni giorni lavorativi dopo lo scambio."
+      "spiegazione": "Passaggio effettivo di denaro e titoli tra compratore e venditore, che avviene alcuni giorni lavorativi dopo lo scambio.",
+      "approfondimento": "Quando premi \"compra\" sull'app, l'acquisto è deciso ma non ancora concluso. Il regolamento è il momento in cui i soldi passano davvero al venditore e i titoli entrano nel tuo [conto titoli](/glossario/conto-titoli/). È come il rogito dopo il compromesso, solo molto più veloce.\n\nNelle Borse europee azioni ed [ETF](/glossario/etf/) si regolano due giorni lavorativi dopo lo scambio, la regola chiamata T+2. L'Unione europea passerà a un solo giorno, T+1, dall'11 ottobre 2027. Un esempio: se compri azioni per 1.000 euro di lunedì, con il T+2 la valuta dell'operazione è mercoledì. Se vendi di giovedì, i soldi sono regolati il lunedì dopo, perché sabato e domenica non contano.\n\n**Perché ti riguarda.** La data di regolamento decide a chi spetta un [dividendo](/glossario/dividendo/): per averlo bisogna possedere il titolo prima della data di stacco. Conta anche a fine anno per le tasse, perché [plusvalenze](/glossario/plusvalenza/) e [minusvalenze](/glossario/minusvalenza/) fatte negli ultimi giorni di dicembre possono finire nell'anno successivo."
     },
     {
       "id": "orizzonte-temporale",
@@ -551,7 +555,8 @@
     {
       "id": "estr",
       "termine": "€STR",
-      "spiegazione": "Euro short-term rate: il tasso a cui le grandi banche dell'euro si prestano soldi per un giorno. Lo pubblica ogni giorno la BCE."
+      "spiegazione": "Euro short-term rate: il tasso a cui le grandi banche dell'euro si prestano soldi per un giorno. Lo pubblica ogni giorno la BCE.",
+      "approfondimento": "L'€STR (si legge \"ester\") è il prezzo del denaro per una sola notte. Ogni giorno le banche dell'area euro prendono in prestito soldi senza garanzie e li restituiscono il giorno dopo. La BCE raccoglie i tassi di queste operazioni, ne calcola una media e la pubblica la mattina successiva, nei giorni lavorativi.\n\nDi solito si muove molto vicino al tasso sui depositi della [BCE](/glossario/bce/): quando la banca centrale alza o abbassa i [tassi](/glossario/tassi/), l'€STR la segue quasi subito. Ha sostituito il vecchio Eonia. Un esempio di pura matematica: 10.000 euro investiti per un anno a un tasso medio del 2% rendono circa 200 euro lordi, un pezzetto ogni giorno.\n\n**Perché ti riguarda.** Molti [ETF](/glossario/etf/) monetari cercano di replicare proprio l'€STR, togliendo i costi: quando la BCE taglia i tassi, il loro rendimento scende. Non va confuso con l'[Euribor](/glossario/euribor/), che riguarda prestiti da una settimana a un anno ed è il riferimento usato da quasi tutti i mutui a tasso variabile."
     },
     {
       "id": "rischio-controparte",
@@ -580,7 +585,8 @@
     {
       "id": "firma-disgiunta",
       "termine": "Firma disgiunta",
-      "spiegazione": "Su un conto cointestato, la possibilità per ciascun intestatario di fare operazioni da solo, senza la firma degli altri."
+      "spiegazione": "Su un conto cointestato, la possibilità per ciascun intestatario di fare operazioni da solo, senza la firma degli altri.",
+      "approfondimento": "La firma disgiunta è la regola che permette a ciascun intestatario di un conto o di un libretto di operare da solo. Se marito e moglie hanno un conto a firma disgiunta, uno dei due può fare un bonifico o ritirare contanti senza chiedere la firma dell'altro. Il contrario è la firma congiunta: servono tutti, ogni volta.\n\nLa scelta si fa all'apertura ed è scritta nel contratto. Un esempio: su un conto con 10.000 euro, con la firma disgiunta ognuno può prelevarli tutti. Verso la banca l'operazione è valida. Tra gli intestatari, però, le quote si presumono uguali salvo prova contraria: chi ha preso più della sua parte può doverla restituire. Per i buoni postali la clausola equivalente si chiama [pari facoltà di rimborso](/glossario/pari-facolta-di-rimborso/).\n\n**Da sapere.** Alla morte di un intestatario la quota del defunto va agli eredi, e per sbloccarla serve di solito la [dichiarazione di successione](/glossario/dichiarazione-di-successione/) o un documento che la sostituisce. Sui libretti postali i contratti attuali prevedono il blocco anche se la firma era disgiunta."
     },
     {
       "id": "dichiarazione-di-successione",
@@ -627,7 +633,8 @@
     {
       "id": "smart-contract",
       "termine": "Smart contract",
-      "spiegazione": "Programma registrato su una blockchain che si esegue da solo quando si verificano le condizioni previste, senza un intermediario."
+      "spiegazione": "Programma registrato su una blockchain che si esegue da solo quando si verificano le condizioni previste, senza un intermediario.",
+      "approfondimento": "Uno smart contract è un programma che vive su una [blockchain](/glossario/blockchain/) e fa quello che c'è scritto, senza chiedere il permesso a nessuno. L'immagine classica è il distributore automatico: inserisci la moneta giusta, esce la bibita. Non serve un barista e non si può discutere.\n\nUn esempio: depositi 150 euro in criptovaluta come garanzia e il programma ti presta 100 euro in [stablecoin](/glossario/stablecoin/). Se la garanzia scende sotto la soglia scritta nel codice, viene venduta da sola. Su questo meccanismo si basano la [DeFi](/glossario/defi/), gli [NFT](/glossario/nft/) e molti token. La rete più usata per questi programmi è Ethereum, dove ogni operazione costa una commissione chiamata [gas](/glossario/gas/).\n\n**Da sapere.** \"Automatico\" non vuol dire \"sicuro\". Se nel codice c'è un errore, un ladro può sfruttarlo e di solito non c'è un servizio clienti che annulli l'operazione. Un rischio frequente è autorizzare dal proprio [wallet](/glossario/wallet/) un contratto truffa, che poi può svuotarlo."
     },
     {
       "id": "gas",
@@ -638,7 +645,8 @@
     {
       "id": "proof-of-stake",
       "termine": "Proof of stake",
-      "spiegazione": "Metodo con cui una blockchain sceglie chi aggiunge i nuovi blocchi: i validatori bloccano monete come garanzia e le perdono in parte se imbrogliano."
+      "spiegazione": "Metodo con cui una blockchain sceglie chi aggiunge i nuovi blocchi: i validatori bloccano monete come garanzia e le perdono in parte se imbrogliano.",
+      "approfondimento": "In una [blockchain](/glossario/blockchain/) non c'è un capo che decide quali operazioni sono valide. Con il proof of stake lo decidono i validatori, che mettono sul tavolo le proprie monete come cauzione. Chi lavora bene riceve un premio, chi imbroglia perde una parte della cauzione.\n\nEthereum usa questo sistema dal settembre 2022: per gestire un validatore servono almeno 32 ether. Prima usava il [proof of work](/glossario/proof-of-work/), lo stesso di [Bitcoin](/glossario/bitcoin/), dove vince chi ha più potenza di calcolo. Secondo la fondazione che ne segue lo sviluppo, il cambio ha tagliato i consumi di energia di circa il 99,95%. Chi ha poche monete può partecipare tramite servizi che le raccolgono da molte persone: è lo [staking](/glossario/staking/).\n\n**Da sapere.** I premi sono pagati in criptovaluta, quindi il loro valore in euro sale e scende con il prezzo. Le monete possono restare vincolate per un periodo, e se le affidi a un [exchange](/glossario/exchange/) c'è anche il rischio che sia lui ad avere problemi."
     },
     {
       "id": "staking",
@@ -1463,6 +1471,18 @@
       "termine": "Gestione separata INPS",
       "spiegazione": "Cassa dell'INPS per chi non ha una cassa propria: collaboratori, professionisti senza ordine, alcuni lavoratori autonomi.",
       "approfondimento": "La Gestione separata è una cassa dell'INPS nata nel 1996 per dare una pensione a chi prima non ne aveva una: collaboratori coordinati, professionisti senza un ordine con cassa propria, amministratori, dottorandi con borsa e alcuni lavoratori occasionali sopra una certa soglia. Non va confusa con la gestione separata delle polizze vita, che è tutt'altra cosa.\n\nFunziona interamente con il sistema contributivo: i contributi versati formano il [montante contributivo](/glossario/montante-contributivo/), che alla pensione viene trasformato in assegno. Le aliquote cambiano a seconda della figura: nel 2026 il 25% per i professionisti con partita IVA e il 33% per i collaboratori, con una parte a carico del committente.\n\n**Da sapere.** Per avere un anno intero di contributi bisogna raggiungere un reddito minimo (18.808 euro nel 2026): sotto, l'anno conta solo in parte. Chi smette di lavorare può proseguire con i [contributi volontari](/glossario/contributi-volontari/)."
+    },
+    {
+      "id": "quietanza",
+      "termine": "Quietanza",
+      "spiegazione": "Dichiarazione firmata con cui chi riceve una somma conferma di essere stato pagato. Nelle successioni la firmano gli eredi.",
+      "approfondimento": "La quietanza è una ricevuta con valore legale: chi incassa firma e dichiara di aver ricevuto i soldi. Da quel momento chi ha pagato ha in mano la prova di aver fatto il suo dovere. La incontri più spesso di quanto pensi: quando saldi una rata, quando paghi l'affitto, quando ritiri una somma allo sportello.\n\nNelle eredità diventa importante perché di solito serve quella di **tutti** gli eredi. Un esempio: su un libretto ci sono 9.000 euro da dividere tra tre fratelli. Uno solo può avviare la pratica, ma per il pagamento Poste chiede la firma di tutti e tre. Chi non può andare allo sportello può incaricare qualcun altro, con le forme richieste. La quietanza arriva dopo gli altri documenti, come l'[atto notorio](/glossario/atto-notorio/) e la [dichiarazione di successione](/glossario/dichiarazione-di-successione/).\n\n**Da sapere.** Se un erede non firma, la sua parte e quella degli altri possono restare ferme a lungo. Prima di firmare controlla la cifra: la quietanza dice che quella somma l'hai ricevuta. Conserva sempre una copia, anche per i pagamenti più piccoli."
+    },
+    {
+      "id": "dichiarazione-di-credito",
+      "termine": "Dichiarazione di credito",
+      "spiegazione": "Documento con cui banca o Poste certificano agli eredi i saldi di conti, libretti e investimenti del defunto alla data della morte.",
+      "approfondimento": "Quando muore una persona, gli eredi devono sapere quanto c'era sui suoi rapporti in quel preciso giorno. La dichiarazione di credito è la fotografia ufficiale: la banca o Poste elencano conti, libretti e investimenti con il loro saldo alla data del decesso.\n\nServe soprattutto a compilare la [dichiarazione di successione](/glossario/dichiarazione-di-successione/). Un esempio: il papà aveva un conto con 12.000 euro e un libretto con 5.000. Il documento riporta entrambe le cifre, anche se nei giorni successivi è stata addebitata una bolletta. A Poste si può chiedere online o in ufficio postale, con il certificato di morte e i documenti dell'erede. Poste spiega che non la rilascia se il defunto aveva solo [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) e titoli di Stato, che sono esenti dall'[imposta di successione](/glossario/imposta-di-successione/).\n\n**Da sapere.** La richiesta vale anche come comunicazione della morte: da quel momento i rapporti del defunto vengono bloccati. Prima di inviarla è utile sapere quali addebiti, come bollette e affitto, passano da lì."
     }
   ]
 }
