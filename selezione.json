@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-23T08:40:32.129822+00:00",
+ "aggiornato": "2026-12-23T08:53:22.024652+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 236,
+ "notizie_considerate": 238,
  "gruppi": [
   {
    "id": "c5fc502adc9bf366",
@@ -95,7 +95,7 @@
   {
    "id": "1292182976a8d26f",
    "titolo": "\"Tenete contanti a portata di mano in caso di attacchi informatici alle banche\", il consiglio della Bce • Vivere San Benedetto",
-   "punteggio": 8.3,
+   "punteggio": 8.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -182,7 +182,7 @@
   {
    "id": "98fc43007e3f2a83",
    "titolo": "U.S Stock Market prediction: Will S&P 500, Nasdaq, Dow Jones lead Wall Street to major fall ahead of Christmas? All eyes on one big factor",
-   "punteggio": 4.6,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -201,7 +201,7 @@
   {
    "id": "0f46c8221a4054b4",
    "titolo": "Germany Plans Record €637 Billion in Bond Issuance as Debt-to-GDP Ratio Nears 69%   – NaturalNews.com",
-   "punteggio": 4.2,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -239,7 +239,7 @@
   {
    "id": "cdf0e5ea169755a1",
    "titolo": "Bitcoin: Rally nach Quanten-Entwarnung lässt Marke von 50.000 Dollar näher rücken",
-   "punteggio": 4.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -258,7 +258,7 @@
   {
    "id": "47626c65cf297ab2",
    "titolo": "British Pound to Euro Forecast: ECB March Rate Hike Bets Support EUR",
-   "punteggio": 4.0,
+   "punteggio": 3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -277,7 +277,7 @@
   {
    "id": "4fa1cb47c563d021",
    "titolo": "Markets live updates: Wall Street retreats on Nvidia credit downgrade",
-   "punteggio": 3.8,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -322,7 +322,7 @@
   {
    "id": "84e9aa565f5c055b",
    "titolo": "Stock Market Today: Nasdaq Slides On New AI Export Controls; Nvidia, AMD, Anthropic Sell Off",
-   "punteggio": 3.6,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -341,7 +341,7 @@
   {
    "id": "7ef6faade312f438",
    "titolo": "Interest rate hike could impact local real estate market",
-   "punteggio": 3.1,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -360,7 +360,7 @@
   {
    "id": "06ba780cf1dcfd17",
    "titolo": "Foreign Tax Credit on Earnings Not Taxed in the US Allowed to Fed",
-   "punteggio": 2.7,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -371,44 +371,6 @@
      "titolo": "Foreign Tax Credit on Earnings Not Taxed in the US Allowed to Fed",
      "url": "https://natlawreview.com/article/sixth-circuit-allows-fedex-foreign-tax-credit-earnings-not-taxed-united-states",
      "fonte": "natlawreview.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dfc503b087b9b953",
-   "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/22/apples-nasdaq-aapl-stalled-wearables-segment-bets-its-recovery-on-glasses-as-vision-pro-quietly-dies/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fc49206812f010b7",
-   "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
-   "punteggio": 2.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/22/soundhound-ai-nasdaq-soun-faces-margin-collapse-and-rising-cash-burn-despite-record-revenue-growth/",
-     "fonte": "foreignpolicyjournal.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -434,9 +396,47 @@
    ]
   },
   {
+   "id": "dfc503b087b9b953",
+   "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
+   "punteggio": 2.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T01:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/22/apples-nasdaq-aapl-stalled-wearables-segment-bets-its-recovery-on-glasses-as-vision-pro-quietly-dies/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fc49206812f010b7",
+   "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
+   "punteggio": 2.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T01:30:00+00:00",
+   "link": [
+    {
+     "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/22/soundhound-ai-nasdaq-soun-faces-margin-collapse-and-rising-cash-burn-despite-record-revenue-growth/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "76a30c232571ca5c",
    "titolo": "Imperia: Bitcoin ed Ethereum non dichiarati, scoperto dalla Guardia di Finanza un patrimonio da 350mila euro - Imperiapost",
-   "punteggio": 2.3,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -468,34 +468,6 @@
      "fonte": "sanremonews.it",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0c711887ab51ee0d",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
-   "punteggio": 1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T02:02:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-la-costituzione-dellalleanza-istituzionale-post-quantistica-post-quantum-institutional-alliance-con-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-firebl-302974118.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) kondigt de Post-Quantum Institutional Alliance aan met Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks en Kraken (by Payward) om de toekomst van Ethereum veilig te stellen",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-kondigt-de-post-quantum-institutional-alliance-aan-met-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-en-kraken-by-payward-om-de-toekomst-van-ethereum-v-302974111.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   },
@@ -538,9 +510,37 @@
    ]
   },
   {
+   "id": "0c711887ab51ee0d",
+   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
+   "punteggio": 1.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T02:02:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-la-costituzione-dellalleanza-istituzionale-post-quantistica-post-quantum-institutional-alliance-con-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-firebl-302974118.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) kondigt de Post-Quantum Institutional Alliance aan met Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks en Kraken (by Payward) om de toekomst van Ethereum veilig te stellen",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-kondigt-de-post-quantum-institutional-alliance-aan-met-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-en-kraken-by-payward-om-de-toekomst-van-ethereum-v-302974111.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "616446eb4127a5ce",
    "titolo": "Chiorazzo (Bcc), un'intesa progressista per sconfiggere il centrodestra - Notizie",
-   "punteggio": 1.7,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -675,7 +675,7 @@
   {
    "id": "edaf127b7ab314df",
    "titolo": "Halfpricesoft.com Launches ezW2 2026 With Built-In E-Filing and QuickBooks Import",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -696,7 +696,7 @@
   {
    "id": "201fb8d75b98ef42",
    "titolo": "Roundhill Announces Reverse Split of MSTW ETF",
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -734,27 +734,6 @@
    ]
   },
   {
-   "id": "ada398c7e2173f4f",
-   "titolo": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
-   "punteggio": 0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-22T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
-     "url": "https://www.prnewswire.com/news-releases/prosperity-bancshares-inc-invites-you-to-join-its-fourth-quarter-2026-earnings-conference-call-302972411.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "75b48d3b801f0aaa",
    "titolo": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
    "punteggio": 0.6,
@@ -776,8 +755,8 @@
    ]
   },
   {
-   "id": "cc29a4e4d3f5532c",
-   "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,116 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,8 miljard dollar bedraagt",
+   "id": "ada398c7e2173f4f",
+   "titolo": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
    "punteggio": 0.6,
    "verificata": true,
    "ufficiale": true,
@@ -785,11 +764,11 @@
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-23T06:28:00+00:00",
+   "ultima_ora": "2026-12-22T21:00:00+00:00",
    "link": [
     {
-     "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,116 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,8 miljard dollar bedraagt",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-116-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-9-8-miljard-dollar-bedraagt-302974210.html",
+     "titolo": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
+     "url": "https://www.prnewswire.com/news-releases/prosperity-bancshares-inc-invites-you-to-join-its-fourth-quarter-2026-earnings-conference-call-302972411.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -842,59 +821,23 @@
    ]
   },
   {
-   "id": "bf41324f56dc7a9e",
-   "titolo": "Where Could Oil Price Go Without OPEC?",
-   "punteggio": 0.6,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "cc29a4e4d3f5532c",
+   "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,116 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,8 miljard dollar bedraagt",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T15:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T06:28:00+00:00",
    "link": [
     {
-     "titolo": "Where Could Oil Price Go Without OPEC?",
-     "url": "https://www.rigzone.com/news/where_could_oil_price_go_without_opec-22-dec-2026-185372-article/",
-     "fonte": "rigzone.com",
+     "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,116 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,8 miljard dollar bedraagt",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-116-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-9-8-miljard-dollar-bedraagt-302974210.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ee419b2d6d2dd9ce",
-   "titolo": "Wall Street väntas falla – Nvidia och AMD tappar",
-   "punteggio": 0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street väntas falla – Nvidia och AMD tappar",
-     "url": "https://www.affarsvarlden.se/artikel/wall-street-vantas-falla-nvidia-och-amd-tappar",
-     "fonte": "affarsvarlden.se",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "cda649b61453991c",
-   "titolo": "MidOcean Energy, un'impresa EIG, completa l'acquisizione da JERA di un'ulteriore partecipazione nel progetto Gorgon LNG – il Giornale",
-   "punteggio": 0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "MidOcean Energy, un'impresa EIG, completa l'acquisizione da JERA di un'ulteriore partecipazione nel progetto Gorgon LNG – il Giornale",
-     "url": "https://www.ilgiornale.it/news/business-wire/midocean-energy-unimpresa-eig-completa-lacquisizione-da-jera-di-unulteriore-partecipazione-nel-progetto-gorgon-lng/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
@@ -916,6 +859,63 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "bf41324f56dc7a9e",
+   "titolo": "Where Could Oil Price Go Without OPEC?",
+   "punteggio": 0.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Where Could Oil Price Go Without OPEC?",
+     "url": "https://www.rigzone.com/news/where_could_oil_price_go_without_opec-22-dec-2026-185372-article/",
+     "fonte": "rigzone.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ee419b2d6d2dd9ce",
+   "titolo": "Wall Street väntas falla – Nvidia och AMD tappar",
+   "punteggio": 0.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street väntas falla – Nvidia och AMD tappar",
+     "url": "https://www.affarsvarlden.se/artikel/wall-street-vantas-falla-nvidia-och-amd-tappar",
+     "fonte": "affarsvarlden.se",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cda649b61453991c",
+   "titolo": "MidOcean Energy, un'impresa EIG, completa l'acquisizione da JERA di un'ulteriore partecipazione nel progetto Gorgon LNG – il Giornale",
+   "punteggio": 0.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "MidOcean Energy, un'impresa EIG, completa l'acquisizione da JERA di un'ulteriore partecipazione nel progetto Gorgon LNG – il Giornale",
+     "url": "https://www.ilgiornale.it/news/business-wire/midocean-energy-unimpresa-eig-completa-lacquisizione-da-jera-di-unulteriore-partecipazione-nel-progetto-gorgon-lng/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
@@ -979,7 +979,7 @@
   {
    "id": "a4b0cd0a92f759b9",
    "titolo": "Avertisment BCE: populația să păstreze bani cash acasă, în contextul creșterii atacurilor cibernetice",
-   "punteggio": 0.3,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -998,7 +998,7 @@
   {
    "id": "b1097aba3dc4dcd2",
    "titolo": "El BCE pide guardar efectivo en casa ante más ciberataques",
-   "punteggio": 0.3,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1034,44 +1034,6 @@
    ]
   },
   {
-   "id": "756e15fc968632ab",
-   "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
-     "url": "https://www.metrotvnews.com/read/KdZCPW4m-arus-keluar-etf-berlanjut-bitcoin-anjlok-ke-level-usd45-009",
-     "fonte": "metrotvnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ce77c39d99369ae3",
-   "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
-     "url": "https://news.yam.md/ro/story/99921406",
-     "fonte": "news.yam.md",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "006115b161859498",
    "titolo": "5.00 Percent APY CDs Make the Holiday Wish List, With Terms From 12 Months to 5 Years",
    "punteggio": 0.1,
@@ -1093,30 +1055,47 @@
    ]
   },
   {
-   "id": "2c4f1358468a4cbd",
-   "titolo": "JETRO and Coolwater Capital Announce Third Japan Fund Accelerator Cohort, Expanding to Corporate Venture Capital",
-   "punteggio": -0.0,
-   "verificata": true,
-   "ufficiale": true,
+   "id": "756e15fc968632ab",
+   "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
+   "punteggio": 0.1,
+   "verificata": false,
+   "ufficiale": false,
    "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T03:36:00+00:00",
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
    "link": [
     {
-     "titolo": "JETRO and Coolwater Capital Announce Third Japan Fund Accelerator Cohort, Expanding to Corporate Venture Capital",
-     "url": "https://www.prnewswire.com/news-releases/jetro-and-coolwater-capital-announce-third-japan-fund-accelerator-cohort-expanding-to-corporate-venture-capital-302974158.html",
-     "fonte": "PR Newswire",
+     "titolo": "Arus Keluar ETF Berlanjut, Bitcoin Anjlok ke Level USD45.009",
+     "url": "https://www.metrotvnews.com/read/KdZCPW4m-arus-keluar-etf-berlanjut-bitcoin-anjlok-ke-level-usd45-009",
+     "fonte": "metrotvnews.com",
      "solo_verifica": false,
-     "via": null
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ce77c39d99369ae3",
+   "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
+   "punteggio": 0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-22T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Bani cash pentru situații de urgență. O oficială a BCE avertizează că serviciile bancare ar putea fi întrerupte mai des",
+     "url": "https://news.yam.md/ro/story/99921406",
+     "fonte": "news.yam.md",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   },
   {
    "id": "0a6c7b0ffbe878dd",
    "titolo": "L'ADFW 2026 établit un nouveau record : 26 grandes entreprises internationales s'engagent à être présentes à l'ADGM",
-   "punteggio": 0.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1135,27 +1114,20 @@
    ]
   },
   {
-   "id": "775ee1f5c2937a80",
-   "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
-   "punteggio": -0.3,
+   "id": "2c4f1358468a4cbd",
+   "titolo": "JETRO and Coolwater Capital Announce Third Japan Fund Accelerator Cohort, Expanding to Corporate Venture Capital",
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-23T02:00:00+00:00",
+   "ultima_ora": "2026-12-23T03:36:00+00:00",
    "link": [
     {
-     "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
-     "url": "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973728.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
-     "url": "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973744.html",
+     "titolo": "JETRO and Coolwater Capital Announce Third Japan Fund Accelerator Cohort, Expanding to Corporate Venture Capital",
+     "url": "https://www.prnewswire.com/news-releases/jetro-and-coolwater-capital-announce-third-japan-fund-accelerator-cohort-expanding-to-corporate-venture-capital-302974158.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -1182,9 +1154,37 @@
    ]
   },
   {
+   "id": "775ee1f5c2937a80",
+   "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
+   "punteggio": -0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
+     "url": "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973728.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
+     "url": "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973744.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "af02c5ed3e7215f5",
    "titolo": "Ad Ancona servizio gratuito con IA per spiegare ai cittadini gli atti del Comune - Notizie",
-   "punteggio": -0.3,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,

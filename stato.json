@@ -1,5 +1,5 @@
 {
- "eseguito": "2026-12-23T08:40:32.129822+00:00",
+ "eseguito": "2026-12-23T08:53:22.024652+00:00",
  "fonti": {
   "fed": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "ansa": {
    "ok": true,
-   "voci": 58
+   "voci": 57
   },
   "sole24ore": {
    "ok": true,
@@ -34,6 +34,6 @@
    "voci": 0
   }
  },
- "nuove_notizie": 20,
+ "nuove_notizie": 2,
  "errori_mercati": []
 }
