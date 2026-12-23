@@ -1,18 +1,46 @@
 {
- "aggiornato": "2026-12-23T16:28:59.735654+00:00",
+ "aggiornato": "2026-12-23T21:29:39.615029+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 224,
+ "notizie_considerate": 188,
  "gruppi": [
   {
-   "id": "439fdbc23d724766",
+   "id": "9bd9e1f7282514b6",
    "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "punteggio": 10.0,
+   "punteggio": 16.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 3,
+   "fonti_distinte": 7,
    "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
+   "ultima_ora": "2026-12-23T21:30:00+00:00",
    "link": [
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.westernmassnews.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "westernmassnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "wtvy.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month – Inside INdiana Business",
+     "url": "https://www.insideindianabusiness.com/articles/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month",
+     "fonte": "insideindianabusiness.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.weau.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "weau.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
      "url": "https://www.newspressnow.com/news/national_news/business/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_cf20dac4-654a-5527-92b2-b0f365357186.html",
@@ -37,9 +65,28 @@
    ]
   },
   {
+   "id": "d4b94b1025dfff8b",
+   "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+   "punteggio": 9.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+     "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "90a45af3b9af77f7",
    "titolo": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal",
-   "punteggio": 9.9,
+   "punteggio": 8.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -65,7 +112,7 @@
   {
    "id": "bed0a2b4f9d16a6c",
    "titolo": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
-   "punteggio": 9.9,
+   "punteggio": 8.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -84,7 +131,7 @@
   {
    "id": "84148a1075d1c5a8",
    "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-   "punteggio": 8.0,
+   "punteggio": 7.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -110,7 +157,7 @@
   {
    "id": "c5fc502adc9bf366",
    "titolo": "Goldco Study: Gold Tops Americans' Inflation Picks, but 9 in 10 Don't Own Any",
-   "punteggio": 7.2,
+   "punteggio": 6.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 4,
@@ -150,47 +197,19 @@
    ]
   },
   {
-   "id": "a4ad515e50e72f8c",
-   "titolo": "Drops for Nvidia, other chip stocks threaten Wall Street's win streak",
-   "punteggio": 7.1,
-   "verificata": true,
+   "id": "ecb3362703f24174",
+   "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+   "punteggio": 6.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 5,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-22T15:45:00+00:00",
+   "ultima_ora": "2026-12-23T21:30:00+00:00",
    "link": [
     {
-     "titolo": "Drops for Nvidia, other chip stocks threaten Wall Street's win streak",
-     "url": "https://www.akronnewsreporter.com/2026/12/22/chipmakers-wall-street/",
-     "fonte": "akronnewsreporter.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Drops for Nvidia, other chip stocks threaten Wall Street's win streak",
-     "url": "https://www.bostonherald.com/2026/12/22/chipmakers-wall-street/",
-     "fonte": "bostonherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Drops for Nvidia, other chip stocks threaten Wall Street's win streak",
-     "url": "https://www.dailydemocrat.com/2026/12/22/chipmakers-wall-street/",
-     "fonte": "dailydemocrat.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak",
-     "url": "https://www.kob.com/ap-top-news/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
-     "fonte": "kob.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak",
-     "url": "https://www.aol.com/articles/asian-shares-mostly-fall-us-041823000.html",
-     "fonte": "aol.com",
+     "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+     "url": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?source=iedfolrf0000001",
+     "fonte": "fool.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -199,7 +218,7 @@
   {
    "id": "ab32e1aeb8eed9a8",
    "titolo": "Fed's preferred inflation gauge hits 3-year high in November",
-   "punteggio": 6.0,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -216,9 +235,28 @@
    ]
   },
   {
+   "id": "9cd6a2a91c819768",
+   "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+     "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "60fd63c1b3d73535",
    "titolo": "Inflation refuses to cool, the Fed may have to hike again in January",
-   "punteggio": 5.9,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -237,7 +275,7 @@
   {
    "id": "d3935f2dd7c89cec",
    "titolo": "Atlanta Fed Survey Finds Business Inflation Expectations Steady at 2.5%",
-   "punteggio": 5.9,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -256,7 +294,7 @@
   {
    "id": "cf5659c1a60ef945",
    "titolo": "ECB raises deposit rate to 2.75% as higher energy prices lift its inflation forecast",
-   "punteggio": 5.1,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -275,7 +313,7 @@
   {
    "id": "4177e42c0dfea2e9",
    "titolo": "Stock Market Today: Dow Jones Industrial Average, Nasdaq Jump Despite Inflation Data; Arista Rallies",
-   "punteggio": 5.0,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -292,9 +330,47 @@
    ]
   },
   {
+   "id": "4b63b696edd43ce5",
+   "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
+     "url": "https://www.aol.com/articles/forget-nvidia-welltower-stock-rents-200237000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9e1bc7476c4decf6",
+   "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy9yyylr5o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "eaaef4efaa35068f",
    "titolo": "Amazon (NASDAQ: AMZN) And X-Energy Target 5 Gigawatts Of U.S. Nuclear Power By 2039 With New Pennsylvania Deal",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -313,7 +389,7 @@
   {
    "id": "78950ca68c00b1b8",
    "titolo": "Gold and silver prices fall on December 23: Check latest rates in Delhi, Mumbai and Bengaluru",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -330,9 +406,93 @@
    ]
   },
   {
+   "id": "b6a53e279360d40c",
+   "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+   "punteggio": 2.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+     "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "65dfcc501b8e74f0",
+   "titolo": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
+   "punteggio": 2.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T19:19:00+00:00",
+   "link": [
+    {
+     "titolo": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
+     "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "bf75b668a2f8b335",
+   "titolo": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
+   "punteggio": 2.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T18:20:00+00:00",
+   "link": [
+    {
+     "titolo": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
+     "url": "https://www.prnewswire.com/news-releases/the-andrew-mcdonough-b-foundation-awards-2-25m-in-childhood-cancer-research-grants-following-record-breaking-application-cycle-302974507.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7c9ab4bd79b6eb2d",
+   "titolo": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+   "punteggio": 2.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T17:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "98fc43007e3f2a83",
    "titolo": "U.S Stock Market prediction: Will S&P 500, Nasdaq, Dow Jones lead Wall Street to major fall ahead of Christmas? All eyes on one big factor",
-   "punteggio": 3.0,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -351,7 +511,7 @@
   {
    "id": "0f46c8221a4054b4",
    "titolo": "Germany Plans Record €637 Billion in Bond Issuance as Debt-to-GDP Ratio Nears 69%   – NaturalNews.com",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -370,7 +530,7 @@
   {
    "id": "3faaccfce3fbc0f1",
    "titolo": "Banks Overtake Hedge Funds in U.S. Spot Bitcoin ETF Holdings",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -389,7 +549,7 @@
   {
    "id": "70eb0d9b6c24440c",
    "titolo": "Park Edge Advisors to Launch the Park Edge Adaptive Risk™ ETF, Closes Section 351 Exchange Window for Eligible Investors on January 6th, 2027",
-   "punteggio": 2.4,
+   "punteggio": 1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -410,7 +570,7 @@
   {
    "id": "cdf0e5ea169755a1",
    "titolo": "Bitcoin: Rally nach Quanten-Entwarnung lässt Marke von 50.000 Dollar näher rücken",
-   "punteggio": 2.4,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -429,7 +589,7 @@
   {
    "id": "4fa1cb47c563d021",
    "titolo": "Markets live updates: Wall Street retreats on Nvidia credit downgrade",
-   "punteggio": 2.2,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -455,7 +615,7 @@
   {
    "id": "7800958cbf1752e7",
    "titolo": "Canada, New Zealand, Britain and now the ECB are warning people to prepare for AI-powered cyberattacks that could cripple banking and digital payment systems.",
-   "punteggio": 2.1,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -472,28 +632,114 @@
    ]
   },
   {
-   "id": "84e9aa565f5c055b",
-   "titolo": "Stock Market Today: Nasdaq Slides On New AI Export Controls; Nvidia, AMD, Anthropic Sell Off",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "bf17b96bdad69206",
+   "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T15:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T21:19:00+00:00",
    "link": [
     {
-     "titolo": "Stock Market Today: Nasdaq Slides On New AI Export Controls; Nvidia, AMD, Anthropic Sell Off",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ai-chip-export-controls-nvidia-amd-anthropic/",
-     "fonte": "investors.com",
+     "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
+     "url": "https://www.prnewswire.com/news-releases/bit-digital-clarifies-registration-of-its-whitefiber-shares-302974453.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b40f92abe7e0b77d",
+   "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T21:08:00+00:00",
+   "link": [
+    {
+     "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
+     "url": "https://www.prnewswire.com/news-releases/tradition-or-procrastination-49-of-consumers-plan-on-christmas-eve-shopping-achieve-survey-finds-302974564.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d84366a0191f5330",
+   "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
+   "punteggio": 0.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T19:56:00+00:00",
+   "link": [
+    {
+     "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-souligne-les-progres-rapides-dopenai-en-matiere-dia-son-adoption-croissante-partout-dans-le-monde-et-ses-investissements-prevus-en-rd-de-212-milliards-de-dollars-302974546.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "8df13b042ce594ee",
+   "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T19:35:00+00:00",
+   "link": [
+    {
+     "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
+     "url": "https://www.prnewswire.com/news-releases/spreading-holiday-cheer-buckeye-risk-services-expands-toy-donations-to-three-childrens-hospitals-302974538.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "1bbc4916226cc222",
+   "titolo": "Eightco Holdings hebt die rasanten Fortschritte von OpenAI im Bereich der KI, die weltweit zunehmende Verbreitung sowie die prognostizierten Forschungs- und Entwicklungsinvestitionen in Höhe von 212 Milliarden US-Dollar hervor",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T18:46:00+00:00",
+   "link": [
+    {
+     "titolo": "Eightco Holdings hebt die rasanten Fortschritte von OpenAI im Bereich der KI, die weltweit zunehmende Verbreitung sowie die prognostizierten Forschungs- und Entwicklungsinvestitionen in Höhe von 212 Milliarden US-Dollar hervor",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-hebt-die-rasanten-fortschritte-von-openai-im-bereich-der-ki-die-weltweit-zunehmende-verbreitung-sowie-die-prognostizierten-forschungs--und-entwicklungsinvestitionen-in-hohe-von-212-milliarden-us-dollar-hervor-302974517.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "7ef6faade312f438",
    "titolo": "Interest rate hike could impact local real estate market",
-   "punteggio": 1.5,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -510,9 +756,72 @@
    ]
   },
   {
+   "id": "e895bb4ca4b02fb2",
+   "titolo": "FMI Announces Appointment of Scott Winstead as CEO and Tyler Paré as President of FMI Consulting",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T17:08:00+00:00",
+   "link": [
+    {
+     "titolo": "FMI Announces Appointment of Scott Winstead as CEO and Tyler Paré as President of FMI Consulting",
+     "url": "https://www.prnewswire.com/news-releases/fmi-announces-appointment-of-scott-winstead-as-ceo-and-tyler-pare-as-president-of-fmi-consulting-302974480.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "00dbec05bd072a7a",
+   "titolo": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T16:58:00+00:00",
+   "link": [
+    {
+     "titolo": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
+     "url": "https://www.prnewswire.com/news-releases/pew-welcomes-short-term-funding-to-fix-us-national-parks-and-public-lands-but-says-more-is-needed-302974472.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "2cf0817b1d81f49e",
+   "titolo": "SHAWNE MERRIMAN SEEKS AT LEAST $10 MILLION IN COUNTERCLAIMS AGAINST ZACK ELLISON, A.R.I. SECURED GROWTH CREDIT FUND AND A.R.I. AGENT, ALLEGING \"LOAN-TO-OWN\" TAKEOVER AND BREACH OF FIDUCIARY DUTY",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T16:47:00+00:00",
+   "link": [
+    {
+     "titolo": "SHAWNE MERRIMAN SEEKS AT LEAST $10 MILLION IN COUNTERCLAIMS AGAINST ZACK ELLISON, A.R.I. SECURED GROWTH CREDIT FUND AND A.R.I. AGENT, ALLEGING \"LOAN-TO-OWN\" TAKEOVER AND BREACH OF FIDUCIARY DUTY",
+     "url": "https://www.prnewswire.com/news-releases/shawne-merriman-seeks-at-least-10-million-in-counterclaims-against-zack-ellison-ari-secured-growth-credit-fund-and-ari-agent-alleging-loan-to-own-takeover-and-breach-of-fiduciary-duty-302974466.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "06ba780cf1dcfd17",
    "titolo": "Foreign Tax Credit on Earnings Not Taxed in the US Allowed to Fed",
-   "punteggio": 1.1,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -529,28 +838,68 @@
    ]
   },
   {
-   "id": "64479f3bdb9295f3",
-   "titolo": "Bitcoin heads for worst quarter since 2022 amid quantum computing and Fed fears",
-   "punteggio": 1.1,
+   "id": "34a74f2aaa20ea7d",
+   "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-22T15:45:00+00:00",
+   "ultima_ora": "2026-12-23T21:15:00+00:00",
    "link": [
     {
-     "titolo": "Bitcoin heads for worst quarter since 2022 amid quantum computing and Fed fears",
-     "url": "https://www.bankingnews.gr/kriptonomismata/articles/918710/bitcoin-heads-for-worst-quarter-since-2022-amid-quantum-computing-and-fed-fears",
-     "fonte": "bankingnews.gr",
+     "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
+   "id": "a3840c896c69cd0d",
+   "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+     "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3dfe6fdaf5dc9cd8",
+   "titolo": "Eightco Holdings destaca los rápidos avances de OpenAI en IA",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T16:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Eightco Holdings destaca los rápidos avances de OpenAI en IA",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-destaca-los-rapidos-avances-de-openai-en-ia-302974456.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a8ecdb66a8cdd453",
    "titolo": "TradeZero Launches 23/5 Trading, Expanding Access to U.S. Equity Markets",
-   "punteggio": 1.0,
+   "punteggio": -0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -571,7 +920,7 @@
   {
    "id": "dfc503b087b9b953",
    "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
-   "punteggio": 1.0,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -590,7 +939,7 @@
   {
    "id": "fc49206812f010b7",
    "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
-   "punteggio": 1.0,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -609,7 +958,7 @@
   {
    "id": "d8671d2b484b6767",
    "titolo": "DeepLumen Demonstrates Secured Agentic Commerce in Hong Kong Retail Enabled by Visa Intelligent Commerce: The B2A Economy in Action",
-   "punteggio": 0.9,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -628,30 +977,9 @@
    ]
   },
   {
-   "id": "4d18c8c8cf0a161f",
-   "titolo": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T15:28:00+00:00",
-   "link": [
-    {
-     "titolo": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
-     "url": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "3387c80530f21ef5",
    "titolo": "Stonesthro to Run Telcoin Network Validators on Cornerstone Tower Sites in the UK",
-   "punteggio": 0.8,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -670,9 +998,30 @@
    ]
   },
   {
+   "id": "4d18c8c8cf0a161f",
+   "titolo": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T15:28:00+00:00",
+   "link": [
+    {
+     "titolo": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
+     "url": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "57ea9a3e368f370a",
    "titolo": "From research to practice: How W. P. Carey scholarship reaches decision-makers",
-   "punteggio": 0.8,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -693,7 +1042,7 @@
   {
    "id": "794ad63697a07c08",
    "titolo": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
-   "punteggio": 0.7,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -714,7 +1063,7 @@
   {
    "id": "0406c706ebbaeb2a",
    "titolo": "ZIEGLER CLOSES $152,520,000 FINANCING FOR FOREFRONT LIVING",
-   "punteggio": 0.7,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -735,7 +1084,7 @@
   {
    "id": "5d73dd8896cedd81",
    "titolo": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
-   "punteggio": 0.7,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -756,7 +1105,7 @@
   {
    "id": "d96a563025520b2a",
    "titolo": "H.I.G. Capital Completes the Sale of CORE Linen Services",
-   "punteggio": 0.6,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -777,7 +1126,7 @@
   {
    "id": "6510d49bf9ff4194",
    "titolo": "Michael Ma Envisions New U.S.-China Business Platform to Connect Entrepreneurs and Industry Leaders",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -798,7 +1147,7 @@
   {
    "id": "97482dde503e42ae",
    "titolo": "For the Third Time: Bank Hapoalim Distributes Its Own Shares to Hundreds of Thousands of Customers",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -819,7 +1168,7 @@
   {
    "id": "1ea9a7bbfb9270f4",
    "titolo": "Insurance Expert Peggy Schneider Outlines How Wind & Hail Deductibles Affect Home Insurance Claims in HelloNation",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -840,7 +1189,7 @@
   {
    "id": "ede795b3642448d8",
    "titolo": "In HelloNation, Estate Planning Attorney Aaron Miller Outlines the Probate Process",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -861,7 +1210,7 @@
   {
    "id": "243eac8d3c226011",
    "titolo": "NYSE Celebrates Recent Launch of 23/5 Trading on NYSE Arca: NYSE Content Update",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -882,7 +1231,7 @@
   {
    "id": "3bf34c13887fa150",
    "titolo": "In HelloNation, Real Estate Expert Kitty Mortimer Details Real Estate Investment Potential in the Big Horn Basin",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -903,7 +1252,7 @@
   {
    "id": "dc51df4abb3ba373",
    "titolo": "In HelloNation, Insurance Expert Chris Semans Shares Life Insurance Planning Strategies",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -924,7 +1273,7 @@
   {
    "id": "1c40bf719f91db6f",
    "titolo": "Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders",
-   "punteggio": 0.5,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -936,350 +1285,6 @@
     {
      "titolo": "Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders",
      "url": "https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "31b6bc8e629f44c7",
-   "titolo": "Eightco Holdings Highlights OpenAI's Rapid AI Advancements, Growing Global Adoption and Projected $212 Billion R&D Investment",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Eightco Holdings Highlights OpenAI's Rapid AI Advancements, Growing Global Adoption and Projected $212 Billion R&D Investment",
-     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-highlights-openais-rapid-ai-advancements-growing-global-adoption-and-projected-212-billion-rd-investment-302974151.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a8739d5a726cbe2e",
-   "titolo": "RapidAPI, the API Marketplace, Becomes an Independent Company",
-   "punteggio": 0.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T13:30:00+00:00",
-   "link": [
-    {
-     "titolo": "RapidAPI, the API Marketplace, Becomes an Independent Company",
-     "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "687e046734fd47b9",
-   "titolo": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-     "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "17f34c061d0dc3fa",
-   "titolo": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
-     "url": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "0c711887ab51ee0d",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T02:02:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia la costituzione dell'Alleanza istituzionale post-quantistica (Post-Quantum Institutional Alliance) con Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks e Kraken (by Payward) per garantire la sicurezza futura di Ethereum",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-la-costituzione-dellalleanza-istituzionale-post-quantistica-post-quantum-institutional-alliance-con-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-firebl-302974118.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) kondigt de Post-Quantum Institutional Alliance aan met Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks en Kraken (by Payward) om de toekomst van Ethereum veilig te stellen",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-kondigt-de-post-quantum-institutional-alliance-aan-met-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-en-kraken-by-payward-om-de-toekomst-van-ethereum-v-302974111.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "616446eb4127a5ce",
-   "titolo": "Chiorazzo (Bcc), un'intesa progressista per sconfiggere il centrodestra - Notizie",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Chiorazzo (Bcc), un'intesa progressista per sconfiggere il centrodestra - Notizie",
-     "url": "https://www.ansa.it/basilicata/notizie/2026/12/22/chiorazzo-bcc-unintesa-progressista-per-sconfiggere-il-centrodestra_ccc614b9-1e43-4acd-93fa-41cdf5213226.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d7c4d019de4aa5d7",
-   "titolo": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati - Notizie",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati - Notizie",
-     "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "104fd68ef78b6bf9",
-   "titolo": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi - Notizie",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi - Notizie",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "042c6bc1b5b7d4bd",
-   "titolo": "Protocollo d'intesa tra Vaticano e Poste italiane per la filatelia e la numismatica - Notizie",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Protocollo d'intesa tra Vaticano e Poste italiane per la filatelia e la numismatica - Notizie",
-     "url": "https://www.ansa.it/lazio/notizie/2026/12/22/protocollo-dintesa-tra-vaticano-e-poste-italiane-per-la-filatelia-e-la-numismatica_0f73e27e-11a1-4db8-bc24-edd0a5b02c92.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e3980e6b6c0d8e24",
-   "titolo": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "19b9642d42948fbc",
-   "titolo": "UAE 'Spy Sheikh' exits Trump crypto venture as Democrats plan probe",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "UAE 'Spy Sheikh' exits Trump crypto venture as Democrats plan probe",
-     "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "212da3287a517605",
-   "titolo": "Ether ETF Inflows Contrast With $101 Million Bitcoin Fund Withdrawal",
-   "punteggio": -0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Ether ETF Inflows Contrast With $101 Million Bitcoin Fund Withdrawal",
-     "url": "https://econotimes.com/Ether-ETF-Inflows-Contrast-With-101-Million-Bitcoin-Fund-Withdrawal-1788852",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "430e4688408c7690",
-   "titolo": "Bitmine Immersion Technologies (BMNR) annonce la Post-Quantum Institutional Alliance avec Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks et Kraken (de Payward) pour sécuriser l'avenir d'Ethereum",
-   "punteggio": -0.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-22T22:54:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitmine Immersion Technologies (BMNR) annonce la Post-Quantum Institutional Alliance avec Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks et Kraken (de Payward) pour sécuriser l'avenir d'Ethereum",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-la-post-quantum-institutional-alliance-avec-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-et-kraken-de-payward-pour-securiser-lavenir-dethere-302974021.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "edaf127b7ab314df",
-   "titolo": "Halfpricesoft.com Launches ezW2 2026 With Built-In E-Filing and QuickBooks Import",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Halfpricesoft.com Launches ezW2 2026 With Built-In E-Filing and QuickBooks Import",
-     "url": "https://www.prnewswire.com/news-releases/halfpricesoftcom-launches-ezw2-2026-with-built-in-e-filing-and-quickbooks-import-302971208.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "201fb8d75b98ef42",
-   "titolo": "Roundhill Announces Reverse Split of MSTW ETF",
-   "punteggio": -0.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-22T21:56:00+00:00",
-   "link": [
-    {
-     "titolo": "Roundhill Announces Reverse Split of MSTW ETF",
-     "url": "https://www.prnewswire.com/news-releases/roundhill-announces-reverse-split-of-mstw-etf-302973976.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9a89c7a89e697e0d",
-   "titolo": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-22T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-     "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "75b48d3b801f0aaa",
-   "titolo": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
-   "punteggio": -0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T06:53:00+00:00",
-   "link": [
-    {
-     "titolo": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
-     "url": "https://www.prnewswire.com/news-releases/biyapay-launches-coin-margined-flexible-savings-offering-a-new-option-for-digital-asset-growth-302974218.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
