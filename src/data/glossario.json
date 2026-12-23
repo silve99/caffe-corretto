@@ -657,7 +657,8 @@
     {
       "id": "defi",
       "termine": "DeFi",
-      "spiegazione": "Finanza decentralizzata: prestiti, scambi e depositi gestiti da smart contract su una blockchain invece che da banche o intermediari."
+      "spiegazione": "Finanza decentralizzata: prestiti, scambi e depositi gestiti da smart contract su una blockchain invece che da banche o intermediari.",
+      "approfondimento": "Immagina uno sportello bancario senza impiegati, aperto giorno e notte, dove le regole sono scritte in un programma. La DeFi, o finanza decentralizzata, prova a fare questo: prestiti, scambi e depositi gestiti da [smart contract](/glossario/smart-contract/), programmi che girano su una [blockchain](/glossario/blockchain/).\n\nUn esempio: vuoi 1.000 euro in [stablecoin](/glossario/stablecoin/) senza vendere i tuoi ether. Depositi ether per 2.000 euro come garanzia e il programma ti presta la somma, senza chiederti la busta paga. Se però il prezzo dell'ether scende sotto una certa soglia, la garanzia viene venduta in automatico per coprire il prestito. Nessuno ti telefona per avvisarti. Ogni operazione costa inoltre una commissione di rete, il [gas](/glossario/gas/).\n\n**Da sapere.** Mancano molte protezioni a cui sei abituato: nessun fondo di garanzia dei depositi e spesso nessuno a cui fare reclamo. Un errore nel codice o un attacco informatico possono svuotare un servizio in pochi minuti. I rendimenti molto alti sono il segnale di rischi altrettanto alti. Chi usa la DeFi custodisce da sé il proprio [wallet](/glossario/wallet/): se perde le chiavi, perde tutto."
     },
     {
       "id": "nft",
@@ -709,22 +710,26 @@
     {
       "id": "ciclo-economico",
       "termine": "Ciclo economico",
-      "spiegazione": "Alternarsi nel tempo di fasi di crescita (espansione) e di calo (recessione) dell'attività economica."
+      "spiegazione": "Alternarsi nel tempo di fasi di crescita (espansione) e di calo (recessione) dell'attività economica.",
+      "approfondimento": "L'economia respira: inspira quando aziende e famiglie spendono, espira quando tirano il freno. Il ciclo economico è questa alternanza di fasi, che non hanno mai la stessa durata: espansione, picco, [recessione](/glossario/recessione/) e ripresa.\n\nPer seguirlo si guarda soprattutto al [PIL](/glossario/pil/), insieme a occupazione, produzione e consumi. Un esempio concreto: in espansione una pizzeria assume due camerieri e compra un forno nuovo da 8.000 euro. Se poi i clienti calano, rinvia gli acquisti e taglia i turni. Anche il fornitore del forno vende meno, e il rallentamento si allarga. Le banche centrali provano a smorzare le oscillazioni: di solito alzano i [tassi](/glossario/tassi/) quando l'economia e i prezzi corrono troppo e li abbassano quando si fermano.\n\n**Perché ti riguarda.** Il ciclo tocca il lavoro, il mutuo e i risparmi. La Borsa tende a muoversi in anticipo rispetto ai dati ufficiali, che escono con mesi di ritardo: per questo a volte sale mentre i giornali parlano ancora di crisi. Indovinare il momento esatto della svolta è difficile anche per gli esperti."
     },
     {
       "id": "pmi",
       "termine": "PMI (indice dei direttori acquisti)",
-      "spiegazione": "Sondaggio mensile tra i responsabili acquisti delle aziende. Sopra 50 indica attività in crescita, sotto 50 attività in calo."
+      "spiegazione": "Sondaggio mensile tra i responsabili acquisti delle aziende. Sopra 50 indica attività in crescita, sotto 50 attività in calo.",
+      "approfondimento": "Se vuoi sapere come va un ristorante, chiedi a chi fa la spesa per la cucina: ordina di più quando aspetta clienti. Il PMI usa la stessa idea. Ogni mese un sondaggio chiede ai responsabili degli acquisti delle aziende se ordini, produzione, occupazione e scorte sono saliti, scesi o rimasti uguali.\n\nLe risposte diventano un numero tra 0 e 100. La soglia è 50: sopra, l'attività cresce rispetto al mese prima; sotto, si riduce. Un esempio: un PMI che passa da 48 a 49 segnala ancora un calo, ma meno marcato. Esistono versioni per l'industria e per i servizi. Il vantaggio è la velocità: esce molto prima del [PIL](/glossario/pil/), che arriva con settimane di ritardo.\n\n**Da sapere.** È un sondaggio, quindi misura quanto è diffuso un miglioramento, non quanto è grande. Un solo mese dice poco, conta la direzione. I mercati però reagiscono subito se il dato è lontano dalle attese, perché può cambiare le idee sulle prossime mosse della [BCE](/glossario/bce/) o della [Fed](/glossario/fed/) sui [tassi](/glossario/tassi/)."
     },
     {
       "id": "curva-dei-rendimenti",
       "termine": "Curva dei rendimenti",
-      "spiegazione": "Grafico dei rendimenti dei titoli di Stato per scadenza. Di solito sale con la durata; quando si inverte, i tassi brevi superano quelli lunghi."
+      "spiegazione": "Grafico dei rendimenti dei titoli di Stato per scadenza. Di solito sale con la durata; quando si inverte, i tassi brevi superano quelli lunghi.",
+      "approfondimento": "Prendi i titoli di Stato di un Paese, dai pochi mesi ai trent'anni, e segna su un foglio quanto rende ciascuno. Unendo i puntini ottieni la curva dei rendimenti. Di solito sale: chi presta denaro per più tempo vuole un premio in più, perché corre più rischi.\n\nUn esempio con numeri inventati: un titolo a 2 anni rende il 2%, uno a 10 anni il 3,5%. La curva è inclinata di 1,5 punti, cioè 150 [punti base](/glossario/punti-base/). Se il 2 anni rende il 4% e il 10 anni il 3%, la curva è \"invertita\". Significa che il mercato si aspetta [tassi](/glossario/tassi/) più bassi in futuro, spesso perché teme un rallentamento. Negli Stati Uniti l'inversione ha preceduto molte [recessioni](/glossario/recessione/), ma non è un orologio: non dice quando e non è infallibile.\n\n**Perché ti riguarda.** La forma della curva influenza i tassi dei mutui e dei [conti deposito](/glossario/conto-deposito/) e quanto vieni pagato in più per bloccare i soldi a lungo. Ricorda che i titoli lunghi hanno anche una [duration](/glossario/duration/) maggiore: se i tassi salgono, il loro prezzo scende di più."
     },
     {
       "id": "stagflazione",
       "termine": "Stagflazione",
-      "spiegazione": "Situazione in cui l'economia ristagna o cala mentre i prezzi continuano a salire: unisce stagnazione e inflazione."
+      "spiegazione": "Situazione in cui l'economia ristagna o cala mentre i prezzi continuano a salire: unisce stagnazione e inflazione.",
+      "approfondimento": "È la combinazione che nessuno vorrebbe al bar: il caffè costa di più e i clienti sono di meno. Stagflazione unisce due parole, stagnazione e [inflazione](/glossario/inflazione/): l'economia è ferma o in calo, il lavoro scarseggia, eppure i prezzi continuano a salire.\n\nIl caso più famoso è quello degli anni Settanta, quando il forte rincaro del petrolio fece salire i costi ovunque mentre le economie rallentavano. Un esempio in euro: una famiglia spende 2.000 euro al mese. Con prezzi in aumento dell'8% ne servono 2.160 per le stesse cose, proprio mentre gli stipendi restano fermi. Per le banche centrali è un rompicapo: alzare i [tassi](/glossario/tassi/) frena i prezzi ma indebolisce l'economia, abbassarli fa il contrario.\n\n**Perché ti riguarda.** In questa fase azioni e obbligazioni possono soffrire insieme, perché calano gli utili delle aziende e salgono i rendimenti richiesti. Anche il denaro fermo sul conto perde potere d'acquisto. Non va confusa con la [recessione](/glossario/recessione/), in cui di solito l'inflazione rallenta, né con la [deflazione](/glossario/deflazione/), quando i prezzi scendono."
     },
     {
       "id": "value-investing",
@@ -792,7 +797,8 @@
     {
       "id": "fondo-indicizzato",
       "termine": "Fondo indicizzato",
-      "spiegazione": "Fondo che non sceglie i titoli ma copia un indice di Borsa, come l'S&P 500. Per questo costa poco. Gli ETF sono la versione quotata."
+      "spiegazione": "Fondo che non sceglie i titoli ma copia un indice di Borsa, come l'S&P 500. Per questo costa poco. Gli ETF sono la versione quotata.",
+      "approfondimento": "Invece di scegliere i piatti uno per uno, ordini il menù fisso: un po' di tutto, nelle proporzioni già decise. Un fondo indicizzato fa così. Non cerca i titoli vincenti, copia un [indice](/glossario/indice/) come l'[S&P 500](/glossario/s-p-500/) o l'[MSCI World](/glossario/msci-world/), comprando le stesse aziende con gli stessi pesi.\n\nIl punto forte è il costo. Un esempio di pura matematica: su 10.000 euro, un [TER](/glossario/ter/) dello 0,2% pesa circa 20 euro l'anno, uno del 2% circa 200. La differenza si ripete ogni anno e, sommata nel tempo, diventa importante. In cambio rinunci all'idea di battere il mercato: il risultato sarà quello dell'indice, meno le spese. Se l'indice perde il 20%, perde circa il 20% anche il fondo.\n\n**Da sapere.** Un [ETF](/glossario/etf/) è quasi sempre un fondo indicizzato che si compra e si vende in Borsa durante la giornata. Ne esistono anche di non quotati, che si sottoscrivono al [valore della quota](/glossario/valore-della-quota/) di fine giornata. \"Indicizzato\" non vuol dire prudente: il rischio dipende da cosa c'è dentro l'indice."
     },
     {
       "id": "hedge-fund",
@@ -802,7 +808,8 @@
     {
       "id": "capitalizzazione-interessi",
       "termine": "Capitalizzazione degli interessi",
-      "spiegazione": "Il momento in cui gli interessi maturati vengono aggiunti al capitale: da lì in poi producono anche loro interessi."
+      "spiegazione": "Il momento in cui gli interessi maturati vengono aggiunti al capitale: da lì in poi producono anche loro interessi.",
+      "approfondimento": "Immagina di mettere le monete del resto nel salvadanaio: finché le tieni in tasca non fanno nulla, quando entrano diventano parte del gruzzolo. La capitalizzazione è quel momento: gli interessi maturati entrano nel capitale e da lì in poi producono altri interessi. È il motore dell'[interesse composto](/glossario/interesse-composto/).\n\nConta quanto spesso avviene. Un esempio di pura matematica: 10.000 euro al 4% lordo l'anno. Se gli interessi si aggiungono una volta l'anno, dopo dodici mesi hai 10.400 euro. Se si aggiungono ogni tre mesi, hai circa 10.406 euro. La differenza è piccola in un anno, più visibile in venti. Quando invece gli interessi ti vengono pagati, come la [cedola](/glossario/cedola/) di un [BTP](/glossario/btp/), non si capitalizzano: per ottenere lo stesso effetto devi reinvestirli tu.\n\n**Da sapere.** Il meccanismo lavora anche al contrario, sui debiti: per questo la legge italiana limita gli interessi calcolati su altri interessi da parte delle banche. Nei prodotti di risparmio cerca nel foglio informativo la frequenza di capitalizzazione e se avviene al lordo o al netto delle tasse."
     },
     {
       "id": "giacenza-media",
@@ -824,7 +831,8 @@
     {
       "id": "indicizzazione",
       "termine": "Indicizzazione",
-      "spiegazione": "Meccanismo che lega un pagamento a un indice, per esempio ai prezzi al consumo: se l'indice sale, sale anche l'importo pagato."
+      "spiegazione": "Meccanismo che lega un pagamento a un indice, per esempio ai prezzi al consumo: se l'indice sale, sale anche l'importo pagato.",
+      "approfondimento": "Indicizzare vuol dire agganciare una cifra a un termometro. Quando il termometro sale, sale anche la cifra; quando scende, spesso scende anche lei, a meno che il contratto non fissi un minimo. Il termometro può essere l'[inflazione](/glossario/inflazione/), un tasso come l'[Euribor](/glossario/euribor/) o un [indice](/glossario/indice/) di Borsa.\n\nUn esempio di pura matematica: hai un titolo da 1.000 euro legato ai prezzi. Se in un anno i prezzi salgono del 2%, il capitale di riferimento diventa 1.020 euro e gli interessi si calcolano su quella cifra. In Italia molti pagamenti seguono il [FOI](/glossario/foi/), l'indice Istat dei prezzi per le famiglie di operai e impiegati. Il mutuo a tasso variabile è invece indicizzato all'Euribor: se il tasso sale, la rata cresce.\n\n**Perché ti riguarda.** L'indicizzazione può proteggerti o esporti, dipende da che parte stai. Se ricevi un pagamento legato ai prezzi, difendi il potere d'acquisto. Se paghi una rata variabile, il rischio è tuo. In un contratto controlla sempre tre cose: quale indice si usa, ogni quanto si aggiorna e se esiste un tetto o un minimo."
     },
     {
       "id": "rendimento-reale",
@@ -1483,6 +1491,36 @@
       "termine": "Dichiarazione di credito",
       "spiegazione": "Documento con cui banca o Poste certificano agli eredi i saldi di conti, libretti e investimenti del defunto alla data della morte.",
       "approfondimento": "Quando muore una persona, gli eredi devono sapere quanto c'era sui suoi rapporti in quel preciso giorno. La dichiarazione di credito è la fotografia ufficiale: la banca o Poste elencano conti, libretti e investimenti con il loro saldo alla data del decesso.\n\nServe soprattutto a compilare la [dichiarazione di successione](/glossario/dichiarazione-di-successione/). Un esempio: il papà aveva un conto con 12.000 euro e un libretto con 5.000. Il documento riporta entrambe le cifre, anche se nei giorni successivi è stata addebitata una bolletta. A Poste si può chiedere online o in ufficio postale, con il certificato di morte e i documenti dell'erede. Poste spiega che non la rilascia se il defunto aveva solo [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) e titoli di Stato, che sono esenti dall'[imposta di successione](/glossario/imposta-di-successione/).\n\n**Da sapere.** La richiesta vale anche come comunicazione della morte: da quel momento i rapporti del defunto vengono bloccati. Prima di inviarla è utile sapere quali addebiti, come bollette e affitto, passano da lì."
+    },
+    {
+      "id": "montante",
+      "termine": "Montante",
+      "spiegazione": "La somma del capitale versato e degli interessi maturati fino a un certo momento. È quanto vale in tutto il tuo investimento.",
+      "approfondimento": "Il montante è la pallina di neve quando la fermi a metà discesa: dentro c'è la neve con cui sei partito, cioè il capitale, e tutta quella raccolta lungo la strada, cioè gli interessi.\n\nUn esempio di pura matematica: versi 1.000 euro al 3% l'anno. Dopo un anno il montante è 1.030 euro. Se gli interessi restano investiti, il secondo anno il 3% si calcola su 1.030 e il montante sale a 1.060,90 euro. È l'[interesse composto](/glossario/interesse-composto/). Con l'interesse semplice, invece, il 3% si applica sempre ai 1.000 euro iniziali e dopo due anni il montante è 1.060 euro. La differenza sembra minuscola, ma cresce con il tempo.\n\n**Perché ti riguarda.** Quando confronti due proposte, guarda se la cifra finale è lorda o netta: dal montante vanno tolte le tasse sugli interessi e, dove previsto, il [bollo](/glossario/bollo/). Nei vecchi [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) trentennali il montante del ventesimo anno è la base su cui si calcolano gli interessi degli ultimi dieci. Nella previdenza si parla invece di [montante contributivo](/glossario/montante-contributivo/), la somma dei contributi rivalutati."
+    },
+    {
+      "id": "ritenuta-fiscale",
+      "termine": "Ritenuta fiscale",
+      "spiegazione": "La tassa trattenuta direttamente da chi ti paga, per esempio la banca sugli interessi: tu ricevi la somma già netta.",
+      "approfondimento": "Con la ritenuta fiscale non sei tu a versare la tassa: la trattiene chi ti paga e la gira allo Stato al posto tuo. È come un conto al ristorante in cui il servizio è già compreso. Chi fa questo lavoro si chiama [sostituto d'imposta](/glossario/sostituto-d-imposta/): può essere la banca, Poste o il datore di lavoro.\n\nUn esempio: il conto matura 100 euro di interessi lordi. L'aliquota è del 26%, quindi la banca trattiene 26 euro e te ne accredita 74. Su titoli di Stato italiani e [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) l'aliquota è più bassa, il 12,5%: su 100 euro di interessi ne restano 87,50. Quando la trattenuta è \"a titolo d'imposta\" il conto con il Fisco si chiude lì. Quando è \"d'acconto\", come sullo stipendio, è un anticipo sull'[IRPEF](/glossario/irpef/) da pagare.\n\n**Da sapere.** I rendimenti nelle pubblicità sono spesso lordi. Prima di confrontare due prodotti, togli la ritenuta a entrambi: con aliquote diverse, il tasso più alto sulla carta può diventare il più basso in tasca. Le aliquote possono cambiare con una legge, quindi controlla sempre quelle in vigore."
+    },
+    {
+      "id": "abf",
+      "termine": "Arbitro Bancario Finanziario (ABF)",
+      "spiegazione": "Organismo che risolve le liti tra clienti e banche o Poste senza andare in tribunale. Costa 20 euro e non serve l'avvocato.",
+      "approfondimento": "Hai litigato con la banca per una commissione o un rimborso e il tribunale ti sembra un cannone per una mosca? L'Arbitro Bancario Finanziario è nato per questo: è un sistema indipendente, sostenuto dalla Banca d'Italia, che decide sui documenti e senza udienze.\n\nFunziona a tappe. Prima mandi un reclamo scritto alla banca, alla finanziaria o a Poste. Se non rispondono nei tempi previsti o la risposta non ti convince, presenti il ricorso online. Costa 20 euro, che ti vengono restituiti se il ricorso è accolto anche solo in parte. Un esempio: ti hanno addebitato 150 euro di spese non previste dal contratto. Alleghi contratto, estratto conto e reclamo, e un collegio decide chi ha ragione. Tra i casi più discussi ci sono i vecchi [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/) e la loro [prescrizione](/glossario/prescrizione/).\n\n**Da sapere.** La decisione non è vincolante come una sentenza, ma se l'intermediario non la rispetta la notizia viene resa pubblica. Se non sei soddisfatto puoi comunque andare dal giudice. Per le liti su investimenti e consulenza c'è un altro arbitro, quello per le controversie finanziarie, presso la [Consob](/glossario/consob/)."
+    },
+    {
+      "id": "dematerializzazione",
+      "termine": "Dematerializzazione",
+      "spiegazione": "Il passaggio di un titolo dalla carta a una registrazione elettronica: non hai più un foglio, ma una riga a tuo nome.",
+      "approfondimento": "Una volta azioni, obbligazioni e buoni erano fogli di carta da chiudere in cassaforte. Oggi sono quasi sempre righe in un archivio elettronico, un po' come è successo ai biglietti del treno. Questo passaggio si chiama dematerializzazione.\n\nPer chi risparmia cambia la custodia, non il valore. I [BTP](/glossario/btp/) o le [azioni](/glossario/azione/) che compri compaiono nel tuo [conto titoli](/glossario/conto-titoli/), senza alcun certificato da ritirare. Anche un [buono fruttifero postale](/glossario/buono-fruttifero-postale/) di carta si può trasformare in digitale. Un esempio: hai un buono cartaceo da 1.000 euro e un libretto con la stessa intestazione. Chiedi la conversione in ufficio postale, almeno due mesi prima della scadenza, e il buono compare tra quelli digitali con le sue condizioni.\n\n**Perché ti riguarda.** Un foglio si perde, si brucia o resta dimenticato in un cassetto. Un buono digitale alla scadenza viene accreditato da solo sul conto o libretto collegato, quindi non rischia la [prescrizione](/glossario/prescrizione/). In cambio, gli eredi non troveranno alcun documento in casa: è utile lasciare traccia scritta di dove sono i propri risparmi."
+    },
+    {
+      "id": "ammortamento-titolo",
+      "termine": "Ammortamento (di un titolo smarrito)",
+      "spiegazione": "Procedura che annulla un titolo di carta perso, rubato o distrutto e permette al proprietario di averne un duplicato.",
+      "approfondimento": "La parola fa pensare alle rate del mutuo, ma qui significa tutt'altro. L'ammortamento di un titolo serve a \"spegnere\" un documento di carta che non si trova più, così che nessun altro possa usarlo, e a riconoscere i diritti del vero proprietario.\n\nPrendiamo un [buono fruttifero postale](/glossario/buono-fruttifero-postale/) di carta da 1.000 euro, sparito durante un trasloco. L'intestatario presenta denuncia di perdita in ufficio postale, con gli estremi del buono. L'ufficio espone un avviso al pubblico: 30 giorni se il [valore nominale](/glossario/valore-nominale/) è sotto 516,46 euro, 90 se è uguale o superiore. In quel periodo chi ha il titolo in mano può farsi avanti. Se nessuno si oppone, viene rilasciato il duplicato. Procedure simili, ma con regole proprie, esistono per altri documenti come assegni circolari e libretti al portatore.\n\n**Da sapere.** Più dati hai, più è facile: serie, numero, data e importo. Fotografare i titoli di carta e conservare le immagini altrove costa zero. Con la [dematerializzazione](/glossario/dematerializzazione/) il problema sparisce, perché non c'è più un foglio da perdere."
     }
   ]
 }
