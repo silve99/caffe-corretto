@@ -2,6 +2,7 @@
 titolo: "Fed, il giorno del verdetto: e Intesa mette 30 centesimi su Mps"
 descrizione: "Oggi la Fed decide sui tassi, Wall Street rimbalza col Nasdaq a +200 punti e Intesa alza a 1,55 euro il contante per Mps. Il caffè di mercoledì 9 dicembre."
 data: 2026-12-09T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -101,7 +102,7 @@ Intanto le grandi banche si avvicinano. UBS si affida a Galaxy, società special
 
 Dalla [Fed](/glossario/fed/) è atteso un rialzo dei [tassi](/glossario/tassi/), perché l'[inflazione](/glossario/inflazione/) americana non scende come dovrebbe (AP). Dopo la decisione il presidente Kevin Warsh terrà la conferenza stampa, e la Fed pubblicherà le sue previsioni per il prossimo anno: il vero indizio sulle mosse future. Un sondaggio di CNBC indica che molti si aspettano un altro rialzo entro la primavera. Trump, dal canto suo, continua a chiedere un taglio (WXII, KOAT e altre testate). Tutto il quadro è nell'[approfondimento sulla Fed](/articoli/2026-12-07-fed-9-dicembre-rialzo-tassi/).
 
-In Europa i segnali sono misti. In Germania la produzione industriale di ottobre cala del 2,8% (ANSA). Il [gas](/glossario/gas/) ad Amsterdam è tornato a salire: a metà giornata toccava 79 euro con le tensioni nello stretto di Hormuz, e in serata segnava +6,3% (ANSA). Alla pompa, per ora, va meglio: secondo i dati del ministero, la benzina self costa in media 1,892 euro al litro e il gasolio 2,169 (ANSA).
+In Europa i segnali sono misti. In Germania la produzione industriale di ottobre cala del 2,8% (ANSA). Il gas ad Amsterdam è tornato a salire: a metà giornata toccava 79 euro con le tensioni nello stretto di Hormuz, e in serata segnava +6,3% (ANSA). Alla pompa, per ora, va meglio: secondo i dati del ministero, la benzina self costa in media 1,892 euro al litro e il gasolio 2,169 (ANSA).
 
 E arrivano le tredicesime: secondo Confesercenti valgono 54,6 miliardi, e al Nord più del doppio che al Sud (ANSA).
 
@@ -117,3 +118,5 @@ Dopo il rilancio di ieri, Intesa offre 1,55 euro in contanti per azione, oltre a
 
 **Quanto vale un Bitcoin oggi in euro?**
 Alle 05:17 di oggi, 9 dicembre, un Bitcoin valeva 43.599 €, in rialzo dello 0,69% in 24 ore secondo CoinGecko.
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*

@@ -2,6 +2,7 @@
 titolo: "Nasdaq −3% sulla paura IA, e l'Ue dice sì all'euro digitale"
 descrizione: "Nasdaq −3% e Milano −1,32% tra timori sull'IA e inflazione Usa al 3,7%. Bitcoin −2,93%, accordo Ue sull'euro digitale. Il caffè di venerdì 11 dicembre."
 data: 2026-12-11T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -121,7 +122,7 @@ In Europa la notizia del giorno è un'altra. Parlamento europeo e Consiglio Ue h
 
 Dall'Italia arrivano due numeri che toccano tutti. La pressione fiscale è al 43,1%: siamo quarti tra i Paesi Ocse (ANSA). E secondo Bankitalia i prestiti crescono più in fretta, con un lieve rialzo dei tassi sui mutui (ANSA).
 
-Sul fronte energia, il [gas](/glossario/gas/) ad Amsterdam è salito del 3%, a 78 euro al megawattora (ANSA). Alla pompa invece si respira: secondo il Mimit la benzina self costa in media 1,888 euro al litro, in calo (ANSA).
+Sul fronte energia, il gas ad Amsterdam è salito del 3%, a 78 euro al megawattora (ANSA). Alla pompa invece si respira: secondo il Mimit la benzina self costa in media 1,888 euro al litro, in calo (ANSA).
 
 **Cosa significa per te:** il "lieve rialzo" dei tassi sui mutui riguarda soprattutto chi deve ancora firmarne uno. Se hai un tasso variabile, la guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/) spiega cosa lo muove davvero.
 
@@ -135,3 +136,5 @@ Il 3,7% su base annua, secondo ANSA e The Economic Times. Rispetto a ottobre i p
 
 **Quando arriva l'euro digitale?**
 Non c'è ancora una data. Dopo l'accordo politico serve la legge definitiva: Christine Lagarde ha detto che per il lancio la BCE aspetta proprio la normativa (ANSA).
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*
