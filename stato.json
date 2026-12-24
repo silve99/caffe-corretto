@@ -1,5 +1,5 @@
 {
- "eseguito": "2026-12-24T08:58:37.510894+00:00",
+ "eseguito": "2026-12-24T16:21:47.779658+00:00",
  "fonti": {
   "fed": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "ansa": {
    "ok": true,
-   "voci": 49
+   "voci": 32
   },
   "sole24ore": {
    "ok": true,
@@ -27,13 +27,15 @@
   },
   "gdelt": {
    "ok": true,
-   "voci": 18
+   "voci": 0
   },
   "gdelt-traduzioni": {
    "ok": true,
    "voci": 0
   }
  },
- "nuove_notizie": 11,
- "errori_mercati": []
+ "nuove_notizie": 31,
+ "errori_mercati": [
+  "bce: The read operation timed out"
+ ]
 }
