@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-24T01:47:53.323164+00:00",
+ "aggiornato": "2026-12-24T04:18:16.009227+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 173,
+ "notizie_considerate": 166,
  "gruppi": [
   {
    "id": "ec57e801c5d7fd9d",
    "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "punteggio": 16.0,
+   "punteggio": 15.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -74,7 +74,7 @@
   {
    "id": "fa0c5cf2a6844f0e",
    "titolo": "U.S. stocks extend rally Wednesday, shrugging off disappointing inflation data",
-   "punteggio": 15.0,
+   "punteggio": 14.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -168,9 +168,42 @@
    ]
   },
   {
+   "id": "b0951e932a7b8fc1",
+   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+   "punteggio": 9.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
+     "fonte": "eurasiareview.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
+     "url": "https://www.thedigitalcourier.com/news/national/u-s-inflation-up-3-8-in-november-gdp-3-4/article_f55e719f-3a3b-54c7-915f-3d4db9e8f509.html",
+     "fonte": "thedigitalcourier.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
+     "url": "https://www.the-messenger.com/news/national/article_d982a193-0e37-50c2-8d56-21492e8d6752.html",
+     "fonte": "the-messenger.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "d4b94b1025dfff8b",
    "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-   "punteggio": 9.0,
+   "punteggio": 8.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -189,7 +222,7 @@
   {
    "id": "90a45af3b9af77f7",
    "titolo": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal",
-   "punteggio": 8.0,
+   "punteggio": 7.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -215,7 +248,7 @@
   {
    "id": "bed0a2b4f9d16a6c",
    "titolo": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
-   "punteggio": 8.0,
+   "punteggio": 7.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -232,35 +265,9 @@
    ]
   },
   {
-   "id": "84148a1075d1c5a8",
-   "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-   "punteggio": 6.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-     "url": "https://www.thedigitalcourier.com/news/national/u-s-inflation-up-3-8-in-november-gdp-3-4/article_f55e719f-3a3b-54c7-915f-3d4db9e8f509.html",
-     "fonte": "thedigitalcourier.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-     "url": "https://www.the-messenger.com/news/national/article_d982a193-0e37-50c2-8d56-21492e8d6752.html",
-     "fonte": "the-messenger.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "ecb3362703f24174",
    "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-   "punteggio": 5.1,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +286,7 @@
   {
    "id": "b801eca3b1f34476",
    "titolo": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
-   "punteggio": 5.0,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -296,9 +303,28 @@
    ]
   },
   {
+   "id": "b81974a45b1e3197",
+   "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T03:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_3403a826-6a4a-4440-9da5-eaa1d39dfc07.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ab32e1aeb8eed9a8",
    "titolo": "Fed's preferred inflation gauge hits 3-year high in November",
-   "punteggio": 4.1,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +343,7 @@
   {
    "id": "9fc8537e5eba34b4",
    "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -343,7 +369,7 @@
   {
    "id": "9cd6a2a91c819768",
    "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -362,7 +388,7 @@
   {
    "id": "60fd63c1b3d73535",
    "titolo": "Inflation refuses to cool, the Fed may have to hike again in January",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,7 +407,7 @@
   {
    "id": "d3935f2dd7c89cec",
    "titolo": "Atlanta Fed Survey Finds Business Inflation Expectations Steady at 2.5%",
-   "punteggio": 4.0,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,7 +426,7 @@
   {
    "id": "0cab0a940a467aea",
    "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
-   "punteggio": 3.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -417,28 +443,9 @@
    ]
   },
   {
-   "id": "cf5659c1a60ef945",
-   "titolo": "ECB raises deposit rate to 2.75% as higher energy prices lift its inflation forecast",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "ECB raises deposit rate to 2.75% as higher energy prices lift its inflation forecast",
-     "url": "https://marketbusinessnews.com/ecb-raises-deposit-rate-to-2-75-as-higher-energy-prices-lift-its-inflation-forecast/458588/",
-     "fonte": "marketbusinessnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4177e42c0dfea2e9",
    "titolo": "Stock Market Today: Dow Jones Industrial Average, Nasdaq Jump Despite Inflation Data; Arista Rallies",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,7 +464,7 @@
   {
    "id": "4b63b696edd43ce5",
    "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
-   "punteggio": 3.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -476,7 +483,7 @@
   {
    "id": "8da16dc7e82c1aef",
    "titolo": "Simmons First National Corporation Announces Fourth Quarter 2026 Earnings Release Date and Conference Call",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -497,7 +504,7 @@
   {
    "id": "d25aceac8ac2956b",
    "titolo": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -518,7 +525,7 @@
   {
    "id": "9e1bc7476c4decf6",
    "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -537,7 +544,7 @@
   {
    "id": "eaaef4efaa35068f",
    "titolo": "Amazon (NASDAQ: AMZN) And X-Energy Target 5 Gigawatts Of U.S. Nuclear Power By 2039 With New Pennsylvania Deal",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -556,7 +563,7 @@
   {
    "id": "78950ca68c00b1b8",
    "titolo": "Gold and silver prices fall on December 23: Check latest rates in Delhi, Mumbai and Bengaluru",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -575,7 +582,7 @@
   {
    "id": "b6a53e279360d40c",
    "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -596,7 +603,7 @@
   {
    "id": "65dfcc501b8e74f0",
    "titolo": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
-   "punteggio": 1.7,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -617,7 +624,7 @@
   {
    "id": "bf75b668a2f8b335",
    "titolo": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
-   "punteggio": 1.5,
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -638,7 +645,7 @@
   {
    "id": "7c9ab4bd79b6eb2d",
    "titolo": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
-   "punteggio": 1.2,
+   "punteggio": 0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -657,28 +664,30 @@
    ]
   },
   {
-   "id": "98fc43007e3f2a83",
-   "titolo": "U.S Stock Market prediction: Will S&P 500, Nasdaq, Dow Jones lead Wall Street to major fall ahead of Christmas? All eyes on one big factor",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "12ae6d8165e20b67",
+   "titolo": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
+   "punteggio": 0.5,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T01:48:00+00:00",
    "link": [
     {
-     "titolo": "U.S Stock Market prediction: Will S&P 500, Nasdaq, Dow Jones lead Wall Street to major fall ahead of Christmas? All eyes on one big factor",
-     "url": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-prediction-will-sp-500-nasdaq-dow-jones-lead-wall-street-to-major-fall-ahead-of-christmas-all-eyes-on-one-big-factor/articleshow/136965888.cms",
-     "fonte": "indiatimes.com",
+     "titolo": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
+     "url": "https://www.prnewswire.com/news-releases/xinhua-finance-chongqing-hosts-2026-jiangbeizui-new-financial-conference-302974630.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "6b8e4664291be106",
    "titolo": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
-   "punteggio": 0.8,
+   "punteggio": 0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -699,7 +708,7 @@
   {
    "id": "0f46c8221a4054b4",
    "titolo": "Germany Plans Record €637 Billion in Bond Issuance as Debt-to-GDP Ratio Nears 69%   – NaturalNews.com",
-   "punteggio": 0.7,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -718,7 +727,7 @@
   {
    "id": "70eb0d9b6c24440c",
    "titolo": "Park Edge Advisors to Launch the Park Edge Adaptive Risk™ ETF, Closes Section 351 Exchange Window for Eligible Investors on January 6th, 2027",
-   "punteggio": 0.6,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -739,7 +748,7 @@
   {
    "id": "3faaccfce3fbc0f1",
    "titolo": "Banks Overtake Hedge Funds in U.S. Spot Bitcoin ETF Holdings",
-   "punteggio": 0.6,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -758,7 +767,7 @@
   {
    "id": "cdf0e5ea169755a1",
    "titolo": "Bitcoin: Rally nach Quanten-Entwarnung lässt Marke von 50.000 Dollar näher rücken",
-   "punteggio": 0.5,
+   "punteggio": 0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -777,7 +786,7 @@
   {
    "id": "96ef5a6570dffd8a",
    "titolo": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -798,7 +807,7 @@
   {
    "id": "37557bdd41485f00",
    "titolo": "Insurance Agent Matthew Abel Explains How Depreciation & Deductibles Affect Roof Insurance Payments",
-   "punteggio": 0.3,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -819,7 +828,7 @@
   {
    "id": "ee37071f3e5112a1",
    "titolo": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
-   "punteggio": 0.3,
+   "punteggio": -0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -840,7 +849,7 @@
   {
    "id": "1bf49c2d73265ccf",
    "titolo": "Direxion Announces Reverse Split of SKHL & CONX",
-   "punteggio": 0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -859,28 +868,9 @@
    ]
   },
   {
-   "id": "7800958cbf1752e7",
-   "titolo": "Canada, New Zealand, Britain and now the ECB are warning people to prepare for AI-powered cyberattacks that could cripple banking and digital payment systems.",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Canada, New Zealand, Britain and now the ECB are warning people to prepare for AI-powered cyberattacks that could cripple banking and digital payment systems.",
-     "url": "https://www.investmentwatchblog.com/canada-new-zealand-britain-and-now-the-ecb-are-warning-people-to-prepare-for-ai-powered-cyberattacks-that-could-cripple-banking-and-digital-payment-systems/",
-     "fonte": "investmentwatchblog.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "51a74804ecb0cd03",
    "titolo": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -901,7 +891,7 @@
   {
    "id": "ceec880f35f1d36a",
    "titolo": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -922,7 +912,7 @@
   {
    "id": "bf17b96bdad69206",
    "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -943,7 +933,7 @@
   {
    "id": "b40f92abe7e0b77d",
    "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -964,7 +954,7 @@
   {
    "id": "8d27bf5d460dc32e",
    "titolo": "Tom Lee defends Bitmine pay package as shares, ether suffer losses",
-   "punteggio": -0.1,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -983,7 +973,7 @@
   {
    "id": "d84366a0191f5330",
    "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
-   "punteggio": -0.2,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1004,7 +994,7 @@
   {
    "id": "8df13b042ce594ee",
    "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
-   "punteggio": -0.2,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1025,7 +1015,7 @@
   {
    "id": "1bbc4916226cc222",
    "titolo": "Eightco Holdings hebt die rasanten Fortschritte von OpenAI im Bereich der KI, die weltweit zunehmende Verbreitung sowie die prognostizierten Forschungs- und Entwicklungsinvestitionen in Höhe von 212 Milliarden US-Dollar hervor",
-   "punteggio": -0.4,
+   "punteggio": -0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1046,7 +1036,7 @@
   {
    "id": "7ef6faade312f438",
    "titolo": "Interest rate hike could impact local real estate market",
-   "punteggio": -0.4,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1065,7 +1055,7 @@
   {
    "id": "e895bb4ca4b02fb2",
    "titolo": "FMI Announces Appointment of Scott Winstead as CEO and Tyler Paré as President of FMI Consulting",
-   "punteggio": -0.7,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1086,7 +1076,7 @@
   {
    "id": "00dbec05bd072a7a",
    "titolo": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
-   "punteggio": -0.8,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1107,7 +1097,7 @@
   {
    "id": "2cf0817b1d81f49e",
    "titolo": "SHAWNE MERRIMAN SEEKS AT LEAST $10 MILLION IN COUNTERCLAIMS AGAINST ZACK ELLISON, A.R.I. SECURED GROWTH CREDIT FUND AND A.R.I. AGENT, ALLEGING \"LOAN-TO-OWN\" TAKEOVER AND BREACH OF FIDUCIARY DUTY",
-   "punteggio": -0.8,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1128,7 +1118,7 @@
   {
    "id": "34a74f2aaa20ea7d",
    "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1147,7 +1137,7 @@
   {
    "id": "a3840c896c69cd0d",
    "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1166,7 +1156,7 @@
   {
    "id": "3dfe6fdaf5dc9cd8",
    "titolo": "Eightco Holdings destaca los rápidos avances de OpenAI en IA",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1187,7 +1177,7 @@
   {
    "id": "a8ecdb66a8cdd453",
    "titolo": "TradeZero Launches 23/5 Trading, Expanding Access to U.S. Equity Markets",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1208,7 +1198,7 @@
   {
    "id": "d8671d2b484b6767",
    "titolo": "DeepLumen Demonstrates Secured Agentic Commerce in Hong Kong Retail Enabled by Visa Intelligent Commerce: The B2A Economy in Action",
-   "punteggio": -0.9,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1227,47 +1217,9 @@
    ]
   },
   {
-   "id": "dfc503b087b9b953",
-   "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple's (NASDAQ: AAPL) Stalled Wearables Segment Bets Its Recovery On Glasses As Vision Pro Quietly Dies",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/22/apples-nasdaq-aapl-stalled-wearables-segment-bets-its-recovery-on-glasses-as-vision-pro-quietly-dies/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fc49206812f010b7",
-   "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "SoundHound AI (NASDAQ: SOUN) Faces Margin Collapse And Rising Cash Burn Despite Record Revenue Growth",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/22/soundhound-ai-nasdaq-soun-faces-margin-collapse-and-rising-cash-burn-despite-record-revenue-growth/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "3387c80530f21ef5",
    "titolo": "Stonesthro to Run Telcoin Network Validators on Cornerstone Tower Sites in the UK",
-   "punteggio": -1.1,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1288,7 +1240,7 @@
   {
    "id": "4d18c8c8cf0a161f",
    "titolo": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
-   "punteggio": -1.1,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1309,7 +1261,7 @@
   {
    "id": "57ea9a3e368f370a",
    "titolo": "From research to practice: How W. P. Carey scholarship reaches decision-makers",
-   "punteggio": -1.1,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1330,7 +1282,7 @@
   {
    "id": "794ad63697a07c08",
    "titolo": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
-   "punteggio": -1.1,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1342,6 +1294,69 @@
     {
      "titolo": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
      "url": "https://www.prnewswire.com/news-releases/tige-boats-earns-texas-mutual-platinum-safety-partner-award-for-second-consecutive-year-302974410.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0406c706ebbaeb2a",
+   "titolo": "ZIEGLER CLOSES $152,520,000 FINANCING FOR FOREFRONT LIVING",
+   "punteggio": -1.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ZIEGLER CLOSES $152,520,000 FINANCING FOR FOREFRONT LIVING",
+     "url": "https://www.prnewswire.com/news-releases/ziegler-closes-152-520-000-financing-for-forefront-living-302973891.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5d73dd8896cedd81",
+   "titolo": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
+   "punteggio": -1.7,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T14:56:00+00:00",
+   "link": [
+    {
+     "titolo": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
+     "url": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d96a563025520b2a",
+   "titolo": "H.I.G. Capital Completes the Sale of CORE Linen Services",
+   "punteggio": -1.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-23T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "H.I.G. Capital Completes the Sale of CORE Linen Services",
+     "url": "https://www.prnewswire.com/news-releases/hig-capital-completes-the-sale-of-core-linen-services-302973262.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
