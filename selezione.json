@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-24T04:18:16.009227+00:00",
+ "aggiornato": "2026-12-24T04:22:07.748385+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 166,
+ "notizie_considerate": 167,
  "gruppi": [
   {
    "id": "ec57e801c5d7fd9d",
@@ -259,6 +259,25 @@
      "titolo": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
      "url": "https://www.ibtimes.com/fed-rate-hike-odds-rise-after-hotter-inflation-3811263",
      "fonte": "ibtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "df61fea3fb3d035c",
+   "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
+     "url": "https://www.theage.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html",
+     "fonte": "theage.com.au",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -828,7 +847,7 @@
   {
    "id": "ee37071f3e5112a1",
    "titolo": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
-   "punteggio": -0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -994,7 +1013,7 @@
   {
    "id": "8df13b042ce594ee",
    "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
-   "punteggio": -0.7,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1198,7 +1217,7 @@
   {
    "id": "d8671d2b484b6767",
    "titolo": "DeepLumen Demonstrates Secured Agentic Commerce in Hong Kong Retail Enabled by Visa Intelligent Commerce: The B2A Economy in Action",
-   "punteggio": -1.4,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1336,27 +1355,6 @@
     {
      "titolo": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
      "url": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d96a563025520b2a",
-   "titolo": "H.I.G. Capital Completes the Sale of CORE Linen Services",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "H.I.G. Capital Completes the Sale of CORE Linen Services",
-     "url": "https://www.prnewswire.com/news-releases/hig-capital-completes-the-sale-of-core-linen-services-302973262.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null

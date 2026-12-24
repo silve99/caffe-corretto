@@ -1,5 +1,21 @@
 [
  {
+  "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
+  "url": "https://www.theage.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html",
+  "pubblicato": "2026-12-24T04:30:00+00:00",
+  "fonte": "gdelt:theage.com.au",
+  "fonte_nome": "theage.com.au",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": false,
+  "id": "df61fea3fb3d035c",
+  "raccolto": "2026-12-24T04:22:07.748385+00:00"
+ },
+ {
   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
   "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
   "pubblicato": "2026-12-24T03:45:00+00:00",

@@ -1,5 +1,5 @@
 {
- "eseguito": "2026-12-24T04:18:16.009227+00:00",
+ "eseguito": "2026-12-24T04:22:07.748385+00:00",
  "fonti": {
   "fed": {
    "ok": true,
@@ -31,9 +31,9 @@
   },
   "gdelt-traduzioni": {
    "ok": true,
-   "voci": 1
+   "voci": 0
   }
  },
- "nuove_notizie": 3,
+ "nuove_notizie": 1,
  "errori_mercati": []
 }
