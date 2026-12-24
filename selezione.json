@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-24T16:21:47.779658+00:00",
+ "aggiornato": "2026-12-24T21:26:55.997515+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 170,
+ "notizie_considerate": 139,
  "gruppi": [
   {
    "id": "eac21c38e19818f7",
    "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "punteggio": 14.5,
+   "punteggio": 13.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 5,
@@ -51,77 +51,9 @@
    ]
   },
   {
-   "id": "ec57e801c5d7fd9d",
-   "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "punteggio": 13.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 8,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.eldoradonews.com/news/2026/dec/23/feds-favored-inflation-measure-shows-prices/",
-     "fonte": "eldoradonews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.westernmassnews.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "westernmassnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "wtvy.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month – Inside INdiana Business",
-     "url": "https://www.insideindianabusiness.com/articles/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month",
-     "fonte": "insideindianabusiness.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.weau.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "weau.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.newspressnow.com/news/national_news/business/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_cf20dac4-654a-5527-92b2-b0f365357186.html",
-     "fonte": "newspressnow.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.newsday.com/business/consumer-spending-inflation-tariff-layoffs-w32677",
-     "fonte": "newsday.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.wral.com/news/ap/0024a-feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/",
-     "fonte": "wral.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "fa0c5cf2a6844f0e",
    "titolo": "U.S. stocks extend rally Wednesday, shrugging off disappointing inflation data",
-   "punteggio": 12.1,
+   "punteggio": 11.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -215,9 +147,56 @@
    ]
   },
   {
+   "id": "ec57e801c5d7fd9d",
+   "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "punteggio": 10.1,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 5,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T01:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.eldoradonews.com/news/2026/dec/23/feds-favored-inflation-measure-shows-prices/",
+     "fonte": "eldoradonews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.westernmassnews.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "westernmassnews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "wtvy.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month – Inside INdiana Business",
+     "url": "https://www.insideindianabusiness.com/articles/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month",
+     "fonte": "insideindianabusiness.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.weau.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+     "fonte": "weau.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "db9430a5790ed184",
    "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-   "punteggio": 10.5,
+   "punteggio": 9.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -257,7 +236,7 @@
   {
    "id": "6c230dfe860b0de1",
    "titolo": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets",
-   "punteggio": 8.4,
+   "punteggio": 7.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -276,7 +255,7 @@
   {
    "id": "972c69e932a6a0f7",
    "titolo": "Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
-   "punteggio": 8.4,
+   "punteggio": 7.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,42 +272,9 @@
    ]
   },
   {
-   "id": "b0951e932a7b8fc1",
-   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-   "punteggio": 7.5,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
-     "fonte": "eurasiareview.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-     "url": "https://www.thedigitalcourier.com/news/national/u-s-inflation-up-3-8-in-november-gdp-3-4/article_f55e719f-3a3b-54c7-915f-3d4db9e8f509.html",
-     "fonte": "thedigitalcourier.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "U.S. inflation up 3.8% in November, GDP 3.4%",
-     "url": "https://www.the-messenger.com/news/national/article_d982a193-0e37-50c2-8d56-21492e8d6752.html",
-     "fonte": "the-messenger.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d4b94b1025dfff8b",
    "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-   "punteggio": 6.1,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -347,7 +293,7 @@
   {
    "id": "0d50ebfe86ee507d",
    "titolo": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-   "punteggio": 5.5,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -364,54 +310,9 @@
    ]
   },
   {
-   "id": "90a45af3b9af77f7",
-   "titolo": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal",
-   "punteggio": 5.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal",
-     "url": "https://www.chicoer.com/2026/12/23/inflation-rate-november-federal-reserve/",
-     "fonte": "chicoer.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal",
-     "url": "https://www.reporterherald.com/2026/12/23/inflation-rate-november-federal-reserve/",
-     "fonte": "reporterherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "bed0a2b4f9d16a6c",
-   "titolo": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
-   "punteggio": 5.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
-     "url": "https://www.ibtimes.com/fed-rate-hike-odds-rise-after-hotter-inflation-3811263",
-     "fonte": "ibtimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "327ba23b8e612900",
    "titolo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "punteggio": 4.1,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -430,9 +331,28 @@
    ]
   },
   {
+   "id": "80e8f67ccc5563f0",
+   "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/borsa-elettrica-prezzi-orari-di-mercato-mgp-nRC_24122026_2030_341151620.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "df61fea3fb3d035c",
    "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
-   "punteggio": 3.6,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -449,9 +369,28 @@
    ]
   },
   {
+   "id": "b0951e932a7b8fc1",
+   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+   "punteggio": 2.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
+     "fonte": "eurasiareview.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "fb6690bb5bd29fca",
    "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
-   "punteggio": 3.4,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -468,9 +407,30 @@
    ]
   },
   {
+   "id": "a2f07c53174d48db",
+   "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+   "punteggio": 2.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T18:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "08515e40e4e5af0e",
    "titolo": "Gold and Silver Prices Rise Today, December 24, 2026: Check City-Wise Rates",
-   "punteggio": 2.4,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -489,7 +449,7 @@
   {
    "id": "825b2aed71c544d3",
    "titolo": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
-   "punteggio": 2.4,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -508,7 +468,7 @@
   {
    "id": "ecb3362703f24174",
    "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-   "punteggio": 2.2,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -527,7 +487,7 @@
   {
    "id": "b801eca3b1f34476",
    "titolo": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
-   "punteggio": 2.1,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -546,7 +506,7 @@
   {
    "id": "5a31335783eef29e",
    "titolo": "Current ARM mortgage rates report for Dec. 24, 2026",
-   "punteggio": 1.5,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -572,7 +532,7 @@
   {
    "id": "cebab2cf0d2d4ba2",
    "titolo": "Home equity loan and HELOC rates: Dec. 24, 2026",
-   "punteggio": 1.5,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -591,7 +551,7 @@
   {
    "id": "57e8f167ed0decdd",
    "titolo": "Mortgage rates today, Dec. 24, 2026",
-   "punteggio": 1.5,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -610,7 +570,7 @@
   {
    "id": "b81974a45b1e3197",
    "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
-   "punteggio": 1.4,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -627,122 +587,62 @@
    ]
   },
   {
-   "id": "ab32e1aeb8eed9a8",
-   "titolo": "Fed's preferred inflation gauge hits 3-year high in November",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed's preferred inflation gauge hits 3-year high in November",
-     "url": "https://nypost.com/2026/12/23/business/feds-preferred-inflation-gauge-hits-3-year-high-in-november/",
-     "fonte": "nypost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9fc8537e5eba34b4",
-   "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9cd6a2a91c819768",
-   "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "60fd63c1b3d73535",
-   "titolo": "Inflation refuses to cool, the Fed may have to hike again in January",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Inflation refuses to cool, the Fed may have to hike again in January",
-     "url": "https://www.investmentwatchblog.com/inflation-refuses-to-cool-the-fed-may-have-to-hike-again-in-january/",
-     "fonte": "investmentwatchblog.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d3935f2dd7c89cec",
-   "titolo": "Atlanta Fed Survey Finds Business Inflation Expectations Steady at 2.5%",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Atlanta Fed Survey Finds Business Inflation Expectations Steady at 2.5%",
-     "url": "https://econotimes.com/Atlanta-Fed-Survey-Finds-Business-Inflation-Expectations-Steady-at-2-5-1789288",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2c93d31bafe6a9a5",
-   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
-   "punteggio": 1.0,
+   "id": "9909fb5f637c1536",
+   "titolo": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
+   "punteggio": 0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-24T16:20:00+00:00",
+   "ultima_ora": "2026-12-24T17:59:00+00:00",
    "link": [
     {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302974857.html",
+     "titolo": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
+     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-evidenzia-i-rapidi-progressi-dellia-di-openai-la-crescente-adozione-a-livello-globale-e-linvestimento-previsto-in-rs-di-212-miliardi-di-dollari-302974903.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "dcc831ff6bd7a85a",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T17:55:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-unifirst-corporation---unf-302974890.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of LifeStance Health Group, Inc. - LFST",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-lifestance-health-group-inc---lfst-302974889.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of C3.ai, Inc. - AI",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-c3ai-inc---ai-302974887.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Macy's, Inc. - M",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-macys-inc---m-302974886.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -753,17 +653,45 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    },
+    }
+   ]
+  },
+  {
+   "id": "d651f7ac9b481ae2",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T17:45:00+00:00",
+   "link": [
     {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-millerknoll-inc---mlkn-302974843.html",
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cogent-biosciences-inc---cogt-302974885.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
     },
     {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Annexon, Inc. - ANNX",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-annexon-inc---annx-302974836.html",
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UiPath, Inc. - PATH",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-uipath-inc---path-302974883.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of BrightView Holdings, Inc. - BV",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-brightview-holdings-inc---bv-302974882.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302974857.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
@@ -771,148 +699,101 @@
    ]
   },
   {
-   "id": "e8e788c728ce10fc",
-   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
-   "punteggio": 1.0,
+   "id": "f02be3a388006cb9",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
+   "punteggio": 0.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-24T16:10:00+00:00",
+   "ultima_ora": "2026-12-24T17:27:00+00:00",
    "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-simmons-first-national-corporation---sfnc-302974878.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302974881.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Hormel Foods Corporation - HRL",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hormel-foods-corporation---hrl-302974874.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "b6e85288b3a408bc",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-inventiva-sa---iva-302974865.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Birkenstock Holding plc - BIRK",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-birkenstock-holding-plc---birk-302974872.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of The Lovesac Company - LOVE",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-the-lovesac-company---love-302974870.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
     {
      "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302974859.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974849.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974848.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Praxis Precision Medicines, Inc.- PRAX",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-praxis-precision-medicines-inc--prax-302974839.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   },
   {
-   "id": "0cab0a940a467aea",
-   "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T01:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
-     "fonte": "investors.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6fe1fc55d0736a70",
-   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Krystal Biotech, Inc. - KRYS",
-   "punteggio": 0.9,
+   "id": "58b87a707ee6168d",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Zoetis Inc. of Class Action Lawsuit and Upcoming Deadlines - ZTS",
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-24T15:50:00+00:00",
+   "ultima_ora": "2026-12-24T17:03:00+00:00",
    "link": [
     {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Krystal Biotech, Inc. - KRYS",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-krystal-biotech-inc---krys-302974842.html",
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Zoetis Inc. of Class Action Lawsuit and Upcoming Deadlines - ZTS",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-zoetis-inc-of-class-action-lawsuit-and-upcoming-deadlines--zts-302974869.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
     },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-johnson-outdoors-inc---jout-302974838.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Vanda Pharmaceuticals Inc. - VNDA",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-vanda-pharmaceuticals-inc---vnda-302974851.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0550e6bb076b2265",
-   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of RH - RH",
-   "punteggio": 0.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-24T15:40:00+00:00",
-   "link": [
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of RH - RH",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-rh---rh-302974837.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-jack-henry--associates-inc---jkhy-302974834.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Icahn Enterprises L.P. - IEP",
-     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-icahn-enterprises-lp---iep-302974832.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "70e2b139ed3f3f8c",
-   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
-   "punteggio": 0.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-24T15:30:00+00:00",
-   "link": [
     {
      "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-sk-hynix-inc-of-class-action-lawsuit--skhy-302974831.html",
@@ -951,9 +832,220 @@
    ]
   },
   {
+   "id": "9fc8537e5eba34b4",
+   "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "punteggio": 0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T01:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9cd6a2a91c819768",
+   "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+   "punteggio": 0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+     "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "25f935f74417f338",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T16:40:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-d-market-elektronik-hizmetler-ve-ticaret-as---heps-302974866.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Outset Medical, Inc. - OM",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-outset-medical-inc---om-302974861.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974849.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974848.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0cab0a940a467aea",
+   "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T01:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+     "fonte": "investors.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bf7386698928f5b8",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T15:57:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-millerknoll-inc---mlkn-302974843.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Praxis Precision Medicines, Inc.- PRAX",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-praxis-precision-medicines-inc--prax-302974839.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Krystal Biotech, Inc. - KRYS",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-krystal-biotech-inc---krys-302974842.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "fe7f0abfb0197d39",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T15:50:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-johnson-outdoors-inc---jout-302974838.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Vanda Pharmaceuticals Inc. - VNDA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-vanda-pharmaceuticals-inc---vnda-302974851.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Annexon, Inc. - ANNX",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-annexon-inc---annx-302974836.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of RH - RH",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-rh---rh-302974837.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "adfd92ab67f42474",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
+   "punteggio": -0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T15:35:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-jack-henry--associates-inc---jkhy-302974834.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Icahn Enterprises L.P. - IEP",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-icahn-enterprises-lp---iep-302974832.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "fd38a2b2f3b86d8f",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
-   "punteggio": 0.8,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -972,28 +1064,9 @@
    ]
   },
   {
-   "id": "4177e42c0dfea2e9",
-   "titolo": "Stock Market Today: Dow Jones Industrial Average, Nasdaq Jump Despite Inflation Data; Arista Rallies",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Stock Market Today: Dow Jones Industrial Average, Nasdaq Jump Despite Inflation Data; Arista Rallies",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-anthropic-stock-ant/",
-     "fonte": "investors.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4b63b696edd43ce5",
    "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
-   "punteggio": 0.1,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1012,7 +1085,7 @@
   {
    "id": "8da16dc7e82c1aef",
    "titolo": "Simmons First National Corporation Announces Fourth Quarter 2026 Earnings Release Date and Conference Call",
-   "punteggio": -0.8,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1033,7 +1106,7 @@
   {
    "id": "d25aceac8ac2956b",
    "titolo": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
-   "punteggio": -0.8,
+   "punteggio": -1.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1054,7 +1127,7 @@
   {
    "id": "9e1bc7476c4decf6",
    "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
-   "punteggio": -0.8,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1071,47 +1144,9 @@
    ]
   },
   {
-   "id": "eaaef4efaa35068f",
-   "titolo": "Amazon (NASDAQ: AMZN) And X-Energy Target 5 Gigawatts Of U.S. Nuclear Power By 2039 With New Pennsylvania Deal",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Amazon (NASDAQ: AMZN) And X-Energy Target 5 Gigawatts Of U.S. Nuclear Power By 2039 With New Pennsylvania Deal",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/23/amazon-nasdaq-amzn-and-x-energy-target-5-gigawatts-of-u-s-nuclear-power-by-2039-with-new-pennsylvania-deal/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "78950ca68c00b1b8",
-   "titolo": "Gold and silver prices fall on December 23: Check latest rates in Delhi, Mumbai and Bengaluru",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and silver prices fall on December 23: Check latest rates in Delhi, Mumbai and Bengaluru",
-     "url": "https://www.ibtimes.co.in/gold-silver-prices-fall-december-23-check-latest-rates-delhi-mumbai-bengaluru-909397",
-     "fonte": "ibtimes.co.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b6a53e279360d40c",
    "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-   "punteggio": -0.9,
+   "punteggio": -1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1132,7 +1167,7 @@
   {
    "id": "ebfabd8b51460eb6",
    "titolo": "Eightco Holdings belicht de snelle AI-ontwikkelingen van OpenAI, de toenemende wereldwijde acceptatie en de verwachte investering van 212 miljard dollar in R&D",
-   "punteggio": -1.2,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1151,51 +1186,9 @@
    ]
   },
   {
-   "id": "65dfcc501b8e74f0",
-   "titolo": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
-   "punteggio": -1.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T19:19:00+00:00",
-   "link": [
-    {
-     "titolo": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
-     "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bf75b668a2f8b335",
-   "titolo": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T18:20:00+00:00",
-   "link": [
-    {
-     "titolo": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
-     "url": "https://www.prnewswire.com/news-releases/the-andrew-mcdonough-b-foundation-awards-2-25m-in-childhood-cancer-research-grants-following-record-breaking-application-cycle-302974507.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "18f206fdfa1f4248",
    "titolo": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals | Imperial Brands",
-   "punteggio": -1.6,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1212,30 +1205,9 @@
    ]
   },
   {
-   "id": "7c9ab4bd79b6eb2d",
-   "titolo": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
-   "punteggio": -1.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T17:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
-     "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "12ae6d8165e20b67",
    "titolo": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
-   "punteggio": -1.9,
+   "punteggio": -2.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1256,7 +1228,7 @@
   {
    "id": "6b8e4664291be106",
    "titolo": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
-   "punteggio": -2.1,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1277,7 +1249,7 @@
   {
    "id": "96ef5a6570dffd8a",
    "titolo": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
-   "punteggio": -2.5,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1298,7 +1270,7 @@
   {
    "id": "37557bdd41485f00",
    "titolo": "Insurance Agent Matthew Abel Explains How Depreciation & Deductibles Affect Roof Insurance Payments",
-   "punteggio": -2.6,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1319,7 +1291,7 @@
   {
    "id": "ee37071f3e5112a1",
    "titolo": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
-   "punteggio": -2.7,
+   "punteggio": -3.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1340,7 +1312,7 @@
   {
    "id": "1bf49c2d73265ccf",
    "titolo": "Direxion Announces Reverse Split of SKHL & CONX",
-   "punteggio": -2.7,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1361,7 +1333,7 @@
   {
    "id": "51a74804ecb0cd03",
    "titolo": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
-   "punteggio": -2.8,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1382,7 +1354,7 @@
   {
    "id": "ceec880f35f1d36a",
    "titolo": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
-   "punteggio": -2.8,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1403,7 +1375,7 @@
   {
    "id": "bf17b96bdad69206",
    "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
-   "punteggio": -2.8,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1424,7 +1396,7 @@
   {
    "id": "b40f92abe7e0b77d",
    "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
-   "punteggio": -2.8,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1445,7 +1417,7 @@
   {
    "id": "8d27bf5d460dc32e",
    "titolo": "Tom Lee defends Bitmine pay package as shares, ether suffer losses",
-   "punteggio": -3.0,
+   "punteggio": -4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1464,7 +1436,7 @@
   {
    "id": "d84366a0191f5330",
    "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
-   "punteggio": -3.1,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1485,7 +1457,7 @@
   {
    "id": "8df13b042ce594ee",
    "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
-   "punteggio": -3.2,
+   "punteggio": -4.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1500,6 +1472,44 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
+    }
+   ]
+  },
+  {
+   "id": "34a74f2aaa20ea7d",
+   "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "punteggio": -4.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a3840c896c69cd0d",
+   "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "punteggio": -4.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-23T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+     "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
     }
    ]
   }
