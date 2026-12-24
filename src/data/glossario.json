@@ -663,7 +663,8 @@
     {
       "id": "nft",
       "termine": "NFT",
-      "spiegazione": "Token non fungibile: un certificato digitale unico registrato su una blockchain, legato per esempio a un'opera d'arte o a un biglietto."
+      "spiegazione": "Token non fungibile: un certificato digitale unico registrato su una blockchain, legato per esempio a un'opera d'arte o a un biglietto.",
+      "approfondimento": "Due banconote da 10 euro sono intercambiabili: una vale l'altra. Un biglietto per un concerto con il posto numerato no, è unico. Gli NFT sono la versione digitale di quel biglietto: gettoni unici registrati su una [blockchain](/glossario/blockchain/), ognuno diverso dagli altri.\n\nUn NFT di solito contiene un codice e un collegamento a qualcosa: un'immagine, un oggetto di un videogioco, un ingresso. A gestirlo è uno [smart contract](/glossario/smart-contract/), spesso sulla rete Ethereum. Un esempio: acquisti per 200 euro l'NFT di un disegno. Nel tuo [wallet](/glossario/wallet/) compare la prova che quel gettone è tuo. Chiunque può comunque vedere e copiare l'immagine, e i diritti d'autore restano all'artista, se il contratto non dice altro.\n\n**Da sapere.** Il prezzo dipende solo da quanto un'altra persona è disposta a pagare. Dopo il boom del 2021 l'interesse è calato molto e tante collezioni sono rimaste senza acquirenti: è un problema di [liquidità](/glossario/liquidita/). Occhio anche alle truffe, come le copie false e i link che chiedono di collegare il wallet per rubarne il contenuto."
     },
     {
       "id": "bene-rifugio",
@@ -740,7 +741,8 @@
     {
       "id": "conglomerata",
       "termine": "Conglomerata",
-      "spiegazione": "Grande gruppo che possiede tante aziende diverse, anche in settori che non c'entrano tra loro, sotto un'unica società madre."
+      "spiegazione": "Grande gruppo che possiede tante aziende diverse, anche in settori che non c'entrano tra loro, sotto un'unica società madre.",
+      "approfondimento": "Pensa a una famiglia che possiede il bar, la ferramenta, l'autolavaggio e la farmacia del paese. Attività lontanissime tra loro, una sola cassaforte. Una conglomerata è questo, in grande: una società madre che controlla aziende di settori diversi.\n\nL'esempio più famoso è Berkshire Hathaway, il gruppo costruito da Warren Buffett, che mette insieme assicurazioni, ferrovie, energia e dolciumi. Il vantaggio è la [diversificazione](/glossario/diversificazione/): se un settore va male, un altro può compensare. Un esempio di pura matematica: se un gruppo guadagna 60 milioni dalle assicurazioni e 40 dai treni, un calo del 50% nei treni riduce gli utili totali del 20%. La società madre può anche spostare denaro dove pensa che renda di più.\n\n**Da sapere.** Un gruppo così vario è difficile da analizzare. Per questo in Borsa vale a volte meno della somma delle sue parti: gli esperti lo chiamano \"sconto conglomerata\". Alcuni gruppi scelgono allora di dividersi in società separate, ognuna con le proprie [azioni](/glossario/azione/). Per capire quanto guadagna davvero ogni pezzo si leggono i dati per settore nel bilancio."
     },
     {
       "id": "valore-intrinseco",
@@ -803,7 +805,8 @@
     {
       "id": "hedge-fund",
       "termine": "Hedge fund",
-      "spiegazione": "Fondo speculativo per grandi investitori, con poche regole su cosa comprare e commissioni alte, spesso anche una quota dei guadagni."
+      "spiegazione": "Fondo speculativo per grandi investitori, con poche regole su cosa comprare e commissioni alte, spesso anche una quota dei guadagni.",
+      "approfondimento": "Un [fondo comune](/glossario/fondo-comune/) tradizionale guida in città, con limiti e semafori. Un hedge fund ha accesso alla pista: può andare molto veloce, e anche uscire di strada. È un fondo rivolto soprattutto a grandi investitori, con più libertà nelle strategie.\n\nPuò scommettere sul ribasso, usare [derivati](/glossario/derivato/) e investire a debito con la [leva](/glossario/leva-finanziaria/). Costa anche di più. Lo schema classico si chiama \"2 e 20\": 2% l'anno sul patrimonio più 20% dei guadagni. Un esempio di pura matematica: su 100.000 euro che rendono il 10%, cioè 10.000 euro, il gestore trattiene 2.000 euro fissi e, in modo semplificato, altri 2.000 di [commissione di performance](/glossario/commissione-di-performance/). A te ne restano 6.000. Se il fondo perde, la parte fissa si paga lo stesso.\n\n**Perché ti riguarda.** Difficilmente ne avrai uno in portafoglio, perché le soglie d'ingresso sono alte. Però questi fondi muovono molto denaro: quando chiudono in fretta le loro posizioni, i prezzi di azioni, valute e materie prime possono avere scossoni che arrivano anche ai fondi dei piccoli risparmiatori."
     },
     {
       "id": "capitalizzazione-interessi",
@@ -820,7 +823,8 @@
     {
       "id": "scarto-di-emissione",
       "termine": "Scarto di emissione",
-      "spiegazione": "Differenza tra il prezzo di rimborso di un titolo (di solito 100) e il prezzo, più basso, a cui viene emesso: per i titoli senza cedola, come i BOT, è l'interesse."
+      "spiegazione": "Differenza tra il prezzo di rimborso di un titolo (di solito 100) e il prezzo, più basso, a cui viene emesso: per i titoli senza cedola, come i BOT, è l'interesse.",
+      "approfondimento": "Alcuni titoli non pagano interessi lungo la strada: li nascondono nel prezzo. Li paghi un po' meno di 100 e alla [scadenza](/glossario/scadenza/) ricevi 100. Quella differenza è lo scarto di emissione, ed è il tuo interesse.\n\nIl caso più noto è il [BOT](/glossario/bot/). Un esempio di pura matematica: un titolo annuale emesso a 98 e rimborsato a 100 ha uno scarto di 2. Su 10.000 euro di [valore nominale](/glossario/valore-nominale/) versi 9.800 euro e alla fine ne ricevi 10.000, prima delle tasse. Il rendimento è un po' più del 2%, perché i 200 euro di guadagno si calcolano sui 9.800 versati. Anche i [BTP](/glossario/btp/) possono avere un piccolo scarto, che si somma alla [cedola](/glossario/cedola/).\n\n**Da sapere.** Per il fisco lo scarto è un interesse, non una [plusvalenza](/glossario/plusvalenza/): per i titoli di Stato italiani si applica il 12,5%. Quindi non si può usare per recuperare vecchie [minusvalenze](/glossario/minusvalenza/). Se invece acquisti il titolo in Borsa dopo l'emissione, il prezzo pagato può essere diverso e una parte del risultato segue altre regole."
     },
     {
       "id": "crittografia",
@@ -849,12 +853,14 @@
     {
       "id": "iapc",
       "termine": "IAPC",
-      "spiegazione": "Indice armonizzato dei prezzi al consumo: misura l'inflazione con lo stesso metodo in tutti i Paesi Ue. La BCE lo usa per il suo obiettivo del 2%."
+      "spiegazione": "Indice armonizzato dei prezzi al consumo: misura l'inflazione con lo stesso metodo in tutti i Paesi Ue. La BCE lo usa per il suo obiettivo del 2%.",
+      "approfondimento": "Per confrontare la temperatura di venti città serve lo stesso termometro. Lo IAPC, chiamato in Italia anche IPCA, è il termometro comune dei prezzi in Europa: ogni Paese misura l'[inflazione](/glossario/inflazione/) con le stesse regole, così i risultati si possono mettere uno accanto all'altro.\n\nIn Italia lo calcola l'[Istat](/glossario/istat/), mentre Eurostat mette insieme i dati dei vari Paesi. Un esempio di pura matematica: se un paniere di prodotti costava 100 euro e dopo un anno ne costa 102, l'indice è salito del 2%. È proprio il numero che la [BCE](/glossario/bce/) usa come obiettivo di medio periodo quando decide i [tassi](/glossario/tassi/). In Italia esiste anche il [FOI](/glossario/foi/), che serve ad altri scopi, come l'aggiornamento degli affitti.\n\n**Perché ti riguarda.** Quando lo IAPC si allontana a lungo dal 2%, la BCE può muovere i tassi, con effetti su mutui e conti deposito. Allo IAPC dell'area euro, senza tabacco, sono legati anche i BTP€i: se li confronti con i titoli che seguono l'inflazione italiana, ricorda che misurano prezzi diversi."
     },
     {
       "id": "deflazione",
       "termine": "Deflazione",
-      "spiegazione": "Calo generale e prolungato dei prezzi, il contrario dell'inflazione. Sembra una buona notizia, ma spesso accompagna un'economia debole."
+      "spiegazione": "Calo generale e prolungato dei prezzi, il contrario dell'inflazione. Sembra una buona notizia, ma spesso accompagna un'economia debole.",
+      "approfondimento": "Immagina un negozio dove ogni mese i cartellini scendono un po'. All'inizio sembra una festa, poi tutti iniziano a rimandare gli acquisti: perché pagare oggi ciò che domani costerà meno? La deflazione è questo, un calo dei prezzi generale e prolungato, il contrario dell'[inflazione](/glossario/inflazione/).\n\nNon va confusa con il rallentamento dell'inflazione. Se i prezzi passano da +5% a +2% stanno ancora salendo, solo più piano. Un esempio di pura matematica: una spesa da 100 euro che costa 99 euro dopo un anno è deflazione all'1%. Se le famiglie spendono meno, le aziende incassano meno e possono tagliare stipendi e posti: così può nascere una [recessione](/glossario/recessione/). Per questo la [BCE](/glossario/bce/) punta a un'inflazione del 2% e non a zero.\n\n**Perché ti riguarda.** Con i prezzi in calo i debiti pesano di più, perché la rata resta uguale mentre i redditi possono scendere. I titoli con [indicizzazione](/glossario/indicizzazione/) ai prezzi, come il BTP Italia o i [buoni postali](/glossario/buono-fruttifero-postale/) legati all'inflazione, prevedono di solito una protezione del capitale versato."
     },
     {
       "id": "premio-fedelta",
@@ -865,7 +871,8 @@
     {
       "id": "margin-call",
       "termine": "Margin call",
-      "spiegazione": "Richiesta del broker di versare altri soldi quando un investimento fatto a debito perde valore. Se non paghi, la posizione viene chiusa in automatico."
+      "spiegazione": "Richiesta del broker di versare altri soldi quando un investimento fatto a debito perde valore. Se non paghi, la posizione viene chiusa in automatico.",
+      "approfondimento": "Il telefono squilla e il [broker](/glossario/broker/) ti dice: servono altri soldi, subito. La margin call è questa richiesta. Arriva a chi investe con denaro preso in prestito, quando le perdite hanno consumato gran parte della garanzia versata, chiamata margine.\n\nUn esempio di pura matematica: metti 1.000 euro e, con una [leva](/glossario/leva-finanziaria/) di 5, controlli azioni per 5.000 euro. Se le azioni scendono del 10%, perdi 500 euro: metà del tuo capitale. Il broker può chiederti di reintegrare il margine. Se non versi in tempo, chiude la posizione al prezzo del momento, e la perdita diventa definitiva. Oggi l'avviso è spesso automatico e nei mercati veloci la [liquidazione](/glossario/liquidazione-coatta/) può scattare prima che tu riesca a rispondere.\n\n**Perché ti riguarda.** Chi investe solo soldi propri in azioni o [ETF](/glossario/etf/) non riceve margin call: può aspettare. Con la leva, invece, puoi avere ragione sul lungo periodo ed essere comunque chiuso fuori da un ribasso di pochi giorni. Quando molti investitori ricevono la richiesta insieme, le vendite forzate possono accelerare i cali di Borsa."
     },
     {
       "id": "premio-assicurativo",
@@ -875,7 +882,8 @@
     {
       "id": "beneficiario",
       "termine": "Beneficiario",
-      "spiegazione": "La persona indicata nel contratto che riceve la somma assicurata, per esempio in caso di morte dell'assicurato. Può anche non essere un erede."
+      "spiegazione": "La persona indicata nel contratto che riceve la somma assicurata, per esempio in caso di morte dell'assicurato. Può anche non essere un erede.",
+      "approfondimento": "È il nome scritto sulla busta. Quando firmi una polizza vita, indichi chi dovrà ricevere la somma se tu non ci sarai più: quella persona è il beneficiario. Può essere un coniuge, un figlio, un amico o anche un ente.\n\nLa somma arriva direttamente dalla compagnia, senza passare dall'eredità. Un esempio: una polizza da 50.000 euro indica come beneficiaria una nipote. Alla morte dell'assicurato la nipote presenta la richiesta con i documenti e incassa, anche se non è erede. Il beneficiario si può cambiare nel tempo, con una comunicazione alla compagnia o nel testamento, salvo casi particolari come la nomina resa irrevocabile. Le somme pagate per la morte dell'assicurato non rientrano nell'[imposta di successione](/glossario/imposta-di-successione/).\n\n**Da sapere.** Scrivere \"eredi legittimi\" è comodo ma può creare dubbi, mentre un nome e cognome completo rende tutto più rapido. Se il beneficiario non sa della polizza, i soldi possono restare fermi e finire in [prescrizione](/glossario/prescrizione/). Per cercare una polizza di un familiare scomparso esistono servizi di ricerca gratuiti: le indicazioni aggiornate sono sul sito dell'[IVASS](/glossario/ivass/)."
     },
     {
       "id": "ivass",
@@ -1521,6 +1529,12 @@
       "termine": "Ammortamento (di un titolo smarrito)",
       "spiegazione": "Procedura che annulla un titolo di carta perso, rubato o distrutto e permette al proprietario di averne un duplicato.",
       "approfondimento": "La parola fa pensare alle rate del mutuo, ma qui significa tutt'altro. L'ammortamento di un titolo serve a \"spegnere\" un documento di carta che non si trova più, così che nessun altro possa usarlo, e a riconoscere i diritti del vero proprietario.\n\nPrendiamo un [buono fruttifero postale](/glossario/buono-fruttifero-postale/) di carta da 1.000 euro, sparito durante un trasloco. L'intestatario presenta denuncia di perdita in ufficio postale, con gli estremi del buono. L'ufficio espone un avviso al pubblico: 30 giorni se il [valore nominale](/glossario/valore-nominale/) è sotto 516,46 euro, 90 se è uguale o superiore. In quel periodo chi ha il titolo in mano può farsi avanti. Se nessuno si oppone, viene rilasciato il duplicato. Procedure simili, ma con regole proprie, esistono per altri documenti come assegni circolari e libretti al portatore.\n\n**Da sapere.** Più dati hai, più è facile: serie, numero, data e importo. Fotografare i titoli di carta e conservare le immagini altrove costa zero. Con la [dematerializzazione](/glossario/dematerializzazione/) il problema sparisce, perché non c'è più un foglio da perdere."
+    },
+    {
+      "id": "coefficiente-di-raccordo",
+      "termine": "Coefficiente di raccordo",
+      "spiegazione": "Numero pubblicato dall'Istat per confrontare indici dei prezzi calcolati con basi diverse, per esempio prima e dopo il cambio dell'anno di riferimento.",
+      "approfondimento": "Se misuri un tavolo in centimetri e poi in pollici, il tavolo non cambia: cambia il numero. Per confrontare le due misure ti serve un fattore di conversione. Il coefficiente di raccordo fa lo stesso lavoro con gli indici dei prezzi dell'[Istat](/glossario/istat/).\n\nOgni tanto l'Istat aggiorna l'anno di riferimento, cioè quello in cui l'[indice](/glossario/indice/) vale 100. È successo a gennaio 2026, quando il [FOI](/glossario/foi/) senza tabacchi è passato dalla base 2015 alla base 2025, con un coefficiente di 1,214. Un esempio: un vecchio indice di 121,40 corrisponde a 100 nella nuova base, perché 121,40 diviso 1,214 fa 100. Senza questa conversione sembrerebbe che i prezzi siano crollati, mentre è cambiato solo il metro.\n\n**Perché ti riguarda.** Il raccordo serve quando si aggiorna un affitto, un assegno o un investimento legato all'[inflazione](/glossario/inflazione/) a cavallo del cambio di base. Per i [buoni postali](/glossario/buono-fruttifero-postale/) indicizzati il calcolo lo fa Poste e il rendimento non cambia. Se fai i conti da solo, controlla sempre che i due indici abbiano la stessa base."
     }
   ]
 }
