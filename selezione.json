@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-25T04:18:07.230046+00:00",
+ "aggiornato": "2026-12-25T04:24:15.725883+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 92,
+ "notizie_considerate": 94,
  "gruppi": [
   {
    "id": "604e947bacca5db4",
@@ -92,6 +92,44 @@
      "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
      "url": "http://www.japanherald.com/news/279522178/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley",
      "fonte": "japanherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "17c901612a455bcc",
+   "titolo": "Three ECB hikes couldn't stop the euro's 9% collapse — the dollar surges after three Fed rate hikes.",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Three ECB hikes couldn't stop the euro's 9% collapse — the dollar surges after three Fed rate hikes.",
+     "url": "https://www.investmentwatchblog.com/three-ecb-hikes-couldnt-stop-the-euros-9-collapse-the-dollar-surges-after-three-fed-rate-hikes/",
+     "fonte": "investmentwatchblog.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2d337bea95beb8f0",
+   "titolo": "What next for the US economy GDP and inflation?",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "What next for the US economy GDP and inflation?",
+     "url": "https://www.investmentwatchblog.com/what-next-for-the-us-economy-gdp-and-inflation/",
+     "fonte": "investmentwatchblog.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -252,27 +290,6 @@
    ]
   },
   {
-   "id": "a2f07c53174d48db",
-   "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-24T18:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "fb6690bb5bd29fca",
    "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
    "punteggio": 1.0,
@@ -288,6 +305,27 @@
      "fonte": "philenews.com",
      "solo_verifica": false,
      "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a2f07c53174d48db",
+   "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-24T18:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+     "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
@@ -779,7 +817,7 @@
   {
    "id": "adfd92ab67f42474",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
-   "punteggio": -1.5,
+   "punteggio": -1.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
