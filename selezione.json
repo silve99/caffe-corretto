@@ -1,106 +1,12 @@
 {
- "aggiornato": "2026-12-25T09:10:53.378328+00:00",
+ "aggiornato": "2026-12-25T16:28:19.395614+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 91,
+ "notizie_considerate": 64,
  "gruppi": [
-  {
-   "id": "604e947bacca5db4",
-   "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "punteggio": 16.4,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 6,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T01:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.taiwansun.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "taiwansun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.africaleader.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.japanherald.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "japanherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.middleeaststar.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "middleeaststar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.ohiostandard.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "ohiostandard.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-     "url": "http://www.brazilsun.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-     "fonte": "brazilsun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "db9430a5790ed184",
-   "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-   "punteggio": 7.2,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 4,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-     "url": "http://www.britainnews.net/news/279522178/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley",
-     "fonte": "britainnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-     "url": "http://www.calcuttanews.net/news/279522178/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley",
-     "fonte": "calcuttanews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-     "url": "http://www.africaleader.com/news/279522178/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley",
-     "fonte": "africaleader.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-     "url": "http://www.japanherald.com/news/279522178/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley",
-     "fonte": "japanherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
   {
    "id": "17c901612a455bcc",
    "titolo": "Three ECB hikes couldn't stop the euro's 9% collapse — the dollar surges after three Fed rate hikes.",
-   "punteggio": 7.1,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -117,9 +23,28 @@
    ]
   },
   {
+   "id": "604e947bacca5db4",
+   "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
+     "url": "http://www.taiwansun.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
+     "fonte": "taiwansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8313642066c2590b",
    "titolo": "L'America di Trump, il bilancio del 2026: dalla guerra in Iran al crollo alle elezioni di metà mandato",
-   "punteggio": 5.9,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -136,9 +61,66 @@
    ]
   },
   {
+   "id": "0086051b1cac6bfc",
+   "titolo": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+     "fonte": "thehindubusinessline.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1fea9a32bbf12158",
+   "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
+     "url": "https://www.markets.com/news/santa-claus-rally-begins-december-25",
+     "fonte": "markets.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "365f5452d489aea6",
+   "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/oro-analisti-vedono-rimbalzo-a-4500-nel-2027-dopo-il-15-del-2026-ft-nRC_25122026_1533_318924537.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2d337bea95beb8f0",
    "titolo": "What next for the US economy GDP and inflation?",
-   "punteggio": 5.1,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -155,47 +137,9 @@
    ]
   },
   {
-   "id": "6c230dfe860b0de1",
-   "titolo": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets",
-   "punteggio": 5.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets",
-     "url": "https://www.deccanchronicle.com/business/economics/sensex-nifty-fall-in-early-trade-as-us-inflation-fuels-fed-rate-hike-bets-2016988",
-     "fonte": "deccanchronicle.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "972c69e932a6a0f7",
-   "titolo": "Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
-   "punteggio": 5.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
-     "url": "https://www.freepressjournal.in/business/fading-inflation-may-ease-us-feds-rate-hike-pressure-morgan-stanley-sees-brighter-markets-in-2027",
-     "fonte": "freepressjournal.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "877d9cec143348ba",
    "titolo": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-   "punteggio": 4.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -212,9 +156,28 @@
    ]
   },
   {
+   "id": "5eaec1aa49fbc13e",
+   "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
+     "url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5d044dbfeb1e60b6",
    "titolo": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
-   "punteggio": 3.0,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -231,28 +194,9 @@
    ]
   },
   {
-   "id": "0d50ebfe86ee507d",
-   "titolo": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-     "url": "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html",
-     "fonte": "moneycontrol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "83bfa106f8c7a424",
    "titolo": "Trump firmerà la stretta sui chip. La Cina prepara le ritorsioni",
-   "punteggio": 1.9,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -269,9 +213,68 @@
    ]
   },
   {
+   "id": "20b42957c71241ae",
+   "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-25T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+     "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-nyse-aadx-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302974520.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "026485fe018423e0",
+   "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:30:00+00:00",
+   "link": [
+    {
+     "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
+     "url": "https://fortune.com/article/why-do-american-consumers-pay-for-others-use-of-buy-now-pay-later-30-percent-groceries/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "58f4a246ee2d8529",
+   "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
+   "punteggio": 0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-25T16:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
+     "url": "https://fortune.com/2026/12/25/millennials-gen-x-homeownership-leapfrog-first-american-census/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "80e8f67ccc5563f0",
    "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
-   "punteggio": 0.6,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -288,28 +291,9 @@
    ]
   },
   {
-   "id": "fb6690bb5bd29fca",
-   "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
-     "url": "https://www.philenews.com/oikonomia/capital/forbes/article/1812669/to-bitcoin-chani-ti-misi-tou-axia-se-enan-chrono-i-ekroes-disekatommirion-ke-ta-senaria-gia-to-2027/",
-     "fonte": "philenews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a2f07c53174d48db",
    "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-   "punteggio": -0.0,
+   "punteggio": -1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -328,111 +312,9 @@
    ]
   },
   {
-   "id": "08515e40e4e5af0e",
-   "titolo": "Gold and Silver Prices Rise Today, December 24, 2026: Check City-Wise Rates",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and Silver Prices Rise Today, December 24, 2026: Check City-Wise Rates",
-     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-rise-today-december-24-2026-check-city-wise-rates-484338",
-     "fonte": "sakshipost.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "825b2aed71c544d3",
-   "titolo": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
-     "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
-     "fonte": "businesstimes.com.sg",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5a31335783eef29e",
-   "titolo": "Current ARM mortgage rates report for Dec. 24, 2026",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Current ARM mortgage rates report for Dec. 24, 2026",
-     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-24-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current refi mortgage rates report for Dec. 24, 2026",
-     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-24-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "cebab2cf0d2d4ba2",
-   "titolo": "Home equity loan and HELOC rates: Dec. 24, 2026",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Home equity loan and HELOC rates: Dec. 24, 2026",
-     "url": "https://fortune.com/article/home-equity-rates-12-24-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "57e8f167ed0decdd",
-   "titolo": "Mortgage rates today, Dec. 24, 2026",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Mortgage rates today, Dec. 24, 2026",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-24-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9909fb5f637c1536",
    "titolo": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
-   "punteggio": -2.0,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -453,7 +335,7 @@
   {
    "id": "dcc831ff6bd7a85a",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
-   "punteggio": -2.1,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -502,7 +384,7 @@
   {
    "id": "d651f7ac9b481ae2",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
-   "punteggio": -2.1,
+   "punteggio": -3.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -544,7 +426,7 @@
   {
    "id": "f02be3a388006cb9",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
-   "punteggio": -2.1,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -579,7 +461,7 @@
   {
    "id": "b6e85288b3a408bc",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
-   "punteggio": -2.2,
+   "punteggio": -3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -621,7 +503,7 @@
   {
    "id": "58b87a707ee6168d",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Zoetis Inc. of Class Action Lawsuit and Upcoming Deadlines - ZTS",
-   "punteggio": -2.2,
+   "punteggio": -3.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -677,7 +559,7 @@
   {
    "id": "25f935f74417f338",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
-   "punteggio": -2.3,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -719,7 +601,7 @@
   {
    "id": "bf7386698928f5b8",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
-   "punteggio": -2.4,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -754,7 +636,7 @@
   {
    "id": "fe7f0abfb0197d39",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
-   "punteggio": -2.5,
+   "punteggio": -3.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -796,7 +678,7 @@
   {
    "id": "adfd92ab67f42474",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
-   "punteggio": -2.5,
+   "punteggio": -4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -824,7 +706,7 @@
   {
    "id": "fd38a2b2f3b86d8f",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
-   "punteggio": -2.6,
+   "punteggio": -4.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -839,25 +721,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "18f206fdfa1f4248",
-   "titolo": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals | Imperial Brands",
-   "punteggio": -4.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals | Imperial Brands",
-     "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
