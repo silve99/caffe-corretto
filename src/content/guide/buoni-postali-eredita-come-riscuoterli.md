@@ -2,6 +2,7 @@
 titolo: "Buoni postali in eredità: come si riscuotono, passo per passo"
 descrizione: "Buoni postali ereditati: documenti, quando serve la dichiarazione di successione, firme degli eredi, buoni cointestati con pari facoltà di rimborso e tasse."
 data: 2026-12-17T10:30:00+01:00
+aggiornato: 2026-12-25T10:00:00+01:00
 tema: risparmio
 livello: principiante
 argomenti: ["buoni postali", "eredi", "eredita", "successione", "cointestat"]
@@ -12,8 +13,8 @@ fonti:
     url: "https://www.cdp.it/internet/public/cms/documents/SdS-e-FI-Buono-Soluzione-Eredit%C3%A0-08-04-2026.pdf"
   - nome: "Corte di Cassazione, sez. I, sentenza n. 24639/2021 (buoni cointestati con pari facoltà di rimborso)"
     url: "https://www.movimentoconsumatori.it/images/FilePDF/ServizioLegale/Varie/BuoniPostali/CassazioneCivile24639-2021.pdf"
-  - nome: "Agenzia delle Entrate – Dichiarazione di successione"
-    url: "https://www.agenziaentrate.gov.it/"
+  - nome: "Agenzia delle Entrate – Dichiarazione di successione, istruzioni (fascicolo 1)"
+    url: "https://www.agenziaentrate.gov.it/portale/documents/d/guest/succ-fascicolo-1"
 bozza: false
 ---
 
@@ -41,7 +42,7 @@ La [dichiarazione di successione](/glossario/dichiarazione-di-successione/) si p
 - non comprende immobili;
 - vale in tutto non più di **100.000 euro**.
 
-In questi casi agli eredi basta firmare in ufficio postale una **dichiarazione di esonero**. Negli altri casi serve la dichiarazione di successione vera e propria, anche se i buoni in sé non pagano l'imposta: vanno comunque indicati.
+In questi casi agli eredi basta firmare in ufficio postale una **dichiarazione di esonero**. Negli altri casi serve la dichiarazione di successione vera e propria, anche se i buoni in sé non pagano l'imposta. Indicarli è **facoltativo**, ma le istruzioni dell'Agenzia lo consigliano: aiuta nei rapporti con Poste. I dettagli sono nella guida alla [dichiarazione di successione](/guide/dichiarazione-di-successione-quando-serve-come-si-presenta/).
 
 Un dettaglio utile: per la dichiarazione all'Agenzia di solito serve una "dichiarazione di credito" di Poste con i valori alla data del decesso. Poste spiega però che non la rilascia se il defunto aveva **solo buoni fruttiferi e titoli di Stato**, perché sono esenti.
 
