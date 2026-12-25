@@ -1,18 +1,25 @@
 {
- "aggiornato": "2026-12-24T21:26:55.997515+00:00",
+ "aggiornato": "2026-12-25T01:42:22.755783+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 139,
+ "notizie_considerate": 116,
  "gruppi": [
   {
-   "id": "eac21c38e19818f7",
+   "id": "604e947bacca5db4",
    "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "punteggio": 13.5,
+   "punteggio": 17.9,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 5,
+   "fonti_distinte": 6,
    "categorie": [],
-   "ultima_ora": "2026-12-24T08:45:00+00:00",
+   "ultima_ora": "2026-12-25T01:15:00+00:00",
    "link": [
+    {
+     "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
+     "url": "http://www.taiwansun.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
+     "fonte": "taiwansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
      "url": "http://www.africaleader.com/news/279522003/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
@@ -53,7 +60,7 @@
   {
    "id": "fa0c5cf2a6844f0e",
    "titolo": "U.S. stocks extend rally Wednesday, shrugging off disappointing inflation data",
-   "punteggio": 11.1,
+   "punteggio": 10.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -147,56 +154,9 @@
    ]
   },
   {
-   "id": "ec57e801c5d7fd9d",
-   "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "punteggio": 10.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 5,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.eldoradonews.com/news/2026/dec/23/feds-favored-inflation-measure-shows-prices/",
-     "fonte": "eldoradonews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.westernmassnews.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "westernmassnews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "wtvy.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month – Inside INdiana Business",
-     "url": "https://www.insideindianabusiness.com/articles/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month",
-     "fonte": "insideindianabusiness.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-     "url": "https://www.weau.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
-     "fonte": "weau.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "db9430a5790ed184",
    "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-   "punteggio": 9.5,
+   "punteggio": 8.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -236,7 +196,7 @@
   {
    "id": "6c230dfe860b0de1",
    "titolo": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets",
-   "punteggio": 7.4,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -255,7 +215,7 @@
   {
    "id": "972c69e932a6a0f7",
    "titolo": "Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
-   "punteggio": 7.4,
+   "punteggio": 6.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -272,28 +232,9 @@
    ]
   },
   {
-   "id": "d4b94b1025dfff8b",
-   "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-   "punteggio": 5.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-     "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "0d50ebfe86ee507d",
    "titolo": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-   "punteggio": 4.5,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -312,7 +253,7 @@
   {
    "id": "327ba23b8e612900",
    "titolo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "punteggio": 3.1,
+   "punteggio": 2.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -333,7 +274,7 @@
   {
    "id": "80e8f67ccc5563f0",
    "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
-   "punteggio": 2.9,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -352,7 +293,7 @@
   {
    "id": "df61fea3fb3d035c",
    "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
-   "punteggio": 2.6,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -369,28 +310,9 @@
    ]
   },
   {
-   "id": "b0951e932a7b8fc1",
-   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
-     "fonte": "eurasiareview.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "fb6690bb5bd29fca",
    "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
-   "punteggio": 2.4,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -407,9 +329,28 @@
    ]
   },
   {
+   "id": "b0951e932a7b8fc1",
+   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+   "punteggio": 1.6,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
+     "fonte": "eurasiareview.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a2f07c53174d48db",
    "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-   "punteggio": 2.3,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -428,9 +369,28 @@
    ]
   },
   {
+   "id": "ec57e801c5d7fd9d",
+   "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "punteggio": 1.2,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T01:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+     "url": "https://www.eldoradonews.com/news/2026/dec/23/feds-favored-inflation-measure-shows-prices/",
+     "fonte": "eldoradonews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "08515e40e4e5af0e",
    "titolo": "Gold and Silver Prices Rise Today, December 24, 2026: Check City-Wise Rates",
-   "punteggio": 1.4,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -449,7 +409,7 @@
   {
    "id": "825b2aed71c544d3",
    "titolo": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
-   "punteggio": 1.4,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -466,28 +426,9 @@
    ]
   },
   {
-   "id": "ecb3362703f24174",
-   "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-     "url": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b801eca3b1f34476",
    "titolo": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
-   "punteggio": 1.1,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -506,7 +447,7 @@
   {
    "id": "5a31335783eef29e",
    "titolo": "Current ARM mortgage rates report for Dec. 24, 2026",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -532,7 +473,7 @@
   {
    "id": "cebab2cf0d2d4ba2",
    "titolo": "Home equity loan and HELOC rates: Dec. 24, 2026",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -551,7 +492,7 @@
   {
    "id": "57e8f167ed0decdd",
    "titolo": "Mortgage rates today, Dec. 24, 2026",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -570,7 +511,7 @@
   {
    "id": "b81974a45b1e3197",
    "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
-   "punteggio": 0.4,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -589,7 +530,7 @@
   {
    "id": "9909fb5f637c1536",
    "titolo": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
-   "punteggio": 0.3,
+   "punteggio": -0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -610,7 +551,7 @@
   {
    "id": "dcc831ff6bd7a85a",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -659,7 +600,7 @@
   {
    "id": "d651f7ac9b481ae2",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -701,7 +642,7 @@
   {
    "id": "f02be3a388006cb9",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
-   "punteggio": 0.2,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -736,7 +677,7 @@
   {
    "id": "b6e85288b3a408bc",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
-   "punteggio": 0.2,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -778,7 +719,7 @@
   {
    "id": "58b87a707ee6168d",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Zoetis Inc. of Class Action Lawsuit and Upcoming Deadlines - ZTS",
-   "punteggio": 0.1,
+   "punteggio": -0.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -832,54 +773,9 @@
    ]
   },
   {
-   "id": "9fc8537e5eba34b4",
-   "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T01:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9cd6a2a91c819768",
-   "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-     "url": "https://www.livemint.com/market/wall-st-rises-with-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-11798054169655.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "25f935f74417f338",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
-   "punteggio": 0.0,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -919,9 +815,35 @@
    ]
   },
   {
+   "id": "9fc8537e5eba34b4",
+   "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "punteggio": -0.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-24T01:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0cab0a940a467aea",
    "titolo": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
-   "punteggio": 0.0,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -940,7 +862,7 @@
   {
    "id": "bf7386698928f5b8",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
-   "punteggio": -0.1,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -975,7 +897,7 @@
   {
    "id": "fe7f0abfb0197d39",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
-   "punteggio": -0.1,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1017,7 +939,7 @@
   {
    "id": "adfd92ab67f42474",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
-   "punteggio": -0.2,
+   "punteggio": -1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1045,7 +967,7 @@
   {
    "id": "fd38a2b2f3b86d8f",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
-   "punteggio": -0.3,
+   "punteggio": -1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1064,110 +986,9 @@
    ]
   },
   {
-   "id": "4b63b696edd43ce5",
-   "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
-     "url": "https://www.aol.com/articles/forget-nvidia-welltower-stock-rents-200237000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8da16dc7e82c1aef",
-   "titolo": "Simmons First National Corporation Announces Fourth Quarter 2026 Earnings Release Date and Conference Call",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Simmons First National Corporation Announces Fourth Quarter 2026 Earnings Release Date and Conference Call",
-     "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-announces-fourth-quarter-2026-earnings-release-date-and-conference-call-302974445.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d25aceac8ac2956b",
-   "titolo": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
-   "punteggio": -1.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:28:00+00:00",
-   "link": [
-    {
-     "titolo": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
-     "url": "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-announces-launch-of-exchange-offers-for-its-6-00-senior-notes-due-january-2028-nasdaq-rilyt-and-5-25-senior-notes-due-august-2028-nasdaq-rilyz-302974574.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9e1bc7476c4decf6",
-   "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
-   "punteggio": -1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Glynneath teenager killed in e-motorbike crash was 'fun-loving boy'",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy9yyylr5o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b6a53e279360d40c",
-   "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-   "punteggio": -1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-     "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "ebfabd8b51460eb6",
    "titolo": "Eightco Holdings belicht de snelle AI-ontwikkelingen van OpenAI, de toenemende wereldwijde acceptatie en de verwachte investering van 212 miljard dollar in R&D",
-   "punteggio": -2.2,
+   "punteggio": -3.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1188,7 +1009,7 @@
   {
    "id": "18f206fdfa1f4248",
    "titolo": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals | Imperial Brands",
-   "punteggio": -2.6,
+   "punteggio": -3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1207,7 +1028,7 @@
   {
    "id": "12ae6d8165e20b67",
    "titolo": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
-   "punteggio": -2.9,
+   "punteggio": -3.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1228,7 +1049,7 @@
   {
    "id": "6b8e4664291be106",
    "titolo": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
-   "punteggio": -3.1,
+   "punteggio": -4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1247,177 +1068,9 @@
    ]
   },
   {
-   "id": "96ef5a6570dffd8a",
-   "titolo": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
-   "punteggio": -3.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T22:59:00+00:00",
-   "link": [
-    {
-     "titolo": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
-     "url": "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "37557bdd41485f00",
-   "titolo": "Insurance Agent Matthew Abel Explains How Depreciation & Deductibles Affect Roof Insurance Payments",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T22:14:00+00:00",
-   "link": [
-    {
-     "titolo": "Insurance Agent Matthew Abel Explains How Depreciation & Deductibles Affect Roof Insurance Payments",
-     "url": "https://www.prnewswire.com/news-releases/insurance-agent-matthew-abel-explains-how-depreciation--deductibles-affect-roof-insurance-payments-302974593.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ee37071f3e5112a1",
-   "titolo": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T22:05:00+00:00",
-   "link": [
-    {
-     "titolo": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
-     "url": "https://www.prnewswire.com/news-releases/canada-nickel-closes-4-million-private-placement-of-flow-through-shares-and-provides-corporate-updates-302974588.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "1bf49c2d73265ccf",
-   "titolo": "Direxion Announces Reverse Split of SKHL & CONX",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:38:00+00:00",
-   "link": [
-    {
-     "titolo": "Direxion Announces Reverse Split of SKHL & CONX",
-     "url": "https://www.prnewswire.com/news-releases/direxion-announces-reverse-split-of-skhl--conx-302974577.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "51a74804ecb0cd03",
-   "titolo": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
-     "url": "https://www.prnewswire.com/news-releases/cadiz-inc-declares-quarterly-dividend-for-q4-2026-on-series-a-cumulative-perpetual-preferred-stock-302974555.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "ceec880f35f1d36a",
-   "titolo": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
-     "url": "https://www.prnewswire.com/news-releases/boqii-announces-fiscal-2027-first-half-unaudited-financial-results-302974537.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "bf17b96bdad69206",
-   "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
-   "punteggio": -3.8,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:19:00+00:00",
-   "link": [
-    {
-     "titolo": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
-     "url": "https://www.prnewswire.com/news-releases/bit-digital-clarifies-registration-of-its-whitefiber-shares-302974453.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b40f92abe7e0b77d",
-   "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
-   "punteggio": -3.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T21:08:00+00:00",
-   "link": [
-    {
-     "titolo": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
-     "url": "https://www.prnewswire.com/news-releases/tradition-or-procrastination-49-of-consumers-plan-on-christmas-eve-shopping-achieve-survey-finds-302974564.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "8d27bf5d460dc32e",
    "titolo": "Tom Lee defends Bitmine pay package as shares, ether suffer losses",
-   "punteggio": -4.0,
+   "punteggio": -4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1427,86 +1080,6 @@
     {
      "titolo": "Tom Lee defends Bitmine pay package as shares, ether suffer losses",
      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d84366a0191f5330",
-   "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
-   "punteggio": -4.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T19:56:00+00:00",
-   "link": [
-    {
-     "titolo": "Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars",
-     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-souligne-les-progres-rapides-dopenai-en-matiere-dia-son-adoption-croissante-partout-dans-le-monde-et-ses-investissements-prevus-en-rd-de-212-milliards-de-dollars-302974546.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "8df13b042ce594ee",
-   "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
-   "punteggio": -4.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-23T19:35:00+00:00",
-   "link": [
-    {
-     "titolo": "Spreading Holiday Cheer: Buckeye Risk Services Expands Toy Donations to Three Children's Hospitals",
-     "url": "https://www.prnewswire.com/news-releases/spreading-holiday-cheer-buckeye-risk-services-expands-toy-donations-to-three-childrens-hospitals-302974538.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "34a74f2aaa20ea7d",
-   "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a3840c896c69cd0d",
-   "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-23T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-     "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
      "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
