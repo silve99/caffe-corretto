@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-25T04:24:15.725883+00:00",
+ "aggiornato": "2026-12-25T08:53:14.996326+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 94,
+ "notizie_considerate": 89,
  "gruppi": [
   {
    "id": "604e947bacca5db4",
    "titolo": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "punteggio": 17.4,
+   "punteggio": 16.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 6,
@@ -60,7 +60,7 @@
   {
    "id": "db9430a5790ed184",
    "titolo": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-   "punteggio": 8.1,
+   "punteggio": 7.2,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -100,7 +100,7 @@
   {
    "id": "17c901612a455bcc",
    "titolo": "Three ECB hikes couldn't stop the euro's 9% collapse — the dollar surges after three Fed rate hikes.",
-   "punteggio": 8.0,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -119,7 +119,7 @@
   {
    "id": "2d337bea95beb8f0",
    "titolo": "What next for the US economy GDP and inflation?",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -138,7 +138,7 @@
   {
    "id": "6c230dfe860b0de1",
    "titolo": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -157,7 +157,7 @@
   {
    "id": "972c69e932a6a0f7",
    "titolo": "Fading Inflation May Ease US Fed's Rate Hike Pressure, Morgan Stanley Sees Brighter Markets In 2027",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -176,7 +176,7 @@
   {
    "id": "5d044dbfeb1e60b6",
    "titolo": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -195,7 +195,7 @@
   {
    "id": "0d50ebfe86ee507d",
    "titolo": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate hike fears",
-   "punteggio": 3.1,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -214,7 +214,7 @@
   {
    "id": "327ba23b8e612900",
    "titolo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-   "punteggio": 1.7,
+   "punteggio": 0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -235,7 +235,7 @@
   {
    "id": "80e8f67ccc5563f0",
    "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
-   "punteggio": 1.5,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,47 +252,9 @@
    ]
   },
   {
-   "id": "df61fea3fb3d035c",
-   "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US economy 2027: Why rising inflation, interest rates and a looming China trade war threaten the Trump administration",
-     "url": "https://www.theage.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html",
-     "fonte": "theage.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b0951e932a7b8fc1",
-   "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T03:45:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
-     "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/",
-     "fonte": "eurasiareview.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "fb6690bb5bd29fca",
    "titolo": "Bitcoin σε πτώση 48% – Τι δείχνουν οι εκροές από τα ETF",
-   "punteggio": 1.0,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -311,7 +273,7 @@
   {
    "id": "a2f07c53174d48db",
    "titolo": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-   "punteggio": 0.9,
+   "punteggio": 0.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -332,7 +294,7 @@
   {
    "id": "08515e40e4e5af0e",
    "titolo": "Gold and Silver Prices Rise Today, December 24, 2026: Check City-Wise Rates",
-   "punteggio": 0.0,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -351,7 +313,7 @@
   {
    "id": "825b2aed71c544d3",
    "titolo": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
-   "punteggio": 0.0,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -370,7 +332,7 @@
   {
    "id": "5a31335783eef29e",
    "titolo": "Current ARM mortgage rates report for Dec. 24, 2026",
-   "punteggio": -0.9,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -396,7 +358,7 @@
   {
    "id": "cebab2cf0d2d4ba2",
    "titolo": "Home equity loan and HELOC rates: Dec. 24, 2026",
-   "punteggio": -0.9,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -415,7 +377,7 @@
   {
    "id": "57e8f167ed0decdd",
    "titolo": "Mortgage rates today, Dec. 24, 2026",
-   "punteggio": -0.9,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -432,28 +394,9 @@
    ]
   },
   {
-   "id": "b81974a45b1e3197",
-   "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
-   "punteggio": -1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-24T03:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio' - Ultima ora",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_3403a826-6a4a-4440-9da5-eaa1d39dfc07.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9909fb5f637c1536",
    "titolo": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
-   "punteggio": -1.1,
+   "punteggio": -2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -474,7 +417,7 @@
   {
    "id": "dcc831ff6bd7a85a",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
-   "punteggio": -1.1,
+   "punteggio": -2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -523,7 +466,7 @@
   {
    "id": "d651f7ac9b481ae2",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
-   "punteggio": -1.1,
+   "punteggio": -2.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -565,7 +508,7 @@
   {
    "id": "f02be3a388006cb9",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
-   "punteggio": -1.2,
+   "punteggio": -2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -600,7 +543,7 @@
   {
    "id": "b6e85288b3a408bc",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Inventiva S.A. - IVA",
-   "punteggio": -1.2,
+   "punteggio": -2.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -642,7 +585,7 @@
   {
    "id": "58b87a707ee6168d",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Zoetis Inc. of Class Action Lawsuit and Upcoming Deadlines - ZTS",
-   "punteggio": -1.3,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -698,7 +641,7 @@
   {
    "id": "25f935f74417f338",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
-   "punteggio": -1.3,
+   "punteggio": -2.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -740,7 +683,7 @@
   {
    "id": "bf7386698928f5b8",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of MillerKnoll, Inc. - MLKN",
-   "punteggio": -1.5,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -775,7 +718,7 @@
   {
    "id": "fe7f0abfb0197d39",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
-   "punteggio": -1.5,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -817,7 +760,7 @@
   {
    "id": "adfd92ab67f42474",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Jack Henry & Associates, Inc. - JKHY",
-   "punteggio": -1.6,
+   "punteggio": -2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -845,7 +788,7 @@
   {
    "id": "fd38a2b2f3b86d8f",
    "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
-   "punteggio": -1.6,
+   "punteggio": -2.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -864,30 +807,9 @@
    ]
   },
   {
-   "id": "ebfabd8b51460eb6",
-   "titolo": "Eightco Holdings belicht de snelle AI-ontwikkelingen van OpenAI, de toenemende wereldwijde acceptatie en de verwachte investering van 212 miljard dollar in R&D",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-24T05:14:00+00:00",
-   "link": [
-    {
-     "titolo": "Eightco Holdings belicht de snelle AI-ontwikkelingen van OpenAI, de toenemende wereldwijde acceptatie en de verwachte investering van 212 miljard dollar in R&D",
-     "url": "https://www.prnewswire.com/news-releases/eightco-holdings-belicht-de-snelle-ai-ontwikkelingen-van-openai-de-toenemende-wereldwijde-acceptatie-en-de-verwachte-investering-van-212-miljard-dollar-in-rd-302974686.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "18f206fdfa1f4248",
    "titolo": "Tobacco group Imperial Brands 'minded to recommend' fifth takeover offer from rivals | Imperial Brands",
-   "punteggio": -4.0,
+   "punteggio": -4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
