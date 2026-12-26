@@ -1,12 +1,57 @@
 {
- "aggiornato": "2026-12-26T15:12:40.449254+00:00",
+ "aggiornato": "2026-12-26T19:39:04.927890+00:00",
  "finestra_ore": 26,
  "notizie_considerate": 42,
  "gruppi": [
   {
+   "id": "3aa0b13876126b91",
+   "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+     "url": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/",
+     "fonte": "247wallst.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a01c553da8dd7230",
+   "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ansaldo-energia-verso-acquisizione-della-franco-tosi-meccanica-di-legnano-2-nRC_26122026_1622_310134014.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Ansaldo Energia verso l'acquisizione della Franco Tosi Meccanica di Legnano: cosa significa il matrimonio delle turbine industriali",
+     "url": "https://www.corriere.it/economia/aziende/26_dicembre_26/ansaldo-energia-verso-l-acquisizione-della-franco-tosi-meccanica-di-legnano-cosa-significa-il-matrimonio-delle-turbine-industriali-7a16b05a-901a-4009-a80f-c8bc1a961xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "fc951a1491a8754d",
    "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +68,47 @@
    ]
   },
   {
+   "id": "ab91478d0f7a3b0d",
+   "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70471133-investor-woche-us-kerninflation-hoch-imperial-brands-vor-uebernahme-amazon-erlaubt-ki-shopping-agenten-familie-arnault-bietet-fuer-dior-aktien-dazn-607.htm",
+     "fonte": "finanznachrichten.de",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4e504e82499c7dba",
+   "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
+     "url": "https://www.freepressjournal.in/lifestyle/from-gold-rates-to-health-five-ai-platforms-reveal-frequently-asked-questions-in-2026",
+     "fonte": "freepressjournal.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ef89111e990acf3f",
    "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-   "punteggio": 4.6,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +127,7 @@
   {
    "id": "9fc5a81c8aee72bf",
    "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": 4.6,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -70,7 +153,7 @@
   {
    "id": "8099ce97420603a1",
    "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +172,7 @@
   {
    "id": "2ed9911243df3867",
    "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -106,9 +189,47 @@
    ]
   },
   {
+   "id": "9e478b71afb8079f",
+   "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/schroders-azionario-emergente-verso-un-maggiore-equilibrio-nel-2027-parola-al-mercato-nRC_26122026_1648_319157775.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7d16a071bd44739c",
+   "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/jp-morgan-asset-management-falchi-e-colombe-in-un-quadro-frammentato-parola-al-mercato-2-nRC_26122026_1500_273476864.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "40e4f3a47e77898f",
    "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
-   "punteggio": 2.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -125,9 +246,28 @@
    ]
   },
   {
+   "id": "19b1b9934ef846e3",
+   "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T19:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
+     "url": "https://www.corriere.it/esteri/26_dicembre_26/presidenziali-in-serbia-favorito-il-professore-gentile-per-chiudere-l-era-vucic-4594acbd-33c1-4045-af40-6ad027dc5xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "1884d3b55e26f1c2",
    "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,7 +286,7 @@
   {
    "id": "6a26d1f48b1d8f3a",
    "titolo": "El BCE insta a guardar dinero en casa: cuál es la cantidad de efectivo recomendada que debes tener para emergencias",
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -165,7 +305,7 @@
   {
    "id": "77ccfa351fd51151",
    "titolo": "La banca renuncia al mandato de competitividad del BCE",
-   "punteggio": 2.2,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -184,7 +324,7 @@
   {
    "id": "e49a14bfa116839d",
    "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -203,7 +343,7 @@
   {
    "id": "b62c3ad100d4e063",
    "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -229,7 +369,7 @@
   {
    "id": "163c7e23c092c259",
    "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -255,7 +395,7 @@
   {
    "id": "08d29d66203d2ba6",
    "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -274,7 +414,7 @@
   {
    "id": "35c2d7cbacd7fa5a",
    "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,7 +433,7 @@
   {
    "id": "39585ddb13c9ef23",
    "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -312,7 +452,7 @@
   {
    "id": "44c0cff56618c142",
    "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
-   "punteggio": 1.9,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -331,7 +471,7 @@
   {
    "id": "037ae030cd47f0fc",
    "titolo": "A40 drink-driving crash killed my little brother",
-   "punteggio": 1.6,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -350,7 +490,7 @@
   {
    "id": "ca39c0b83f4a3b2c",
    "titolo": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-   "punteggio": 0.4,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -369,7 +509,7 @@
   {
    "id": "323c0dba6e087ba9",
    "titolo": "Buffett's children remain in control at Berkshire... for now",
-   "punteggio": -0.1,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -388,7 +528,7 @@
   {
    "id": "084c37ad819f9eca",
    "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-   "punteggio": -0.4,
+   "punteggio": -1.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -403,120 +543,6 @@
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "0086051b1cac6bfc",
-   "titolo": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
-     "fonte": "thehindubusinessline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1fea9a32bbf12158",
-   "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
-     "url": "https://www.markets.com/news/santa-claus-rally-begins-december-25",
-     "fonte": "markets.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "365f5452d489aea6",
-   "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
-   "punteggio": -0.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/oro-analisti-vedono-rimbalzo-a-4500-nel-2027-dopo-il-15-del-2026-ft-nRC_25122026_1533_318924537.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5eaec1aa49fbc13e",
-   "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
-     "url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "026485fe018423e0",
-   "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
-   "punteggio": -4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:30:00+00:00",
-   "link": [
-    {
-     "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
-     "url": "https://fortune.com/article/why-do-american-consumers-pay-for-others-use-of-buy-now-pay-later-30-percent-groceries/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "58f4a246ee2d8529",
-   "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
-   "punteggio": -4.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T16:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
-     "url": "https://fortune.com/2026/12/25/millennials-gen-x-homeownership-leapfrog-first-american-census/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
