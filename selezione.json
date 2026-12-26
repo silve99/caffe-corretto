@@ -1,12 +1,57 @@
 {
- "aggiornato": "2026-12-26T08:30:40.201584+00:00",
+ "aggiornato": "2026-12-26T08:47:03.153836+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 28,
+ "notizie_considerate": 30,
  "gruppi": [
+  {
+   "id": "ef89111e990acf3f",
+   "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
+     "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-should-standard-deduction-rise-automatically-with-inflation-how-a-cpi-linked-model-could-work-575724-2026-12-26",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9fc5a81c8aee72bf",
+   "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+     "url": "https://www.aol.com/articles/alphabet-stock-down-27-record-054402000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+     "url": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "1884d3b55e26f1c2",
    "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-   "punteggio": 3.9,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,28 +68,9 @@
    ]
   },
   {
-   "id": "01b630f117dc9223",
-   "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-     "url": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "6a26d1f48b1d8f3a",
    "titolo": "El BCE insta a guardar dinero en casa: cuál es la cantidad de efectivo recomendada que debes tener para emergencias",
-   "punteggio": 3.6,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +89,7 @@
   {
    "id": "77ccfa351fd51151",
    "titolo": "La banca renuncia al mandato de competitividad del BCE",
-   "punteggio": 3.5,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +108,7 @@
   {
    "id": "037ae030cd47f0fc",
    "titolo": "A40 drink-driving crash killed my little brother",
-   "punteggio": 2.9,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -179,7 +205,7 @@
   {
    "id": "1fea9a32bbf12158",
    "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
-   "punteggio": 0.7,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -198,7 +224,7 @@
   {
    "id": "365f5452d489aea6",
    "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
-   "punteggio": 0.7,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -217,7 +243,7 @@
   {
    "id": "877d9cec143348ba",
    "titolo": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-   "punteggio": -0.7,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -236,7 +262,7 @@
   {
    "id": "5eaec1aa49fbc13e",
    "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
-   "punteggio": -1.2,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -272,9 +298,30 @@
    ]
   },
   {
+   "id": "20b42957c71241ae",
+   "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "punteggio": -3.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-25T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+     "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-nyse-aadx-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302974520.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "026485fe018423e0",
    "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
-   "punteggio": -3.2,
+   "punteggio": -3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,7 +340,7 @@
   {
    "id": "58f4a246ee2d8529",
    "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
-   "punteggio": -3.2,
+   "punteggio": -3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -306,27 +353,6 @@
      "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "20b42957c71241ae",
-   "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -3.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-25T11:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-nyse-aadx-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302974520.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
