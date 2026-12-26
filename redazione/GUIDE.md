@@ -7,7 +7,13 @@ delle guide non scriverlo mai, scrivi "le nostre guide" se serve.
 Le guide sono **sempreverdi**: devono restare vere e utili per anni e portare lettori da Google
 nel tempo. Le modifica solo Daniele, o Claude su sua richiesta.
 
-Le guide escono in automatico **ogni giorno** verso le 10:00 (decisione di Daniele: 24/11/2026 martedì, venerdì e domenica; dal 01/12/2026 tutti i giorni).
+**Calendario (decisione di Daniele del 26/12/2026: più qualità, meno quantità).** La redazione lavora ogni
+giorno verso le 10:00, ora di Roma, ma non pubblica ogni giorno una guida nuova:
+
+- **martedì, venerdì e domenica**: una guida **nuova** (sezioni 1–7);
+- **lunedì, mercoledì, giovedì e sabato**: si **migliora una guida già pubblicata** (sezione 10). Niente guide nuove.
+
+Questo calendario sostituisce quello di dicembre (una guida nuova al giorno).
 
 ## 1. Scegliere il tema
 
@@ -151,7 +157,8 @@ straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
 
 ## 7. Revisione e pubblicazione
 
-Dal 01/12/2026 esce **una guida al giorno** alle 10:00 (decisione di Daniele). Branch `guida-AAAA-MM-GG`.
+Le guide nuove escono **martedì, venerdì e domenica** alle 10:00; gli altri giorni si migliora una guida
+esistente (sezione 10). In entrambi i casi il branch è `guida-AAAA-MM-GG`.
 Prima di aprire la pull request fai la rilettura severa (fatti sulle fonti ufficiali, nessun consiglio,
 lunghezze di titolo e descrizione, link interni funzionanti, nessun doppione di una guida esistente) e
 `npm run build` senza errori. Se resta un dubbio serio su un fatto, toglilo.
@@ -192,3 +199,64 @@ Quando una guida parla di questi argomenti, linka il calcolatore nel testo, per 
 in fondo alle guide compare da solo se l'indirizzo della guida contiene una parola di `argomenti`
 in `src/lib/calcolatori.ts` (file che la redazione automatica non modifica). Aliquote e soglie dei
 calcolatori stanno in `src/lib/calcoli.ts`: se una guida scopre che sono cambiate, lo segnala nella PR.
+
+## 10. Giorni di miglioramento (lunedì, mercoledì, giovedì, sabato)
+
+Una sola guida al giorno, fatta bene. L'obiettivo è che chi la legge trovi una risposta più completa, più
+precisa e più aggiornata di prima, non che la pagina sembri nuova.
+
+**Quale guida.** Prendi la prima della coda qui sotto che rispetta tutte e tre le condizioni; se la coda è
+finita, prendi quella con la data più vecchia (`aggiornato`, o `data` se manca):
+1. non è stata pubblicata o aggiornata negli ultimi 30 giorni;
+2. nessuna pull request aperta la sta già modificando (controlla con `gh api`);
+3. non è già stata migliorata in questo giro (riga "Già migliorate").
+
+Eccezione: se è cambiata una legge, un'aliquota o una soglia citata in una guida, quella guida passa davanti a
+tutte, anche se è recente.
+
+**Coda, in ordine:**
+
+1. `tasse-sugli-investimenti-italia`
+2. `tfr-in-azienda-o-fondo-pensione`
+3. `fondo-garanzia-depositi-100000-euro`
+4. `rivalutazione-pensioni-2027` (dal 7/1/2027)
+5. `giacenza-media-isee-2027` (dal 7/1/2027)
+6. `conto-titoli-cos-e-quanto-costa`
+7. `cos-e-un-etf`
+8. `minusvalenze-come-recuperarle`
+9. `regime-amministrato-o-dichiarativo`
+10. `fondo-di-emergenza-quanto-tenere`
+11. `pac-piano-di-accumulo`
+12. `interesse-composto-spiegato-semplice`
+13. `etf-accumulazione-o-distribuzione`
+14. `tassi-bce-mutuo-conto`
+15. `inflazione-cos-e-come-funziona`
+16. `cos-e-lo-spread-btp-bund`
+17. `dividendi-come-funzionano`
+18. `bitcoin-spiegato-semplice`
+
+Già migliorate: nessuna per ora.
+
+**Cosa fare, in quest'ordine:**
+1. **Fatti.** Ricontrolla sulle fonti ufficiali ogni regola, aliquota, soglia e data. Correggi ciò che è
+   cambiato e scrivi l'anno. In `fonti` metti la pagina precisa, non la home page del sito.
+2. **Domande senza risposta.** Cerca sul web l'argomento e guarda che cosa chiede la gente. Aggiungi solo
+   quello che manca davvero: un caso pratico, una tabella, un esempio in euro, una domanda frequente.
+3. **Chiarezza.** Togli ripetizioni e frasi vuote, accorcia i paragrafi lunghi, rendi utile l'attacco.
+4. **Collegamenti.** Aggiungi i link alle guide uscite dopo e al calcolatore giusto (sezione 9). Se serve,
+   aggiungi in una o due guide vicine un link verso questa: lì tocca solo quella frase, senza `aggiornato`.
+
+**Cosa non fare:**
+- Non cambiare il nome del file né `data` (cambiando `data` la guida sembrerebbe nuova).
+- Non allungare per allungare: massimo circa 2.000 parole. Una guida più corta e più chiara va benissimo.
+- Non cambiare il titolo, se non è sbagliato o oltre i 65 caratteri: Google lo conosce già.
+- Metti `aggiornato: <oggi alle 10:00>` **solo** se hai cambiato la sostanza (fatti, sezioni, esempi, risposte),
+  mai per ritocchi di forma o di link.
+
+Se dopo il controllo la guida è già a posto, segnala "controllata, nessuna modifica" nella riga "Già migliorate"
+e passa alla successiva della coda, fino a un massimo di tre guide controllate.
+
+**Pubblicazione.** Come nella sezione 7 (rilettura severa, build, pull request non in bozza, unione affidata al
+workflow Pubblica), con titolo `Guida migliorata: <titolo>`. Nella descrizione spiega cosa è cambiato e perché, con
+le fonti. Togli la guida dalla coda e aggiungila a "Già migliorate" con la data. Il lavoro sul glossario della
+sezione 8 vale anche in questi giorni.
