@@ -2,6 +2,7 @@
 titolo: "Cripto a −5,62% in 24 ore, la BCE ridisegna le banconote"
 descrizione: "Cripto giù del 5,62% in una notte, Bitcoin a 41.856 €. La BCE sceglie fiumi e uccelli per i nuovi euro, Milano ferma a +0,04%. Il caffè di martedì 15 dicembre."
 data: 2026-12-15T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -119,7 +120,7 @@ Sempre ieri la BCE ha dato il suo parere sulla nomina del futuro presidente e di
 
 Dall'America arriva uno scontro insolito. La Casa Bianca ha tenuto un'audizione insolita sulle accuse contro Lisa Cook, governatrice della [Fed](/glossario/fed/) (NPR). Cook aveva definito l'audizione un "agguato" e aveva detto che non si sarebbe presentata (KSL).
 
-In Italia lo [spread](/glossario/spread/) tra BTP e Bund ha chiuso calmo a 102 punti base (ANSA). Il prezzo del [gas](/glossario/gas/) è sceso del 6%, sotto i 70 euro al megawattora (ANSA), e la benzina è in lieve calo, a 1,882 euro al litro secondo il Mimit (ANSA). Brutte notizie dalla Germania: l'istituto Ifo ha tagliato le stime di crescita, ora +1,1% nel 2027 (ANSA).
+In Italia lo [spread](/glossario/spread/) tra BTP e Bund ha chiuso calmo a 102 punti base (ANSA). Il prezzo del gas è sceso del 6%, sotto i 70 euro al megawattora (ANSA), e la benzina è in lieve calo, a 1,882 euro al litro secondo il Mimit (ANSA). Brutte notizie dalla Germania: l'istituto Ifo ha tagliato le stime di crescita, ora +1,1% nel 2027 (ANSA).
 
 **Cosa significa per te:** il gas che scende è una buona notizia per le bollette dei prossimi mesi, se il calo dura. Le nuove banconote, invece, non chiedono niente: gli euro che hai oggi restano buoni.
 
@@ -133,3 +134,5 @@ Pablo Hernández de Cos. Ieri la BCE ha dato il suo parere favorevole alla nomin
 
 **Perché le criptovalute scendono oggi?**
 Nelle ultime 24 ore il mercato ha perso il 5,62% (CoinGecko). Le fonti non indicano una causa unica: CoinDesk segnala che il calo è partito ieri, quando l'umore sui mercati azionari è peggiorato, in una settimana piena di decisioni sui tassi.
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*

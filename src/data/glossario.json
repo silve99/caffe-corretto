@@ -592,7 +592,7 @@
       "id": "dichiarazione-di-successione",
       "termine": "Dichiarazione di successione",
       "spiegazione": "Documento che gli eredi presentano all'Agenzia delle Entrate entro 12 mesi dalla morte, con l'elenco dei beni ereditati.",
-      "approfondimento": "La dichiarazione di successione è il documento con cui gli eredi comunicano all'Agenzia delle Entrate cosa ha lasciato una persona scomparsa: case, conti, titoli, quote di società. Va presentata online entro 12 mesi dalla data della morte. Serve a calcolare le imposte dovute e a trasferire i beni agli eredi, anche nei registri immobiliari.\n\nNon sempre è obbligatoria. Non serve se l'eredità va al coniuge e ai parenti in linea retta, non contiene immobili e vale in tutto non più di 100.000 euro. In quel caso banche e Poste chiedono agli eredi una dichiarazione di esonero e un [atto notorio](/glossario/atto-notorio/) o una dichiarazione sostitutiva che indichi chi sono gli eredi.\n\n**Da sapere.** Anche i beni esenti dall'[imposta di successione](/glossario/imposta-di-successione/), come titoli di Stato e [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/), vanno indicati nella dichiarazione quando questa è obbligatoria. In ritardo si pagano sanzioni, ridotte se si rimedia presto."
+      "approfondimento": "La dichiarazione di successione è il documento con cui gli eredi comunicano all'Agenzia delle Entrate cosa ha lasciato una persona scomparsa: case, conti, titoli, quote di società. Va presentata online entro 12 mesi dalla data della morte. Serve a calcolare le imposte dovute e a trasferire i beni agli eredi, anche nei registri immobiliari.\n\nNon sempre è obbligatoria. Non serve se l'eredità va al coniuge e ai parenti in linea retta, non contiene immobili e vale in tutto non più di 100.000 euro. In quel caso banche e Poste chiedono agli eredi una dichiarazione di esonero e un [atto notorio](/glossario/atto-notorio/) o una dichiarazione sostitutiva che indichi chi sono gli eredi.\n\n**Da sapere.** Per i titoli esenti dall'[imposta di successione](/glossario/imposta-di-successione/), come titoli di Stato e [buoni fruttiferi postali](/glossario/buono-fruttifero-postale/), l'indicazione nella dichiarazione è facoltativa, ma l'Agenzia la consiglia: aiuta nei rapporti con banche e Poste. In ritardo si pagano sanzioni, ridotte se si rimedia presto."
     },
     {
       "id": "emittente",
@@ -783,7 +783,8 @@
     {
       "id": "margine-di-sicurezza",
       "termine": "Margine di sicurezza",
-      "spiegazione": "Lo sconto tra il valore stimato di un'azienda e il prezzo pagato: un cuscinetto che protegge se la stima si rivela sbagliata."
+      "spiegazione": "Lo sconto tra il valore stimato di un'azienda e il prezzo pagato: un cuscinetto che protegge se la stima si rivela sbagliata.",
+      "approfondimento": "Un ponte che deve reggere camion da 10 tonnellate non si costruisce per reggerne esattamente 10. Si lascia spazio per l'imprevisto. Negli investimenti il margine di sicurezza è lo stesso: la distanza tra quanto pensi che valga un'azienda e quanto la paghi.\n\nL'idea viene da Benjamin Graham, il maestro di Warren Buffett, ed è il cuore del [value investing](/glossario/value-investing/). Un esempio: stimi che un'azione valga 100 euro, il suo [valore intrinseco](/glossario/valore-intrinseco/). Se la paghi 95, basta un piccolo errore di stima per averla pagata troppo. Se la paghi 70, hai 30 euro di cuscinetto prima che l'errore ti costi caro.\n\n**Da sapere.** Il punto debole è la stima. Il valore di un'azienda non è scritto da nessuna parte e due analisti seri possono arrivare a numeri lontani. Un prezzo basso può essere uno sconto, ma anche il segnale che l'azienda sta peggiorando. Il margine riduce il danno degli errori, non li cancella: per questo di solito si affianca alla [diversificazione](/glossario/diversificazione/)."
     },
     {
       "id": "vantaggio-competitivo",
@@ -794,7 +795,8 @@
     {
       "id": "circolo-di-competenza",
       "termine": "Circolo di competenza",
-      "spiegazione": "L'insieme di settori e prodotti che conosci davvero bene. Per Buffett si investe solo lì dentro."
+      "spiegazione": "L'insieme di settori e prodotti che conosci davvero bene. Per Buffett si investe solo lì dentro.",
+      "approfondimento": "Un bravo idraulico sa tutto di tubi e magari niente di impianti elettrici. Il problema nasce solo se non se ne accorge. Il circolo di competenza è il confine tra ciò che capisci davvero e ciò che credi di capire.\n\nL'espressione è legata a Warren Buffett, che la usa per spiegare perché ha ignorato per anni interi settori. Per lui non conta quanto è grande il cerchio, ma sapere dove finisce. Un esempio: chi lavora in farmacia può capire bene come guadagna un produttore di medicinali da banco. Di fronte a un'azienda di chip potrebbe non saper dire da dove arrivano i ricavi. Una prova semplice: sai spiegare in due frasi come quell'azienda fa soldi?\n\n**Perché ti riguarda.** Vale anche fuori dalla Borsa. Se non riesci a spiegare come funziona un prodotto, non sai nemmeno in quali casi perdi. Documenti come il [KID](/glossario/kid/) servono proprio a questo. Attenzione però all'effetto opposto: restare solo nel settore in cui lavori concentra i rischi, l'esatto contrario della [diversificazione](/glossario/diversificazione/)."
     },
     {
       "id": "fondo-indicizzato",
@@ -877,7 +879,8 @@
     {
       "id": "premio-assicurativo",
       "termine": "Premio (assicurazione)",
-      "spiegazione": "La somma che paghi alla compagnia di assicurazione per il contratto, in un'unica volta o a rate."
+      "spiegazione": "La somma che paghi alla compagnia di assicurazione per il contratto, in un'unica volta o a rate.",
+      "approfondimento": "Il nome inganna: il premio non lo vinci, lo paghi. È il prezzo della polizza, la somma che versi alla compagnia perché si prenda un rischio al posto tuo.\n\nSi può pagare tutto insieme (premio unico) oppure a scadenze regolari. La cifra dipende dal rischio coperto, dalla durata e dalla somma assicurata. Nelle polizze vita di risparmio una parte del premio copre i costi, il [caricamento](/glossario/caricamento/), e il resto viene investito. Un esempio: versi 1.000 euro con un caricamento del 3%. Trenta euro coprono i costi, 970 iniziano a lavorare, per esempio in una [gestione separata](/glossario/gestione-separata/).\n\n**Da sapere.** Prima di guardare il rendimento promesso controlla quanto del tuo premio viene investito davvero: è scritto nei documenti informativi, come il [KID](/glossario/kid/). Se smetti di pagare un premio periodico, il contratto può sospendersi, ridursi o chiudersi con una perdita. Le regole cambiano da polizza a polizza, quindi vanno lette prima della firma."
     },
     {
       "id": "beneficiario",
@@ -888,27 +891,32 @@
     {
       "id": "ivass",
       "termine": "IVASS",
-      "spiegazione": "Istituto per la vigilanza sulle assicurazioni: l'autorità pubblica italiana che controlla le compagnie di assicurazione e tutela gli assicurati."
+      "spiegazione": "Istituto per la vigilanza sulle assicurazioni: l'autorità pubblica italiana che controlla le compagnie di assicurazione e tutela gli assicurati.",
+      "approfondimento": "Quando firmi una polizza ti fidi che la compagnia paghi, magari tra vent'anni. L'IVASS è l'arbitro che controlla che possa farlo. È l'Istituto per la vigilanza sulle assicurazioni, un'autorità pubblica legata da vicino alla Banca d'Italia.\n\nVigila sulla solidità delle compagnie e sulla correttezza di chi vende polizze. Tiene anche gli elenchi degli operatori autorizzati. Un esempio: ti propongono online una polizza auto a 180 euro, la metà delle altre. Prima di pagare cerchi il nome della compagnia e dell'intermediario sul sito dell'IVASS. Se non ci sono, o se il sito è tra quelli segnalati come irregolari, hai evitato una truffa.\n\n**Perché ti riguarda.** Se la compagnia non risponde o risponde male, il primo passo è un reclamo scritto alla compagnia stessa. Se non basta, puoi rivolgerti all'IVASS. Per i prodotti di investimento la vigilanza è divisa anche con la [Consob](/glossario/consob/), soprattutto per polizze come le [unit linked](/glossario/unit-linked/), dove il rischio finanziario è a carico tuo."
     },
     {
       "id": "gestione-separata",
       "termine": "Gestione separata",
-      "spiegazione": "Portafoglio interno di una compagnia, tenuto distinto dal resto dei suoi conti, dove sono investiti i premi delle polizze vita di ramo I. Contiene soprattutto obbligazioni."
+      "spiegazione": "Portafoglio interno di una compagnia, tenuto distinto dal resto dei suoi conti, dove sono investiti i premi delle polizze vita di ramo I. Contiene soprattutto obbligazioni.",
+      "approfondimento": "Immagina un salvadanaio che la compagnia tiene su uno scaffale a parte, senza mescolarlo con i propri soldi. Lì finiscono i [premi](/glossario/premio-assicurativo/) delle polizze vita di ramo I. Dentro ci sono soprattutto [obbligazioni](/glossario/obbligazione/) e titoli di Stato.\n\nIl rendimento si calcola con regole particolari: i titoli restano di solito iscritti al prezzo di acquisto, quindi gli alti e bassi del mercato si vedono poco. Un esempio: la gestione rende il 3% in un anno e la compagnia trattiene l'1%. Su 10.000 euro ti vengono riconosciuti 200 euro. Se il contratto prevede un [rendimento minimo garantito](/glossario/rendimento-minimo-garantito/), sotto quella soglia non si scende.\n\n**Da sapere.** Andamento regolare non vuol dire senza rischi. Se la compagnia va in difficoltà, o se tanti clienti escono insieme, i [riscatti](/glossario/riscatto/) possono essere rallentati. Controlla sempre quanto trattiene la compagnia: è la voce che pesa di più sul risultato. E non confonderla con la [Gestione Separata INPS](/glossario/gestione-separata-inps/), che riguarda i contributi per la pensione."
     },
     {
       "id": "rendimento-minimo-garantito",
       "termine": "Rendimento minimo garantito",
-      "spiegazione": "Il guadagno minimo che la compagnia si impegna per contratto a riconoscere su una polizza vita, qualunque sia il risultato degli investimenti. Può anche essere zero."
+      "spiegazione": "Il guadagno minimo che la compagnia si impegna per contratto a riconoscere su una polizza vita, qualunque sia il risultato degli investimenti. Può anche essere zero.",
+      "approfondimento": "È il pavimento sotto il quale il rendimento non scende, scritto nel contratto. Lo trovi soprattutto nelle polizze vita di ramo I collegate a una [gestione separata](/glossario/gestione-separata/).\n\nUn esempio: versi 10.000 euro in una polizza con minimo garantito dell'1%. In un anno buono la gestione ti riconosce il 2,5%, cioè 250 euro. In un anno cattivo la gestione rende lo 0,3%, ma la compagnia te ne deve comunque 100. Molti contratti garantiscono lo zero: vuol dire che si impegnano a non farti perdere il capitale investito, non a farlo crescere.\n\n**Da sapere.** Tre dettagli cambiano tutto. Primo: la garanzia può valere ogni anno oppure solo alla scadenza. Secondo: spesso si applica al premio al netto dei costi, quindi il [caricamento](/glossario/caricamento/) può farti rientrare con meno di quanto hai versato. Terzo: la garanzia vale quanto vale chi la dà, cioè la compagnia. E un minimo dell'1% con l'[inflazione](/glossario/inflazione/) al 2% significa comunque perdere potere d'acquisto."
     },
     {
       "id": "riscatto",
       "termine": "Riscatto",
-      "spiegazione": "La chiusura anticipata di una polizza vita, totale o parziale: la compagnia restituisce il valore maturato, spesso con una penale."
+      "spiegazione": "La chiusura anticipata di una polizza vita, totale o parziale: la compagnia restituisce il valore maturato, spesso con una penale.",
+      "approfondimento": "Riscattare una polizza vita significa dire alla compagnia: mi fermo qui, ridammi quello che c'è. Può essere totale, e il contratto si chiude, oppure parziale, e la polizza va avanti con una cifra più piccola.\n\nQuello che incassi non è per forza quello che hai versato. Un esempio: dopo due anni la polizza vale 10.200 euro e il contratto prevede una penale del 2% per chi esce prima del quinto anno. La penale è di 204 euro, quindi ne ricevi 9.996, prima delle tasse sull'eventuale guadagno. Molte polizze non permettono il riscatto nel primo anno, e quelle che coprono solo il caso di morte di solito non lo prevedono affatto.\n\n**Da sapere.** Prima di firmare cerca nei documenti la tabella dei costi di uscita, anno per anno: è anche nel [KID](/glossario/kid/). La stessa parola si usa per altre cose: il [riscatto della laurea](/glossario/riscatto-laurea/) serve ad aggiungere anni alla pensione, quello del [fondo pensione](/glossario/fondo-pensione/) a ritirare quanto accumulato nei casi previsti."
     },
     {
       "id": "caricamento",
       "termine": "Caricamento",
-      "spiegazione": "La parte del premio di una polizza che non viene investita ma copre i costi commerciali e amministrativi della compagnia."
+      "spiegazione": "La parte del premio di una polizza che non viene investita ma copre i costi commerciali e amministrativi della compagnia.",
+      "approfondimento": "Il caricamento è la fetta del [premio](/glossario/premio-assicurativo/) che la compagnia trattiene per coprire i propri costi: la rete di vendita, gli uffici, la gestione della polizza. È un po' come il servizio al tavolo: lo paghi, ma non finisce nella tazzina.\n\nUn esempio di pura matematica: versi 1.000 euro in una polizza con caricamento del 3%. La compagnia trattiene 30 euro e ne investe 970. Per tornare ai tuoi 1.000 euro, quei 970 devono prima crescere di circa il 3,1%. Il caricamento può essere una percentuale, una cifra fissa o tutte e due, e a volte scende per i versamenti più alti.\n\n**Da sapere.** Si paga su ogni versamento, anche se l'investimento va male. Si aggiunge ai costi annui, per esempio a quanto viene trattenuto dal rendimento della [gestione separata](/glossario/gestione-separata/), e pesa di più se chiedi il [riscatto](/glossario/riscatto/) dopo pochi anni. Lo trovi nella sezione dei costi del [KID](/glossario/kid/), il documento da leggere prima di firmare."
     },
     {
       "id": "liquidazione-coatta",
@@ -919,7 +927,8 @@
     {
       "id": "unit-linked",
       "termine": "Unit linked",
-      "spiegazione": "Polizza vita di ramo III il cui valore segue quello di fondi d'investimento: niente garanzia sul capitale, il rischio è di chi investe."
+      "spiegazione": "Polizza vita di ramo III il cui valore segue quello di fondi d'investimento: niente garanzia sul capitale, il rischio è di chi investe.",
+      "approfondimento": "Una unit linked è una polizza vita che dentro ha dei fondi. La cornice è assicurativa, il motore è finanziario: i tuoi soldi comprano quote di [fondi comuni](/glossario/fondo-comune/) o di fondi interni della compagnia, e il valore sale e scende con loro.\n\nUn esempio di pura matematica: versi 10.000 euro e i fondi perdono il 15%. La polizza vale 8.500 euro, meno i costi. Se guadagnano il 15% vale 11.500, sempre meno i costi. È la differenza con le polizze legate a una [gestione separata](/glossario/gestione-separata/), pensate per dare più stabilità. In caso di morte il capitale va al [beneficiario](/glossario/beneficiario/), spesso con una piccola maggiorazione.\n\n**Da sapere.** Di norma non c'è garanzia sul capitale: il rischio dei mercati è tuo, anche se il prodotto si chiama polizza. I costi sono spesso a strati: [caricamento](/glossario/caricamento/), commissione della polizza e commissioni dei fondi. Il [KID](/glossario/kid/) li mette in fila e mostra quanto riducono il rendimento, insieme alle penali per chi esce presto."
     },
     {
       "id": "future",
@@ -930,7 +939,8 @@
     {
       "id": "merito-di-credito",
       "termine": "Merito di credito",
-      "spiegazione": "Quanto un debitore è affidabile, cioè quanto è probabile che restituisca puntualmente i soldi ricevuti in prestito."
+      "spiegazione": "Quanto un debitore è affidabile, cioè quanto è probabile che restituisca puntualmente i soldi ricevuti in prestito.",
+      "approfondimento": "Il merito di credito è la risposta a una domanda antica: di questa persona, o di questa azienda, mi posso fidare? Misura quanto è probabile che chi riceve un prestito lo restituisca tutto e nei tempi giusti.\n\nPer le famiglie lo valuta la banca, guardando reddito, altre rate in corso e puntualità nei pagamenti passati. Per aziende e Stati lo riassumono le agenzie con un [rating](/glossario/rating/). Più è alto, meno costa farsi prestare soldi. Un esempio con cifre inventate: su 100.000 euro, un'azienda solida paga il 3% e una fragile il 7%. Sono 3.000 euro di interessi l'anno contro 7.000.\n\n**Perché ti riguarda.** Conta quando chiedi un mutuo, e conta quando sei tu a prestare. Se compri un'[obbligazione](/glossario/obbligazione/), un rendimento molto più alto della media di solito segnala un [emittente](/glossario/emittente/) meno affidabile, non un regalo. E il giudizio può cambiare: un peggioramento fa scendere il prezzo del titolo anche se le [cedole](/glossario/cedola/) continuano ad arrivare."
     },
     {
       "id": "esma",
@@ -965,12 +975,14 @@
     {
       "id": "downgrade",
       "termine": "Downgrade",
-      "spiegazione": "Il taglio di un rating da parte di un'agenzia: l'emittente è giudicato meno affidabile di prima. Il contrario è l'upgrade."
+      "spiegazione": "Il taglio di un rating da parte di un'agenzia: l'emittente è giudicato meno affidabile di prima. Il contrario è l'upgrade.",
+      "approfondimento": "Un downgrade è un voto che si abbassa. Un'agenzia di [rating](/glossario/rating/) rivede il giudizio su uno Stato o un'azienda e conclude che prestarle soldi è diventato un po' più rischioso. Il movimento opposto si chiama upgrade.\n\nSpesso arriva dopo un avviso: l'agenzia porta l'[outlook](/glossario/outlook/), cioè la prospettiva, da stabile a negativo. Il gradino più delicato è quello che separa l'[investment grade](/glossario/investment-grade/) dall'[high yield](/glossario/high-yield/): alcuni fondi, per regolamento, non possono tenere titoli sotto quella linea e li devono cedere. Un esempio con cifre inventate: un'[obbligazione](/glossario/obbligazione/) che valeva 100 può scendere a 94 perché chi compra ora chiede un rendimento più alto.\n\n**Perché ti riguarda.** Se hai quel titolo e lo tieni fino alla scadenza, un downgrade non cambia cedole e rimborso, finché chi l'ha emesso paga. Cambia però il rischio che non paghi, e cambia il prezzo se ti servono i soldi prima. Spesso i mercati si muovono in anticipo: quando il voto scende, parte del calo può essere già avvenuta."
     },
     {
       "id": "deviazione-standard",
       "termine": "Deviazione standard",
-      "spiegazione": "Misura statistica di quanto i valori si allontanano in media dalla loro media. In finanza è il modo classico di calcolare la volatilità."
+      "spiegazione": "Misura statistica di quanto i valori si allontanano in media dalla loro media. In finanza è il modo classico di calcolare la volatilità.",
+      "approfondimento": "La deviazione standard misura quanto i numeri si allontanano, in media, dalla loro media. Pensa a due autobus che arrivano entrambi, in media, ogni dieci minuti. Il primo passa sempre tra 9 e 11 minuti, il secondo a volte dopo 2 e a volte dopo 25. La media è uguale, l'attesa no.\n\nIn finanza è il modo classico di calcolare la [volatilità](/glossario/volatilita/). Un esempio di pura matematica: due fondi rendono in media il 5% l'anno. Il primo ha deviazione standard del 3%, il secondo del 15%. Se i rendimenti si distribuissero in modo regolare, a campana, circa due anni su tre il primo starebbe tra 2% e 8%, il secondo tra −10% e +20%. Su 10.000 euro la differenza si sente.\n\n**Da sapere.** Guarda al passato, quindi descrive la [volatilità storica](/glossario/volatilita-storica/) e non garantisce il futuro. Tratta allo stesso modo salite e discese. E sui mercati i giorni estremi capitano più spesso di quanto preveda la campana: il numero può far sembrare il rischio più piccolo di com'è."
     },
     {
       "id": "volatilita-storica",
@@ -999,7 +1011,8 @@
     {
       "id": "euro-stoxx-50",
       "termine": "EURO STOXX 50",
-      "spiegazione": "Indice di Borsa che raccoglie 50 tra le maggiori società quotate dei Paesi dell'area euro."
+      "spiegazione": "Indice di Borsa che raccoglie 50 tra le maggiori società quotate dei Paesi dell'area euro.",
+      "approfondimento": "L'EURO STOXX 50 è la vetrina delle grandi aziende dell'area euro: 50 società di diversi Paesi, dalle banche al lusso, dall'industria alla tecnologia. È un [indice](/glossario/indice/) di Borsa, cioè un numero che riassume come si muovono tutte insieme.\n\nLe società pesano in base alla [capitalizzazione](/glossario/capitalizzazione/) del [flottante](/glossario/flottante/), cioè al valore delle azioni che circolano davvero sul mercato, con un tetto per evitare che una sola conti troppo. Un esempio di pura matematica: se un'azienda pesa il 6% e sale del 10%, da sola spinge l'indice di circa lo 0,6%. La composizione viene rivista ogni anno.\n\n**Da sapere.** Non rappresenta tutta l'Europa: mancano i Paesi che non usano l'euro, come Regno Unito e Svizzera. È diverso dallo STOXX Europe 600, che ne raccoglie 600 anche fuori dall'area euro. Esistono [ETF](/glossario/etf/) che lo replicano, ma 50 titoli di una sola area sono una [diversificazione](/glossario/diversificazione/) limitata: quando l'economia europea rallenta, tendono a scendere insieme."
     },
     {
       "id": "sri",
@@ -1036,7 +1049,8 @@
     {
       "id": "perequazione",
       "termine": "Perequazione (pensioni)",
-      "spiegazione": "Aumento annuale delle pensioni per recuperare l'inflazione dell'anno prima: si applica da gennaio, prima in via provvisoria e poi con conguaglio."
+      "spiegazione": "Aumento annuale delle pensioni per recuperare l'inflazione dell'anno prima: si applica da gennaio, prima in via provvisoria e poi con conguaglio.",
+      "approfondimento": "La perequazione è l'aggiustamento annuale delle pensioni al costo della vita. Se i prezzi salgono e la pensione resta ferma, con lo stesso assegno riempi un carrello più piccolo. La perequazione prova a rimettere le cose in pari.\n\nOgni autunno il Ministero dell'Economia fissa una percentuale provvisoria, basata sull'indice [FOI](/glossario/foi/) dell'[Istat](/glossario/istat/). L'INPS la applica da gennaio, senza bisogno di domande. Un esempio di pura matematica: con una percentuale del 2%, una pensione di 1.000 euro lordi diventa di 1.020. Quando arriva il dato definitivo, l'anno successivo, si fa il conguaglio.\n\n**Da sapere.** L'aumento pieno spetta alle pensioni più basse. Sopra certe soglie, calcolate sul [trattamento minimo](/glossario/trattamento-minimo/), la percentuale si riduce, e le leggi di bilancio cambiano spesso queste fasce. Inoltre l'aumento è lordo, quindi ci si paga l'[IRPEF](/glossario/irpef/), e arriva dopo: insegue l'[inflazione](/glossario/inflazione/) dell'anno prima, non quella che stai pagando oggi alla cassa."
     },
     {
       "id": "scala-di-equivalenza",
@@ -1051,7 +1065,8 @@
     {
       "id": "trattamento-minimo",
       "termine": "Trattamento minimo",
-      "spiegazione": "Importo mensile di riferimento delle pensioni INPS, aggiornato ogni anno: serve a integrare le pensioni più basse e a fissare le fasce di rivalutazione."
+      "spiegazione": "Importo mensile di riferimento delle pensioni INPS, aggiornato ogni anno: serve a integrare le pensioni più basse e a fissare le fasce di rivalutazione.",
+      "approfondimento": "Il trattamento minimo è la cifra che l'INPS usa come metro per molte regole sulle pensioni. Nel 2026 è di 611,85 euro lordi al mese, per 13 mensilità. Ogni anno viene aggiornato con la [perequazione](/glossario/perequazione/).\n\nHa due lavori. Il primo è l'integrazione: se la tua pensione è più bassa e i tuoi redditi sono sotto certi limiti, l'INPS può aggiungere quello che manca. Un esempio di pura matematica: con una pensione di 450 euro, l'integrazione piena nel 2026 sarebbe di 161,85 euro. Il secondo è fare da unità di misura: le soglie della quattordicesima, le fasce della rivalutazione e i limiti per la [reversibilità](/glossario/pensione-di-reversibilita/) si esprimono in \"volte il minimo\".\n\n**Da sapere.** Il minimo non è garantito a tutti. L'integrazione dipende dai redditi, anche da quelli del coniuge, e in genere non spetta a chi ha una pensione calcolata interamente con il metodo contributivo. Chi non ha contributi sufficienti per una pensione può invece avere diritto all'[assegno sociale](/glossario/assegno-sociale/), che segue regole diverse."
     },
     {
       "id": "sec",
@@ -1248,7 +1263,8 @@
     {
       "id": "leva-finanziaria",
       "termine": "Leva finanziaria",
-      "spiegazione": "Meccanismo che moltiplica i guadagni e le perdite di un investimento rispetto ai movimenti del suo sottostante."
+      "spiegazione": "Meccanismo che moltiplica i guadagni e le perdite di un investimento rispetto ai movimenti del suo sottostante.",
+      "approfondimento": "Con una leva vera sollevi un masso che a mani nude non sposteresti. Con la leva finanziaria muovi una cifra più grande di quella che hai messo. Succede con soldi presi in prestito oppure con strumenti come i [derivati](/glossario/derivato/).\n\nUn esempio con leva 5: metti 1.000 euro e ti esponi per 5.000. Se il [sottostante](/glossario/sottostante/) sale del 4%, guadagni 200 euro, cioè il 20% di quanto hai messo. Se scende del 4%, ne perdi 200. Con un calo del 20% i tuoi 1.000 euro sono finiti. La leva non distingue tra giorni buoni e cattivi: moltiplica tutto, e in più ci sono i costi.\n\n**Da sapere.** Quando le perdite mangiano la garanzia versata, l'intermediario può chiedere altri soldi con una [margin call](/glossario/margin-call/) o chiudere la posizione. Negli [ETF a leva](/glossario/etf-a-leva/) il moltiplicatore vale di solito per la singola giornata, quindi su periodi più lunghi il risultato può essere molto diverso da quello che ti aspetti. Anche un mutuo è una forma di leva: compri una casa da 200.000 euro mettendone 40.000."
     },
     {
       "id": "etf-a-leva",
@@ -1535,6 +1551,66 @@
       "termine": "Coefficiente di raccordo",
       "spiegazione": "Numero pubblicato dall'Istat per confrontare indici dei prezzi calcolati con basi diverse, per esempio prima e dopo il cambio dell'anno di riferimento.",
       "approfondimento": "Se misuri un tavolo in centimetri e poi in pollici, il tavolo non cambia: cambia il numero. Per confrontare le due misure ti serve un fattore di conversione. Il coefficiente di raccordo fa lo stesso lavoro con gli indici dei prezzi dell'[Istat](/glossario/istat/).\n\nOgni tanto l'Istat aggiorna l'anno di riferimento, cioè quello in cui l'[indice](/glossario/indice/) vale 100. È successo a gennaio 2026, quando il [FOI](/glossario/foi/) senza tabacchi è passato dalla base 2015 alla base 2025, con un coefficiente di 1,214. Un esempio: un vecchio indice di 121,40 corrisponde a 100 nella nuova base, perché 121,40 diviso 1,214 fa 100. Senza questa conversione sembrerebbe che i prezzi siano crollati, mentre è cambiato solo il metro.\n\n**Perché ti riguarda.** Il raccordo serve quando si aggiorna un affitto, un assegno o un investimento legato all'[inflazione](/glossario/inflazione/) a cavallo del cambio di base. Per i [buoni postali](/glossario/buono-fruttifero-postale/) indicizzati il calcolo lo fa Poste e il rendimento non cambia. Se fai i conti da solo, controlla sempre che i due indici abbiano la stessa base."
+    },
+    {
+      "id": "voltura-catastale",
+      "termine": "Voltura catastale",
+      "spiegazione": "Aggiornamento del Catasto che registra il nuovo proprietario di un immobile, per esempio dopo un'eredità o una vendita.",
+      "approfondimento": "Il Catasto è una grande rubrica delle case e dei terreni: per ogni immobile c'è scritto a chi è intestato. Quando il proprietario cambia, il nome va aggiornato. Quell'aggiornamento si chiama voltura.\n\nDopo un'eredità, di norma la voltura parte in automatico con la [dichiarazione di successione](/glossario/dichiarazione-di-successione/). Un esempio: due fratelli ereditano un appartamento dalla madre. Presentata la dichiarazione, al Catasto il nome della madre lascia il posto ai loro, con metà ciascuno. Se la voltura non è automatica, o si sceglie di non usare quella automatica, va chiesta a parte entro 30 giorni dalla registrazione della dichiarazione.\n\n**Da sapere.** Il Catasto serve soprattutto al Fisco: da lì arriva la [rendita catastale](/glossario/rendita-catastale/) su cui si calcolano imposte come l'[IMU](/glossario/imu/). Essere intestatari al Catasto non basta, da solo, a provare di essere proprietari: per quello contano gli atti e i registri immobiliari. E chi non ha ancora deciso se accettare un'eredità fa bene a chiedere a un notaio prima di fare una voltura, perché i giudici l'hanno spesso letta come un'accettazione."
+    },
+    {
+      "id": "legatario",
+      "termine": "Legatario",
+      "spiegazione": "Chi riceve per testamento un bene o una somma precisa, chiamata legato, senza diventare erede di tutto il patrimonio.",
+      "approfondimento": "Un testamento può dire \"lascio tutto ai miei figli\" ma anche \"lascio il pianoforte a mia nipote\". I figli sono eredi, la nipote è una legataria: riceve quella cosa precisa e non una fetta dell'intero patrimonio.\n\nLa differenza pesa quando ci sono debiti. L'erede subentra in tutto, crediti e debiti compresi. Il legatario invece risponde al massimo entro il valore di ciò che ha ricevuto, se il testamento gli impone un peso. Un esempio: uno zio lascia 5.000 euro a un amico e il resto ai figli. L'amico è legatario di quei 5.000 euro, il conto, la casa e le bollette da pagare passano ai figli. Il legato si acquista senza bisogno di accettarlo, ma si può rinunciare.\n\n**Da sapere.** Anche i legatari sono tra gli obbligati alla [dichiarazione di successione](/glossario/dichiarazione-di-successione/). L'[imposta di successione](/glossario/imposta-di-successione/) si calcola sul valore del legato, con aliquota e [franchigia](/glossario/franchigia/) che dipendono dalla parentela con chi è morto."
+    },
+    {
+      "id": "franchigia",
+      "termine": "Franchigia",
+      "spiegazione": "Parte di un valore che resta esclusa dal conto: sotto quella soglia non paghi la tassa, oppure l'assicurazione non rimborsa.",
+      "approfondimento": "La franchigia è una linea sotto la quale il conto non parte. La stessa parola si usa in due mondi diversi, e il segno per te cambia: nelle tasse ti aiuta, nelle assicurazioni è la parte che resta a tuo carico.\n\nNelle tasse l'esempio più noto è l'[imposta di successione](/glossario/imposta-di-successione/). Un figlio ha una franchigia di 1 milione di euro. Se eredita 300.000 euro non paga nulla. Se eredita 1.100.000 euro, il 4% si calcola solo sui 100.000 che superano la soglia: 4.000 euro. Nelle assicurazioni funziona al contrario: con una franchigia di 200 euro e un danno di 1.000, la compagnia ne rimborsa 800.\n\n**Da sapere.** Sotto la franchigia non si paga, ma gli altri obblighi restano. La [dichiarazione di successione](/glossario/dichiarazione-di-successione/), per esempio, può essere dovuta anche quando l'imposta è zero. E nelle polizze, a parità di resto, una franchigia più alta di solito vuol dire un [premio](/glossario/premio-assicurativo/) più basso: spendi meno ogni anno, ma paghi di più se succede qualcosa."
+    },
+    {
+      "id": "rendita-catastale",
+      "termine": "Rendita catastale",
+      "spiegazione": "Valore che il Catasto assegna a un fabbricato in base a zona, categoria e dimensioni. È la base per calcolare molte imposte sulla casa.",
+      "approfondimento": "Il Fisco non sa a quanto venderesti casa tua, quindi usa un numero suo: la rendita catastale. È una stima di quanto l'immobile potrebbe rendere in un anno, decisa in base a zona, categoria e grandezza. La trovi nella visura catastale.\n\nDalla rendita si arriva al valore catastale con due passaggi: si aumenta del 5% e si moltiplica per un coefficiente che dipende dal tipo di immobile. Un esempio con il coefficiente 120, usato per molte abitazioni ereditate senza agevolazione prima casa: una rendita di 500 euro diventa 525, e 525 per 120 fa 63.000 euro. Su quella cifra si calcolano le imposte ipotecaria e catastale.\n\n**Da sapere.** Il valore catastale è spesso diverso dal prezzo di mercato, a volte di molto. Conta per l'[IMU](/glossario/imu/), per l'[ISEE](/glossario/isee/) e per le imposte di un'eredità. Se fai lavori importanti la rendita può cambiare. Se nella visura trovi un errore, puoi chiedere la correzione all'Agenzia delle Entrate."
+    },
+    {
+      "id": "autoliquidazione",
+      "termine": "Autoliquidazione",
+      "spiegazione": "Sistema in cui è il contribuente a calcolare e versare l'imposta dovuta, senza aspettare che il conto arrivi dal Fisco.",
+      "approfondimento": "Al ristorante di solito il conto lo porta il cameriere. Con l'autoliquidazione lo fai tu: sommi, calcoli e paghi, e il Fisco controlla dopo. È lo stesso principio della dichiarazione dei redditi.\n\nDal 2025 vale anche per l'[imposta di successione](/glossario/imposta-di-successione/). Per le morti dal 1° gennaio 2025 chi eredita calcola l'imposta partendo dalla [dichiarazione di successione](/glossario/dichiarazione-di-successione/) e la versa entro 90 giorni dalla scadenza per presentarla. Un esempio: un fratello eredita 150.000 euro. Toglie la [franchigia](/glossario/franchigia/) di 100.000 e applica il 6% ai 50.000 che restano: 3.000 euro. Il servizio online dell'Agenzia delle Entrate fa il calcolo sui dati inseriti.\n\n**Da sapere.** Fare il conto da soli significa anche risponderne. Se il calcolo è sbagliato, l'Agenzia può chiedere la differenza con interessi e sanzioni. Per questo è bene conservare documenti e ricevute, e correggere da soli appena ci si accorge di un errore: prima si rimedia, più la sanzione si riduce."
+    },
+    {
+      "id": "tredicesima",
+      "termine": "Tredicesima",
+      "spiegazione": "Mensilità in più pagata a dicembre a lavoratori dipendenti e pensionati. Si matura mese per mese durante l'anno.",
+      "approfondimento": "La tredicesima è lo stipendio, o la pensione, in più che arriva a dicembre. Immagina un salvadanaio che si riempie di un dodicesimo ogni mese e si apre sotto Natale. Spetta ai lavoratori dipendenti e ai pensionati, non a chi lavora in proprio.\n\nSi matura in base ai mesi. Un esempio di pura matematica: con 1.500 euro lordi al mese e un anno intero, la tredicesima è di 1.500 euro lordi. Chi ha iniziato a luglio ha maturato sei mesi su dodici, quindi circa 750 euro. Per questo il reddito annuo di una pensione si calcola moltiplicando l'assegno mensile per 13, e non per 12.\n\n**Da sapere.** Il netto della tredicesima è spesso più basso di quello di un mese normale, perché sull'importo si paga l'[IRPEF](/glossario/irpef/) ma di solito non si applicano le detrazioni mensili. Da non confondere con la quattordicesima: per i dipendenti dipende dal contratto, per i pensionati è un aiuto riservato ai redditi bassi e legato al [trattamento minimo](/glossario/trattamento-minimo/)."
+    },
+    {
+      "id": "pensione-di-reversibilita",
+      "termine": "Pensione di reversibilità",
+      "spiegazione": "Quota della pensione di una persona morta che l'INPS continua a pagare al coniuge e, in certi casi, a figli o altri familiari.",
+      "approfondimento": "La pensione di reversibilità è la parte di pensione che continua ad arrivare alla famiglia quando il pensionato muore. Se la persona lavorava ancora e aveva abbastanza contributi, si parla di pensione indiretta. Insieme si chiamano pensioni ai superstiti.\n\nNon passa tutta intera. Al coniuge solo spetta il 60% della pensione, e la quota sale se ci sono anche figli che ne hanno diritto. Un esempio di pura matematica: su una pensione di 1.500 euro lordi, il 60% fa 900 euro. L'importo può essere ridotto se chi la riceve ha altri redditi sopra certe soglie, che si calcolano sul [trattamento minimo](/glossario/trattamento-minimo/).\n\n**Da sapere.** Non parte da sola: bisogna fare domanda all'INPS. È tassata con l'[IRPEF](/glossario/irpef/) come le altre pensioni e cresce ogni anno con la [perequazione](/glossario/perequazione/). E non è un'eredità: spetta per legge ai familiari, anche a prescindere dalla [dichiarazione di successione](/glossario/dichiarazione-di-successione/)."
+    },
+    {
+      "id": "assegno-sociale",
+      "termine": "Assegno sociale",
+      "spiegazione": "Aiuto mensile dell'INPS per persone anziane con redditi molto bassi. Non dipende dai contributi versati.",
+      "approfondimento": "L'assegno sociale è un aiuto economico per chi arriva all'età della pensione di vecchiaia con pochi o nessun reddito. Non è una pensione in senso stretto: non conta quanto hai lavorato o versato, conta quanto poco hai per vivere. Dal 1996 ha preso il posto della vecchia pensione sociale.\n\nFunziona a differenza. L'INPS fissa ogni anno un importo pieno e un limite di reddito, più alto per chi è sposato. Un esempio con cifre inventate: se l'importo pieno fosse 500 euro al mese e tu ne avessi già 200 di reddito, riceveresti i 300 che mancano. Si chiede con una domanda e servono la residenza in Italia e almeno dieci anni di soggiorno legale e continuativo.\n\n**Da sapere.** Non passa agli eredi: a differenza della [pensione di reversibilità](/glossario/pensione-di-reversibilita/), finisce con chi lo riceve. Non è soggetto a [IRPEF](/glossario/irpef/). Il pagamento è provvisorio: ogni anno l'INPS ricontrolla i redditi, quindi conviene comunicare subito ogni variazione per evitare di dover restituire soldi."
+    },
+    {
+      "id": "clausola-di-salvaguardia",
+      "termine": "Clausola di salvaguardia",
+      "spiegazione": "Regola che evita di perdere tutto un beneficio per aver superato di poco una soglia: di solito si riceve la differenza.",
+      "approfondimento": "Una clausola di salvaguardia è un paracadute scritto dentro una regola. Molti aiuti hanno una soglia: sotto ti spettano, sopra no. Senza paracadute, un solo euro in più di reddito potrebbe farti perdere centinaia di euro. La clausola ammorbidisce il gradino.\n\nUn esempio di pura matematica: un aiuto da 500 euro spetta a chi ha un reddito fino a 10.000 euro. Tu arrivi a 10.200. Con la clausola il tetto diventa 10.500 euro, e ricevi la differenza: 300 euro. Con 10.600 euro invece non spetta nulla. Un meccanismo simile vale per la quattordicesima dei pensionati, con soglie legate al [trattamento minimo](/glossario/trattamento-minimo/), e per la [perequazione](/glossario/perequazione/) delle pensioni appena sopra una fascia.\n\n**Da sapere.** Il nome si usa anche per altre cose. Nei conti pubblici indica aumenti di tasse, per esempio dell'IVA, che scattano se lo Stato non trova le risorse promesse. Nei contratti può essere una protezione per una delle due parti. Conviene quindi leggere sempre a cosa si riferisce."
+    },
+    {
+      "id": "ricostituzione-pensione",
+      "termine": "Ricostituzione della pensione",
+      "spiegazione": "Domanda con cui un pensionato chiede all'INPS di ricalcolare la pensione, per esempio per redditi cambiati o contributi mancanti.",
+      "approfondimento": "La ricostituzione è il ricalcolo di una pensione già in pagamento. È come riportare lo scontrino alla cassa: qualcosa non torna, o è cambiato, e chiedi di rifare il conto con i dati giusti.\n\nI motivi sono soprattutto due. Quella **contributiva** serve quando mancano dei contributi: per esempio un anno di lavoro mai registrato. Quella **reddituale** serve quando sono cambiati i redditi, e quindi le somme che dipendono da essi, come l'integrazione al [trattamento minimo](/glossario/trattamento-minimo/) o la quattordicesima. Un esempio: smetti di affittare una casa, il tuo reddito scende sotto la soglia e chiedi all'INPS di tenerne conto.\n\n**Da sapere.** Si presenta online sul sito dell'INPS o tramite un patronato. Il risultato può andare in due direzioni: se dai nuovi dati emerge che ricevevi troppo, l'INPS può chiedere indietro la differenza. Prima di inviarla è utile avere in mano il cedolino, i redditi degli ultimi anni e, per i contributi, l'estratto conto contributivo."
     }
   ]
 }

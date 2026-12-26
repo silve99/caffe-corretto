@@ -2,6 +2,7 @@
 titolo: "Inflazione rivista al 5,4%, Nvidia rilancia Wall Street"
 descrizione: "Istat rivede l'inflazione di novembre al 5,4%. Nvidia riporta su Wall Street, Milano chiude a −0,87% con Stellantis. Il caffè di giovedì 17 dicembre."
 data: 2026-12-17T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -119,7 +120,7 @@ Ieri la giornata era cominciata male. Poi, racconta CoinDesk, Bitcoin si è ripr
 
 L'Istat ha diffuso il dato definitivo: a novembre l'[inflazione](/glossario/inflazione/) in Italia è del 5,4%, un decimo sotto la stima di fine mese (ANSA). La buona notizia è il carrello della spesa, cioè cibo e prodotti per la casa: rallenta a +2,2% su un anno (ANSA). Della stima preliminare avevamo parlato nell'[articolo sull'inflazione di novembre](/articoli/2026-12-01-inflazione-italia-novembre-istat/).
 
-Anche l'energia dà un po' di respiro. Il [gas](/glossario/gas/) è sceso a 67,74 euro al megawattora, ai minimi da agosto (ANSA). Il petrolio invece ha chiuso in deciso rialzo a New York, a 78,59 dollari al barile (ANSA). Secondo l'Oipe, l'osservatorio sulla povertà energetica, nel 2025 le famiglie in difficoltà con le bollette sono scese a 2,2 milioni (ANSA).
+Anche l'energia dà un po' di respiro. Il gas è sceso a 67,74 euro al megawattora, ai minimi da agosto (ANSA). Il petrolio invece ha chiuso in deciso rialzo a New York, a 78,59 dollari al barile (ANSA). Secondo l'Oipe, l'osservatorio sulla povertà energetica, nel 2025 le famiglie in difficoltà con le bollette sono scese a 2,2 milioni (ANSA).
 
 Fuori dall'Italia la musica non cambia: i tassi salgono. In Gran Bretagna l'inflazione è rimasta stabile (AP), ma la Bank of England dovrebbe alzare comunque i tassi (PA Media). Il dollaro resta vicino ai massimi da 21 mesi, con gli occhi del mercato sulle riunioni della [BCE](/glossario/bce/) e della banca centrale inglese (Free Malaysia Today, AOL). Cosa aspettarsi da Francoforte lo trovi nell'[articolo sul rialzo BCE di dicembre](/articoli/2026-12-14-bce-rialzo-tassi-dicembre-2026/).
 
@@ -137,3 +138,5 @@ Il Ftse Mib ha chiuso a −0,87% insieme al resto d'Europa, in attesa delle banc
 
 **Quanto vale Bitcoin oggi?**
 Alle 05:18 di stamattina 42.095 euro, +0,38% rispetto a 24 ore prima (CoinGecko).
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*

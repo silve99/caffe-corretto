@@ -2,6 +2,7 @@
 titolo: "Milano a −1,16%, Nvidia brucia 2.900 miliardi"
 descrizione: "Milano chiude a −1,16% con le banche, Nvidia dimezza il suo valore dai massimi. La manovra cancella l'aumento Ires per le banche. Il caffè di mercoledì 16."
 data: 2026-12-16T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -119,7 +120,7 @@ La notizia che tocca più da vicino le tasche degli italiani arriva da Roma. Con
 
 Due novità riguardano le famiglie. Quota 64 entra in manovra e, secondo l'ANSA, partirebbe da maggio 2027. La card per gli anziani sarà un aiuto una tantum, pagato con la pensione, e i fondi avanzati vanno alla sanità (ANSA). Sono emendamenti: il testo finale arriva con il voto del Parlamento.
 
-Intanto i conti pubblici. A ottobre il debito è salito di 41,2 miliardi, a 3.252,8 miliardi, secondo la Banca d'Italia (ANSA). Lo [spread](/glossario/spread/) tra BTP e Bund ha chiuso in calo a 101 punti base (ANSA). Il [gas](/glossario/gas/) è risalito a 71,25 euro al megawattora (ANSA), mentre la benzina scende a 1,878 euro al litro secondo il Mimit (ANSA).
+Intanto i conti pubblici. A ottobre il debito è salito di 41,2 miliardi, a 3.252,8 miliardi, secondo la Banca d'Italia (ANSA). Lo [spread](/glossario/spread/) tra BTP e Bund ha chiuso in calo a 101 punti base (ANSA). Il gas è risalito a 71,25 euro al megawattora (ANSA), mentre la benzina scende a 1,878 euro al litro secondo il Mimit (ANSA).
 
 E poi c'è il carrello delle feste: secondo l'ANSA bollicine e panettoni costano il 16,6% in più rispetto al 2025. Due dati fanno riflettere. Per la [Consob](/glossario/consob/) solo il 37% degli italiani investe in almeno un prodotto finanziario (ANSA). E il Parlamento europeo ha approvato nuove regole contro le truffe bancarie online (ANSA).
 
@@ -135,3 +136,5 @@ Secondo l'emendamento del governo alla manovra, da maggio 2027 (ANSA). È una pr
 
 **Quanto vale Bitcoin oggi?**
 Alle 05:18 di stamattina 41.935 euro, praticamente invariato rispetto a 24 ore prima (+0,07%, CoinGecko).
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*

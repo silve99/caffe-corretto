@@ -2,6 +2,7 @@
 titolo: "La Fed alza i tassi al 4,25% e Trump va su tutte le furie"
 descrizione: "La Fed alza i tassi di 0,25 punti al 4-4,25% e ne promette altri nel 2027, Trump attacca. Milano +1,38%, Bitcoin +2,96%. Il caffè di giovedì 10 dicembre."
 data: 2026-12-10T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -117,7 +118,7 @@ La reazione di Donald Trump non si è fatta attendere. Secondo ANSA ha accusato 
 
 In Europa il tono è più calmo. Christine Lagarde dice che la BCE è "ben posizionata" per riportare l'inflazione al 2% (ANSA). Dall'estero arrivano altri segnali: in Cina i prezzi a novembre salgono solo dello 0,6%, e la Francia taglia la sua stima di crescita 2026 a +0,2% (ANSA).
 
-Sul fronte energia, il [gas](/glossario/gas/) ad Amsterdam viaggiava nel tardo pomeriggio in calo a 76,5 euro al megawattora. Il petrolio ha chiuso a New York a 82,01 dollari, in calo (ANSA).
+Sul fronte energia, il gas ad Amsterdam viaggiava nel tardo pomeriggio in calo a 76,5 euro al megawattora. Il petrolio ha chiuso a New York a 82,01 dollari, in calo (ANSA).
 
 E c'è una scadenza che riguarda milioni di italiani: tra una settimana si paga l'Imu, che secondo Confedilizia vale 22 miliardi. Dal 2027 partirà in 2.000 Comuni la sperimentazione dell'Imu precompilata (ANSA).
 
@@ -133,3 +134,5 @@ Le previsioni pubblicate dalla Fed indicano altri rialzi nel 2027; secondo CoinD
 
 **Quando si paga il saldo Imu 2026?**
 Secondo Confedilizia, citata da ANSA il 9 dicembre, si paga "tra una settimana". La scadenza del saldo è mercoledì 16 dicembre.
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*
