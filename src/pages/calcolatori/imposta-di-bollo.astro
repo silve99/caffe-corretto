@@ -16,7 +16,7 @@ const domande = [
   },
   {
     d: "Come si calcola l'imposta di bollo sui buoni fruttiferi postali?",
-    r: "Si somma il valore di rimborso di tutti i buoni intestati a te al 31 dicembre. Se il totale supera 5.000 euro si paga lo 0,2% sull'intero valore, cioè 2 euro ogni 1.000. Poste accantona l'importo ogni anno e lo trattiene quando incassi il buono.",
+    r: "Si somma il valore di rimborso di tutti i buoni intestati a te al 31 dicembre. Se il totale, tolte le tasse sugli interessi, supera 5.000 euro si paga lo 0,2% di quanto hai versato (il valore nominale), cioè 2 euro ogni 1.000. Poste accantona l'importo ogni anno e lo trattiene quando incassi il buono.",
   },
   {
     d: 'Sul conto deposito c\'è la soglia dei 5.000 euro?',
@@ -52,9 +52,14 @@ const domande = [
     <fieldset class="campi">
       <legend class="solo-lettori">Importi</legend>
       <div class="campo">
-        <label for="valore" id="etichetta-valore">Valore di tutti i tuoi buoni (euro)</label>
+        <label for="valore" id="etichetta-valore">Quanto hai versato in tutti i tuoi buoni (euro)</label>
         <input id="valore" name="valore" inputmode="decimal" autocomplete="off" value="10.000" />
         <small id="aiuto-valore"></small>
+      </div>
+      <div class="campo" data-solo="buoni">
+        <label for="rimborso">Quanto valgono oggi (euro, facoltativo)</label>
+        <input id="rimborso" name="rimborso" inputmode="decimal" autocomplete="off" value="" />
+        <small>Il valore di rimborso netto: serve solo per la soglia di 5.000 euro.</small>
       </div>
       <div class="campo" data-solo="libretto conto">
         <label for="quanti" id="etichetta-quanti">Quanti libretti hai</label>
@@ -84,7 +89,7 @@ const domande = [
       <tr><td>Conto corrente</td><td>34,20 € l'anno</td><td>giacenza media oltre 5.000 €</td></tr>
       <tr><td>Libretto postale o bancario</td><td>34,20 € l'anno per libretto</td><td>giacenza media oltre 5.000 €</td></tr>
       <tr><td>Somme in un Deposito Supersmart</td><td>0,2% l'anno (minimo 1 €)</td><td>nessuna</td></tr>
-      <tr><td>Buoni fruttiferi postali</td><td>0,2% l'anno del valore</td><td>valore totale oltre 5.000 €</td></tr>
+      <tr><td>Buoni fruttiferi postali</td><td>0,2% l'anno di quanto versato</td><td>valore di rimborso totale oltre 5.000 €</td></tr>
       <tr><td>Conto deposito</td><td>0,2% l'anno della somma</td><td>nessuna</td></tr>
       <tr><td>Titoli, ETF, fondi (conto titoli)</td><td>0,2% l'anno del valore</td><td>nessuna</td></tr>
     </tbody>
@@ -97,14 +102,15 @@ const domande = [
     con 6.000 o con 600.000 euro si paga uguale.
   </p>
   <p>
-    Per tutto quello che la legge considera un investimento, invece, è lo 0,2% l'anno del valore: 2 euro ogni 1.000. Ci rientrano i buoni postali,
+    Per tutto quello che la legge considera un investimento, invece, è lo 0,2% l'anno: 2 euro ogni 1.000. Ci rientrano i buoni postali,
     i titoli e il <Termine id="conto-deposito">conto deposito</Termine>. I buoni hanno un trattamento di favore: sotto 5.000 euro di valore complessivo non si paga nulla.
     Il conto deposito no: paga anche su 500 euro.
   </p>
 
   <h2>Gli errori più comuni</h2>
   <ul>
-    <li><strong>Pensare che sui buoni si paghi solo la parte sopra 5.000 euro.</strong> Se superi la soglia, lo 0,2% si calcola su tutto il valore.</li>
+    <li><strong>Pensare che sui buoni si paghi solo la parte sopra 5.000 euro.</strong> Se superi la soglia, lo 0,2% si calcola su tutto quello che hai versato.</li>
+    <li><strong>Calcolare il bollo dei buoni anche sugli interessi.</strong> Il valore di rimborso serve solo a capire se superi la soglia: lo 0,2% si applica al valore nominale, come spiega <a href="https://www.cdp.it/pages/it/cosa-offriamo/risparmiatori/buoni-libretti/faq-imposta-di-bollo/">Cassa Depositi e Prestiti</a>.</li>
     <li><strong>Dimenticare gli altri libretti.</strong> Per la soglia si sommano tutti i libretti con la stessa intestazione. Se insieme superano 5.000 euro, i 34,20 euro si pagano su ciascuno.</li>
     <li><strong>Non vedere il bollo dei buoni.</strong> Non compare ogni anno come addebito: Poste lo accantona e lo toglie tutto insieme quando incassi. Il conto per anno lo vedi nel <a href="/calcolatori/rendimento-buoni-fruttiferi-postali/">calcolatore del rendimento dei buoni</a>.</li>
   </ul>
@@ -117,7 +123,7 @@ const domande = [
   const el = (nome: string) => form.elements.namedItem(nome) as HTMLInputElement;
 
   const TESTI: Record<string, { etichetta: string; aiuto: string; quanti?: string }> = {
-    buoni: { etichetta: 'Valore di tutti i tuoi buoni (euro)', aiuto: 'Il valore di rimborso al 31 dicembre: capitale più interessi maturati.' },
+    buoni: { etichetta: 'Quanto hai versato in tutti i tuoi buoni (euro)', aiuto: 'Il valore nominale, senza interessi. Non contare i buoni di carta emessi prima del 2009.' },
     libretto: { etichetta: 'Giacenza media di tutti i tuoi libretti (euro)', aiuto: "La media dei saldi giorno per giorno, sommando i libretti con la stessa intestazione.", quanti: 'Quanti libretti hai' },
     conto: { etichetta: 'Giacenza media del conto (euro)', aiuto: "La trovi nell'estratto conto o nel documento di sintesi di fine anno.", quanti: 'Quanti conti hai nella stessa banca' },
     deposito: { etichetta: 'Somma sul conto deposito o valore dei titoli (euro)', aiuto: 'Il valore alla data del rendiconto.' },
@@ -149,9 +155,10 @@ const domande = [
     let frase = '';
     let regola = '';
     if (tipo === 'buoni') {
-      bollo = bolloBuoni(valore);
-      frase = bollo > 0 ? "all'anno, accantonati da Poste e trattenuti quando incassi i buoni" : 'Sei sotto la soglia: niente bollo.';
-      regola = `Regola: 0,2% del valore di rimborso, solo se il totale dei buoni supera ${soglia}. Sopra la soglia si paga su tutto il valore.`;
+      const oggi = leggiNumero(el('rimborso').value);
+      bollo = bolloBuoni(valore, Number.isFinite(oggi) ? Math.max(oggi, valore) : valore);
+      frase = bollo > 0 ? "all'anno, accantonati da Poste e trattenuti quando incassi i buoni" : 'Sei sotto la soglia: niente bollo, finché il valore con gli interessi non la supera.';
+      regola = `Regola: 0,2% di quanto versato, solo se il valore di rimborso netto di tutti i buoni supera ${soglia}. Sopra la soglia si paga su tutto il versato.`;
     } else if (tipo === 'libretto' || tipo === 'conto') {
       bollo = bolloFisso(valore, quanti, giorni);
       const cosa = tipo === 'libretto' ? (quanti > 1 ? 'per i tuoi libretti' : 'per il libretto') : (quanti > 1 ? 'per i tuoi conti' : 'per il conto');

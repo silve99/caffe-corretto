@@ -78,7 +78,7 @@ Un esempio di pura matematica con i tassi qui sopra, tenendo il buono fino alla 
 | 3x4 con premio (2,99%) | 12 anni | 13.718 euro |
 | Ordinario (2,50%) | 20 anni | 15.588 euro |
 
-Se i tuoi buoni superano 5.000 euro, su 10.000 euro togli circa 20 euro di bollo per ogni anno. Attenzione a confrontare solo l'ultima colonna: 12 o 20 anni sono lunghi, e nel frattempo i prezzi salgono.
+Se i tuoi buoni superano 5.000 euro, su 10.000 euro togli 20 euro di bollo per ogni anno. Attenzione a confrontare solo l'ultima colonna: 12 o 20 anni sono lunghi, e nel frattempo i prezzi salgono.
 
 ## Come si calcola il rendimento
 
@@ -93,27 +93,27 @@ Per i buoni di carta di vecchia emissione il calcolo è più complicato, perché
 È la parte che crea più dubbi. Le regole, in quattro punti:
 
 1. **Quanto**: lo 0,2% all'anno, cioè 2 euro ogni 1.000 euro.
-2. **Su cosa**: sul **valore di rimborso** dei buoni al 31 dicembre, cioè quanto ti darebbe Poste se li incassassi quel giorno (capitale più interessi maturati).
-3. **La soglia dei 5.000 euro**: si sommano **tutti** i buoni intestati alla stessa persona. Se il totale non supera 5.000 euro, il bollo non si paga. Se li supera, si paga sull'intero valore, non solo sulla parte oltre i 5.000.
+2. **Su cosa**: sul **valore nominale**, cioè quanto hai versato, senza gli interessi. Lo chiarisce [Cassa Depositi e Prestiti](https://www.cdp.it/pages/it/cosa-offriamo/risparmiatori/buoni-libretti/faq-imposta-di-bollo/).
+3. **La soglia dei 5.000 euro**: qui conta il **valore di rimborso** al 31 dicembre (versato più interessi, tolte le tasse) di **tutti** i buoni intestati alla stessa persona. Se non supera 5.000 euro, il bollo non si paga. Se li supera, si paga su tutto il versato, non solo sulla parte oltre i 5.000.
 4. **Quando**: Poste lo calcola ogni anno al 31 dicembre. Secondo le sue disposizioni, per i buoni dematerializzati e per quelli di carta emessi dal 2009 l'importo viene accantonato anno per anno e **trattenuto al momento del rimborso**. Gli importi accantonati si vedono nel rendiconto di Poste.
 
 Qualche esempio di pura matematica, non una previsione:
 
-| Buoni intestati a te (valore al 31/12) | Bollo dell'anno |
+| Buoni intestati a te (somma versata) | Bollo dell'anno |
 |---|---|
 | Un buono da 3.000 euro | 0 euro (sotto la soglia) |
 | Due buoni da 3.000 euro, totale 6.000 | 6.000 × 0,2% = **12 euro** |
 | Buoni per 20.000 euro | 20.000 × 0,2% = **40 euro** |
 | Buoni per 50.000 euro | 50.000 × 0,2% = **100 euro** |
 
-Se tieni un buono da 20.000 euro per 5 anni e il suo valore cresce piano piano, il bollo di ogni anno si calcola sul valore di quell'anno: circa 40 euro il primo anno, un po' di più gli anni dopo. Al rimborso troverai trattenuti la somma dei bolli accumulati e il 12,5% sugli interessi.
+Se tieni un buono da 20.000 euro per 5 anni, il bollo è di 40 euro ogni anno, anche se nel frattempo il valore cresce. Al rimborso troverai trattenuti la somma dei bolli accumulati (200 euro) e il 12,5% sugli interessi.
 
 Per i vecchi buoni di carta emessi prima del 2009 la soglia dei 5.000 euro non vale: il bollo si calcola buono per buono. Tutti i casi, con altri esempi, sono nella guida all'[imposta di bollo sui buoni postali](/guide/imposta-di-bollo-buoni-postali/).
 
 ## Tasse, ISEE e successione
 
 - **Tasse sugli interessi**: 12,5%, trattenute da Poste al momento del rimborso.
-- **[Imposta di bollo](/glossario/bollo/)**: lo 0,2% annuo sul valore di rimborso, solo se il totale dei buoni della stessa persona supera 5.000 euro (vedi sopra).
+- **[Imposta di bollo](/glossario/bollo/)**: lo 0,2% annuo su quanto versato, solo se il totale dei buoni della stessa persona vale più di 5.000 euro (vedi sopra).
 - **Commissioni**: nessuna, né all'acquisto né al rimborso.
 - **[ISEE](/glossario/isee/)**: dal 2025 buoni, libretti postali e titoli di Stato sono esclusi dal calcolo fino a 50.000 euro complessivi.
 - **Successione**: i buoni sono esenti dall'imposta di successione. Gli eredi devono comunque presentare la documentazione richiesta da Poste per riscuoterli: la procedura passo per passo è nella guida ai [buoni postali in eredità](/guide/buoni-postali-eredita-come-riscuoterli/).
@@ -140,7 +140,7 @@ Vale per i buoni **di carta**. Dopo la scadenza finale hai **10 anni** di tempo 
 Sono garantiti dallo Stato italiano e il capitale versato non oscilla: in qualunque momento riscuoti almeno quanto hai versato. Il rischio principale è che il rendimento non tenga il passo con l'inflazione.
 
 **Quanto si paga di imposta di bollo sui buoni postali?**
-Lo 0,2% all'anno sul valore di rimborso, cioè 2 euro ogni 1.000 euro, ma solo se il totale dei tuoi buoni supera 5.000 euro. Con 10.000 euro di buoni sono circa 20 euro l'anno, trattenuti di solito quando li incassi.
+Lo 0,2% all'anno su quanto hai versato, cioè 2 euro ogni 1.000 euro, ma solo se il totale dei tuoi buoni vale più di 5.000 euro. Con 10.000 euro di buoni sono 20 euro l'anno, trattenuti di solito quando li incassi.
 
 **Quanto rende un buono fruttifero postale?**
 A dicembre 2026 si va dall'1,75% lordo del buono a 6 mesi al 2,99% del 3x4 con premio tenuto 12 anni, più le offerte riservate. Il tasso è fissato al momento dell'acquisto: quello dei buoni che hai già non cambia. Per conoscere il valore di un buono che possiedi, puoi chiederlo in ufficio postale o consultare il sito di Poste.
@@ -149,3 +149,5 @@ A dicembre 2026 si va dall'1,75% lordo del buono a 6 mesi al 2,99% del 3x4 con p
 Entrambi hanno tasse al 12,5% e dipendono dallo Stato. I buoni non oscillano e non hanno costi, ma rendono meno se esci prima; i BTP pagano cedole e si vendono in Borsa a un prezzo che cambia. Ne parliamo nella guida su [come si comprano i BTP](/guide/come-comprare-btp/).
 
 Se tieni anche un libretto, leggi come funziona il [libretto postale](/guide/libretto-postale-come-funziona/). E per tassi e mercati di ogni giorno, c'è [il caffè delle 06:30](/articoli/).
+
+*Correzione del 26/12: scrivevamo che il bollo si calcola sul valore di rimborso dei buoni. Si calcola invece sul valore nominale, cioè su quanto versato: il valore di rimborso serve solo per la soglia dei 5.000 euro. Abbiamo corretto testo ed esempi.*
