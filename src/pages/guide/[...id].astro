@@ -2,6 +2,7 @@
 import RiceviCaffe from '../../components/RiceviCaffe.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import InvitoCaffe from '../../components/InvitoCaffe.astro';
 import ParoleArticolo from '../../components/ParoleArticolo.astro';
 import SchedaGuida from '../../components/SchedaGuida.astro';
 import { guidePubblicate, etichettaTema, minutiLettura, SEZIONE_GUIDE, type Guida } from '../../lib/guide';
@@ -79,6 +80,7 @@ const jsonLd = {
       {minutiLettura(guida.body)} min di lettura{' · '}{aggiornato ? 'Aggiornata' : 'Pubblicata'} il{' '}
       <time datetime={ultimaModifica.toISOString()}>{formatoData(ultimaModifica)}</time>{' · '}<a href="/chi-siamo/" rel="author">Redazione {SITO.nome}</a>
     </p>
+    <InvitoCaffe />
     <Content />
     <ParoleArticolo testo={guida.body} etichetta="Le parole di questa guida" />
     {calcolatori.length > 0 && (

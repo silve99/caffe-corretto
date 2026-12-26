@@ -2,12 +2,15 @@
 // Pagina di arrivo dopo il clic sul link di conferma nell'email di Kit
 // (in Kit: modulo → Settings → Incentive → "Redirect to a URL" = https://caffecorrettofinanza.com/newsletter/confermata/).
 import Base from '../../layouts/Base.astro';
+import { SOCIAL } from '../../config';
+const canale = SOCIAL.find((s) => s.chiave === 'telegram');
 ---
 <Base titolo="Iscrizione confermata" noindex>
   <article class="testo">
     <h1>Fatto, sei dei nostri ☕</h1>
     <p>La tua iscrizione è confermata. Da domani mattina alle 06:30 il caffè ti aspetta nella casella email (il sabato arriva la settimana in un caffè).</p>
     <p>Un consiglio: se l'email finisce in Promozioni o Spam, spostala nella Posta principale. Così le prossime arriveranno sempre al posto giusto.</p>
+    {canale && <p>Conosci qualcuno a cui farebbe comodo? Mandagli <a href="/newsletter/">questa pagina</a> oppure il nostro <a href={canale.url} rel="noopener" target="_blank">canale Telegram</a>.</p>}
     <p><a href="/">Intanto leggi il caffè di oggi →</a></p>
   </article>
 </Base>

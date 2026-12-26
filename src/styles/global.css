@@ -99,6 +99,9 @@ article.testo blockquote { margin: 1.2em 0; padding: 12px 16px; background: var(
 .telegram-bottone { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: #229ED9; color: #fff; font-weight: 600; text-decoration: none; }
 .telegram-bottone:hover, .telegram-bottone:focus-visible { background: #1b86b9; color: #fff; }
 
+.invito-caffe { margin: 0 0 20px; padding: 8px 14px; border-radius: 8px; background: var(--accento-tenue); font-size: .92rem; }
+.invito-caffe a { font-weight: 600; }
+
 /* Iscrizione alla newsletter email (src/components/RiceviCaffe.astro) */
 .nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .iscrizione { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }

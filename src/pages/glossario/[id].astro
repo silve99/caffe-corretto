@@ -1,6 +1,7 @@
 ---
 // Una pagina per ogni termine del glossario: /glossario/<id>/.
 // Si crea da sola per ogni voce di src/data/glossario.json, anche quelle aggiunte domani.
+import RiceviCaffe from '../../components/RiceviCaffe.astro';
 import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 import Base from '../../layouts/Base.astro';
 import SchedaGuida from '../../components/SchedaGuida.astro';
@@ -97,6 +98,7 @@ const jsonLd = {
       <a href="/come-lavoriamo/">Come lavoriamo</a>.
     </p>
   </article>
+  <RiceviCaffe variante="guide" />
   {guide.length > 0 && (
     <section>
       <h2>Per saperne di più: {SEZIONE_GUIDE.nome}</h2>

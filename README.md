@@ -81,3 +81,5 @@ Serve il secret `TELEGRAM_BOT_TOKEN` (il bot deve essere amministratore del cana
 `src/data/sito.json` → `social.telegram` (es. `https://t.me/nomecanale`), che fa comparire anche il riquadro
 "Seguici su Telegram" sul sito. Per un canale privato si può usare la variabile `TELEGRAM_CHAT_ID`.
 Anteprima senza inviare: Actions → Telegram → Run workflow → "Solo anteprima".
+Annunci scritti a mano: un file in `telegram/annunci/` e il suo nome nel campo "annuncio" di Run workflow (parte una volta sola).
+Controllo di iscrizioni e invii email: Actions → Email → Run workflow → "controllo".

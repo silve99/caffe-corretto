@@ -164,8 +164,25 @@ def messaggio_caffe(sito: str, caffe: dict, brevi: list[dict]) -> tuple[str, str
     if brevi:
         righe += ["", "📌 <b>Anche oggi</b>"]
         righe += [f'• <a href="{html.escape(link(sito, b))}">{in_linea(b["titolo"])}</a>' for b in brevi[:6]]
+    righe += ["", riga_condivisione(sito)]
     righe += ["", "<i>Solo informazione, non consulenza finanziaria.</i>"]
     return "\n".join(righe), ("📅 Leggi la settimana" if settimanale else "☕ Leggi il caffè di oggi")
+
+
+def riga_condivisione(sito: str) -> str:
+    dati = json.loads((RADICE / "src/data/sito.json").read_text(encoding="utf-8"))
+    riga = "📨 Ti è utile? Inoltralo a un amico"
+    if (dati.get("newsletter") or {}).get("attiva"):
+        riga += f' · Ricevilo anche <a href="{html.escape(sito.rstrip("/"))}/newsletter/">via email</a>'
+    return riga
+
+
+def leggi_annuncio(nome: str, sito: str) -> tuple[str, str, str]:
+    """Un annuncio scritto a mano: telegram/annunci/<nome>.md → (testo HTML, url, bottone)."""
+    if not re.fullmatch(r"[a-z0-9-]+", nome):
+        raise SystemExit(f"Nome di annuncio non valido: {nome}")
+    campi, testo = leggi_testata((RADICE / "telegram/annunci" / f"{nome}.md").read_text(encoding="utf-8"))
+    return testo.strip(), sito.rstrip("/") + campi["url"], campi["bottone"]
 
 
 def messaggio_brevi(sito: str, brevi: list[dict]) -> tuple[str, str]:
@@ -252,6 +269,7 @@ def main() -> int:
     p.add_argument("--stato", required=True, help="file JSON con i contenuti già inviati")
     p.add_argument("--prova", action="store_true", help="mostra i messaggi senza inviarli")
     p.add_argument("--adesso", help="finge che sia quest'ora (ISO), per le prove")
+    p.add_argument("--annuncio", help="manda solo l'annuncio telegram/annunci/<nome>.md, una volta sola")
     a = p.parse_args()
 
     dati_sito = json.loads((RADICE / "src/data/sito.json").read_text(encoding="utf-8"))
@@ -275,7 +293,7 @@ def main() -> int:
     tutti = [c for c in contenuti() if c["chiave"] not in inviati and adesso - c["data"] <= FINESTRA]
     # Contenuti in uscita a breve: aspetta e inviali puntuali.
     in_arrivo = [c["data"] for c in tutti if c["data"] > adesso]
-    if in_arrivo and not a.prova and min(in_arrivo) - adesso <= ATTESA_MASSIMA:
+    if in_arrivo and not a.prova and not a.annuncio and min(in_arrivo) - adesso <= ATTESA_MASSIMA:
         attesa = (min(in_arrivo) - adesso).total_seconds() + 20
         print(f"Aspetto {round(attesa / 60)} minuti: alle {min(in_arrivo).astimezone(ROMA):%H:%M} esce un contenuto.")
         time.sleep(attesa)
@@ -304,6 +322,14 @@ def main() -> int:
         for g in guide:
             testo, bottone = messaggio_guida(sito, g, nome_guide)
             messaggi.append(([g], testo, link(sito, g), bottone))
+
+    if a.annuncio:
+        chiave = f"annunci/{a.annuncio}"
+        if chiave in inviati:
+            print(f"Annuncio già inviato il {inviati[chiave]}: non lo ripeto.")
+            return 0
+        testo, url, bottone = leggi_annuncio(a.annuncio, sito)
+        messaggi = [([{"chiave": chiave, "percorso": url[len(sito.rstrip("/")):]}], testo, url, bottone)]
 
     if not messaggi:
         print("Niente di nuovo da inviare.")

@@ -1,0 +1,14 @@
+---
+// Riga breve in cima ad articoli, guide e home: chi arriva da Google spesso non scende fino al riquadro
+// "Ricevi il caffè" in fondo (RiceviCaffe.astro). Qui solo due link, niente finestre che coprono il testo.
+import { SOCIAL, NEWSLETTER } from '../config';
+const canale = SOCIAL.find((s) => s.chiave === 'telegram');
+---
+{(NEWSLETTER.attiva || canale) && (
+  <p class="invito-caffe">
+    <span>☕ Le notizie dei mercati ogni mattina alle 06:30, gratis:</span>{' '}
+    {NEWSLETTER.attiva && <a href="/newsletter/">via email</a>}
+    {NEWSLETTER.attiva && canale && ' o '}
+    {canale && <a href={canale.url} rel="noopener" target="_blank">su Telegram</a>}
+  </p>
+)}

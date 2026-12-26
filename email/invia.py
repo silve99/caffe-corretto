@@ -173,6 +173,9 @@ def corpo_email(sito: str, caffe: dict, brevi: list[dict], guide: list[dict], no
     parti.append(f'<p style="margin:28px 0 0;font-size:13px;color:{TENUE}">Caffè Corretto fa informazione, non consulenza finanziaria: '
                  f'niente di quello che leggi è un invito a comprare o vendere. Ti è stata inoltrata? '
                  f'<a href="{html.escape(sito.rstrip("/") + "/newsletter/")}" style="color:{TENUE}">Iscriviti gratis qui</a>.</p>')
+    canale = str((json.loads((RADICE / "src/data/sito.json").read_text(encoding="utf-8")).get("social") or {}).get("telegram") or "")
+    seguici = f' Ci trovi anche <a href="{html.escape(canale)}" style="color:{TENUE}">su Telegram</a>.' if canale else ""
+    parti.append(f'<p style="margin:12px 0 0;font-size:13px;color:{TENUE}">☕ Ti è utile? Inoltra questa email a un amico.{seguici}</p>')
     return (f'<div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:{TESTO};max-width:600px">'
             + "\n".join(parti) + "</div>")
 
@@ -215,6 +218,34 @@ def modello(chiave: str) -> int | None:
     return predefinito.get("id") if predefinito else None
 
 
+def controllo(chiave: str) -> int:
+    """Verifica che iscrizione e invii funzionino, senza scrivere indirizzi né numeri (i log sono pubblici)."""
+    problemi = 0
+
+    def riga(ok: bool, testo: str) -> None:
+        nonlocal problemi
+        problemi += not ok
+        print(("OK  " if ok else "NO  ") + testo)
+
+    stato, dati = kit(chiave, "GET", "/forms?status=active")
+    moduli = dati.get("forms", [])
+    riga(stato == 200 and bool(moduli), f"modulo di iscrizione attivo su Kit (risposta {stato})")
+    if moduli:
+        stato, dati = kit(chiave, "GET", f"/forms/{moduli[0]['id']}/subscribers?status=active&per_page=100")
+        dal_sito = [s for s in dati.get("subscribers", []) if tg.SITO_PREDEFINITO.split("//")[1] in str(s.get("referrer") or "")]
+        riga(bool(dati.get("subscribers")), f"almeno una persona iscritta dal modulo e confermata (risposta {stato})")
+        riga(bool(dal_sito), "almeno una di queste arriva dal modulo sul sito")
+    stato, dati = kit(chiave, "GET", "/broadcasts?per_page=10")
+    inviate = [b for b in dati.get("broadcasts", []) if str(b.get("description") or "").startswith("articoli/") and b.get("send_at")]
+    riga(bool(inviate), f"newsletter create su Kit (risposta {stato})")
+    for b in inviate[:7]:
+        stato, d = kit(chiave, "GET", f"/broadcasts/{b['id']}/stats")
+        s = (d.get("broadcast") or {}).get("stats") or {}
+        print(f"    {b['description']}: stato {s.get('status', '?')}, arrivata a qualcuno: {'sì' if s.get('recipients') else 'no'}"
+              f", aperta: {'sì' if s.get('emails_opened') else 'no'} (risposta {stato})")
+    return 1 if problemi else 0
+
+
 def crea_broadcast(chiave: str, caffe: dict, contenuto: str, bozza: bool) -> dict:
     adesso = datetime.now(timezone.utc).replace(microsecond=0)
     oggetto = ("📅 " if caffe["tipo"] == "settimanale" else "☕ ") + caffe["titolo"]
@@ -246,6 +277,7 @@ def main() -> int:
     p.add_argument("--html", help="con --prova: scrive qui l'anteprima HTML")
     p.add_argument("--adesso", help="finge che sia quest'ora (ISO), per le prove")
     p.add_argument("--ultimo", action="store_true", help="con --prova o --bozza: usa l'ultimo caffè uscito, anche se vecchio")
+    p.add_argument("--controllo", action="store_true", help="controlla modulo, iscritti e ultimi invii su Kit, senza inviare")
     a = p.parse_args()
 
     if a.ultimo and not (a.prova or a.bozza):
@@ -257,6 +289,9 @@ def main() -> int:
     if not a.prova and not chiave:
         print("::notice::Newsletter email non ancora configurata: manca il secret KIT_API_KEY. Non invio nulla.")
         return 0
+
+    if a.controllo:
+        return controllo(chiave)
 
     file_stato = Path(a.stato)
     stato = json.loads(file_stato.read_text(encoding="utf-8")) if file_stato.exists() else {}
