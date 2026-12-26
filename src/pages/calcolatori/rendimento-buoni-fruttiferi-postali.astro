@@ -14,7 +14,7 @@ const domande = [
   },
   {
     d: "Quanto si paga di bollo su 10.000 euro di buoni postali?",
-    r: "Lo 0,2% l'anno del valore di rimborso: su 10.000 euro sono circa 20 euro l'anno. Poste li accantona ogni 31 dicembre e li trattiene quando incassi il buono.",
+    r: "Lo 0,2% l'anno di quanto hai versato: su 10.000 euro sono 20 euro l'anno. Poste li accantona ogni 31 dicembre e li trattiene quando incassi il buono.",
   },
   {
     d: 'Le tasse sui buoni postali sono del 12,5% o del 26%?',
@@ -28,7 +28,7 @@ const domande = [
   h1="Quanto rende il mio buono postale? Il calcolatore"
   intro="Scrivi quanto vuoi versare, il tasso del buono e per quanti anni lo terrai: ti diciamo quanto incassi alla fine, già tolte le tasse e l'imposta di bollo. Funziona per i buoni nuovi, digitali o di carta."
   guide={[
-    { href: '/guide/buoni-fruttiferi-postali-come-funzionano/', titolo: 'Buoni fruttiferi postali: cosa sono, rendimento e bollo' },
+    { href: '/guide/buoni-fruttiferi-postali-come-funzionano/', titolo: 'Buoni fruttiferi postali: rendimento, tasse e come funzionano' },
     { href: '/guide/interesse-composto-spiegato-semplice/', titolo: "L'interesse composto spiegato semplice" },
     { href: '/guide/investire-per-i-figli-libretto-buoni-pac/', titolo: 'Investire per i figli: libretto per minori, buoni e PAC' },
     { href: '/calcolatori/imposta-di-bollo/', titolo: 'Calcolatore: imposta di bollo su buoni, libretto e conto deposito' },
@@ -90,9 +90,9 @@ const domande = [
     <li><strong>Valore lordo</strong>: quanto versi × (1 + tasso) elevato al numero di anni. Con 10.000 euro al 3% per 4 anni fanno circa 11.255 euro.</li>
     <li><strong>Tasse</strong>: il 12,5% sui soli interessi, come per i titoli di Stato. Sui 1.255 euro dell'esempio sono circa 157 euro.</li>
     <li>
-      <strong><Termine id="bollo">Imposta di bollo</Termine></strong>: ogni 31 dicembre lo 0,2% del valore del buono in quel momento,
-      solo se tutti i tuoi buoni insieme superano 5.000 euro. Poste non te la toglie subito: la mette da parte e la trattiene al rimborso.
-      Nell'esempio sono circa 86 euro in quattro anni.
+      <strong><Termine id="bollo">Imposta di bollo</Termine></strong>: ogni 31 dicembre lo 0,2% di quanto hai versato,
+      solo se tutti i tuoi buoni insieme valgono più di 5.000 euro, interessi netti compresi. Poste non te la toglie subito: la mette da parte e la trattiene al rimborso.
+      Nell'esempio sono 80 euro in quattro anni.
     </li>
   </ol>
 

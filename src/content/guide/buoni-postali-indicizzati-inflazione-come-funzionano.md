@@ -2,6 +2,7 @@
 titolo: "Buoni postali indicizzati all'inflazione: come funzionano"
 descrizione: "Buoni fruttiferi postali indicizzati all'inflazione: come si calcola il rendimento, la regola dei 18 mesi, tasse, bollo ed esempi con i numeri in euro."
 data: 2026-12-24T10:00:00+01:00
+aggiornato: 2026-12-26T12:30:00+01:00
 tema: risparmio
 livello: principiante
 argomenti: ["buoni indicizzati", "buoni fruttiferi", "buoni postali", "inflazione", "foi"]
@@ -80,9 +81,9 @@ Un esempio di pura matematica, non una previsione: **10.000 euro** tenuti fino a
 
 | Inflazione media | Valore lordo | Dopo le tasse | Dopo anche il bollo | In euro di oggi |
 |---|---|---|---|---|
-| 0% | 10.616 | 10.539 | 10.330 | 10.330 |
-| 2% | 12.940 | 12.570 | 12.340 | 10.130 |
-| 4% | 15.710 | 15.000 | 14.740 | 9.960 |
+| 0% | 10.616 | 10.539 | 10.339 | 10.339 |
+| 2% | 12.940 | 12.570 | 12.370 | 10.150 |
+| 4% | 15.710 | 15.000 | 14.800 | 10.000 |
 
 L'ultima colonna è quella che conta. È il [rendimento reale](/glossario/rendimento-reale/) tradotto in soldi: quanto potresti acquistare, con i prezzi di oggi.
 
@@ -115,7 +116,7 @@ Le differenze con i titoli in Borsa sono spiegate nella guida a [BTP Italia e ti
 
 Solo in forma digitale: niente foglio di carta. Serve un conto corrente postale o un [libretto postale](/guide/libretto-postale-come-funziona/) con la **stessa intestazione**. Si fa in ufficio postale, sul sito o nell'app di Poste, per multipli di 50 euro e senza commissioni.
 
-Alla scadenza non devi ricordarti nulla: la somma viene accreditata da sola su quel conto o libretto. Se nel frattempo lo hai chiuso, senti Poste. Dopo 10 anni dalla scadenza scatta infatti la [prescrizione](/glossario/prescrizione/), come spieghiamo nella guida ai [buoni postali scaduti](/guide/buoni-postali-scaduti-prescrizione/).
+Alla scadenza non devi ricordarti nulla: la somma viene accreditata da sola su quel conto o libretto. Per questo, spiega Poste, i buoni digitali non vanno in [prescrizione](/glossario/prescrizione/). Il rischio riguarda quelli di carta: ne parliamo nella guida ai [buoni postali scaduti](/guide/buoni-postali-scaduti-prescrizione/).
 
 ## Le tasse, in breve
 
@@ -150,3 +151,5 @@ La deflazione non riduce la cifra versata: il coefficiente di rivalutazione non 
 Quei buoni duravano 10 anni, quindi sono scaduti nel 2016 e 2017 e da allora non crescono più. Erano già digitali: controlla se la somma è arrivata sul conto o libretto collegato. Per un importo non riscosso il limite è di 10 anni dalla scadenza, quindi chiedi subito a Poste.
 
 L'inflazione di questi mesi la raccontiamo ogni mattina nelle [notizie del caffè](/articoli/). Per capire da dove nasce, c'è la guida su [cos'è l'inflazione](/guide/inflazione-cos-e-come-funziona/).
+
+*Correzione del 26/12: nella tabella dei tre scenari il bollo era calcolato sul valore del buono invece che su quanto versato. Abbiamo corretto le ultime due colonne: cambiano di poche decine di euro.*

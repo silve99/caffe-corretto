@@ -32,6 +32,10 @@ Questo calendario sostituisce quello di dicembre (una guida nuova al giorno).
    notizie recenti; indica l'anno ("dal 2026…") e ricorda di controllare le regole aggiornate.
 3. Niente prezzi o quotazioni del giorno: invecchiano subito. Per i dati di oggi rimanda
    alle notizie con un link a `/articoli/`.
+   Eccezione (26/12/2026): le guide su libretto, Supersmart e buoni postali hanno una **tabella dei tassi con la
+   data di lettura**, perché è quello che la gente cerca. Si ricontrolla almeno una volta al mese su
+   `buonielibretti.poste.it` (pagine `depositi-supersmart` e `buoni-fruttiferi-postali`): si aggiornano tassi, esempi,
+   data scritta nel testo, mese nella descrizione e `aggiornato`. Se Poste non è leggibile, si lasciano tassi e data com'erano.
 4. Gli esempi numerici sono ipotetici e lo dicono ("un esempio di pura matematica, non una previsione").
 5. Nessun consiglio di investimento: mai "compra", "vendi", "conviene", "il migliore ETF".
    Si spiega come funziona, non cosa fare.
