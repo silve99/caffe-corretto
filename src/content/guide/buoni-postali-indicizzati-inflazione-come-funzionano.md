@@ -115,7 +115,7 @@ Le differenze con i titoli in Borsa sono spiegate nella guida a [BTP Italia e ti
 
 Solo in forma digitale: niente foglio di carta. Serve un conto corrente postale o un [libretto postale](/guide/libretto-postale-come-funziona/) con la **stessa intestazione**. Si fa in ufficio postale, sul sito o nell'app di Poste, per multipli di 50 euro e senza commissioni.
 
-Alla scadenza non devi ricordarti nulla: la somma viene accreditata da sola su quel conto o libretto. Se nel frattempo lo hai chiuso, senti Poste. Dopo 10 anni dalla scadenza scatta infatti la [prescrizione](/glossario/prescrizione/), come spieghiamo nella guida ai [buoni postali scaduti](/guide/buoni-postali-scaduti-prescrizione/).
+Alla scadenza non devi ricordarti nulla: la somma viene accreditata da sola su quel conto o libretto. Per questo, spiega Poste, i buoni digitali non vanno in [prescrizione](/glossario/prescrizione/). Il rischio riguarda quelli di carta: ne parliamo nella guida ai [buoni postali scaduti](/guide/buoni-postali-scaduti-prescrizione/).
 
 ## Le tasse, in breve
 

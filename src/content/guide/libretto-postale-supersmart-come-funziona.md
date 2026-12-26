@@ -2,14 +2,15 @@
 titolo: "Offerte Supersmart del libretto postale: come funzionano"
 descrizione: "Depositi Supersmart del Libretto Smart: come si vincolano le somme, quanto rendono, cosa perdi se svincoli prima, tasse al 26% e bollo. Spiegato semplice."
 data: 2026-12-17T10:40:00+01:00
+aggiornato: 2026-12-26T13:00:00+01:00
 tema: risparmio
 livello: principiante
 argomenti: ["supersmart", "libretto smart", "libretto postale", "libretti postali"]
 fonti:
-  - nome: "Cassa Depositi e Prestiti – Foglio informativo Libretto Smart (marzo 2026)"
-    url: "https://www.cdp.it/internet/public/cms/documents/FI-Libretto-Smart-19-03-2026.pdf"
+  - nome: "Poste Italiane – Foglio informativo Libretto Smart (13 novembre 2026)"
+    url: "https://www.media.poste.it/bf1c5294-cb2e-4c07-953d-6ce612c6c333/file/fi-libretto-smart-13novembre2026"
   - nome: "Poste Italiane – Depositi Supersmart"
-    url: "https://www.poste.it/support-layer/overrides/risparmiopostale/deposito-supersmart"
+    url: "https://buonielibretti.poste.it/depositi-supersmart"
   - nome: "Poste Italiane – Opzione Risparmio Smart"
     url: "https://www.poste.it/opzione-risparmio-smart"
 bozza: false
@@ -34,20 +35,22 @@ Alla scadenza, capitale e interessi tornano tra le somme libere da soli, senza c
 
 ## Le offerte: una famiglia che cambia spesso
 
-Poste e CDP cambiano spesso nomi, durate e tassi. Per darti un'idea, nel foglio informativo di **marzo 2026** c'erano:
+Poste e CDP cambiano spesso nomi, durate e tassi. Queste sono le offerte pubblicate da Poste, lette il **26 dicembre 2026**:
 
-| Deposito | Per chi | Durata | Tasso lordo annuo |
+| Deposito | Tasso lordo annuo | Durata | Per chi |
 |---|---|---|---|
-| Supersmart Open | Tutti i titolari di Libretto Smart | 360 giorni | 1,50% |
-| Supersmart Pensione | Chi riceve la pensione INPS sul libretto | 364 giorni | 2,00% |
-| Supersmart Young | Almeno un intestatario tra 18 e 35 anni | 180 giorni | 2,00% |
-| Supersmart Plus | Chi ha attivato l'Opzione Risparmio Smart, fino a 10.000 euro | 181 giorni | 3,25% |
+| Supersmart Open | 2,25% | 360 giorni | Tutti i titolari di Libretto Smart |
+| Supersmart Rinnova | 2,50% | 540 giorni | Chi ha un Supersmart Premium scaduto dal 1° gennaio 2026 |
+| Supersmart Pensione | 3,25% | 364 giorni | Chi riceve la pensione INPS sul libretto |
+| Supersmart Young | 3,25% | 180 giorni | Dai 18 ai 35 anni |
+| Supersmart Minori | 3,25% | 182 giorni | Intestatari di un Libretto Minori |
+| Supersmart Plus | 3,50% | 181 giorni | Libretto a un solo intestatario con Opzione Risparmio Smart attiva, fino a 10.000 euro |
 
-Sono numeri di un momento preciso, non di oggi: prima di attivare un'offerta controlla sempre il **foglio informativo in vigore** sul sito di CDP o di Poste. Le offerte più alte di solito sono riservate a chi porta qualcosa di nuovo (la pensione, uno stipendio, un conto appena aperto) e hanno un tetto massimo.
+Per capire quanto si muovono: a marzo 2026 l'Open rendeva l'1,50% e il Plus il 3,25%. Prima di attivare un'offerta controlla sempre la [pagina di Poste](https://buonielibretti.poste.it/depositi-supersmart) e il **foglio informativo in vigore**. Le offerte più alte di solito sono riservate a chi porta qualcosa di nuovo (la pensione, uno stipendio, un conto appena aperto) e hanno un tetto massimo.
 
 ## Quanto rende davvero: un esempio
 
-Un esempio di pura matematica, non una previsione: accantoni 10.000 euro su un'offerta di 360 giorni al 2% lordo. Gli interessi sono **semplici**: 10.000 × 2% × 360/365 fa circa 197 euro lordi. Tolto il 26% (circa 51 euro) restano circa 146 euro. Poi c'è il bollo dello 0,2% l'anno sulle somme accantonate, circa 20 euro. In tasca: circa **126 euro**.
+Un esempio di pura matematica, non una previsione: accantoni 10.000 euro su un'offerta di 360 giorni al 2,25% lordo. Gli interessi sono **semplici**: 10.000 × 2,25% × 360/365 fa circa 222 euro lordi. Tolto il 26% (circa 58 euro) restano circa 164 euro. Poi c'è il bollo dello 0,2% l'anno sulle somme accantonate, circa 20 euro. In tasca: circa **144 euro**.
 
 Vuoi provare con le tue cifre? C'è il nostro [calcolatore degli interessi del libretto postale](/calcolatori/interessi-libretto-postale/), che fa il conto sia per le somme libere sia per un'offerta vincolata.
 
@@ -71,7 +74,7 @@ Non perdi mai il capitale: i soldi accantonati sono tuoi e tornano disponibili s
 ## I rischi, detti chiari
 
 - **Rischio di svincolo**: se ti servono i soldi prima, l'offerta perde quasi tutto il suo valore.
-- **Rischio inflazione**: con tassi tra l'1,5% e il 2% lordi, dopo tasse e bollo il guadagno netto può restare sotto l'[inflazione](/glossario/inflazione/).
+- **Rischio inflazione**: con un tasso del 2,25% lordo, dopo tasse e bollo il guadagno netto può restare sotto l'[inflazione](/glossario/inflazione/).
 - **Rischio "offerta civetta"**: i tassi migliori sono spesso temporanei o con tetti bassi. Alla scadenza l'offerta successiva può essere meno generosa.
 
 **Cosa significa per te:** se tieni soldi fermi sul libretto, un Deposito Supersmart è il modo per farli rendere qualcosa senza cambiare prodotto. Il punto da guardare non è solo il tasso, ma la durata: deve essere un periodo in cui quei soldi non ti servono.
