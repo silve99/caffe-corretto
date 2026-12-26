@@ -1,12 +1,31 @@
 {
- "aggiornato": "2026-12-26T08:47:03.153836+00:00",
+ "aggiornato": "2026-12-26T15:12:40.449254+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 30,
+ "notizie_considerate": 42,
  "gruppi": [
+  {
+   "id": "fc951a1491a8754d",
+   "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
+     "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2104989-euro-smeruje-k-najhorsiemu-vysledku-za-10-rokov-dolar-je-pravym-opakom-spravi-ecb-necakany-krok",
+     "fonte": "pravda.sk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "ef89111e990acf3f",
    "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-   "punteggio": 5.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +44,7 @@
   {
    "id": "9fc5a81c8aee72bf",
    "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": 5.9,
+   "punteggio": 4.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -49,9 +68,66 @@
    ]
   },
   {
+   "id": "8099ce97420603a1",
+   "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/26/sofi-technologies-nasdaq-sofi-carries-a-valuation-premium-as-earnings-growth-projections-accelerate-sharply/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2ed9911243df3867",
+   "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
+     "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "40e4f3a47e77898f",
+   "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/borsa-unimpresa-valore-quotate-italiane-supera-1000-mld-254-mld-in-un-anno-nRC_26122026_1125_130299610.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "1884d3b55e26f1c2",
    "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -70,7 +146,7 @@
   {
    "id": "6a26d1f48b1d8f3a",
    "titolo": "El BCE insta a guardar dinero en casa: cuál es la cantidad de efectivo recomendada que debes tener para emergencias",
-   "punteggio": 3.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +165,7 @@
   {
    "id": "77ccfa351fd51151",
    "titolo": "La banca renuncia al mandato de competitividad del BCE",
-   "punteggio": 3.4,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -106,9 +182,156 @@
    ]
   },
   {
+   "id": "e49a14bfa116839d",
+   "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
+     "url": "https://www.ilsole24ore.com/art/fringe-benefits-gennaio-si-cambia-ecco-come-funzionano-AJDkASxC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b62c3ad100d4e063",
+   "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/columbia-threadneedle-inv-nel-2027-opportunita--nell-azionario-per-una-crescita-piu--diffusa-parola-al-mercato-nRC_26122026_1246_211128570.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Columbia Threadneedle Inv.: nel 2027 nuove opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/columbia-threadneedle-inv-nel-2027-nuove-opportunita--nell-azionario-per-una-crescita-piu--diffusa-parola-al-mercato-2-nRC_26122026_1248_212104004.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "163c7e23c092c259",
+   "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ofi-invest-am-outlook-azionario-e-obbligazionario-2027-parola-al-mercato-nRC_26122026_1359_234153895.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ofi-invest-am-outlook-azionario-e-obbligazionario-2027-parola-al-mercato-2-nRC_26122026_1400_235342421.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "08d29d66203d2ba6",
+   "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/federated-hermes-nel-private-equity-conta-piu--l-execution-che-il-contesto-di-mercato-parola-al-mercato-nRC_26122026_1320_227118254.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "35c2d7cbacd7fa5a",
+   "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/wellington-attacchi-informatici-con-l-ia-cosa-conta-per-gli-investitori-parola-al-mercato-nRC_26122026_1340_231213784.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "39585ddb13c9ef23",
+   "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/finanza-morto-a-93-anni-romain-zaleski-tra-protagonisti-capitalismo-italiano-2-nRC_26122026_1058_101125854.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "44c0cff56618c142",
+   "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-26T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/capital-group-la-crescita-globale-e--destinata-ad-accelerare-nel-2027-parola-al-mercato-nRC_26122026_1305_221406174.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "037ae030cd47f0fc",
    "titolo": "A40 drink-driving crash killed my little brother",
-   "punteggio": 2.8,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,7 +350,7 @@
   {
    "id": "ca39c0b83f4a3b2c",
    "titolo": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-   "punteggio": 1.7,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -144,19 +367,19 @@
    ]
   },
   {
-   "id": "8313642066c2590b",
-   "titolo": "L'America di Trump, il bilancio del 2026: dalla guerra in Iran al crollo alle elezioni di metà mandato",
-   "punteggio": 1.2,
+   "id": "323c0dba6e087ba9",
+   "titolo": "Buffett's children remain in control at Berkshire... for now",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-25T08:45:00+00:00",
+   "ultima_ora": "2026-12-26T14:45:00+00:00",
    "link": [
     {
-     "titolo": "L'America di Trump, il bilancio del 2026: dalla guerra in Iran al crollo alle elezioni di metà mandato",
-     "url": "https://www.affaritaliani.it/esteri/lamerica-di-trump-il-bilancio-del-2026-dalla-guerra-in-iran-al-crollo-alle-elezioni-di-meta-mandato.html",
-     "fonte": "affaritaliani.it",
+     "titolo": "Buffett's children remain in control at Berkshire... for now",
+     "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "fonte": "CNBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -165,7 +388,7 @@
   {
    "id": "084c37ad819f9eca",
    "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-   "punteggio": 0.9,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -186,7 +409,7 @@
   {
    "id": "0086051b1cac6bfc",
    "titolo": "India's oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-   "punteggio": 0.7,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -205,7 +428,7 @@
   {
    "id": "1fea9a32bbf12158",
    "titolo": "Santa Claus Rally Begins: S&P 500 Rises 0.7% Before Christmas Break",
-   "punteggio": 0.6,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -224,7 +447,7 @@
   {
    "id": "365f5452d489aea6",
    "titolo": "Oro: analisti vedono rimbalzo a 4.500$ nel 2027 dopo il -15% del 2026 (Ft)",
-   "punteggio": 0.6,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,28 +464,9 @@
    ]
   },
   {
-   "id": "877d9cec143348ba",
-   "titolo": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "5eaec1aa49fbc13e",
    "titolo": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn't own any of them",
-   "punteggio": -1.3,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,49 +483,9 @@
    ]
   },
   {
-   "id": "83bfa106f8c7a424",
-   "titolo": "Trump firmerà la stretta sui chip. La Cina prepara le ritorsioni",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-25T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump firmerà la stretta sui chip. La Cina prepara le ritorsioni",
-     "url": "https://www.lastampa.it/esteri/2026/12/25/news/trump_firmera_la_stretta_sui_chip_la_cina_prepara_le_ritorsioni-15836398/",
-     "fonte": "La Stampa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "20b42957c71241ae",
-   "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -3.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-25T11:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-nyse-aadx-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302974520.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "026485fe018423e0",
    "titolo": "30% of Americans are taking out BNPL loans to pay for groceries, and it may lead to higher prices",
-   "punteggio": -3.3,
+   "punteggio": -4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -340,7 +504,7 @@
   {
    "id": "58f4a246ee2d8529",
    "titolo": "Millennials may leapfrog Gen X in homeownership, First American analysis of Census data shows",
-   "punteggio": -3.3,
+   "punteggio": -4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
