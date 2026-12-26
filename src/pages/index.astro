@@ -5,6 +5,7 @@ import { articoliPubblicati } from '../lib/articoli';
 import { SITO, editore } from '../config';
 import SchedaGuida from '../components/SchedaGuida.astro';
 import { guidePubblicate, SEZIONE_GUIDE } from '../lib/guide';
+import InvitoCaffe from '../components/InvitoCaffe.astro';
 import RiceviCaffe from '../components/RiceviCaffe.astro';
 
 const tutti = await articoliPubblicati();
@@ -29,6 +30,7 @@ const jsonLd = {
 <Base jsonLd={jsonLd}>
   <h1 class="titolo-home">Notizie di Borsa, cripto ed economia del mattino</h1>
   <p class="meta">{SITO.descrizione}</p>
+  <InvitoCaffe />
   {tutti.length === 0 && (
     <p class="vuoto">Il primo caffè è in preparazione: torna domani mattina alle 06:30.</p>
   )}

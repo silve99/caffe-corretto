@@ -53,7 +53,7 @@ fonti:
     url: "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html"
   - nome: "Yahoo Finance: Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended"
     url: "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
-  - nome: "N環球: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment"
+  - nome: "N Globe: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment"
     url: "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
   - nome: "Reuters (Yahoo Finance): Trump to sign chip export controls into law 'soon,' NBC News reports"
     url: "https://ca.finance.yahoo.com/news/trump-sign-chip-export-controls-180149478.html"
@@ -82,7 +82,7 @@ La cattiva notizia è arrivata a Natale, tra il panettone e il caffè: dati di c
 
 > **In 30 secondi.**
 > - **Nexi: rubati dati di carte** legati a circa 42 mila transazioni. In un numero limitato di casi c'è anche il CVV (ANSA, Sky TG24).
-> - **Milano a 51.192,94 punti**, tre rialzi su tre sedute. Il Dow Jones chiude la Vigilia a 50.539 (Money.it, N環球).
+> - **Milano a 51.192,94 punti**, tre rialzi su tre sedute. Il Dow Jones chiude la Vigilia a 50.539 (Money.it, N Globe).
 > - **Manovra**: dopo il sì della Camera, il voto finale del Senato è atteso martedì 29 (ANSA, Notizie.it).
 > - **Coinbase colpita a Natale**: sottratti oltre 80 milioni di dollari. L'azienda dice che i soldi dei clienti non sono toccati (CoinDesk).
 > - **Bitcoin a 45.506 €**, +3,31% rispetto a sabato scorso (CoinGecko).
@@ -115,7 +115,7 @@ Nexi dice di aver avvisato il Garante della privacy, i circuiti di pagamento e t
 
 Martedì S&P ha tagliato il [rating](/glossario/rating/) di Nvidia, da AA ad AA-, e il titolo ha perso il 4,6% (The Korea Times, Virginia Business). Mercoledì ha recuperato quasi tutto. Il Dow Jones ha chiuso sopra 50.000 punti per la prima volta dal 9 dicembre (Yahoo Finance).
 
-A spingere è stata anche la tregua commerciale con la Cina, prorogata fino al 10 luglio 2027. Alla Vigilia il Dow è salito ancora, a 50.539,15 punti. In settimana l'[S&P 500](/glossario/s-p-500/) ha guadagnato l'1,78%, ma con pochi scambi (N環球).
+A spingere è stata anche la tregua commerciale con la Cina, prorogata fino al 10 luglio 2027. Alla Vigilia il Dow è salito ancora, a 50.539,15 punti. In settimana l'[S&P 500](/glossario/s-p-500/) ha guadagnato l'1,78%, ma con pochi scambi (N Globe).
 
 C'è però un sassolino nella scarpa. Trump ha detto che firmerà la legge che limita la vendita alla Cina di chip per l'intelligenza artificiale. Pechino minaccia una risposta (Reuters). Cosa c'è dietro il voto tagliato lo trovi nell'[approfondimento su Nvidia](/articoli/2026-12-23-nvidia-rating-tagliato-sp/).
 
@@ -132,7 +132,7 @@ A Milano si è lavorato solo tre giorni, tutti in salita. Lunedì il [Ftse Mib](
 | Mercoledì 23/12 | +1,1% | 51.192,94 | 106,2 | +0,82% |
 | Giovedì 24/12 | chiusa | | | +0,71% |
 
-Fonti: ANSA, ad-hoc-news, Capitalist, Money.it, CEO Economy, Virginia Business, Yahoo Finance, N環球.
+Fonti: ANSA, ad-hoc-news, Capitalist, Money.it, CEO Economy, Virginia Business, Yahoo Finance, N Globe.
 
 Il 2026 della Borsa italiana, a poche sedute dalla fine, segna +13,9% (ANSA). Nota stonata: lo [spread](/glossario/spread/), salito da 101 a 106,2 punti.
 

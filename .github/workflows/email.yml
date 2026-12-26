@@ -14,7 +14,7 @@ on:
       modo:
         description: "Cosa fare"
         type: choice
-        options: [invia, anteprima, bozza su Kit]
+        options: [invia, anteprima, bozza su Kit, controllo]
         default: invia
   pull_request:
     paths: ["email/**", ".github/workflows/email.yml"]
@@ -57,6 +57,12 @@ jobs:
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: python email/invia.py --stato dati/email/inviati.json --bozza --ultimo
+
+      - name: Controlla iscrizioni e invii su Kit
+        if: inputs.modo == 'controllo'
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python email/invia.py --stato dati/email/inviati.json --controllo
 
       - name: Invia la newsletter
         if: github.event_name == 'schedule' || inputs.modo == 'invia'

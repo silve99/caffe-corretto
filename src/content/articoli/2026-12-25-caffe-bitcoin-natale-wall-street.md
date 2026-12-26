@@ -11,7 +11,7 @@ fonti:
     url: "https://www.hkmoneyclub.com/en/2026/12/25/bitcoin-surges-5-on-christmas-nears-50000-mark-again-after-half-a-month/"
   - nome: "Seoul Economic Daily: Bitcoin Jumps 5% on Christmas, Nears $50,000"
     url: "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
-  - nome: "N環球: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment"
+  - nome: "N Globe: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment"
     url: "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
   - nome: "Kaohoon International: Japan's Nikkei Slips as Tokyo Inflation Accelerates, Shanghai Gains in Christmas Trading"
     url: "https://www.kaohooninternational.com/markets/597173"
@@ -39,7 +39,7 @@ Le Borse occidentali dormono, i panettoni sono sul tavolo e Bitcoin non sa stare
 
 > **In 30 secondi.**
 > - **Bitcoin a 46.029 €**, +4,27% in 24 ore (CoinGecko). Il massimo: 49.800 dollari (HK MoneyClub).
-> - **Dow Jones a 50.539 punti**, +0,86%, in una seduta accorciata per la Vigilia (N環球).
+> - **Dow Jones a 50.539 punti**, +0,86%, in una seduta accorciata per la Vigilia (N Globe).
 > - **Trump firmerà la stretta sui chip** per la Cina, anche se teme "molti problemi" (Reuters, CoinDesk).
 > - **Gas a 64,8 euro**, il livello più basso da agosto (ANSA).
 > - **BCE: inflazione "quasi il doppio" dell'obiettivo**, dice Isabel Schnabel. La prossima mossa sui tassi resta aperta (BCE).
@@ -65,9 +65,9 @@ Fonti: Banca Centrale Europea (cambi di riferimento del 24/12), Powered by CoinG
 
 ## Wall Street brinda, poi arriva il nodo dei chip
 
-Mezza giornata è bastata. Alla Vigilia il Dow Jones ha chiuso a 50.539,15 punti, l'[S&P 500](/glossario/s-p-500/) a 7.430,92 (+0,71%) e il [Nasdaq](/guide/nasdaq-cos-e-come-funziona/) a 25.187,15 (+0,63%). In settimana l'S&P 500 ha guadagnato l'1,78%. Il merito va soprattutto alla tregua commerciale con la Cina, prorogata di sei mesi (N環球).
+Mezza giornata è bastata. Alla Vigilia il Dow Jones ha chiuso a 50.539,15 punti, l'[S&P 500](/glossario/s-p-500/) a 7.430,92 (+0,71%) e il [Nasdaq](/guide/nasdaq-cos-e-come-funziona/) a 25.187,15 (+0,63%). In settimana l'S&P 500 ha guadagnato l'1,78%. Il merito va soprattutto alla tregua commerciale con la Cina, prorogata di sei mesi (N Globe).
 
-Gli scambi però erano pochi: 10,42 miliardi di azioni, contro una media recente di 18,6 (N環球). Con la sala mezza vuota, i numeri vanno presi con prudenza.
+Gli scambi però erano pochi: 10,42 miliardi di azioni, contro una media recente di 18,6 (N Globe). Con la sala mezza vuota, i numeri vanno presi con prudenza.
 
 A seduta appena finita è arrivata la notizia che può pesare lunedì. Trump ha detto a NBC News che firmerà la legge che limita la vendita alla Cina di chip per l'intelligenza artificiale. "Può causare molti problemi, ma la firmerò", è il senso delle sue parole. Pechino minaccia una risposta e, secondo Reuters, valuta nuovi limiti all'export di terre rare. La tregua, precisa una fonte dell'amministrazione, non copre i controlli sulle esportazioni (Reuters).
 
