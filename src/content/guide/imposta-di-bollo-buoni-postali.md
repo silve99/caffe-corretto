@@ -113,4 +113,4 @@ Sì. Sui buoni è proporzionale (0,2% di quanto versato). Sul libretto è fisso:
 
 Per il quadro completo su tipi di buono, rendimento e tasse leggi la guida ai [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/). E per i tassi e i mercati di ogni giorno c'è [il caffè delle 06:30](/articoli/).
 
-*Correzione del 26/12: scrivevamo che il bollo si calcola sul valore di rimborso dei buoni. Si calcola invece sul valore nominale, cioè su quanto versato: il valore di rimborso serve solo per la soglia dei 5.000 euro. Abbiamo corretto testo, esempi e calcolatore, e precisato che la soglia non vale per i buoni di carta emessi prima del 2009.*
+*Correzione del 26/12: scrivevamo che il bollo si calcola sul valore di rimborso dei buoni. Si calcola invece sul valore nominale, cioè su quanto versato: il valore di rimborso serve solo per la soglia dei 5.000 euro. Abbiamo corretto testo ed esempi, e precisato che la soglia non vale per i buoni di carta emessi prima del 2009.*
