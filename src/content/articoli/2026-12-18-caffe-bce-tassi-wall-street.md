@@ -2,6 +2,7 @@
 titolo: "Bce alza i tassi al 2,75%, Wall Street corre con l'IA"
 descrizione: "La BCE porta i tassi al 2,75%, Milano chiude a +2,04% e il Nasdaq sale del 4% con i titoli dell'IA. Bitcoin a 41.637 €. Il caffè di venerdì 18 dicembre."
 data: 2026-12-18T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -113,7 +114,7 @@ La [BCE](/glossario/bce/) ha alzato i [tassi](/glossario/tassi/) di un quarto di
 
 Le altre banche centrali vanno ognuna per la sua strada. Secondo l'ANSA la Bank of England ha lasciato i tassi fermi al 4%, mentre stanotte la Bank of Japan li ha alzati all'1,50%, ai massimi dal 1995. Negli Stati Uniti Donald Trump si è detto "deluso" dalla [Fed](/glossario/fed/) di Kevin Warsh, che non taglia i tassi: è la prima volta che lo critica (New York Post, Inquisitr).
 
-Sul fronte delle bollette, il [gas](/glossario/gas/) è risalito a 70 euro al megawattora sulla piazza di Amsterdam (ANSA). Alla pompa invece i prezzi scendono: secondo il ministero delle Imprese la benzina self costa in media 1,873 euro al litro (ANSA). L'Istat segnala case più care del 4% in un anno nel terzo trimestre (ANSA). E Bruxelles ha multato TikTok per 1,9 miliardi per lo "scroll infinito" e il design che crea dipendenza (ANSA).
+Sul fronte delle bollette, il gas è risalito a 70 euro al megawattora sulla piazza di Amsterdam (ANSA). Alla pompa invece i prezzi scendono: secondo il ministero delle Imprese la benzina self costa in media 1,873 euro al litro (ANSA). L'Istat segnala case più care del 4% in un anno nel terzo trimestre (ANSA). E Bruxelles ha multato TikTok per 1,9 miliardi per lo "scroll infinito" e il design che crea dipendenza (ANSA).
 
 **Cosa significa per te:** con lo spread intorno ai 100 punti e i tassi in salita, i titoli di Stato rendono più di un anno fa. Cosa misura quel numero lo spiega la guida su [cos'è lo spread BTP-Bund](/guide/cos-e-lo-spread-btp-bund/).
 
@@ -127,3 +128,5 @@ Per il ritorno degli acquisti sui titoli dell'intelligenza artificiale, Nvidia i
 
 **Quanto vale Bitcoin oggi?**
 Alle 05:18 di stamattina 41.637 euro, −1,1% rispetto a 24 ore prima (CoinGecko).
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*

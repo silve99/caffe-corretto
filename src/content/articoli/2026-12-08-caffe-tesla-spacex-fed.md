@@ -2,6 +2,7 @@
 titolo: "Tesla crolla del 10%: salta la maxi fusione con SpaceX"
 descrizione: "Tesla perde il 10% a Wall Street dopo lo stop alla fusione con SpaceX, Bitcoin a 43.307 € e la Fed che decide domani. Il caffè di martedì 8 dicembre."
 data: 2026-12-08T06:30:00+01:00
+aggiornato: 2026-12-24T05:30:00+01:00
 tipo: riepilogo
 categorie: [azioni, cripto, macro]
 fonti:
@@ -122,7 +123,7 @@ In Europa il tono è simile. Pablo Hernández de Cos, scelto a fine novembre per
 
 Non tutti stringono. In Australia la banca centrale ha messo in pausa i rialzi, con i tassi al livello più alto da 18 anni (CNBC, The Guardian). In Germania gli ordini all'industria calano del 3,1% (ANSA).
 
-Una buona notizia per la bolletta: i [future](/glossario/future/) sul [gas](/glossario/gas/) ad Amsterdam sono scesi a 75,4 euro, i minimi da ottobre (ANSA).
+Una buona notizia per la bolletta: i [future](/glossario/future/) sul gas ad Amsterdam sono scesi a 75,4 euro, i minimi da ottobre (ANSA).
 
 **Cosa significa per te:** se hai un mutuo a tasso variabile, è la BCE a muovere la tua rata, e oggi il messaggio è che i rialzi non sono finiti. Come funziona il legame tra BCE e rata lo trovi nella guida su [mutuo e tassi BCE](/guide/mutuo-tassi-bce-cosa-succede/).
 
@@ -136,3 +137,5 @@ Alle 05:17 di oggi, 8 dicembre, un Bitcoin valeva 43.307 €, in calo dello 0,85
 
 **Quando decide la Fed sui tassi?**
 Mercoledì 9 dicembre. Secondo l'ANSA la banca centrale americana va verso un aumento dei tassi, mentre Trump chiede un taglio.
+
+*Correzione del 24/12: sulla parola "gas" compariva per errore la spiegazione delle commissioni di Ethereum. Qui si parla di gas naturale: l'abbiamo tolta.*
