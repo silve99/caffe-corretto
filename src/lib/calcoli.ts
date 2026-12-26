@@ -8,7 +8,7 @@ export const REGOLE = {
   tasseDepositi: 0.26, // interessi di libretti, conti correnti e conti deposito
   bolloProporzionale: 0.002, // 0,2% l'anno su buoni, conti deposito, titoli
   bolloFisso: 34.2, // euro l'anno per conto corrente o libretto (persone fisiche)
-  sogliaEsenzione: 5000, // sotto questa cifra niente bollo (buoni: valore di rimborso; conti e libretti: giacenza media)
+  sogliaEsenzione: 5000, // sotto questa cifra niente bollo (buoni: valore di rimborso al netto delle tasse; conti e libretti: giacenza media)
 };
 
 /** Legge un numero scritto all'italiana: "10.000", "10000", "2,5", "1.250,50", "3.5". */
@@ -47,8 +47,9 @@ export interface RisultatoBuono {
 
 /**
  * Stima quanto rende un buono tenuto `anni` anni a un rendimento lordo annuo composto `tasso` (0,03 = 3%).
- * Il bollo (0,2%) si calcola ogni 31 dicembre sul valore di rimborso del buono, solo se questo
- * sommato agli altri buoni della stessa persona supera 5.000 euro; Poste lo trattiene al rimborso.
+ * Il bollo (0,2%) si calcola ogni 31 dicembre sul valore nominale (quanto versato), solo se il valore di
+ * rimborso al netto delle tasse, sommato agli altri buoni della stessa persona, supera 5.000 euro; Poste lo
+ * trattiene al rimborso. Fonte: FAQ Imposta di bollo di Cassa Depositi e Prestiti.
  * Semplificazione: un 31 dicembre per ogni anno di possesso, valore a fine anno.
  */
 export function simulaBuono(importo: number, tasso: number, anni: number, altriBuoni = 0): RisultatoBuono {
@@ -56,7 +57,8 @@ export function simulaBuono(importo: number, tasso: number, anni: number, altriB
   let bollo = 0;
   for (let k = 1; k <= anni; k++) {
     const valore = importo * Math.pow(1 + tasso, k);
-    const b = valore + altriBuoni > REGOLE.sogliaEsenzione ? valore * REGOLE.bolloProporzionale : 0;
+    const valoreNetto = valore - Math.max(0, valore - importo) * REGOLE.tasseTitoliStato;
+    const b = bolloBuoni(importo, valoreNetto + altriBuoni);
     bollo += b;
     righe.push({ anno: k, valore, bollo: b });
   }
@@ -127,9 +129,12 @@ export function simulaSupersmart(somma: number, tasso: number, giorni: number): 
 
 // ---------- Imposta di bollo ----------
 
-/** Buoni postali: 0,2% del valore di rimborso al 31/12, solo se il totale dei buoni supera 5.000 €. */
-export function bolloBuoni(valoreTotale: number): number {
-  return valoreTotale > REGOLE.sogliaEsenzione ? valoreTotale * REGOLE.bolloProporzionale : 0;
+/**
+ * Buoni postali (digitali, o di carta dal 2009): 0,2% del valore nominale, cioè di quanto versato, solo se il
+ * valore di rimborso di tutti i buoni al 31/12, al netto delle tasse, supera 5.000 €.
+ */
+export function bolloBuoni(versato: number, valoreRimborso = versato): number {
+  return valoreRimborso > REGOLE.sogliaEsenzione ? versato * REGOLE.bolloProporzionale : 0;
 }
 
 /** Conti correnti e libretti (persone fisiche): 34,20 € l'anno ciascuno se la giacenza media complessiva supera 5.000 €. */
