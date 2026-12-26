@@ -1,0 +1,165 @@
+---
+import Calcolatore from '../../layouts/Calcolatore.astro';
+import Termine from '../../components/Termine.astro';
+
+const anni = Array.from({ length: 50 }, (_, i) => i + 1);
+const domande = [
+  {
+    d: "Qual è la formula dell'interesse composto?",
+    r: "Capitale finale = capitale iniziale × (1 + tasso) elevato al numero di anni. Con 10.000 euro al 5% per 10 anni: 10.000 × 1,05^10 = circa 16.289 euro, prima di tasse e costi.",
+  },
+  {
+    d: 'Quanto diventano 200 euro al mese in 20 anni?',
+    r: "Versi 48.000 euro in tutto. Con un rendimento ipotetico del 3% l'anno diventano circa 65.400 euro, con il 5% circa 81.200 euro, prima di tasse e costi. Sono esempi di matematica, non previsioni.",
+  },
+  {
+    d: 'Che tasso devo scrivere?',
+    r: "Per un prodotto a tasso fisso, quello scritto nel foglio informativo. Per azioni, fondi ed ETF nessuno conosce il rendimento futuro: prova più tassi, anche bassi, e guarda quanto cambia il risultato.",
+  },
+  {
+    d: 'Il calcolatore conta le tasse?',
+    r: "Sì, nella riga \"Dopo le tasse\": toglie il 26% dal guadagno, tutto alla fine. Sui titoli di Stato e sui buoni postali l'aliquota è più bassa, il 12,5%. L'imposta di bollo non è compresa.",
+  },
+];
+---
+<Calcolatore
+  titolo="Calcolo interesse composto online: il simulatore gratuito"
+  descrizione="Calcolatore dell'interesse composto gratuito: scrivi capitale, versamento mensile, tasso e anni e vedi quanto diventano i tuoi soldi, anno per anno."
+  h1="Calcolatore dell'interesse composto"
+  intro="Scrivi quanto hai da parte, quanto vuoi aggiungere ogni mese, il tasso e gli anni: ti mostriamo quanto diventano e quanta parte è merito degli interessi sugli interessi."
+  guide={[
+    { href: '/guide/interesse-composto-spiegato-semplice/', titolo: "Come funziona l'interesse composto: formula, calcolo ed esempi" },
+    { href: '/guide/pac-piano-di-accumulo/', titolo: 'PAC: come funziona il piano di accumulo' },
+    { href: '/guide/fondi-comuni-di-investimento-come-funzionano/', titolo: 'Fondi comuni di investimento: cosa sono e come investire' },
+    { href: '/calcolatori/rendimento-buoni-fruttiferi-postali/', titolo: 'Calcolatore: quanto rende il mio buono postale' },
+  ]}
+  domande={domande}
+>
+  <form class="strumento" slot="strumento" id="calc-composto" novalidate>
+    <fieldset class="campi">
+      <legend class="solo-lettori">Dati del calcolo</legend>
+      <div class="campo">
+        <label for="iniziale">Quanto hai all'inizio (euro)</label>
+        <input id="iniziale" name="iniziale" inputmode="decimal" autocomplete="off" value="10.000" />
+      </div>
+      <div class="campo">
+        <label for="mensile">Quanto aggiungi ogni mese (euro)</label>
+        <input id="mensile" name="mensile" inputmode="decimal" autocomplete="off" value="0" />
+        <small>Lascia 0 se non aggiungi nulla.</small>
+      </div>
+      <div class="campo">
+        <label for="tasso">Rendimento annuo (%)</label>
+        <input id="tasso" name="tasso" inputmode="decimal" autocomplete="off" value="3" />
+        <small>Un'ipotesi, non una promessa.</small>
+      </div>
+      <div class="campo">
+        <label for="anni">Per quanti anni</label>
+        <select id="anni" name="anni">{anni.map((a) => <option value={a} selected={a === 20}>{a} {a === 1 ? 'anno' : 'anni'}</option>)}</select>
+      </div>
+      <div class="campo">
+        <label for="costi">Costi annui (%)</label>
+        <input id="costi" name="costi" inputmode="decimal" autocomplete="off" value="0" />
+        <small>Per fondi ed ETF: le spese correnti (TER) scritte nel KID.</small>
+      </div>
+    </fieldset>
+    <div class="risultato" aria-live="polite">
+      <p class="sotto">Alla fine avresti circa</p>
+      <p class="grande" id="r-finale">–</p>
+      <p class="sotto" id="r-frase"></p>
+      <dl>
+        <dt>Totale versato da te</dt><dd id="r-versato">–</dd>
+        <dt>Interessi guadagnati</dt><dd id="r-interessi">–</dd>
+        <dt>di cui interessi sugli interessi</dt><dd id="r-composti">–</dd>
+        <dt>Tasse sul guadagno (26%)</dt><dd class="meno" id="r-tasse">–</dd>
+        <dt class="totale">Dopo le tasse</dt><dd class="totale" id="r-netto">–</dd>
+      </dl>
+      <details>
+        <summary>Vedi anno per anno</summary>
+        <table>
+          <thead><tr><th>Anno</th><th>Versato</th><th>Valore</th></tr></thead>
+          <tbody id="r-tabella"></tbody>
+        </table>
+      </details>
+    </div>
+    <noscript><p>Per usare il calcolatore serve JavaScript attivo nel browser.</p></noscript>
+  </form>
+
+  <h2>Come si calcola l'interesse composto</h2>
+  <p>
+    Con l'<Termine id="interesse-composto">interesse composto</Termine> gli interessi di ogni anno restano investiti e ne producono altri.
+    Se non aggiungi nulla, la formula è <strong>capitale × (1 + tasso) ^ anni</strong>: 10.000 euro al 3% per 20 anni fanno circa 18.061 euro.
+  </p>
+  <p>
+    Se aggiungi una cifra ogni mese, ogni versamento cresce per il tempo che gli resta: il primo per tutti gli anni, l'ultimo quasi per nulla.
+    Il calcolatore fa il conto mese per mese e somma tutto.
+  </p>
+
+  <h2>Cosa vuol dire "interessi sugli interessi"</h2>
+  <p>
+    È la differenza rispetto all'interesse semplice, cioè a quello che avresti guadagnato ritirando gli interessi invece di lasciarli lì.
+    Nei primi anni è una cifra piccola. Prova a passare da 10 a 30 anni e guarda quella riga: è lì che si vede l'effetto del tempo.
+  </p>
+
+  <h2>Cosa il calcolatore semplifica</h2>
+  <ul>
+    <li>Usa lo stesso rendimento tutti gli anni. Con azioni, fondi ed ETF ci sono anni buoni e anni in perdita, e il risultato può essere molto diverso, anche inferiore a quanto hai versato.</li>
+    <li>Toglie le tasse tutte alla fine, al 26%. Se gli interessi vengono tassati ogni anno, come sui conti deposito, il risultato è un po' più basso.</li>
+    <li>Non conta l'<Termine id="bollo">imposta di bollo</Termine> né l'<Termine id="inflazione">inflazione</Termine>: tra 20 anni la stessa cifra comprerà meno cose di oggi.</li>
+  </ul>
+</Calcolatore>
+
+<script>
+  import { leggiNumero, simulaComposto, euro } from '../../lib/calcoli';
+  const form = document.getElementById('calc-composto') as HTMLFormElement;
+  const $ = (id: string) => document.getElementById(id)!;
+  const campo = (nome: string) => form.elements.namedItem(nome) as HTMLInputElement;
+
+  function valido(input: HTMLInputElement, n: number, min: number, max: number) {
+    const ok = Number.isFinite(n) && n >= min && n <= max;
+    input.setAttribute('aria-invalid', String(!ok));
+    return ok;
+  }
+
+  function aggiorna() {
+    const iniziale = leggiNumero(campo('iniziale').value || '0');
+    const mensile = leggiNumero(campo('mensile').value || '0');
+    const tasso = leggiNumero(campo('tasso').value);
+    const costi = leggiNumero(campo('costi').value || '0');
+    const anni = Number(campo('anni').value);
+    const ok = [
+      valido(campo('iniziale'), iniziale, 0, 1e9),
+      valido(campo('mensile'), mensile, 0, 1e6),
+      valido(campo('tasso'), tasso, 0, 30),
+      valido(campo('costi'), costi, 0, 10),
+    ].every(Boolean);
+    if (!ok) {
+      for (const id of ['r-finale', 'r-versato', 'r-interessi', 'r-composti', 'r-tasse', 'r-netto']) $(id).textContent = '–';
+      $('r-tabella').replaceChildren();
+      $('r-frase').textContent = 'Controlla i numeri: rendimento tra 0 e 30%, costi tra 0 e 10%.';
+      return;
+    }
+    const r = simulaComposto(iniziale, mensile, tasso / 100, anni, costi / 100);
+    $('r-finale').textContent = euro(r.finale);
+    $('r-frase').textContent = `Hai versato ${euro(r.versato)} in ${anni} ${anni === 1 ? 'anno' : 'anni'}: ${r.interessi >= 0 ? 'il resto sono interessi' : 'i costi superano il rendimento'}.`;
+    $('r-versato').textContent = euro(r.versato);
+    $('r-interessi').textContent = euro(r.interessi);
+    $('r-composti').textContent = euro(r.interessiSuInteressi);
+    $('r-tasse').textContent = r.tasse > 0 ? '− ' + euro(r.tasse) : euro(0);
+    $('r-netto').textContent = euro(r.netto);
+    $('r-tabella').replaceChildren(
+      ...r.anni.map((a) => {
+        const tr = document.createElement('tr');
+        for (const v of [String(a.anno), euro(a.versato), euro(a.valore)]) {
+          const td = document.createElement('td');
+          td.textContent = v;
+          tr.append(td);
+        }
+        return tr;
+      }),
+    );
+  }
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', aggiorna);
+  form.addEventListener('change', aggiorna);
+  aggiorna();
+</script>

@@ -10,7 +10,7 @@ const jsonLd = {
   itemListElement: CALCOLATORI.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.titolo, url: new URL(c.href, Astro.site).toString() })),
 };
 ---
-<Base titolo="Calcolatori gratuiti: buoni postali, libretto, imposta di bollo" descrizione="Calcolatori gratuiti e senza registrazione: rendimento netto dei buoni fruttiferi postali, interessi del libretto postale, imposta di bollo su conti, libretti e conto deposito." jsonLd={jsonLd}>
+<Base titolo="Calcolatori gratuiti: interesse composto, buoni postali, bollo" descrizione="Calcolatori gratuiti e senza registrazione: interesse composto, rendimento netto dei buoni fruttiferi postali, interessi del libretto, imposta di bollo." jsonLd={jsonLd}>
   <div class="occhiello">Strumenti</div>
   <h1>Calcolatori gratuiti</h1>
   <p>Fai i conti in tasca ai tuoi risparmi in un minuto: scrivi le tue cifre e scopri quanto restano dopo tasse e bollo. Gratis, senza registrazione, e i numeri non lasciano il tuo telefono.</p>

@@ -1,7 +1,8 @@
 ---
-titolo: "Fondi comuni di investimento: come funzionano e quanto costano"
-descrizione: "Cosa sono i fondi comuni di investimento, chi li gestisce, quanto costano tra commissioni e TER, come sono tassati e in cosa sono diversi dagli ETF."
+titolo: "Fondi comuni di investimento: cosa sono e come investire"
+descrizione: "Fondi comuni di investimento: cosa sono, se sono sicuri, quanto costano davvero e come si investe passo per passo. Vantaggi, rischi, tasse, confronto con ETF."
 data: 2026-12-18T10:00:00+01:00
+aggiornato: 2026-12-26T14:00:00+01:00
 tema: etf-fondi
 livello: principiante
 argomenti: ["fondo comune", "fondi comuni", "sgr", "risparmio gestito", "commissioni"]
@@ -25,9 +26,9 @@ Sei in banca per una pratica qualsiasi. Il consulente gira lo schermo verso di t
 > - Il costo che pesa di più è quello annuo, il [TER](/glossario/ter/): su 20 anni anche un punto percentuale cambia molto il risultato.
 > - I guadagni si tassano al **26%** (12,5% per la parte in titoli di Stato), più il bollo dello 0,2% ogni anno.
 
-## Cos'è un fondo comune, in parole semplici
+## Cosa sono i fondi comuni di investimento
 
-Immagina una grande cassa comune. Mille persone ci mettono dentro i loro risparmi, da 100 euro a 100.000. Un gestore professionista usa tutta la cassa per comprare centinaia di azioni o obbligazioni diverse. Ognuno riceve delle quote, in proporzione a quanto ha versato.
+Un fondo comune di investimento è una grande cassa in cui tanti risparmiatori mettono i soldi, e un gestore li investe per tutti. Mille persone ci mettono dentro i loro risparmi, da 100 euro a 100.000. Un gestore professionista usa tutta la cassa per comprare centinaia di azioni o obbligazioni diverse. Ognuno riceve delle quote, in proporzione a quanto ha versato.
 
 La legge italiana lo chiama [OICR](/glossario/oicr/), organismo di investimento collettivo del risparmio. Il Testo unico della finanza lo descrive come un **patrimonio autonomo**, diviso in quote, istituito e gestito da un gestore. Autonomo vuol dire che è distinto sia dai soldi dei singoli partecipanti sia da quelli della società che lo gestisce.
 
@@ -35,7 +36,7 @@ Il prezzo di una quota si chiama [valore della quota](/glossario/valore-della-qu
 
 ## Chi fa cosa: SGR, depositario, vigilanza
 
-In un fondo lavorano tre soggetti diversi, e la separazione dei ruoli è la sua principale protezione.
+In un fondo lavorano quattro soggetti diversi, e la separazione dei ruoli è la sua principale protezione.
 
 | Chi | Cosa fa |
 |---|---|
@@ -58,6 +59,26 @@ Il nome di un fondo dice già molto. Le famiglie principali:
 
 Due distinzioni tecniche contano davvero. I fondi **aperti** ti permettono di entrare e uscire quando vuoi, al valore della quota del giorno; i fondi **chiusi** (per esempio quelli immobiliari) si rimborsano solo a date prefissate. I fondi **armonizzati** seguono le regole europee [UCITS](/glossario/ucits/), con limiti precisi su diversificazione e rischio: sono quasi tutti quelli venduti in banca ai risparmiatori.
 
+## Investire in fondi comuni, passo per passo
+
+1. **Parti dalla durata.** Tra quanti anni ti serviranno quei soldi? Un fondo azionario può restare in perdita per anni. I soldi per gli imprevisti stanno altrove, nel [fondo d'emergenza](/guide/fondo-di-emergenza-quanto-tenere/).
+2. **Rispondi al questionario.** La banca deve chiederti esperienza, obiettivi e quanto rischio puoi sopportare: lo prevedono le regole europee [MiFID](/glossario/mifid/). Rispondi con sincerità, perché serve a proteggere te.
+3. **Chiedi il [KID](/glossario/kid/) prima di firmare.** Guarda tre cose: il numero di rischio da 1 a 7, i costi e il periodo di detenzione consigliato.
+4. **Confronta le spese correnti** con quelle di altri fondi dello stesso tipo. A parità di titoli, chi costa meno parte avanti.
+5. **Scegli come versare**: tutto insieme oppure un po' al mese, con un [piano di accumulo](/guide/pac-piano-di-accumulo/).
+6. **Segna come si esce**: se c'è una commissione di uscita e in quanti giorni arrivano i soldi. È scritto nel prospetto.
+
+Puoi sottoscrivere un fondo in banca, in Posta, con un consulente o su una piattaforma online. Lo stesso fondo può avere più classi, cioè versioni con costi diversi: chiedi sempre quale ti stanno proponendo.
+
+## Vantaggi e svantaggi
+
+| Vantaggi | Svantaggi |
+|---|---|
+| Tanti titoli con un solo acquisto | Costi annui, di solito più alti di un ETF |
+| Un gestore che segue i mercati per te | Nessuna garanzia che faccia meglio del mercato |
+| Patrimonio separato da quello della società | Nessuna garanzia sul capitale |
+| Si può iniziare con cifre piccole | Possibili commissioni di ingresso e di uscita |
+
 ## Quanto costa un fondo
 
 Qui si gioca la partita. I costi principali sono quattro:
@@ -75,7 +96,7 @@ Facciamo un esempio di pura matematica, non una previsione. Investi 10.000 euro 
 | 1,8% annuo | circa 18.780 € |
 | 1,8% annuo + 3% di ingresso | circa 18.210 € |
 
-Gli stessi titoli, lo stesso mercato: oltre 7.000 euro di differenza, solo per i costi. È l'[interesse composto](/guide/interesse-composto-spiegato-semplice/) che lavora al contrario. Tutti i costi sono scritti nel [KID](/glossario/kid/), il documento di tre pagine che ti devono consegnare prima della firma: la guida su [come leggere il KID](/guide/come-leggere-il-kid/) ti mostra dove guardare.
+Gli stessi titoli, lo stesso mercato: oltre 7.000 euro di differenza, solo per i costi. È l'[interesse composto](/guide/interesse-composto-spiegato-semplice/) che lavora al contrario. Tutti i costi sono scritti nel KID, il documento di tre pagine che ti devono consegnare prima della firma: la guida su [come leggere il KID](/guide/come-leggere-il-kid/) ti mostra dove guardare.
 
 ## Fondi comuni ed ETF: la differenza
 
@@ -106,6 +127,9 @@ Di solito fa tutto la banca o la SGR come sostituto d'imposta. Gli esempi con i 
 **Cosa significa per te:** un fondo comune ti dà [diversificazione](/glossario/diversificazione/) e un gestore professionista con un solo acquisto, e il patrimonio separato ti protegge da un eventuale fallimento della SGR. In cambio paghi dei costi che, su orizzonti lunghi, possono pesare quanto il rendimento stesso. Prima di firmare, chiedi sempre il KID e guarda le spese correnti.
 
 ## Domande frequenti
+
+**I fondi comuni di investimento sono sicuri?**
+Sono sicuri nella struttura, non nel risultato. Il patrimonio è separato da quello della SGR, custodito da un depositario e vigilato da Banca d'Italia e Consob. Il valore delle quote però sale e scende con i mercati, e puoi riavere meno di quanto hai versato.
 
 **Se la banca o la SGR fallisce, perdo i soldi del fondo?**
 No, per il fallimento della società: il patrimonio del fondo è separato da quello della SGR e i titoli sono custoditi dal depositario. Resta però il rischio di mercato: se i titoli del fondo perdono valore, perdi anche tu.

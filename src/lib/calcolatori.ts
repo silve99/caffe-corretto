@@ -2,6 +2,12 @@
 // `argomenti`: se l'id di una guida contiene una di queste parole, la guida mostra il riquadro.
 export const CALCOLATORI = [
   {
+    href: '/calcolatori/interesse-composto/',
+    titolo: 'Interesse composto: quanto crescono i tuoi soldi',
+    descrizione: 'Capitale iniziale, versamento al mese, tasso e anni: quanto diventano, quanto è merito degli interessi e quanto resta dopo le tasse.',
+    argomenti: ['interesse-composto', 'pac-piano', 'etf-accumulazione', 'investire-con-pochi', 'investire-per-i-figli', 'fondi-comuni'],
+  },
+  {
     href: '/calcolatori/rendimento-buoni-fruttiferi-postali/',
     titolo: 'Quanto rende il mio buono postale',
     descrizione: 'Il valore finale di un buono fruttifero postale, già tolti il 12,5% di tasse e il bollo dello 0,2%. Anno per anno.',

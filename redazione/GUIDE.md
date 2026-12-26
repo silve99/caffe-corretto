@@ -197,7 +197,8 @@ Aggiungili tu a `src/data/glossario.json` (solo aggiunte: `id` uguale a quello u
 
 ## 9. Calcolatori
 
-Il blog ha calcolatori gratuiti in `/calcolatori/` (buoni postali, interessi del libretto, imposta di bollo).
+Il blog ha calcolatori gratuiti in `/calcolatori/` (interesse composto, buoni postali, interessi del libretto,
+imposta di bollo).
 Quando una guida parla di questi argomenti, linka il calcolatore nel testo, per esempio
 `[calcolatore dell'imposta di bollo](/calcolatori/imposta-di-bollo/)`. Il riquadro "Fai il conto"
 in fondo alle guide compare da solo se l'indirizzo della guida contiene una parola di `argomenti`
