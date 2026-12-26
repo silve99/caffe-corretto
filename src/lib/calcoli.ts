@@ -78,6 +78,43 @@ export function simulaBuono(importo: number, tasso: number, anni: number, altriB
   };
 }
 
+// ---------- Interesse composto ----------
+
+export interface AnnoComposto { anno: number; versato: number; valore: number }
+export interface RisultatoComposto {
+  finale: number;
+  versato: number;
+  interessi: number;
+  interessiSuInteressi: number;
+  tasse: number;
+  netto: number;
+  anni: AnnoComposto[];
+}
+
+/**
+ * Capitale iniziale più un versamento alla fine di ogni mese, a un rendimento annuo effettivo `tasso` (0,05 = 5%)
+ * da cui si toglie il costo annuo `costi`, come negli esempi delle guide. Tasso mensile equivalente: (1 + annuo)^(1/12) − 1.
+ * `interessiSuInteressi`: la parte in più rispetto all'interesse semplice sugli stessi versamenti.
+ * Tasse: 26% sul guadagno, pagate tutte alla fine.
+ */
+export function simulaComposto(iniziale: number, mensile: number, tasso: number, anni: number, costi = 0): RisultatoComposto {
+  const annuo = tasso - costi;
+  const mese = Math.pow(1 + annuo, 1 / 12) - 1;
+  const righe: AnnoComposto[] = [];
+  let valore = iniziale;
+  let versato = iniziale;
+  let semplice = 0;
+  for (let m = 1; m <= anni * 12; m++) {
+    semplice += (versato * annuo) / 12;
+    valore = valore * (1 + mese) + mensile;
+    versato += mensile;
+    if (m % 12 === 0) righe.push({ anno: m / 12, versato, valore });
+  }
+  const interessi = valore - versato;
+  const tasse = Math.max(0, interessi) * REGOLE.tasseDepositi;
+  return { finale: valore, versato, interessi, interessiSuInteressi: Math.max(0, interessi - semplice), tasse, netto: valore - tasse, anni: righe };
+}
+
 // ---------- Interessi del libretto postale ----------
 
 export interface RisultatoLibretto {
