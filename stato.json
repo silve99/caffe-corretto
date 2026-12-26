@@ -1,5 +1,5 @@
 {
- "eseguito": "2026-12-26T04:18:19.769632+00:00",
+ "eseguito": "2026-12-26T04:22:06.807278+00:00",
  "fonti": {
   "fed": {
    "ok": true,
@@ -34,6 +34,6 @@
    "voci": 0
   }
  },
- "nuove_notizie": 1,
+ "nuove_notizie": 0,
  "errori_mercati": []
 }
