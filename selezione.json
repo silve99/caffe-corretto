@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-27T10:03:05.192267+00:00",
+ "aggiornato": "2026-12-27T16:54:36.003360+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 53,
+ "notizie_considerate": 42,
  "gruppi": [
   {
    "id": "afd3fe25b9dd77ac",
    "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 9.0,
+   "punteggio": 7.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +23,47 @@
    ]
   },
   {
+   "id": "464df2f5cd98d9e9",
+   "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+     "url": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
+     "fonte": "bfmtv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c6f95bff88a346d1",
+   "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T16:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
+     "url": "https://www.boerse-express.com/news/articles/vanguard-sp-500-etf-value-ueberholt-2026-974691",
+     "fonte": "boerse-express.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "40a5064e4b751d2b",
    "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 4.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +82,7 @@
   {
    "id": "01aa43b7599cd8ea",
    "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 4.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +101,7 @@
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 4.7,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +120,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 4.6,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,7 +139,7 @@
   {
    "id": "69738bd9cf53a208",
    "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": 3.9,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -120,7 +158,7 @@
   {
    "id": "41195ebedbeef973",
    "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": 3.9,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -139,7 +177,7 @@
   {
    "id": "38809f63d93c5996",
    "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": 3.9,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -156,9 +194,37 @@
    ]
   },
   {
+   "id": "d8c1fc0d2ada919f",
+   "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "punteggio": 2.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-27T11:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+     "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975009.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
+     "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975011.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "4c7206d39f0724b5",
    "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-   "punteggio": 3.4,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -177,7 +243,7 @@
   {
    "id": "3aa0b13876126b91",
    "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-   "punteggio": 3.1,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -196,7 +262,7 @@
   {
    "id": "a01c553da8dd7230",
    "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
-   "punteggio": 3.1,
+   "punteggio": 1.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -222,7 +288,7 @@
   {
    "id": "e902211df9d81755",
    "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": 1.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -241,7 +307,7 @@
   {
    "id": "74dd6c1e171df199",
    "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": 1.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,7 +326,7 @@
   {
    "id": "7c823916effbf35f",
    "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": 1.9,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +345,7 @@
   {
    "id": "6603db297bccd079",
    "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": 1.8,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +364,7 @@
   {
    "id": "350e029275ebd7e8",
    "titolo": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-   "punteggio": 1.8,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +383,7 @@
   {
    "id": "fc951a1491a8754d",
    "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-   "punteggio": 1.2,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -336,7 +402,7 @@
   {
    "id": "ab91478d0f7a3b0d",
    "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
-   "punteggio": 1.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -353,28 +419,9 @@
    ]
   },
   {
-   "id": "8c2f2d6690daccea",
-   "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-     "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "4e504e82499c7dba",
    "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
-   "punteggio": 1.0,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -391,19 +438,19 @@
    ]
   },
   {
-   "id": "ef89111e990acf3f",
-   "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-   "punteggio": 0.8,
+   "id": "8c2f2d6690daccea",
+   "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-26T08:15:00+00:00",
+   "ultima_ora": "2026-12-27T10:00:00+00:00",
    "link": [
     {
-     "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-     "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-should-standard-deduction-rise-automatically-with-inflation-how-a-cpi-linked-model-could-work-575724-2026-12-26",
-     "fonte": "businesstoday.in",
+     "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko",
+     "fonte": "BBC",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -412,7 +459,7 @@
   {
    "id": "8099ce97420603a1",
    "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-   "punteggio": 0.2,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,7 +478,7 @@
   {
    "id": "2ed9911243df3867",
    "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "punteggio": 0.2,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -450,7 +497,7 @@
   {
    "id": "2bab45c5745a6b35",
    "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -0.0,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -469,7 +516,7 @@
   {
    "id": "7e02152f56eedb82",
    "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -0.0,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -488,7 +535,7 @@
   {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -0.2,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -507,7 +554,7 @@
   {
    "id": "9e478b71afb8079f",
    "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
-   "punteggio": -0.9,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -526,7 +573,7 @@
   {
    "id": "7d16a071bd44739c",
    "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
-   "punteggio": -0.9,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -543,28 +590,9 @@
    ]
   },
   {
-   "id": "40e4f3a47e77898f",
-   "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
-   "punteggio": -0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/borsa-unimpresa-valore-quotate-italiane-supera-1000-mld-254-mld-in-un-anno-nRC_26122026_1125_130299610.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "19b1b9934ef846e3",
    "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
-   "punteggio": -1.0,
+   "punteggio": -2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -577,212 +605,6 @@
      "fonte": "Corriere della Sera",
      "solo_verifica": false,
      "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9fc5a81c8aee72bf",
-   "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-     "url": "https://www.aol.com/articles/alphabet-stock-down-27-record-054402000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e49a14bfa116839d",
-   "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
-     "url": "https://www.ilsole24ore.com/art/fringe-benefits-gennaio-si-cambia-ecco-come-funzionano-AJDkASxC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b62c3ad100d4e063",
-   "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/columbia-threadneedle-inv-nel-2027-opportunita--nell-azionario-per-una-crescita-piu--diffusa-parola-al-mercato-nRC_26122026_1246_211128570.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Columbia Threadneedle Inv.: nel 2027 nuove opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO -2-",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/columbia-threadneedle-inv-nel-2027-nuove-opportunita--nell-azionario-per-una-crescita-piu--diffusa-parola-al-mercato-2-nRC_26122026_1248_212104004.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "163c7e23c092c259",
-   "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ofi-invest-am-outlook-azionario-e-obbligazionario-2027-parola-al-mercato-nRC_26122026_1359_234153895.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO -2-",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ofi-invest-am-outlook-azionario-e-obbligazionario-2027-parola-al-mercato-2-nRC_26122026_1400_235342421.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "08d29d66203d2ba6",
-   "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/federated-hermes-nel-private-equity-conta-piu--l-execution-che-il-contesto-di-mercato-parola-al-mercato-nRC_26122026_1320_227118254.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "35c2d7cbacd7fa5a",
-   "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/wellington-attacchi-informatici-con-l-ia-cosa-conta-per-gli-investitori-parola-al-mercato-nRC_26122026_1340_231213784.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "39585ddb13c9ef23",
-   "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/finanza-morto-a-93-anni-romain-zaleski-tra-protagonisti-capitalismo-italiano-2-nRC_26122026_1058_101125854.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "44c0cff56618c142",
-   "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
-   "punteggio": -1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/capital-group-la-crescita-globale-e--destinata-ad-accelerare-nel-2027-parola-al-mercato-nRC_26122026_1305_221406174.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "323c0dba6e087ba9",
-   "titolo": "Buffett's children remain in control at Berkshire... for now",
-   "punteggio": -3.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Buffett's children remain in control at Berkshire... for now",
-     "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "084c37ad819f9eca",
-   "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-   "punteggio": -4.2,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-26T08:06:00+00:00",
-   "link": [
-    {
-     "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-     "url": "https://www.prnewswire.com/news-releases/huaan-securities-industry-research-centre-supporting-emerging-industries-through-sector-research-302975031.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
     }
    ]
   }
