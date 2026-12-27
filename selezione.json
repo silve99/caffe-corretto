@@ -1,12 +1,31 @@
 {
- "aggiornato": "2026-12-26T23:33:41.550520+00:00",
+ "aggiornato": "2026-12-27T02:48:17.818205+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 42,
+ "notizie_considerate": 43,
  "gruppi": [
+  {
+   "id": "4c7206d39f0724b5",
+   "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
+   "punteggio": 4.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
+     "fonte": "elmundo.es",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "3aa0b13876126b91",
    "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-   "punteggio": 5.2,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +44,7 @@
   {
    "id": "a01c553da8dd7230",
    "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
-   "punteggio": 5.2,
+   "punteggio": 4.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -51,7 +70,7 @@
   {
    "id": "350e029275ebd7e8",
    "titolo": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-   "punteggio": 3.9,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -70,7 +89,7 @@
   {
    "id": "fc951a1491a8754d",
    "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-   "punteggio": 3.3,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -89,7 +108,7 @@
   {
    "id": "ab91478d0f7a3b0d",
    "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
-   "punteggio": 3.2,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -108,7 +127,7 @@
   {
    "id": "4e504e82499c7dba",
    "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
-   "punteggio": 3.1,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,7 +146,7 @@
   {
    "id": "ef89111e990acf3f",
    "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-   "punteggio": 2.9,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,7 +165,7 @@
   {
    "id": "9fc5a81c8aee72bf",
    "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": 2.9,
+   "punteggio": 2.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -172,7 +191,7 @@
   {
    "id": "8099ce97420603a1",
    "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-   "punteggio": 2.3,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -191,7 +210,7 @@
   {
    "id": "2ed9911243df3867",
    "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "punteggio": 2.3,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -210,7 +229,7 @@
   {
    "id": "9e478b71afb8079f",
    "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
-   "punteggio": 1.2,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -229,7 +248,7 @@
   {
    "id": "7d16a071bd44739c",
    "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
-   "punteggio": 1.2,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -248,7 +267,7 @@
   {
    "id": "40e4f3a47e77898f",
    "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
-   "punteggio": 1.2,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -267,7 +286,7 @@
   {
    "id": "19b1b9934ef846e3",
    "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
-   "punteggio": 1.1,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -286,7 +305,7 @@
   {
    "id": "1884d3b55e26f1c2",
    "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-   "punteggio": 0.9,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -305,7 +324,7 @@
   {
    "id": "6a26d1f48b1d8f3a",
    "titolo": "El BCE insta a guardar dinero en casa: cuál es la cantidad de efectivo recomendada que debes tener para emergencias",
-   "punteggio": 0.6,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -324,7 +343,7 @@
   {
    "id": "77ccfa351fd51151",
    "titolo": "La banca renuncia al mandato de competitividad del BCE",
-   "punteggio": 0.5,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -343,7 +362,7 @@
   {
    "id": "e49a14bfa116839d",
    "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
-   "punteggio": 0.2,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -362,7 +381,7 @@
   {
    "id": "b62c3ad100d4e063",
    "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -388,7 +407,7 @@
   {
    "id": "163c7e23c092c259",
    "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -414,7 +433,7 @@
   {
    "id": "08d29d66203d2ba6",
    "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -433,7 +452,7 @@
   {
    "id": "35c2d7cbacd7fa5a",
    "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -452,7 +471,7 @@
   {
    "id": "39585ddb13c9ef23",
    "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -471,7 +490,7 @@
   {
    "id": "44c0cff56618c142",
    "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
-   "punteggio": 0.2,
+   "punteggio": -0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -490,7 +509,7 @@
   {
    "id": "037ae030cd47f0fc",
    "titolo": "A40 drink-driving crash killed my little brother",
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -509,7 +528,7 @@
   {
    "id": "323c0dba6e087ba9",
    "titolo": "Buffett's children remain in control at Berkshire... for now",
-   "punteggio": -1.8,
+   "punteggio": -2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -528,7 +547,7 @@
   {
    "id": "084c37ad819f9eca",
    "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-   "punteggio": -2.1,
+   "punteggio": -2.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
