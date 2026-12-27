@@ -1,12 +1,69 @@
 {
- "aggiornato": "2026-12-27T08:58:19.673389+00:00",
+ "aggiornato": "2026-12-27T10:03:05.192267+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 43,
+ "notizie_considerate": 53,
  "gruppi": [
+  {
+   "id": "afd3fe25b9dd77ac",
+   "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+   "punteggio": 9.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+     "fonte": "businesstimes.com.sg",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "40a5064e4b751d2b",
+   "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
+     "url": "https://www.corriere.it/economia/finanza/26_dicembre_27/dazi-debito-e-impatto-dei-data-center-l-anno-che-verra-di-trump-e-degli-usa-71ae0d16-71fe-488a-83b0-a097dbab4xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "01aa43b7599cd8ea",
+   "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
+     "url": "https://www.corriere.it/economia/finanza/26_dicembre_27/il-natale-nero-delle-criptovalute-bitcoin-dimezzato-il-furto-a-coinbase-e-8-5-miliardi-bruciati-nell-impero-di-trump-70c88848-d9d9-4103-bd69-191751252xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 4.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +82,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 4.9,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +99,66 @@
    ]
   },
   {
+   "id": "69738bd9cf53a208",
+   "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
+     "url": "https://www.corriere.it/economia/aziende/26_dicembre_27/dalla-robotica-all-intelligenza-artificiale-gli-emirati-costruiscono-il-dopo-petrolio-con-l-italia-d7f2cdc3-3b24-4b82-8a9e-a41c8abf5xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "41195ebedbeef973",
+   "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
+     "url": "https://www.corriere.it/cronache/26_dicembre_27/scompiglio-storia-fantino-record-palio-siena-afd320e1-16ea-46f6-9c09-117c61c37xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "38809f63d93c5996",
+   "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
+     "url": "https://www.corriere.it/cook/news/26_dicembre_27/emanuele-ferrari-nonna-intervista-coming-out-ab741232-8d6e-4a93-b6d2-3c50844adxlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4c7206d39f0724b5",
    "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-   "punteggio": 3.6,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +177,7 @@
   {
    "id": "3aa0b13876126b91",
    "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-   "punteggio": 3.3,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +196,7 @@
   {
    "id": "a01c553da8dd7230",
    "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
-   "punteggio": 3.3,
+   "punteggio": 3.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -106,9 +220,85 @@
    ]
   },
   {
+   "id": "e902211df9d81755",
+   "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+     "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "74dd6c1e171df199",
+   "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
+     "url": "https://www.corriere.it/offerte-recensioni/tempo-libero/viaggi/26_dicembre_23/le-migliori-valigie-per-bambini-guida-ai-modelli-piu-durevoli-e-divertenti-1eff472d-14b2-41b5-88e8-9a4b35758xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7c823916effbf35f",
+   "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
+     "url": "https://www.corriere.it/economia/lavoro/26_dicembre_27/busta-paga-piu-trasparente-il-progetto-per-rendere-piu-chiare-le-voci-sul-cedolino-ecco-come-sara-2a58add9-d515-4cfa-89f5-7c13c4694xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6603db297bccd079",
+   "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
+   "punteggio": 1.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T09:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
+     "url": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "350e029275ebd7e8",
    "titolo": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-   "punteggio": 2.1,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,7 +317,7 @@
   {
    "id": "fc951a1491a8754d",
    "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-   "punteggio": 1.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -146,7 +336,7 @@
   {
    "id": "ab91478d0f7a3b0d",
    "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
-   "punteggio": 1.3,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -163,9 +353,28 @@
    ]
   },
   {
+   "id": "8c2f2d6690daccea",
+   "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
+   "punteggio": 1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4e504e82499c7dba",
    "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
-   "punteggio": 1.3,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -184,7 +393,7 @@
   {
    "id": "ef89111e990acf3f",
    "titolo": "Union Budget 2027: Should standard deduction rise automatically with inflation? How a CPI linked model could work",
-   "punteggio": 1.1,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -201,35 +410,9 @@
    ]
   },
   {
-   "id": "9fc5a81c8aee72bf",
-   "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-   "punteggio": 1.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-     "url": "https://www.aol.com/articles/alphabet-stock-down-27-record-054402000.html",
-     "fonte": "aol.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-     "url": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "8099ce97420603a1",
    "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-   "punteggio": 0.5,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -248,7 +431,7 @@
   {
    "id": "2ed9911243df3867",
    "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -265,9 +448,47 @@
    ]
   },
   {
+   "id": "2bab45c5745a6b35",
+   "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7e02152f56eedb82",
+   "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T10:00:00+00:00",
+   "link": [
+    {
+     "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": 0.0,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -286,7 +507,7 @@
   {
    "id": "9e478b71afb8079f",
    "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
-   "punteggio": -0.7,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -305,7 +526,7 @@
   {
    "id": "7d16a071bd44739c",
    "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
-   "punteggio": -0.7,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -324,7 +545,7 @@
   {
    "id": "40e4f3a47e77898f",
    "titolo": "Borsa: Unimpresa, valore quotate italiane supera 1.000 mld, +254 mld in un anno",
-   "punteggio": -0.7,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -343,7 +564,7 @@
   {
    "id": "19b1b9934ef846e3",
    "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
-   "punteggio": -0.8,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -360,19 +581,19 @@
    ]
   },
   {
-   "id": "1884d3b55e26f1c2",
-   "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-   "punteggio": -1.0,
+   "id": "9fc5a81c8aee72bf",
+   "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-26T08:00:00+00:00",
+   "ultima_ora": "2026-12-26T08:15:00+00:00",
    "link": [
     {
-     "titolo": "Gold and Silver Prices Today, December 26, 2026: Check City-Wise Rates",
-     "url": "https://www.sakshipost.com/news/business/gold-and-silver-prices-today-december-26-2026-check-city-wise-rates-484389",
-     "fonte": "sakshipost.com",
+     "titolo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+     "url": "https://www.aol.com/articles/alphabet-stock-down-27-record-054402000.html",
+     "fonte": "aol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -381,7 +602,7 @@
   {
    "id": "e49a14bfa116839d",
    "titolo": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
-   "punteggio": -1.6,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,7 +621,7 @@
   {
    "id": "b62c3ad100d4e063",
    "titolo": "Columbia Threadneedle Inv.: nel 2027 opportunita' nell'azionario per una crescita piu' diffusa - PAROLA AL MERCATO",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -426,7 +647,7 @@
   {
    "id": "163c7e23c092c259",
    "titolo": "Ofi Invest AM: outlook azionario e obbligazionario 2027 - PAROLA AL MERCATO",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -452,7 +673,7 @@
   {
    "id": "08d29d66203d2ba6",
    "titolo": "Federated Hermes: nel private equity conta piu' l'execution che il contesto di mercato - PAROLA AL MERCATO",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -471,7 +692,7 @@
   {
    "id": "35c2d7cbacd7fa5a",
    "titolo": "Wellington: attacchi informatici con l'IA, cosa conta per gli investitori? - PAROLA AL MERCATO",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -490,7 +711,7 @@
   {
    "id": "39585ddb13c9ef23",
    "titolo": "Finanza: morto a 93 anni Romain Zaleski, tra protagonisti capitalismo italiano -2-",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -509,7 +730,7 @@
   {
    "id": "44c0cff56618c142",
    "titolo": "Capital Group: la crescita globale e' destinata ad accelerare nel 2027 - PAROLA AL MERCATO",
-   "punteggio": -1.7,
+   "punteggio": -1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -526,28 +747,9 @@
    ]
   },
   {
-   "id": "037ae030cd47f0fc",
-   "titolo": "A40 drink-driving crash killed my little brother",
-   "punteggio": -2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T08:00:00+00:00",
-   "link": [
-    {
-     "titolo": "A40 drink-driving crash killed my little brother",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "323c0dba6e087ba9",
    "titolo": "Buffett's children remain in control at Berkshire... for now",
-   "punteggio": -3.6,
+   "punteggio": -3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -566,7 +768,7 @@
   {
    "id": "084c37ad819f9eca",
    "titolo": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
-   "punteggio": -4.0,
+   "punteggio": -4.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
