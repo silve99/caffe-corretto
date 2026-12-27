@@ -121,7 +121,7 @@ A fine dicembre 2026 la legge di bilancio deve ancora avere il voto finale del S
 No. La legge dice che non costituisce reddito ai fini fiscali. Quindi non ci paghi l'[IRPEF](/glossario/irpef/) e l'importo della tabella è quello che ricevi, salvo eventuali recuperi di somme non dovute.
 
 **Chi prende la reversibilità ha diritto alla quattordicesima?**
-Sì, se ha almeno 64 anni e rispetta i limiti di reddito. Chi ha solo la reversibilità si vede contare gli anni di contributi in misura ridotta. Chi ha anche una pensione propria usa soltanto gli anni di quella.
+Sì, se ha almeno 64 anni e rispetta i limiti di reddito. Chi ha solo la reversibilità si vede contare gli anni di contributi in misura ridotta. Chi ha anche una pensione propria usa soltanto gli anni di quella. Quote e limiti sono nella guida alla [pensione di reversibilità](/guide/pensione-di-reversibilita-a-chi-spetta/).
 
 **Chi ha due pensioni riceve due quattordicesime?**
 No, la somma è una sola. I contributi delle pensioni dirette si sommano, e questo può far salire di riga nella tabella. Però si sommano anche i redditi, e questo può far scendere di fascia.
