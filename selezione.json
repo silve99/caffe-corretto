@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-27T16:54:36.003360+00:00",
+ "aggiornato": "2026-12-27T21:22:40.729814+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 42,
+ "notizie_considerate": 37,
  "gruppi": [
   {
    "id": "afd3fe25b9dd77ac",
    "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 7.6,
+   "punteggio": 6.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +25,7 @@
   {
    "id": "464df2f5cd98d9e9",
    "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "punteggio": 4.9,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +42,28 @@
    ]
   },
   {
+   "id": "98f7b0030f0bd367",
+   "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T20:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
+     "url": "https://www.ambito.com/finanzas/morgan-stanley-anticipa-otro-ano-alcista-wall-street-cuanto-podria-subir-el-sp-500-2027-n6360002",
+     "fonte": "ambito.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "c6f95bff88a346d1",
    "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +82,7 @@
   {
    "id": "40a5064e4b751d2b",
    "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +101,7 @@
   {
    "id": "01aa43b7599cd8ea",
    "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,7 +120,7 @@
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 3.3,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -120,7 +139,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 3.3,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -137,9 +156,28 @@
    ]
   },
   {
+   "id": "225ea698dbe03156",
+   "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-27T21:15:00+00:00",
+   "link": [
+    {
+     "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
+     "url": "https://www.ilgiornale.it/news/cronaca-nera/lex-presidente-di-mps-alessandro-falciai-si-e-tolto-la-vita/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "69738bd9cf53a208",
    "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -158,7 +196,7 @@
   {
    "id": "41195ebedbeef973",
    "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -177,7 +215,7 @@
   {
    "id": "38809f63d93c5996",
    "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -196,7 +234,7 @@
   {
    "id": "d8c1fc0d2ada919f",
    "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": 2.0,
+   "punteggio": 1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -224,7 +262,7 @@
   {
    "id": "4c7206d39f0724b5",
    "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-   "punteggio": 2.0,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -243,7 +281,7 @@
   {
    "id": "3aa0b13876126b91",
    "titolo": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-   "punteggio": 1.7,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -260,26 +298,19 @@
    ]
   },
   {
-   "id": "a01c553da8dd7230",
-   "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
-   "punteggio": 1.7,
-   "verificata": true,
+   "id": "f64776b4d164e7e3",
+   "titolo": "The $10B question: Where is crypto safe after 2026?",
+   "punteggio": 0.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 2,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-26T19:30:00+00:00",
+   "ultima_ora": "2026-12-27T21:30:00+00:00",
    "link": [
     {
-     "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ansaldo-energia-verso-acquisizione-della-franco-tosi-meccanica-di-legnano-2-nRC_26122026_1622_310134014.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Ansaldo Energia verso l'acquisizione della Franco Tosi Meccanica di Legnano: cosa significa il matrimonio delle turbine industriali",
-     "url": "https://www.corriere.it/economia/aziende/26_dicembre_26/ansaldo-energia-verso-l-acquisizione-della-franco-tosi-meccanica-di-legnano-cosa-significa-il-matrimonio-delle-turbine-industriali-7a16b05a-901a-4009-a80f-c8bc1a961xlk.shtml",
-     "fonte": "Corriere della Sera",
+     "titolo": "The $10B question: Where is crypto safe after 2026?",
+     "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+     "fonte": "Cointelegraph",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -288,7 +319,7 @@
   {
    "id": "e902211df9d81755",
    "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -307,7 +338,7 @@
   {
    "id": "74dd6c1e171df199",
    "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -326,7 +357,7 @@
   {
    "id": "7c823916effbf35f",
    "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -345,7 +376,7 @@
   {
    "id": "6603db297bccd079",
    "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -364,7 +395,7 @@
   {
    "id": "350e029275ebd7e8",
    "titolo": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,19 +412,19 @@
    ]
   },
   {
-   "id": "fc951a1491a8754d",
-   "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-   "punteggio": -0.2,
+   "id": "a01c553da8dd7230",
+   "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-26T15:00:00+00:00",
+   "ultima_ora": "2026-12-26T19:30:00+00:00",
    "link": [
     {
-     "titolo": "Euro smeruje k najhoršiemu výsledku za 10 rokov, dolár je pravým opakom. Spraví ECB nečakaný krok? - Ekonomika - Správy",
-     "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2104989-euro-smeruje-k-najhorsiemu-vysledku-za-10-rokov-dolar-je-pravym-opakom-spravi-ecb-necakany-krok",
-     "fonte": "pravda.sk",
+     "titolo": "Ansaldo Energia: verso acquisizione della Franco Tosi Meccanica di Legnano -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/ansaldo-energia-verso-acquisizione-della-franco-tosi-meccanica-di-legnano-2-nRC_26122026_1622_310134014.html",
+     "fonte": "Borsa Italiana",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -402,7 +433,7 @@
   {
    "id": "ab91478d0f7a3b0d",
    "titolo": "Investor Woche: US-Kerninflation hoch, Imperial Brands vor Übernahme, Amazon erlaubt KI-Shopping-Agenten, Familie Arnault bietet für Dior-Aktien, DAZN prüft Optionen, Tesla greift nach Emag, Sekur Private Data verdoppelt Preise",
-   "punteggio": -0.3,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -419,28 +450,9 @@
    ]
   },
   {
-   "id": "4e504e82499c7dba",
-   "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
-   "punteggio": -0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T19:15:00+00:00",
-   "link": [
-    {
-     "titolo": "From Gold Rates To Health: Five AI Platforms Reveal Frequently Asked Questions In 2026",
-     "url": "https://www.freepressjournal.in/lifestyle/from-gold-rates-to-health-five-ai-platforms-reveal-frequently-asked-questions-in-2026",
-     "fonte": "freepressjournal.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "8c2f2d6690daccea",
    "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": -0.4,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,47 +469,9 @@
    ]
   },
   {
-   "id": "8099ce97420603a1",
-   "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-   "punteggio": -1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "SoFi Technologies (NASDAQ: SOFI) Carries A Valuation Premium As Earnings Growth Projections Accelerate Sharply",
-     "url": "https://www.foreignpolicyjournal.com/2026/12/26/sofi-technologies-nasdaq-sofi-carries-a-valuation-premium-as-earnings-growth-projections-accelerate-sharply/",
-     "fonte": "foreignpolicyjournal.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2ed9911243df3867",
-   "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-     "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "2bab45c5745a6b35",
    "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -1.4,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -516,7 +490,7 @@
   {
    "id": "7e02152f56eedb82",
    "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -1.4,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -535,7 +509,7 @@
   {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -1.6,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -554,7 +528,7 @@
   {
    "id": "9e478b71afb8079f",
    "titolo": "Schroders: azionario emergente, verso un maggiore equilibrio nel 2027? - PAROLA AL MERCATO",
-   "punteggio": -2.3,
+   "punteggio": -3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -573,7 +547,7 @@
   {
    "id": "7d16a071bd44739c",
    "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
-   "punteggio": -2.3,
+   "punteggio": -3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -584,25 +558,6 @@
      "titolo": "J.P. Morgan Asset Management: falchi e colombe in un quadro frammentato - PAROLA AL MERCATO -2-",
      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/jp-morgan-asset-management-falchi-e-colombe-in-un-quadro-frammentato-parola-al-mercato-2-nRC_26122026_1500_273476864.html",
      "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "19b1b9934ef846e3",
-   "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
-   "punteggio": -2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-26T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Presidenziali in Serbia, favorito il professore gentile per chiudere l'era Vučić",
-     "url": "https://www.corriere.it/esteri/26_dicembre_26/presidenziali-in-serbia-favorito-il-professore-gentile-per-chiudere-l-era-vucic-4594acbd-33c1-4045-af40-6ad027dc5xlk.shtml",
-     "fonte": "Corriere della Sera",
      "solo_verifica": false,
      "via": "GDELT"
     }
