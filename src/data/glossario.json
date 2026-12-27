@@ -1033,12 +1033,14 @@
     {
       "id": "carati",
       "termine": "Carati (oro)",
-      "spiegazione": "Misura della purezza dell'oro in 24 parti: 24 carati è oro quasi puro, 18 carati contiene il 75% di oro, cioè 750 millesimi."
+      "spiegazione": "Misura della purezza dell'oro in 24 parti: 24 carati è oro quasi puro, 18 carati contiene il 75% di oro, cioè 750 millesimi.",
+      "approfondimento": "I carati dell'oro dicono quanta parte di un gioiello è davvero oro. Immagina una torta divisa in 24 fette: 24 carati vuol dire che sono tutte d'oro, 18 carati che lo sono 18 fette su 24. Le altre sono metalli come rame e argento, aggiunti per renderlo più resistente.\n\nIn Italia sul gioiello trovi di solito i millesimi. 18 carati corrispondono a 750, 14 carati a 585, 9 carati a 375. Un esempio di pura matematica: una catenina da 10 grammi con il marchio 750 contiene 7,5 grammi di oro puro. È su questi, non sui 10 grammi, che si ragiona quando la si porta a valutare.\n\n**Da sapere.** I carati dell'oro misurano la purezza, quelli dei diamanti il peso: stessa parola, due cose diverse. Il prezzo dell'oro che si legge nelle notizie è per [oncia](/glossario/oncia/) e per oro puro, quindi non si può applicare così com'è al peso di un anello. Chi ritira oro usato, poi, paga meno della quotazione perché trattiene il suo margine."
     },
     {
       "id": "coefficiente-di-trasformazione",
       "termine": "Coefficiente di trasformazione",
-      "spiegazione": "Percentuale che trasforma i contributi accumulati in pensione annua: cresce con l'età di uscita e si aggiorna ogni due anni con la speranza di vita."
+      "spiegazione": "Percentuale che trasforma i contributi accumulati in pensione annua: cresce con l'età di uscita e si aggiorna ogni due anni con la speranza di vita.",
+      "approfondimento": "Il coefficiente di trasformazione è il numero che converte un salvadanaio in uno stipendio. Da una parte c'è il [montante contributivo](/glossario/montante-contributivo/), cioè tutti i contributi accumulati e rivalutati. Dall'altra la pensione annua. In mezzo c'è lui.\n\nPiù tardi si va in pensione, più il coefficiente è alto, perché l'assegno verrà pagato in media per meno anni. Un esempio di pura matematica, con un coefficiente ipotetico del 5%: un montante di 300.000 euro diventa una pensione di 15.000 euro lordi l'anno, circa 1.154 euro per 13 mensilità. Con il 5,5% diventerebbero 16.500 euro.\n\n**Perché ti riguarda.** I coefficienti si aggiornano ogni due anni con la speranza di vita: se si vive più a lungo, tendono a scendere. A parità di contributi, chi esce dopo può quindi ricevere un po' meno di chi è uscito prima alla stessa età. Riguardano solo la parte di pensione calcolata con il metodo contributivo, che per i più giovani è tutta. È anche uno dei motivi per cui si parla tanto di [fondo pensione](/glossario/fondo-pensione/)."
     },
     {
       "id": "montante-contributivo",
@@ -1133,17 +1135,20 @@
     {
       "id": "phishing",
       "termine": "Phishing",
-      "spiegazione": "Truffa con email, SMS o siti falsi che imitano banche o piattaforme note per rubare password, codici o dati della carta."
+      "spiegazione": "Truffa con email, SMS o siti falsi che imitano banche o piattaforme note per rubare password, codici o dati della carta.",
+      "approfondimento": "Il phishing è una pesca con l'esca. Il truffatore manda migliaia di messaggi che sembrano della banca, delle Poste o dell'INPS, e aspetta che qualcuno abbocchi. L'esca è quasi sempre la fretta: \"il tuo conto sarà bloccato\", \"c'è un rimborso in attesa\".\n\nIl link porta a un sito copiato bene. Scrivi utente e password, e finiscono in mano a chi ha costruito la pagina. Poi spesso arriva una telefonata: un finto operatore chiede il codice ricevuto via SMS. Con quel codice può autorizzare, per esempio, un bonifico di 2.000 euro dal tuo conto. La stessa tecnica si usa per rubare la [frase di recupero](/glossario/frase-di-recupero/) di un [wallet](/glossario/wallet/).\n\n**Da sapere.** Una banca non chiede mai password o codici per telefono, email o SMS. La difesa più semplice è non toccare il link: apri tu l'app, o chiama il numero scritto sulla carta. L'[autenticazione a due fattori](/glossario/autenticazione-a-due-fattori/) aiuta, ma non protegge se il codice lo detti tu. Se è già successo, blocca subito carta e conto, poi fai denuncia: i tempi contano anche per chiedere il rimborso."
     },
     {
       "id": "autenticazione-a-due-fattori",
       "termine": "Autenticazione a due fattori",
-      "spiegazione": "Accesso che chiede, oltre alla password, un secondo codice, per esempio da un'app o via SMS: rende più difficile rubare un account."
+      "spiegazione": "Accesso che chiede, oltre alla password, un secondo codice, per esempio da un'app o via SMS: rende più difficile rubare un account.",
+      "approfondimento": "L'autenticazione a due fattori è una porta con due serrature diverse. La prima è la password, una cosa che sai. La seconda è una cosa che hai, come il telefono, oppure che sei, come l'impronta. Chi ruba solo una chiave resta fuori.\n\nIn pratica scrivi la password e poi confermi nell'app, oppure inserisci un codice che dura pochi secondi. Le banche europee la chiedono per legge per entrare nel conto online e per gran parte dei pagamenti elettronici. Se paghi 80 euro su un sito, la notifica ti mostra importo e negozio: leggerli prima di confermare è parte della protezione.\n\n**Da sapere.** I due fattori non sono tutti uguali. Un codice generato da un'app è in genere più sicuro di uno via SMS, perché un numero di telefono può essere rubato. E nessun sistema regge se il codice lo consegni tu: è l'obiettivo del [phishing](/glossario/phishing/). Vale la pena attivarla anche sulla casella email, perché da lì si recuperano le altre password, e su ogni [exchange](/glossario/exchange/) di [criptovalute](/glossario/criptovaluta/)."
     },
     {
       "id": "quadro-rw",
       "termine": "Quadro RW",
-      "spiegazione": "Sezione della dichiarazione dei redditi in cui chi vive in Italia indica conti, investimenti e immobili all'estero e calcola IVAFE e IVIE."
+      "spiegazione": "Sezione della dichiarazione dei redditi in cui chi vive in Italia indica conti, investimenti e immobili all'estero e calcola IVAFE e IVIE.",
+      "approfondimento": "Il quadro RW è la pagina della dichiarazione dei redditi dove si dice al fisco: \"ho anche questo, all'estero\". Ci vanno conti, titoli, immobili e [criptovalute](/glossario/criptovaluta/) detenuti fuori dal circuito degli intermediari italiani. Non serve aver guadagnato: conta possederli.\n\nFa due lavori insieme. Il primo è il [monitoraggio fiscale](/glossario/monitoraggio-fiscale/), cioè la semplice segnalazione. Il secondo è il calcolo delle imposte sul patrimonio estero: l'[IVAFE](/glossario/ivafe/) per le attività finanziarie e l'[IVIE](/glossario/ivie/) per gli immobili. Un esempio di pura matematica: su 10.000 euro di titoli presso un broker estero, con l'aliquota ordinaria dello 0,2%, l'IVAFE di un anno intero è di 20 euro.\n\n**Da sapere.** Se usi un intermediario italiano che fa da [sostituto d'imposta](/glossario/sostituto-d-imposta/), di solito non devi compilarlo. Se invece hai un conto presso un [broker](/glossario/broker/) estero in regime dichiarativo, sì. Dimenticarlo costa: le sanzioni si calcolano sul valore non dichiarato, non sul guadagno, e oggi i Paesi si scambiano i dati dei conti in automatico."
     },
     {
       "id": "monitoraggio-fiscale",
@@ -1153,7 +1158,8 @@
     {
       "id": "residenza-fiscale",
       "termine": "Residenza fiscale",
-      "spiegazione": "Il Paese in cui una persona paga le tasse su tutti i suoi redditi. In Italia conta soprattutto dove si vive e si hanno gli interessi per la maggior parte dell'anno."
+      "spiegazione": "Il Paese in cui una persona paga le tasse su tutti i suoi redditi. In Italia conta soprattutto dove si vive e si hanno gli interessi per la maggior parte dell'anno.",
+      "approfondimento": "La residenza fiscale risponde a una domanda: a quale Stato devi raccontare tutti i tuoi redditi? Non dipende dal passaporto. Un italiano può essere residente fiscale in Germania, e un cittadino francese può esserlo in Italia.\n\nIn Italia basta una di queste condizioni per la maggior parte dell'anno: avere qui la residenza secondo il codice civile, il domicilio (dove si svolgono i rapporti personali e familiari) oppure la presenza fisica. Anche l'iscrizione all'anagrafe fa presumere la residenza, salvo prova contraria. Chi è residente paga le tasse italiane sui redditi prodotti ovunque. Se incassa 1.000 euro di [dividendi](/glossario/dividendo/) da un conto estero, deve dichiararli qui.\n\n**Perché ti riguarda.** Chi si trasferisce all'estero e dimentica di iscriversi all'AIRE rischia che il fisco italiano continui a considerarlo residente. Chi resta in Italia ma investe fuori deve compilare il [quadro RW](/glossario/quadro-rw/). Quando due Paesi tassano lo stesso reddito entrano in gioco le convenzioni e il [credito d'imposta](/glossario/credito-d-imposta/). Nei casi incerti serve un professionista."
     },
     {
       "id": "ivie",
@@ -1169,7 +1175,8 @@
     {
       "id": "credito-d-imposta",
       "termine": "Credito d'imposta",
-      "spiegazione": "Somma che si può sottrarre dalle tasse da pagare in Italia, per esempio perché un'imposta sullo stesso bene è già stata pagata all'estero."
+      "spiegazione": "Somma che si può sottrarre dalle tasse da pagare in Italia, per esempio perché un'imposta sullo stesso bene è già stata pagata all'estero.",
+      "approfondimento": "Il credito d'imposta è un buono da spendere solo alla cassa del fisco. Non riduce il reddito su cui si calcolano le tasse, come fa una [deduzione](/glossario/deduzione/): riduce direttamente le tasse da pagare. Cento euro di credito valgono cento euro di imposte in meno.\n\nUn caso classico riguarda i redditi prodotti all'estero. Se un altro Paese ha già trattenuto una tassa, l'Italia può riconoscere un credito, entro certi limiti, per evitare di farti pagare due volte. Un esempio ipotetico: devi 500 euro di [IRPEF](/glossario/irpef/) su un reddito estero e ne hai già versati 200 nell'altro Stato. Con un credito pieno ne restano 300.\n\n**Da sapere.** Non spetta sempre. Sui [dividendi](/glossario/dividendo/) esteri incassati da un risparmiatore, per esempio, il diritto al credito è discusso da anni tra fisco e tribunali: prima di contarci serve il parere di un esperto. Anche la [residenza fiscale](/glossario/residenza-fiscale/) e le convenzioni tra Paesi contano molto. Esistono anche crediti d'imposta creati da leggi speciali, ognuno con regole e scadenze proprie."
     },
     {
       "id": "scambio-automatico-informazioni",
@@ -1248,7 +1255,8 @@
     {
       "id": "derivato",
       "termine": "Derivato",
-      "spiegazione": "Strumento finanziario il cui valore dipende da quello di un altro bene, detto sottostante: un'azione, un indice, una valuta, una materia prima."
+      "spiegazione": "Strumento finanziario il cui valore dipende da quello di un altro bene, detto sottostante: un'azione, un indice, una valuta, una materia prima.",
+      "approfondimento": "Un derivato è un contratto che vive di luce riflessa. Il suo valore dipende da quello di qualcos'altro, il [sottostante](/glossario/sottostante/): un'[azione](/glossario/azione/), un indice, il petrolio, un tasso d'interesse. I più noti sono i [future](/glossario/future/) e le [opzioni](/glossario/opzione/).\n\nNascono per proteggersi. Un agricoltore che teme un calo del grano può fissare oggi il prezzo a cui consegnerà il raccolto. Gli stessi contratti servono però anche a scommettere, spesso con la [leva finanziaria](/glossario/leva-finanziaria/). Un esempio ipotetico: con 1.000 euro e una leva di 10 ti esponi per 10.000 euro. Se il sottostante scende del 5%, perdi 500 euro, cioè metà di quanto avevi messo.\n\n**Perché ti riguarda.** Li puoi incontrare senza cercarli: dentro un [certificato](/glossario/certificato/), in un [ETF](/glossario/etf/) a replica sintetica, in un mutuo con un tetto al tasso. Non sono buoni o cattivi in sé, ma sono complessi. Con alcuni la perdita può arrivare in poche ore a tutto il capitale. Prima di usarli, il [KID](/glossario/kid/) spiega gli scenari e il livello di rischio."
     },
     {
       "id": "sottostante",
@@ -1593,6 +1601,30 @@
       "termine": "Pensione di reversibilità",
       "spiegazione": "Quota della pensione di una persona morta che l'INPS continua a pagare al coniuge e, in certi casi, a figli o altri familiari.",
       "approfondimento": "La pensione di reversibilità è la parte di pensione che continua ad arrivare alla famiglia quando il pensionato muore. Se la persona lavorava ancora e aveva abbastanza contributi, si parla di pensione indiretta. Insieme si chiamano pensioni ai superstiti.\n\nNon passa tutta intera. Al coniuge solo spetta il 60% della pensione, e la quota sale se ci sono anche figli che ne hanno diritto. Un esempio di pura matematica: su una pensione di 1.500 euro lordi, il 60% fa 900 euro. L'importo può essere ridotto se chi la riceve ha altri redditi sopra certe soglie, che si calcolano sul [trattamento minimo](/glossario/trattamento-minimo/).\n\n**Da sapere.** Non parte da sola: bisogna fare domanda all'INPS. È tassata con l'[IRPEF](/glossario/irpef/) come le altre pensioni e cresce ogni anno con la [perequazione](/glossario/perequazione/). E non è un'eredità: spetta per legge ai familiari, anche a prescindere dalla [dichiarazione di successione](/glossario/dichiarazione-di-successione/)."
+    },
+    {
+      "id": "pensione-indiretta",
+      "termine": "Pensione indiretta",
+      "spiegazione": "Pensione pagata ai familiari di un lavoratore morto prima di andare in pensione, se aveva versato abbastanza contributi.",
+      "approfondimento": "La pensione indiretta è la sorella della [pensione di reversibilità](/glossario/pensione-di-reversibilita/). La differenza sta tutta in un momento: se chi muore era già pensionato si parla di reversibilità, se non lo era ancora si parla di indiretta. Per la famiglia cambia il nome, non la sostanza.\n\nServono però abbastanza contributi: almeno 15 anni in tutto, oppure almeno 5 anni, di cui 3 versati nei cinque anni prima della morte. L'INPS calcola la pensione maturata fino a quel giorno e ne paga una quota. Un esempio di pura matematica: se la pensione maturata è di 1.000 euro lordi, al coniuge solo spetta il 60%, cioè 600 euro al mese.\n\n**Da sapere.** Non arriva in automatico: bisogna fare domanda, da soli online o con un [patronato](/glossario/patronato/). Come per la reversibilità, l'importo può ridursi se chi la riceve ha altri redditi oltre certe soglie, legate al [trattamento minimo](/glossario/trattamento-minimo/). Se i contributi non bastano, la famiglia può avere diritto a un'indennità pagata una volta sola: vale la pena chiedere."
+    },
+    {
+      "id": "assegno-divorzile",
+      "termine": "Assegno divorzile",
+      "spiegazione": "Somma che il giudice, con il divorzio, può mettere a carico di un ex coniuge a favore dell'altro che non ha mezzi adeguati.",
+      "approfondimento": "L'assegno divorzile è la somma che un ex coniuge versa all'altro dopo il divorzio, quando il giudice riconosce che chi la riceve non ha mezzi adeguati e non può procurarseli. Non va confuso con l'assegno di mantenimento, che riguarda la separazione, né con quello per i figli.\n\nDi solito è mensile. Le parti possono anche accordarsi per un pagamento unico, che chiude i conti una volta per tutte. Un esempio ipotetico: 400 euro al mese sono 4.800 euro l'anno. L'assegno mensile è un reddito per chi lo riceve e ci si paga l'[IRPEF](/glossario/irpef/); chi lo versa può portarlo in [deduzione](/glossario/deduzione/).\n\n**Perché ti riguarda.** Conta anche per la pensione. L'ex coniuge divorziato può avere la [pensione di reversibilità](/glossario/pensione-di-reversibilita/) solo se riceve l'assegno divorzile e non si è risposato. Chi ha accettato una somma unica al posto dell'assegno mensile resta escluso: lo hanno deciso le Sezioni Unite della Cassazione nel 2018. È un punto da chiarire con un avvocato prima di firmare, perché dopo è difficile tornare indietro."
+    },
+    {
+      "id": "doppia-annualita",
+      "termine": "Doppia annualità",
+      "spiegazione": "Somma pari a due anni di pensione di reversibilità, pagata una volta sola al coniuge che si risposa e perde l'assegno mensile.",
+      "approfondimento": "La doppia annualità è una specie di liquidazione finale. Chi riceve la [pensione di reversibilità](/glossario/pensione-di-reversibilita/) come vedovo o vedova e si risposa perde l'assegno mensile. In cambio la legge, dal 1945, gli riconosce in un colpo solo due anni di quella pensione.\n\nIl conto è semplice: si prende la propria quota mensile e si moltiplica per 26, cioè due volte 13 mensilità, perché la [tredicesima](/glossario/tredicesima/) è compresa. Un esempio di pura matematica: con una quota di 700 euro lordi al mese, la doppia annualità è di 18.200 euro lordi.\n\n**Da sapere.** Riguarda solo il coniuge, non i figli: se hanno ancora diritto alla pensione, la loro quota viene ricalcolata e continua. Le nuove nozze vanno comunicate all'INPS subito. Se l'assegno mensile continua ad arrivare per errore, le rate non dovute vengono richieste indietro."
+    },
+    {
+      "id": "patronato",
+      "termine": "Patronato",
+      "spiegazione": "Ente riconosciuto dallo Stato che aiuta i cittadini con le domande di pensione, invalidità e altre prestazioni dell'INPS.",
+      "approfondimento": "Il patronato è lo sportello che parla con l'INPS al posto tuo. È un ente riconosciuto dallo Stato, di solito promosso da un sindacato o da un'associazione di lavoratori. Serve a chi non ha dimestichezza con i siti pubblici, o ha una pratica complicata.\n\nFunziona così: firmi un mandato, porti i documenti e l'operatore controlla i requisiti e invia la domanda online. Può farlo per la pensione, per la [reversibilità](/glossario/pensione-di-reversibilita/), per una [ricostituzione](/glossario/ricostituzione-pensione/) o per l'[assegno sociale](/glossario/assegno-sociale/). Le pratiche di base sono gratuite, perché le finanzia un fondo pubblico; per alcune può essere chiesto un piccolo contributo, che va dichiarato prima.\n\n**Da sapere.** Il patronato non è il CAF. Il primo si occupa di pensioni e prestazioni, il secondo di tasse: 730, [ISEE](/glossario/isee/), IMU. Spesso stanno nello stesso ufficio, e la confusione nasce lì. Prima di uscire chiedi sempre la ricevuta con il numero della domanda: serve a dimostrare la data in cui l'hai presentata."
     },
     {
       "id": "assegno-sociale",
