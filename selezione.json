@@ -1,12 +1,38 @@
 {
- "aggiornato": "2026-12-28T01:36:18.212658+00:00",
+ "aggiornato": "2026-12-28T04:18:06.395783+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 35,
+ "notizie_considerate": 38,
  "gruppi": [
+  {
+   "id": "089aab1f103a9517",
+   "titolo": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
+   "punteggio": 6.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T04:00:00+00:00",
+   "link": [
+    {
+     "titolo": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
+     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Trump calls Federal Reserve the US' 'biggest and most dangerous enemy'",
+     "url": "https://aa.com.tr/en/americas/trump-calls-federal-reserve-the-us-biggest-and-most-dangerous-enemy-/4172828",
+     "fonte": "aa.com.tr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "8ee12c482656e42f",
    "titolo": "Trump Presses for Lower US Rates as Fed Plans January Meeting",
-   "punteggio": 6.0,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -25,7 +51,7 @@
   {
    "id": "afd3fe25b9dd77ac",
    "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 5.9,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -42,9 +68,28 @@
    ]
   },
   {
+   "id": "9da975a7f4b548be",
+   "titolo": "Trump and Federal Reserve set for confrontation in 2027",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T03:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump and Federal Reserve set for confrontation in 2027",
+     "url": "https://www.aol.com/articles/trump-federal-set-confrontation-2027-110000000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a746cb99dc432abc",
    "titolo": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-   "punteggio": 4.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +108,7 @@
   {
    "id": "225ea698dbe03156",
    "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
-   "punteggio": 3.5,
+   "punteggio": 3.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -91,7 +136,7 @@
   {
    "id": "464df2f5cd98d9e9",
    "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -110,7 +155,7 @@
   {
    "id": "98f7b0030f0bd367",
    "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "punteggio": 3.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -129,7 +174,7 @@
   {
    "id": "c6f95bff88a346d1",
    "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-   "punteggio": 2.1,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -148,7 +193,7 @@
   {
    "id": "40a5064e4b751d2b",
    "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 1.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -167,7 +212,7 @@
   {
    "id": "01aa43b7599cd8ea",
    "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 1.8,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -186,7 +231,7 @@
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 1.6,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -205,7 +250,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 1.5,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -224,7 +269,7 @@
   {
    "id": "69738bd9cf53a208",
    "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": 0.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -243,7 +288,7 @@
   {
    "id": "41195ebedbeef973",
    "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": 0.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -262,7 +307,7 @@
   {
    "id": "38809f63d93c5996",
    "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": 0.8,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,28 +324,9 @@
    ]
   },
   {
-   "id": "4c7206d39f0724b5",
-   "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-   "punteggio": 0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
-     "fonte": "elmundo.es",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d8c1fc0d2ada919f",
    "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": 0.2,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -328,7 +354,7 @@
   {
    "id": "f64776b4d164e7e3",
    "titolo": "The $10B question: Where is crypto safe after 2026?",
-   "punteggio": -0.8,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -347,7 +373,7 @@
   {
    "id": "e902211df9d81755",
    "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": -1.2,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -366,7 +392,7 @@
   {
    "id": "74dd6c1e171df199",
    "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": -1.2,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -385,7 +411,7 @@
   {
    "id": "7c823916effbf35f",
    "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": -1.2,
+   "punteggio": -1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -404,7 +430,7 @@
   {
    "id": "6603db297bccd079",
    "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": -1.3,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -423,7 +449,7 @@
   {
    "id": "8c2f2d6690daccea",
    "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": -2.1,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -442,7 +468,7 @@
   {
    "id": "2bab45c5745a6b35",
    "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -3.1,
+   "punteggio": -3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -461,7 +487,7 @@
   {
    "id": "7e02152f56eedb82",
    "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -3.1,
+   "punteggio": -3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -480,7 +506,7 @@
   {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -3.3,
+   "punteggio": -3.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
