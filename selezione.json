@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-28T09:56:44.146909+00:00",
+ "aggiornato": "2026-12-28T19:57:20.826143+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 114,
+ "notizie_considerate": 150,
  "gruppi": [
   {
    "id": "1995c292a2b88598",
    "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-   "punteggio": 15.0,
+   "punteggio": 13.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 17,
@@ -100,9 +100,66 @@
    ]
   },
   {
+   "id": "8f5a024d74798f17",
+   "titolo": "Spread Btp-Bund fermo a 105,8 punti: cosa dice sui mercati",
+   "punteggio": 7.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Spread Btp-Bund fermo a 105,8 punti: cosa dice sui mercati",
+     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-1058-punti-cosa-dice-sui-mercati",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "05257b51eaa26a0a",
+   "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
+     "url": "https://wtop.com/business-money/2026/12/wtop-explains-fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
+     "fonte": "wtop.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "30b41337ed1d6d0f",
+   "titolo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares' Will Rhind",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares' Will Rhind",
+     "url": "http://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "38a269b60860a2e1",
    "titolo": "Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-   "punteggio": 8.0,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -121,7 +178,7 @@
   {
    "id": "9006ae7d2bfce2ff",
    "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
-   "punteggio": 7.9,
+   "punteggio": 5.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -152,9 +209,125 @@
    ]
   },
   {
+   "id": "3431a56e190d611c",
+   "titolo": "Truckstop, FTR: Dry van spot rates jump to a record as expected",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Truckstop, FTR: Dry van spot rates jump to a record as expected",
+     "url": "https://www.thetrucker.com/trucking-news/business/truckstop-ftr-dry-van-spot-rates-jump-to-a-record-as-expected",
+     "fonte": "thetrucker.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "723fabcdcc88ae36",
+   "titolo": "Mef: l'inflazione resta il rischio chiave. Perché il caro energia pesa sui consumi",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Mef: l'inflazione resta il rischio chiave. Perché il caro energia pesa sui consumi",
+     "url": "https://www.soldionline.it/notizie/macroeconomia/mef-linflazione-resta-il-rischio-chiave-perche-il-caro-energia-pesa-sui-consumi",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fd746d090bd9259b",
+   "titolo": "NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLINE - Investors Who Purchased More Than $1 Million in Shares Should Contact the Shareholders Foundation",
+   "punteggio": 4.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLINE - Investors Who Purchased More Than $1 Million in Shares Should Contact the Shareholders Foundation",
+     "url": "https://www.prnewswire.com/news-releases/nvidia-nasdaq-nvda-investor-alert-january-8-2027-deadline--investors-who-purchased-more-than-1-million-in-shares-should-contact-the-shareholders-foundation-302974175.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9732fa161684bb65",
+   "titolo": "Super Micro Computer's (NASDAQ: SMCI) Paper-Thin Margins Put It At The Center Of The Nvidia Chip-Smuggling Fallout",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T20:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Super Micro Computer's (NASDAQ: SMCI) Paper-Thin Margins Put It At The Center Of The Nvidia Chip-Smuggling Fallout",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/28/super-micro-computers-nasdaq-smci-paper-thin-margins-put-it-at-the-center-of-the-nvidia-chip-smuggling-fallout/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c5fc089fedba7f53",
+   "titolo": "Microsoft (NASDAQ: MSFT) CEO Nadella Warns AI Era Could Mirror Renaissance's Dark Side As Stock Slides Toward First Annual Loss Since 2022",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T20:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Microsoft (NASDAQ: MSFT) CEO Nadella Warns AI Era Could Mirror Renaissance's Dark Side As Stock Slides Toward First Annual Loss Since 2022",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/28/microsoft-nasdaq-msft-ceo-nadella-warns-ai-era-could-mirror-renaissances-dark-side-as-stock-slides-toward-first-annual-loss-since-2022/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c51cc0c2c2676b10",
+   "titolo": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate - America Latina",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate - America Latina",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "840adb486a1dbd5f",
    "titolo": "Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates",
-   "punteggio": 5.7,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -173,7 +346,7 @@
   {
    "id": "ef676c8b59b1fcc5",
    "titolo": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
-   "punteggio": 5.7,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -208,7 +381,7 @@
   {
    "id": "59016c9bb6476174",
    "titolo": "BCE: Novo presidente enfrentará aumento de dívida pública - 28/12/2026 - Economia",
-   "punteggio": 5.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -227,7 +400,7 @@
   {
    "id": "0cfbb47aa63518c5",
    "titolo": "Bitcoin, Dogecoin, Ethereum: Aktuelle Kurse am Vormittag",
-   "punteggio": 4.9,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -246,7 +419,7 @@
   {
    "id": "38f60de0d51adc64",
    "titolo": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi - Ultima ora",
-   "punteggio": 4.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -274,7 +447,7 @@
   {
    "id": "926c1e4d573afd79",
    "titolo": "Piazza Affari tonica in un'Europa cauta",
-   "punteggio": 4.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -293,7 +466,7 @@
   {
    "id": "3ca71d84e51898ff",
    "titolo": "L'anno orribile di Donald Trump: dall'inflazione alle elezioni di Midterm, perché questa volta la tecnica del «pifferaio magico» non ha funzionato",
-   "punteggio": 4.7,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -312,7 +485,7 @@
   {
    "id": "8ee12c482656e42f",
    "titolo": "Trump Presses for Lower US Rates as Fed Plans January Meeting",
-   "punteggio": 4.3,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -329,28 +502,51 @@
    ]
   },
   {
-   "id": "afd3fe25b9dd77ac",
-   "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 4.2,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "558613bedde4282a",
+   "titolo": "Northwind Group Provides a $37.5 Million Acquisition and Predevelopment Loan for 815 Second Avenue, a Planned Office-to-Residential Conversion in Midtown East",
+   "punteggio": 2.0,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T10:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:00:00+00:00",
    "link": [
     {
-     "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-     "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
-     "fonte": "businesstimes.com.sg",
+     "titolo": "Northwind Group Provides a $37.5 Million Acquisition and Predevelopment Loan for 815 Second Avenue, a Planned Office-to-Residential Conversion in Midtown East",
+     "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-37-5-million-acquisition-and-predevelopment-loan-for-815-second-avenue-a-planned-office-to-residential-conversion-in-midtown-east-302975330.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5cf6d8809c1f0b65",
+   "titolo": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
+   "punteggio": 2.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
+     "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "4a0aaec58b00ef5b",
    "titolo": "Approved UPPCO rate hike will increase utility costs in the new year",
-   "punteggio": 4.0,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -367,9 +563,66 @@
    ]
   },
   {
+   "id": "ee45f64045bb30c2",
+   "titolo": "L'AI per prevedere le crisi, Paolo Savona presenta l'Acceleratore E.conometrico",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "L'AI per prevedere le crisi, Paolo Savona presenta l'Acceleratore E.conometrico",
+     "url": "https://www.adnkronos.com/economia/lai-per-prevedere-le-crisi-paolo-savona-presenta-lacceleratore-econometrico_61srbUOEBpuPbjSLjGtVMC",
+     "fonte": "Adnkronos",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "9b0a8d031b5a6766",
+   "titolo": "Italiano a Cuba 'totale incertezza da mesi, ora più preoccupati' - Notizie",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Italiano a Cuba 'totale incertezza da mesi, ora più preoccupati' - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/italiano-a-cuba-totale-incertezza-da-mesi-ora-piu-preoccupati_530fd9b6-117f-4807-8832-2024817a7a5c.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a007a71d41a88599",
+   "titolo": "Attacco Usa a Cuba, le Borse europee chiudono positive: Dax +0,57%",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Attacco Usa a Cuba, le Borse europee chiudono positive: Dax +0,57%",
+     "url": "https://www.soldionline.it/notizie/mercati-esteri/attacco-usa-a-cuba-le-borse-europee-chiudono-positive-dax-057",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "b4bb76a53ef906df",
    "titolo": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba - Ultima ora",
-   "punteggio": 3.9,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -397,7 +650,7 @@
   {
    "id": "0899416c570f2264",
    "titolo": "Ex Ilva, stipulato nuovo contratto per il gas con Eni",
-   "punteggio": 3.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -416,7 +669,7 @@
   {
    "id": "35cf5ccdb940ddfd",
    "titolo": "Ansaldo Energia conferma potenziale acquisizione di Franco Tosi Meccanica",
-   "punteggio": 3.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -435,7 +688,7 @@
   {
    "id": "9da975a7f4b548be",
    "titolo": "Trump and Federal Reserve set for confrontation in 2027",
-   "punteggio": 3.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -454,7 +707,7 @@
   {
    "id": "60e17b870723d351",
    "titolo": "Cuba, gli affari americani dietro la stretta di Trump: dal petrolio alle miniere, la riconquista economica dell'isola",
-   "punteggio": 3.7,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -473,7 +726,7 @@
   {
    "id": "c39d27f784f7ffe6",
    "titolo": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
-   "punteggio": 3.7,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -490,9 +743,72 @@
    ]
   },
   {
+   "id": "2650b4a8e4fd9aef",
+   "titolo": "Anchor Loans Closes $50 Million Borrowing Base Production Facility for Chesapeake Homes",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T19:22:00+00:00",
+   "link": [
+    {
+     "titolo": "Anchor Loans Closes $50 Million Borrowing Base Production Facility for Chesapeake Homes",
+     "url": "https://www.prnewswire.com/news-releases/anchor-loans-closes-50-million-borrowing-base-production-facility-for-chesapeake-homes-302975471.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "e3cc3976ec5b64a5",
+   "titolo": "HelloNation Examines Why Integrity Matters When Choosing A Real Estate Agent With Insights From Real Estate Expert Michael McCollum",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T19:22:00+00:00",
+   "link": [
+    {
+     "titolo": "HelloNation Examines Why Integrity Matters When Choosing A Real Estate Agent With Insights From Real Estate Expert Michael McCollum",
+     "url": "https://www.prnewswire.com/news-releases/hellonation-examines-why-integrity-matters-when-choosing-a-real-estate-agent-with-insights-from-real-estate-expert-michael-mccollum-302841100.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "4cfa53ccb94f8002",
+   "titolo": "REAL Shows Network Announces Porch & Stable Living, Hosted by Amy Cherry Taylor and Team",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T19:15:00+00:00",
+   "link": [
+    {
+     "titolo": "REAL Shows Network Announces Porch & Stable Living, Hosted by Amy Cherry Taylor and Team",
+     "url": "https://www.prnewswire.com/news-releases/real-shows-network-announces-porch--stable-living-hosted-by-amy-cherry-taylor-and-team-302975466.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "26880e020e55e223",
    "titolo": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25% - Ultima ora",
-   "punteggio": 2.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -520,7 +836,7 @@
   {
    "id": "03728b9e77258642",
    "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 2.9,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -539,7 +855,7 @@
   {
    "id": "3d6d37e065b00a06",
    "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 23/12/2026",
-   "punteggio": 2.8,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -558,7 +874,7 @@
   {
    "id": "f90abb27e50c74e8",
    "titolo": "GOLD del 27/12/2026 | Teleborsa.it",
-   "punteggio": 2.8,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -577,7 +893,7 @@
   {
    "id": "cf198eacf96822b3",
    "titolo": "Analisi Tecnica: Brent Crude Oil del 25/12/2026",
-   "punteggio": 2.8,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -603,7 +919,7 @@
   {
    "id": "16b0f5a2ba33ef5a",
    "titolo": "Borsa, le società quotate superano i 1.000 miliardi di capitalizzazione: +31% in un anno",
-   "punteggio": 2.8,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -622,7 +938,7 @@
   {
    "id": "a3e22070177bc2af",
    "titolo": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba - Ultima ora",
-   "punteggio": 2.7,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -648,9 +964,93 @@
    ]
   },
   {
+   "id": "dc2ea38d3e4620ab",
+   "titolo": "Mason Named Highest Ranked Virginia-Based Firm on the 2026 Forbes | Veritant Top RIA Firms List",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T18:04:00+00:00",
+   "link": [
+    {
+     "titolo": "Mason Named Highest Ranked Virginia-Based Firm on the 2026 Forbes | Veritant Top RIA Firms List",
+     "url": "https://www.prnewswire.com/news-releases/mason-named-highest-ranked-virginia-based-firm-on-the-2026-forbes--veritant-top-ria-firms-list-302975418.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "cf6cde76b0a643aa",
+   "titolo": "Consumer Watchdog: Smoke & Mirrors Podcast Warns Fire Survivors Not to Wait to Sue Insurers Past Jan 7",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T17:47:00+00:00",
+   "link": [
+    {
+     "titolo": "Consumer Watchdog: Smoke & Mirrors Podcast Warns Fire Survivors Not to Wait to Sue Insurers Past Jan 7",
+     "url": "https://www.prnewswire.com/news-releases/consumer-watchdog-smoke--mirrors-podcast-warns-fire-survivors-not-to-wait-to-sue-insurers-past-jan-7-302975409.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "69a69dc745e4c5e0",
+   "titolo": "KIOSK Information Systems and Posiflex to Showcase Retail Automation That Drives Performance at NRF 2027",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T16:30:00+00:00",
+   "link": [
+    {
+     "titolo": "KIOSK Information Systems and Posiflex to Showcase Retail Automation That Drives Performance at NRF 2027",
+     "url": "https://www.prnewswire.com/news-releases/kiosk-information-systems-and-posiflex-to-showcase-retail-automation-that-drives-performance-at-nrf-2027-302975368.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7101e46e22a61aba",
+   "titolo": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
+   "punteggio": 0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T16:24:00+00:00",
+   "link": [
+    {
+     "titolo": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
+     "url": "https://www.prnewswire.com/news-releases/healthwell-foundation-opens-new-fund-to-assist-individuals-living-with-castleman-disease-302975371.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a746cb99dc432abc",
    "titolo": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-   "punteggio": 2.3,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -667,9 +1067,177 @@
    ]
   },
   {
+   "id": "e7e5fcb7a2b1da6f",
+   "titolo": "In HelloNation, Insurance Expert Devery Prince Outlines When Alaska Families Should Review Life Insurance",
+   "punteggio": 0.2,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T16:00:00+00:00",
+   "link": [
+    {
+     "titolo": "In HelloNation, Insurance Expert Devery Prince Outlines When Alaska Families Should Review Life Insurance",
+     "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-devery-prince-outlines-when-alaska-families-should-review-life-insurance-302974526.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "85ed64e8e0fca6a4",
+   "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,117 millions de jetons, et que ses avoirs totaux en cryptomonnaies ainsi qu'en liquidités et titres négociables s'élèvent à 10,1 milliards de dollars",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:32:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,117 millions de jetons, et que ses avoirs totaux en cryptomonnaies ainsi qu'en liquidités et titres négociables s'élèvent à 10,1 milliards de dollars",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "3dcf14a33a07ed9d",
+   "titolo": "HelloNation Explains Life Insurance Timing And Coverage Needs With Insights From Insurance Agent Tammy Edwards",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:28:00+00:00",
+   "link": [
+    {
+     "titolo": "HelloNation Explains Life Insurance Timing And Coverage Needs With Insights From Insurance Agent Tammy Edwards",
+     "url": "https://www.prnewswire.com/news-releases/hellonation-explains-life-insurance-timing-and-coverage-needs-with-insights-from-insurance-agent-tammy-edwards-302969535.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "7be312c54cb0d70d",
+   "titolo": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:05:00+00:00",
+   "link": [
+    {
+     "titolo": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
+     "url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "73228278d15555b3",
+   "titolo": "United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:01:00+00:00",
+   "link": [
+    {
+     "titolo": "United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI",
+     "url": "https://www.prnewswire.com/news-releases/united-financial-credit-union-reports-faster-decisions-and-same-day-loan-funding-since-going-live-with-algebrik-ai-302975349.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "951f4fa59666654f",
+   "titolo": "Insurance Expert Kathy Thurmond-Edwards Clarifies Tennessee Auto Insurance Minimums and Coverage Gaps",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Insurance Expert Kathy Thurmond-Edwards Clarifies Tennessee Auto Insurance Minimums and Coverage Gaps",
+     "url": "https://www.prnewswire.com/news-releases/insurance-expert-kathy-thurmond-edwards-clarifies-tennessee-auto-insurance-minimums-and-coverage-gaps-302946870.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "c89746eb3295fcd1",
+   "titolo": "ZIEGLER CLOSES $8,885,000 FINANCING FOR THE OUTLOOK AT WINDHAVEN",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "ZIEGLER CLOSES $8,885,000 FINANCING FOR THE OUTLOOK AT WINDHAVEN",
+     "url": "https://www.prnewswire.com/news-releases/ziegler-closes-8-885-000-financing-for-the-outlook-at-windhaven-302974107.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "98a122257f0786e4",
+   "titolo": "Resolution Economics Highlights Firmwide Growth in 2026",
+   "punteggio": 0.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Resolution Economics Highlights Firmwide Growth in 2026",
+     "url": "https://www.prnewswire.com/news-releases/resolution-economics-highlights-firmwide-growth-in-2026-302975311.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "6a478943cec7f711",
    "titolo": "Morning note: economia e finanza dai giornali esteri",
-   "punteggio": 2.0,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -695,7 +1263,7 @@
   {
    "id": "64e2de8b0b6b4192",
    "titolo": "Macroeconomia: agenda settimanale e rilevanza dei market movers -2-",
-   "punteggio": 2.0,
+   "punteggio": -0.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -719,9 +1287,51 @@
    ]
   },
   {
+   "id": "dfd06ed5319456f7",
+   "titolo": "Lion Announces Plan to Implement ADS Ratio Change",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T14:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Lion Announces Plan to Implement ADS Ratio Change",
+     "url": "https://www.prnewswire.com/news-releases/lion-announces-plan-to-implement-ads-ratio-change-302974498.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "0fc325cb14a56eb4",
+   "titolo": "HTX Adds Support to TRONt, Opens TRON Network Deposits",
+   "punteggio": -0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-28T14:20:00+00:00",
+   "link": [
+    {
+     "titolo": "HTX Adds Support to TRONt, Opens TRON Network Deposits",
+     "url": "https://www.prnewswire.com/news-releases/htx-adds-support-to-tront-opens-tron-network-deposits-302975331.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "f0cc4d7a3b789a95",
    "titolo": "Appuntamenti macroeconomici: settimana del 28 dicembre 2026",
-   "punteggio": 1.8,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -732,528 +1342,6 @@
      "titolo": "Appuntamenti macroeconomici: settimana del 28 dicembre 2026",
      "url": "https://www.teleborsa.it/News/2026/12/28/appuntamenti-macroeconomici-settimana-del-28-dicembre-2026-13_TLB-AUTO.html",
      "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "47d0b1ddd5a80e99",
-   "titolo": "Snam cede Bioenerys Agri a F2i: accordo da 429 milioni di euro",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Snam cede Bioenerys Agri a F2i: accordo da 429 milioni di euro",
-     "url": "https://www.teleborsa.it/News/2026/12/28/snam-cede-bioenerys-agri-a-f2i-accordo-da-429-milioni-di-euro-3.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "cfcd2e5c187576e4",
-   "titolo": "Eventi e scadenze: settimana del 28 dicembre 2026",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Eventi e scadenze: settimana del 28 dicembre 2026",
-     "url": "https://www.teleborsa.it/News/2026/12/28/eventi-e-scadenze-settimana-del-28-dicembre-2026-11_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "62d2026b8f97311a",
-   "titolo": "Giappone, produzione industriale in recupero a novembre ma sotto attese",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Giappone, produzione industriale in recupero a novembre ma sotto attese",
-     "url": "https://www.teleborsa.it/News/2026/12/28/giappone-produzione-industriale-in-recupero-a-novembre-ma-sotto-attese-5.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7044c53205fafde3",
-   "titolo": "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno",
-     "url": "https://www.corriere.it/economia/aziende/26_dicembre_28/la-moda-di-ferretti-e-moschino-verso-oxy-e-i-cinesi-di-septwolves-offerte-attese-entro-fine-anno-e0bbf9c2-5c25-4254-923c-fcfa5ace2xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "218dad2a22f2b901",
-   "titolo": "Deepnude, chi c'è dietro la tecnologia che permette di spogliare le persone e che fine fanno i dati",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Deepnude, chi c'è dietro la tecnologia che permette di spogliare le persone e che fine fanno i dati",
-     "url": "https://www.corriere.it/tecnologia/26_dicembre_27/deepnude-chi-c-e-dietro-la-tecnologia-che-permette-di-spogliare-le-persone-e-che-fine-fanno-i-dati-7709be4e-d9e4-475c-8a0b-848ba7a93xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8db9f441fa491f51",
-   "titolo": "Frode fiscale da 6,7 milioni nel Bresciano, 4 arresti e 38 indagati - Notizie",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Frode fiscale da 6,7 milioni nel Bresciano, 4 arresti e 38 indagati - Notizie",
-     "url": "https://www.ansa.it/lombardia/notizie/2026/12/28/frode-fiscale-da-67-milioni-nel-bresciano-4-arresti-e-38-indagati_edd2261c-dc1b-43b1-90e0-1c888bbb52b7.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c0e1251140207659",
-   "titolo": "Le Borse di oggi, 28 dicembre. L'attacco a Cuba non scuote i mercati, Europa cauta",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Le Borse di oggi, 28 dicembre. L'attacco a Cuba non scuote i mercati, Europa cauta",
-     "url": "https://www.repubblica.it/economia/2026/12/28/diretta/le_borse_di_oggi_28_dicembre-425829756/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "464df2f5cd98d9e9",
-   "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-     "url": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
-     "fonte": "bfmtv.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "98f7b0030f0bd367",
-   "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T20:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-     "url": "https://www.ambito.com/finanzas/morgan-stanley-anticipa-otro-ano-alcista-wall-street-cuanto-podria-subir-el-sp-500-2027-n6360002",
-     "fonte": "ambito.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c6f95bff88a346d1",
-   "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-   "punteggio": 0.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T16:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-     "url": "https://www.boerse-express.com/news/articles/vanguard-sp-500-etf-value-ueberholt-2026-974691",
-     "fonte": "boerse-express.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "40a5064e4b751d2b",
-   "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-     "url": "https://www.corriere.it/economia/finanza/26_dicembre_27/dazi-debito-e-impatto-dei-data-center-l-anno-che-verra-di-trump-e-degli-usa-71ae0d16-71fe-488a-83b0-a097dbab4xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "01aa43b7599cd8ea",
-   "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-     "url": "https://www.corriere.it/economia/finanza/26_dicembre_27/il-natale-nero-delle-criptovalute-bitcoin-dimezzato-il-furto-a-coinbase-e-8-5-miliardi-bruciati-nell-impero-di-trump-70c88848-d9d9-4103-bd69-191751252xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "20d84e85f4333af4",
-   "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-     "url": "https://www.vozpopuli.com/economia/banca/el-bce-recorta-su-inversion-en-bonos-de-espana-por-debajo-de-los-300000-millones-por-primera-vez-en-un-lustro.html",
-     "fonte": "vozpopuli.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b421a993dddf0648",
-   "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": -0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T08:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-     "url": "https://www.wallstreet-online.de/nachricht/21889176-nvidia-antrophic-micron-crash",
-     "fonte": "wallstreet-online.de",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "69738bd9cf53a208",
-   "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-     "url": "https://www.corriere.it/economia/aziende/26_dicembre_27/dalla-robotica-all-intelligenza-artificiale-gli-emirati-costruiscono-il-dopo-petrolio-con-l-italia-d7f2cdc3-3b24-4b82-8a9e-a41c8abf5xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "41195ebedbeef973",
-   "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-     "url": "https://www.corriere.it/cronache/26_dicembre_27/scompiglio-storia-fantino-record-palio-siena-afd320e1-16ea-46f6-9c09-117c61c37xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "38809f63d93c5996",
-   "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": -0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-     "url": "https://www.corriere.it/cook/news/26_dicembre_27/emanuele-ferrari-nonna-intervista-coming-out-ab741232-8d6e-4a93-b6d2-3c50844adxlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d8c1fc0d2ada919f",
-   "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -1.4,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-27T11:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975009.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-     "url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975011.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f64776b4d164e7e3",
-   "titolo": "The $10B question: Where is crypto safe after 2026?",
-   "punteggio": -2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "The $10B question: Where is crypto safe after 2026?",
-     "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e902211df9d81755",
-   "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-     "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "74dd6c1e171df199",
-   "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-     "url": "https://www.corriere.it/offerte-recensioni/tempo-libero/viaggi/26_dicembre_23/le-migliori-valigie-per-bambini-guida-ai-modelli-piu-durevoli-e-divertenti-1eff472d-14b2-41b5-88e8-9a4b35758xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7c823916effbf35f",
-   "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-     "url": "https://www.corriere.it/economia/lavoro/26_dicembre_27/busta-paga-piu-trasparente-il-progetto-per-rendere-piu-chiare-le-voci-sul-cedolino-ecco-come-sara-2a58add9-d515-4cfa-89f5-7c13c4694xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6603db297bccd079",
-   "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": -2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-     "url": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8c2f2d6690daccea",
-   "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": -3.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-     "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2bab45c5745a6b35",
-   "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7e02152f56eedb82",
-   "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "56e74d1db986cb7e",
-   "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -5.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-27T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-     "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
-     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
