@@ -221,26 +221,26 @@ tutte, anche se è recente.
 
 **Coda, in ordine:**
 
-1. `tasse-sugli-investimenti-italia`
-2. `tfr-in-azienda-o-fondo-pensione`
-3. `fondo-garanzia-depositi-100000-euro`
-4. `rivalutazione-pensioni-2027` (dal 7/1/2027)
-5. `giacenza-media-isee-2027` (dal 7/1/2027)
-6. `conto-titoli-cos-e-quanto-costa`
-7. `cos-e-un-etf`
-8. `minusvalenze-come-recuperarle`
-9. `regime-amministrato-o-dichiarativo`
-10. `fondo-di-emergenza-quanto-tenere`
-11. `pac-piano-di-accumulo`
-12. `interesse-composto-spiegato-semplice`
-13. `etf-accumulazione-o-distribuzione`
-14. `tassi-bce-mutuo-conto`
-15. `inflazione-cos-e-come-funziona`
-16. `cos-e-lo-spread-btp-bund`
-17. `dividendi-come-funzionano`
-18. `bitcoin-spiegato-semplice`
+1. `tfr-in-azienda-o-fondo-pensione`
+2. `fondo-garanzia-depositi-100000-euro`
+3. `rivalutazione-pensioni-2027` (dal 7/1/2027)
+4. `giacenza-media-isee-2027` (dal 7/1/2027)
+5. `conto-titoli-cos-e-quanto-costa`
+6. `cos-e-un-etf`
+7. `minusvalenze-come-recuperarle`
+8. `regime-amministrato-o-dichiarativo`
+9. `fondo-di-emergenza-quanto-tenere`
+10. `pac-piano-di-accumulo`
+11. `interesse-composto-spiegato-semplice`
+12. `etf-accumulazione-o-distribuzione`
+13. `tassi-bce-mutuo-conto`
+14. `inflazione-cos-e-come-funziona`
+15. `cos-e-lo-spread-btp-bund`
+16. `dividendi-come-funzionano`
+17. `bitcoin-spiegato-semplice`
 
-Già migliorate: nessuna per ora.
+Già migliorate: `tasse-sugli-investimenti-italia` (28/12/2026; se la manovra 2027 è legge, aggiornare la frase
+sulla Tobin tax).
 
 **Cosa fare, in quest'ordine:**
 1. **Fatti.** Ricontrolla sulle fonti ufficiali ogni regola, aliquota, soglia e data. Correggi ciò che è
