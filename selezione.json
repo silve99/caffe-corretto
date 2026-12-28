@@ -1,12 +1,66 @@
 {
- "aggiornato": "2026-12-28T04:23:13.083922+00:00",
+ "aggiornato": "2026-12-28T08:50:03.791450+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 40,
+ "notizie_considerate": 91,
  "gruppi": [
+  {
+   "id": "cf3f0cd2f3ae07e9",
+   "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+   "punteggio": 15.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 6,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.londonmercury.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "londonmercury.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.austinglobe.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "austinglobe.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.caribbeanherald.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "caribbeanherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.hongkongherald.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "hongkongherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.afghanistansun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "afghanistansun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.tucsonpost.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "tucsonpost.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
   {
    "id": "9006ae7d2bfce2ff",
    "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
-   "punteggio": 9.0,
+   "punteggio": 8.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -37,9 +91,129 @@
    ]
   },
   {
+   "id": "840adb486a1dbd5f",
+   "titolo": "Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates",
+     "url": "https://aa.com.tr/en/economy/trump-calls-fed-us-biggest-and-most-dangerous-enemy-over-interest-rates/4172999",
+     "fonte": "aa.com.tr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "ef676c8b59b1fcc5",
+   "titolo": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
+   "punteggio": 5.9,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
+     "url": "https://www.ilsole24ore.com/art/morto-alessandro-falciai-l-ex-presidente-mps-si-e-tolto-vita-sua-casa-roma-AJJS1cyC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    },
+    {
+     "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
+     "url": "https://www.ilgiornale.it/news/cronaca-nera/lex-presidente-di-mps-alessandro-falciai-si-e-tolto-la-vita/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "38f60de0d51adc64",
+   "titolo": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi - Ultima ora",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-milano-si-orienta-al-rialzo-025-bene-stellantis-giu-nexi_e1530bf6-fffe-4ff4-8c3d-5178d9c79632.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-si-orienta-al-rialzo-025-bene-stellantis-giu-nexi_61793aa5-9a86-4eec-97a8-6e33e5341ed0.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "926c1e4d573afd79",
+   "titolo": "Piazza Affari tonica in un'Europa cauta",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Piazza Affari tonica in un'Europa cauta",
+     "url": "https://www.teleborsa.it/News/2026/12/28/piazza-affari-tonica-in-un-europa-cauta-21.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3ca71d84e51898ff",
+   "titolo": "L'anno orribile di Donald Trump: dall'inflazione alle elezioni di Midterm, perché questa volta la tecnica del «pifferaio magico» non ha funzionato",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "L'anno orribile di Donald Trump: dall'inflazione alle elezioni di Midterm, perché questa volta la tecnica del «pifferaio magico» non ha funzionato",
+     "url": "https://www.corriere.it/esteri/26_dicembre_28/anno-orribile-donald-trump-6f44abb7-9d02-47ce-bc96-092718ad7xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "8ee12c482656e42f",
    "titolo": "Trump Presses for Lower US Rates as Fed Plans January Meeting",
-   "punteggio": 5.4,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -58,7 +232,7 @@
   {
    "id": "afd3fe25b9dd77ac",
    "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 5.3,
+   "punteggio": 4.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -75,9 +249,47 @@
    ]
   },
   {
+   "id": "0899416c570f2264",
+   "titolo": "Ex Ilva, stipulato nuovo contratto per il gas con Eni",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Ex Ilva, stipulato nuovo contratto per il gas con Eni",
+     "url": "https://www.teleborsa.it/News/2026/12/28/ex-ilva-stipulato-nuovo-contratto-per-il-gas-con-eni-13.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "35cf5ccdb940ddfd",
+   "titolo": "Ansaldo Energia conferma potenziale acquisizione di Franco Tosi Meccanica",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Ansaldo Energia conferma potenziale acquisizione di Franco Tosi Meccanica",
+     "url": "https://www.teleborsa.it/News/2026/12/28/ansaldo-energia-conferma-potenziale-acquisizione-di-franco-tosi-meccanica-15.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9da975a7f4b548be",
    "titolo": "Trump and Federal Reserve set for confrontation in 2027",
-   "punteggio": 4.9,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -94,9 +306,47 @@
    ]
   },
   {
+   "id": "60e17b870723d351",
+   "titolo": "Cuba, gli affari americani dietro la stretta di Trump: dal petrolio alle miniere, la riconquista economica dell'isola",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Cuba, gli affari americani dietro la stretta di Trump: dal petrolio alle miniere, la riconquista economica dell'isola",
+     "url": "https://www.corriere.it/economia/finanza/26_dicembre_28/cuba-gli-affari-americani-dietro-la-stretta-di-trump-dal-petrolio-alle-miniere-la-riconquista-economica-dell-isola-11a46dea-3663-4561-9e64-eb1e324dexlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c39d27f784f7ffe6",
+   "titolo": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
+     "url": "https://www.ibtimes.com.au/10-stock-markets-shaping-global-outlook-2027-1882084",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "03728b9e77258642",
    "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 4.0,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -113,9 +363,120 @@
    ]
   },
   {
+   "id": "3d6d37e065b00a06",
+   "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 23/12/2026",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 23/12/2026",
+     "url": "https://www.teleborsa.it/News/2026/12/28/borsa-italiana-netta-diminuzione-per-il-controvalore-degli-scambi-del-23-12-2026-47_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f90abb27e50c74e8",
+   "titolo": "GOLD del 27/12/2026 | Teleborsa.it",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "GOLD del 27/12/2026 | Teleborsa.it",
+     "url": "https://www.teleborsa.it/News/2026/12/28/gold-del-27-12-2026-39_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cf198eacf96822b3",
+   "titolo": "Analisi Tecnica: Brent Crude Oil del 25/12/2026",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Analisi Tecnica: Brent Crude Oil del 25/12/2026",
+     "url": "https://www.teleborsa.it/News/2026/12/28/analisi-tecnica-brent-crude-oil-del-25-12-2026-35_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 25/12/2026",
+     "url": "https://www.teleborsa.it/News/2026/12/28/analisi-tecnica-light-sweet-crude-oil-del-25-12-2026-37_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "16b0f5a2ba33ef5a",
+   "titolo": "Borsa, le società quotate superano i 1.000 miliardi di capitalizzazione: +31% in un anno",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa, le società quotate superano i 1.000 miliardi di capitalizzazione: +31% in un anno",
+     "url": "https://www.teleborsa.it/News/2026/12/28/borsa-le-societa-quotate-superano-i-1-000-miliardi-di-capitalizzazione-31percent-in-un-anno-7.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a3e22070177bc2af",
+   "titolo": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba - Ultima ora",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_bbbc4cac-46ab-4cd1-bcca-4153b3e816be.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_d0a88e65-5618-41a4-b6b6-c41aecdaa70d.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "a746cb99dc432abc",
    "titolo": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-   "punteggio": 3.4,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -132,28 +493,152 @@
    ]
   },
   {
-   "id": "225ea698dbe03156",
-   "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
-   "punteggio": 3.0,
-   "verificata": true,
+   "id": "f0cc4d7a3b789a95",
+   "titolo": "Appuntamenti macroeconomici: settimana del 28 dicembre 2026",
+   "punteggio": 2.0,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-27T23:16:56+00:00",
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
    "link": [
     {
-     "titolo": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
-    },
+     "titolo": "Appuntamenti macroeconomici: settimana del 28 dicembre 2026",
+     "url": "https://www.teleborsa.it/News/2026/12/28/appuntamenti-macroeconomici-settimana-del-28-dicembre-2026-13_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "47d0b1ddd5a80e99",
+   "titolo": "Snam cede Bioenerys Agri a F2i: accordo da 429 milioni di euro",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
     {
-     "titolo": "L'ex presidente di Mps, Alessandro Falciai, si è tolto la vita – il Giornale",
-     "url": "https://www.ilgiornale.it/news/cronaca-nera/lex-presidente-di-mps-alessandro-falciai-si-e-tolto-la-vita/",
-     "fonte": "il Giornale",
+     "titolo": "Snam cede Bioenerys Agri a F2i: accordo da 429 milioni di euro",
+     "url": "https://www.teleborsa.it/News/2026/12/28/snam-cede-bioenerys-agri-a-f2i-accordo-da-429-milioni-di-euro-3.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cfcd2e5c187576e4",
+   "titolo": "Eventi e scadenze: settimana del 28 dicembre 2026",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Eventi e scadenze: settimana del 28 dicembre 2026",
+     "url": "https://www.teleborsa.it/News/2026/12/28/eventi-e-scadenze-settimana-del-28-dicembre-2026-11_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "62d2026b8f97311a",
+   "titolo": "Giappone, produzione industriale in recupero a novembre ma sotto attese",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Giappone, produzione industriale in recupero a novembre ma sotto attese",
+     "url": "https://www.teleborsa.it/News/2026/12/28/giappone-produzione-industriale-in-recupero-a-novembre-ma-sotto-attese-5.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7044c53205fafde3",
+   "titolo": "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno",
+     "url": "https://www.corriere.it/economia/aziende/26_dicembre_28/la-moda-di-ferretti-e-moschino-verso-oxy-e-i-cinesi-di-septwolves-offerte-attese-entro-fine-anno-e0bbf9c2-5c25-4254-923c-fcfa5ace2xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "218dad2a22f2b901",
+   "titolo": "Deepnude, chi c'è dietro la tecnologia che permette di spogliare le persone e che fine fanno i dati",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Deepnude, chi c'è dietro la tecnologia che permette di spogliare le persone e che fine fanno i dati",
+     "url": "https://www.corriere.it/tecnologia/26_dicembre_27/deepnude-chi-c-e-dietro-la-tecnologia-che-permette-di-spogliare-le-persone-e-che-fine-fanno-i-dati-7709be4e-d9e4-475c-8a0b-848ba7a93xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8db9f441fa491f51",
+   "titolo": "Frode fiscale da 6,7 milioni nel Bresciano, 4 arresti e 38 indagati - Notizie",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Frode fiscale da 6,7 milioni nel Bresciano, 4 arresti e 38 indagati - Notizie",
+     "url": "https://www.ansa.it/lombardia/notizie/2026/12/28/frode-fiscale-da-67-milioni-nel-bresciano-4-arresti-e-38-indagati_edd2261c-dc1b-43b1-90e0-1c888bbb52b7.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c0e1251140207659",
+   "titolo": "Le Borse di oggi, 28 dicembre. L'attacco a Cuba non scuote i mercati, Europa cauta",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T08:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Le Borse di oggi, 28 dicembre. L'attacco a Cuba non scuote i mercati, Europa cauta",
+     "url": "https://www.repubblica.it/economia/2026/12/28/diretta/le_borse_di_oggi_28_dicembre-425829756/",
+     "fonte": "la Repubblica",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -162,7 +647,7 @@
   {
    "id": "464df2f5cd98d9e9",
    "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -181,7 +666,7 @@
   {
    "id": "98f7b0030f0bd367",
    "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "punteggio": 2.5,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -200,7 +685,7 @@
   {
    "id": "c6f95bff88a346d1",
    "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-   "punteggio": 1.6,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -219,7 +704,7 @@
   {
    "id": "40a5064e4b751d2b",
    "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -238,7 +723,7 @@
   {
    "id": "01aa43b7599cd8ea",
    "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 1.3,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -257,7 +742,7 @@
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 1.0,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -276,7 +761,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 1.0,
+   "punteggio": 0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -295,7 +780,7 @@
   {
    "id": "69738bd9cf53a208",
    "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -314,7 +799,7 @@
   {
    "id": "41195ebedbeef973",
    "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -333,7 +818,7 @@
   {
    "id": "38809f63d93c5996",
    "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -352,7 +837,7 @@
   {
    "id": "d8c1fc0d2ada919f",
    "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -0.3,
+   "punteggio": -1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -380,7 +865,7 @@
   {
    "id": "f64776b4d164e7e3",
    "titolo": "The $10B question: Where is crypto safe after 2026?",
-   "punteggio": -1.4,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -399,7 +884,7 @@
   {
    "id": "e902211df9d81755",
    "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": -1.7,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -418,7 +903,7 @@
   {
    "id": "74dd6c1e171df199",
    "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": -1.7,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -437,7 +922,7 @@
   {
    "id": "7c823916effbf35f",
    "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": -1.7,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -456,7 +941,7 @@
   {
    "id": "6603db297bccd079",
    "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": -1.8,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -475,7 +960,7 @@
   {
    "id": "8c2f2d6690daccea",
    "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": -2.7,
+   "punteggio": -3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -494,7 +979,7 @@
   {
    "id": "2bab45c5745a6b35",
    "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -3.7,
+   "punteggio": -4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -513,7 +998,7 @@
   {
    "id": "7e02152f56eedb82",
    "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -3.7,
+   "punteggio": -4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -532,7 +1017,7 @@
   {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -3.9,
+   "punteggio": -4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
