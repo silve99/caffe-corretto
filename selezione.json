@@ -1,18 +1,25 @@
 {
- "aggiornato": "2026-12-28T04:18:06.395783+00:00",
+ "aggiornato": "2026-12-28T04:23:13.083922+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 38,
+ "notizie_considerate": 40,
  "gruppi": [
   {
-   "id": "089aab1f103a9517",
-   "titolo": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
-   "punteggio": 6.9,
+   "id": "9006ae7d2bfce2ff",
+   "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
+   "punteggio": 9.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 2,
+   "fonti_distinte": 3,
    "categorie": [],
-   "ultima_ora": "2026-12-28T04:00:00+00:00",
+   "ultima_ora": "2026-12-28T04:30:00+00:00",
    "link": [
+    {
+     "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
+     "url": "https://www.ibtimes.co.uk/trump-federal-reserve-biggest-most-dangerous-enemy-1841192",
+     "fonte": "ibtimes.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -81,6 +88,25 @@
      "titolo": "Trump and Federal Reserve set for confrontation in 2027",
      "url": "https://www.aol.com/articles/trump-federal-set-confrontation-2027-110000000.html",
      "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "03728b9e77258642",
+   "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-28-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14112097.html",
+     "fonte": "moneycontrol.com",
      "solo_verifica": false,
      "via": "GDELT"
     }

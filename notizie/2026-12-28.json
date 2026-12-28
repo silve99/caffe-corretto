@@ -1,5 +1,37 @@
 [
  {
+  "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
+  "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-and-silver-price-today-december-28-check-rates-of-24k-22k-gold-in-delhi-mumbai-kolkata-other-cities-14112097.html",
+  "pubblicato": "2026-12-28T04:30:00+00:00",
+  "fonte": "gdelt:moneycontrol.com",
+  "fonte_nome": "moneycontrol.com",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": false,
+  "id": "03728b9e77258642",
+  "raccolto": "2026-12-28T04:23:13.083922+00:00"
+ },
+ {
+  "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
+  "url": "https://www.ibtimes.co.uk/trump-federal-reserve-biggest-most-dangerous-enemy-1841192",
+  "pubblicato": "2026-12-28T04:30:00+00:00",
+  "fonte": "gdelt:ibtimes.co.uk",
+  "fonte_nome": "ibtimes.co.uk",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": false,
+  "id": "9006ae7d2bfce2ff",
+  "raccolto": "2026-12-28T04:23:13.083922+00:00"
+ },
+ {
   "titolo": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
   "pubblicato": "2026-12-28T04:04:25+00:00",
