@@ -1017,12 +1017,14 @@
     {
       "id": "sri",
       "termine": "Indicatore sintetico di rischio",
-      "spiegazione": "La scala da 1 (rischio più basso) a 7 (più alto) del KID: unisce il rischio di mercato, misurato con la volatilità, e il rischio di credito."
+      "spiegazione": "La scala da 1 (rischio più basso) a 7 (più alto) del KID: unisce il rischio di mercato, misurato con la volatilità, e il rischio di credito.",
+      "approfondimento": "L'indicatore sintetico di rischio è il numero da 1 a 7 che trovi nel [KID](/glossario/kid/), il documento informativo dei prodotti d'investimento. Funziona come il semaforo sull'etichetta di un elettrodomestico: un colpo d'occhio per capire dove ti trovi, da 1 (rischio più basso) a 7 (più alto).\n\nIl numero nasce da due ingredienti. Il primo è il rischio di mercato, cioè quanto oscilla il prezzo, misurato con la [volatilità](/glossario/volatilita/). Il secondo è il rischio di credito, cioè la possibilità che chi ha emesso il prodotto non riesca a pagare. Un esempio: se due fondi da 1.000 euro hanno indicatore 2 e 5, il secondo può avere sbalzi molto più ampi, in su e in giù.\n\n**Da sapere.** Nemmeno il livello 1 vuol dire \"senza rischio\". Il numero vale se tieni il prodotto per il periodo consigliato nel documento: se esci prima, il rischio può essere diverso. Inoltre si basa in buona parte sui dati passati e può cambiare nel tempo."
     },
     {
       "id": "asta-di-volatilita",
       "termine": "Asta di volatilità",
-      "spiegazione": "Asta che parte quando un titolo viene sospeso per un movimento di prezzo troppo brusco: gli scambi si concludono poi tutti insieme a un unico prezzo."
+      "spiegazione": "Asta che parte quando un titolo viene sospeso per un movimento di prezzo troppo brusco: gli scambi si concludono poi tutti insieme a un unico prezzo.",
+      "approfondimento": "L'asta di volatilità è una pausa forzata. Quando il prezzo di un titolo si muove troppo e troppo in fretta, la Borsa ferma gli scambi normali, un po' come l'arbitro che sospende il gioco per far calmare gli animi.\n\nDurante la pausa si possono inserire, modificare e cancellare ordini, ma non si conclude nulla. Alla fine il sistema calcola un solo prezzo, quello a cui si scambia la quantità maggiore, e chiude tutti gli ordini compatibili a quel prezzo. Un esempio: un'azione da 10 euro crolla in pochi secondi, parte l'asta e gli scambi ripartono a 9,20 euro, uguale per tutti.\n\n**Perché ti riguarda.** Se in quel momento hai un ordine aperto, può restare in attesa per qualche minuto. Con un [ordine al meglio](/glossario/ordine-al-meglio/) rischi di comprare o vendere a un prezzo lontano da quello che vedevi; con un [ordine limite](/glossario/ordine-limite/) fissi tu il prezzo massimo o minimo. L'asta non dice se il titolo salirà o scenderà: segnala solo una forte [volatilità](/glossario/volatilita/)."
     },
     {
       "id": "rapporto-di-cambio",
@@ -1057,12 +1059,14 @@
     {
       "id": "scala-di-equivalenza",
       "termine": "Scala di equivalenza",
-      "spiegazione": "Numero che tiene conto di quante persone ci sono in famiglia nel calcolo dell'ISEE: più componenti, più alto il numero, più basso l'indicatore."
+      "spiegazione": "Numero che tiene conto di quante persone ci sono in famiglia nel calcolo dell'ISEE: più componenti, più alto il numero, più basso l'indicatore.",
+      "approfondimento": "La scala di equivalenza è il numero che permette di confrontare famiglie di dimensioni diverse. L'idea è semplice: con gli stessi soldi, una persona sola vive più comodamente di una famiglia di quattro. Però quattro persone non spendono quattro volte tanto, perché cucina, affitto e riscaldamento si dividono.\n\nNel calcolo dell'[ISEE](/glossario/isee/) redditi e patrimonio della famiglia vengono messi insieme e poi divisi per questo numero. Chi vive da solo ha 1; con più componenti il numero cresce, ma meno del numero di persone. Un esempio con cifre inventate: 30.000 euro divisi per 1 restano 30.000, divisi per 2 diventano 15.000.\n\n**Perché ti riguarda.** Più alto è il numero, più basso è l'indicatore, e più facile è rientrare nelle soglie di bonus e tariffe ridotte. Sono previste maggiorazioni, per esempio per le famiglie con figli. Per questo è importante indicare bene tutti i componenti del nucleo nella dichiarazione. Valori e maggiorazioni possono cambiare con la legge: quelli aggiornati sono sul sito dell'INPS."
     },
     {
       "id": "step-up",
       "termine": "Step-up",
-      "spiegazione": "Cedola che sale a gradini nel tempo secondo un calendario fissato all'emissione: per esempio più bassa nei primi anni e più alta negli ultimi."
+      "spiegazione": "Cedola che sale a gradini nel tempo secondo un calendario fissato all'emissione: per esempio più bassa nei primi anni e più alta negli ultimi.",
+      "approfondimento": "Step-up vuol dire \"a gradini\". Si dice di un'[obbligazione](/glossario/obbligazione/) la cui [cedola](/glossario/cedola/) sale nel tempo secondo un calendario già scritto il giorno dell'emissione. È come un affitto che cresce ogni due anni di una cifra concordata alla firma, solo che qui l'affitto lo incassi tu.\n\nUn esempio inventato: un titolo di sei anni paga il 2% per i primi due anni, il 3% per i due successivi e il 4% negli ultimi due. Con 10.000 euro sono 200 euro lordi all'anno, poi 300, poi 400. Lo Stato italiano ha usato questo meccanismo per titoli rivolti ai piccoli risparmiatori, come il [BTP](/glossario/btp/) Valore.\n\n**Da sapere.** L'ultimo gradino è quello che colpisce l'occhio, ma il rendimento vero è vicino alla media di tutti gli anni: nell'esempio circa il 3%, non il 4%. Per confrontare due titoli guarda il [rendimento a scadenza](/glossario/rendimento-a-scadenza/). E se vendi prima della fine, perdi proprio le cedole più alte e incassi il prezzo di mercato di quel giorno."
     },
     {
       "id": "trattamento-minimo",
@@ -1073,17 +1077,20 @@
     {
       "id": "sec",
       "termine": "SEC",
-      "spiegazione": "Securities and Exchange Commission: l'autorità degli Stati Uniti che vigila sulla Borsa e sui prodotti finanziari, simile alla Consob italiana."
+      "spiegazione": "Securities and Exchange Commission: l'autorità degli Stati Uniti che vigila sulla Borsa e sui prodotti finanziari, simile alla Consob italiana.",
+      "approfondimento": "La SEC, Securities and Exchange Commission, è l'autorità che vigila sui mercati finanziari degli Stati Uniti. Nacque nel 1934, dopo il crollo di Wall Street del 1929, per ridare fiducia ai risparmiatori. In Italia un compito simile lo svolge la [Consob](/glossario/consob/).\n\nLe società quotate in America devono depositare presso la SEC bilanci, rapporti trimestrali e notizie importanti, che chiunque può leggere gratis in un archivio online chiamato EDGAR. La SEC controlla anche fondi, consulenti e intermediari, e può indagare e chiedere sanzioni in caso di frodi. Un esempio: se una società gonfia gli utili nei documenti ufficiali, è la SEC a poterla portare in tribunale.\n\n**Perché ti riguarda.** Se hai un [ETF](/glossario/etf/) sulla Borsa americana, dentro ci sono aziende che rispondono a queste regole. Le sue decisioni pesano anche su altri mercati: per esempio, nel gennaio 2024 ha autorizzato negli Stati Uniti i primi fondi quotati che possiedono direttamente [bitcoin](/glossario/bitcoin/). La SEC però vigila sulla correttezza delle informazioni: non garantisce che un investimento guadagni."
     },
     {
       "id": "priips",
       "termine": "PRIIPs",
-      "spiegazione": "Regole europee sui prodotti d'investimento venduti ai piccoli risparmiatori: tra l'altro obbligano a consegnare il KID, il documento informativo standard."
+      "spiegazione": "Regole europee sui prodotti d'investimento venduti ai piccoli risparmiatori: tra l'altro obbligano a consegnare il KID, il documento informativo standard.",
+      "approfondimento": "PRIIPs è la sigla inglese di un regolamento europeo, il numero 1286 del 2014, sui prodotti d'investimento \"preassemblati\" venduti ai piccoli risparmiatori. È come la legge che obbliga i produttori di alimenti a mettere l'etichetta con gli ingredienti: il prodotto resta libero, ma devi poter leggere cosa c'è dentro.\n\nL'etichetta, in questo caso, è il [KID](/glossario/kid/): massimo tre pagine con rischi, costi e scenari. Riguarda per esempio fondi, [ETF](/glossario/etf/), [certificati](/glossario/certificato/) e polizze d'investimento. Le azioni e le obbligazioni semplici invece ne sono fuori, perché non sono confezionate da qualcuno sopra altri strumenti.\n\n**Perché ti riguarda.** Il documento deve arrivarti prima dell'acquisto, non dopo. È anche il motivo per cui molti ETF quotati negli Stati Uniti non si possono comprare da un normale conto europeo: chi li gestisce non prepara il KID. Se investi 5.000 euro, tre pagine di lettura ti dicono in euro quanto potrebbero pesare i costi negli anni."
     },
     {
       "id": "custode",
       "termine": "Custode",
-      "spiegazione": "Società specializzata che conserva i beni di un fondo o di un ETP, per esempio titoli, oro o criptovalute, tenendoli separati dai propri."
+      "spiegazione": "Società specializzata che conserva i beni di un fondo o di un ETP, per esempio titoli, oro o criptovalute, tenendoli separati dai propri.",
+      "approfondimento": "Il custode è la società che tiene in cassaforte i beni di un fondo o di un [ETP](/glossario/etp/): titoli, lingotti d'oro, [criptovalute](/glossario/criptovaluta/). Pensa al guardaroba di un teatro: il cappotto lo tiene il guardarobiere, ma resta tuo e non finisce insieme alle sue cose.\n\nLa separazione è il punto importante. Chi gestisce il prodotto decide che cosa comprare; chi lo custodisce conserva i beni e li tiene distinti dai propri. Un esempio: compri per 1.000 euro un prodotto garantito da oro fisico. I lingotti stanno nel caveau del custode, registrati a favore del prodotto. Nei fondi europei un ruolo simile, con in più compiti di controllo, lo svolge il [depositario](/glossario/depositario/).\n\n**Da sapere.** La custodia separata riduce un rischio, quello di perdere tutto se fallisce la società che gestisce. Non protegge dai cali di prezzo. Per le criptovalute il custode conserva le [chiavi private](/glossario/chiavi-private/): furti ed errori sono possibili. Nome del custode e regole di custodia si trovano nel prospetto del prodotto."
     },
     {
       "id": "mifid",
@@ -1100,7 +1107,8 @@
     {
       "id": "chiave-pubblica",
       "termine": "Chiave pubblica",
-      "spiegazione": "Il codice, collegato alla chiave privata, da cui nasce l'indirizzo di un wallet. Si può mostrare a tutti: serve per ricevere criptovalute."
+      "spiegazione": "Il codice, collegato alla chiave privata, da cui nasce l'indirizzo di un wallet. Si può mostrare a tutti: serve per ricevere criptovalute.",
+      "approfondimento": "La chiave pubblica è la metà \"da mostrare\" di una coppia di codici usata nelle criptovalute. L'altra metà è la [chiave privata](/glossario/chiavi-private/), che resta segreta. Immagina una cassetta della posta: tutti possono sapere dov'è e infilarci una lettera, ma solo chi ha la chiave la apre.\n\nLe due chiavi sono legate da un calcolo di [crittografia](/glossario/crittografia/) che va in una sola direzione: dalla privata si ricava la pubblica, ma non il contrario. Dalla chiave pubblica nasce poi l'[indirizzo](/glossario/indirizzo-cripto/), la sequenza più corta che comunichi a chi deve inviarti fondi. Un esempio: un amico ti manda l'equivalente di 50 euro in bitcoin usando il tuo indirizzo; per spenderli serve la tua chiave privata.\n\n**Da sapere.** Condividere l'indirizzo non permette a nessuno di toglierti i soldi, ma lascia una traccia: sulla [blockchain](/glossario/blockchain/) i movimenti sono visibili a tutti. Se qualcuno collega quell'indirizzo a te, può vedere saldo e operazioni. La chiave privata e la frase di recupero, invece, non vanno mai date a nessuno, nemmeno a un finto \"servizio assistenza\"."
     },
     {
       "id": "indirizzo-cripto",
@@ -1643,6 +1651,24 @@
       "termine": "Ricostituzione della pensione",
       "spiegazione": "Domanda con cui un pensionato chiede all'INPS di ricalcolare la pensione, per esempio per redditi cambiati o contributi mancanti.",
       "approfondimento": "La ricostituzione è il ricalcolo di una pensione già in pagamento. È come riportare lo scontrino alla cassa: qualcosa non torna, o è cambiato, e chiedi di rifare il conto con i dati giusti.\n\nI motivi sono soprattutto due. Quella **contributiva** serve quando mancano dei contributi: per esempio un anno di lavoro mai registrato. Quella **reddituale** serve quando sono cambiati i redditi, e quindi le somme che dipendono da essi, come l'integrazione al [trattamento minimo](/glossario/trattamento-minimo/) o la quattordicesima. Un esempio: smetti di affittare una casa, il tuo reddito scende sotto la soglia e chiedi all'INPS di tenerne conto.\n\n**Da sapere.** Si presenta online sul sito dell'INPS o tramite un patronato. Il risultato può andare in due direzioni: se dai nuovi dati emerge che ricevevi troppo, l'INPS può chiedere indietro la differenza. Prima di inviarla è utile avere in mano il cedolino, i redditi degli ultimi anni e, per i contributi, l'estratto conto contributivo."
+    },
+    {
+      "id": "white-list",
+      "termine": "White list",
+      "spiegazione": "L'elenco ufficiale dei paesi che scambiano informazioni fiscali con l'Italia. I loro titoli di Stato sono tassati al 12,5% invece che al 26%.",
+      "approfondimento": "La white list, \"lista bianca\", è l'elenco dei paesi che si scambiano informazioni fiscali con l'Italia. È un po' come l'elenco dei vicini di cui ti fidi: se il fisco italiano chiede un dato, loro rispondono. La prima versione è in un decreto del 4 settembre 1996, aggiornato più volte.\n\nPer chi risparmia conta soprattutto per un motivo: i titoli di Stato dei paesi in elenco sono tassati al 12,5%, come i [BTP](/glossario/btp/), e non al 26%. Un esempio: con 100 euro di [cedola](/glossario/cedola/) lorda paghi 12,50 euro di tasse se lo Stato è in lista, 26 euro se non lo è. La stessa regola si applica alla parte di un [ETF](/glossario/etf/) o di un [fondo comune](/glossario/fondo-comune/) investita in quei titoli.\n\n**Da sapere.** L'aliquota agevolata riguarda i titoli emessi dagli Stati, non le azioni o le obbligazioni delle aziende di quei paesi. E un paese in lista non è per forza un debitore sicuro: per quello si guarda il [rating](/glossario/rating/). Se compri titoli in un'altra moneta, c'è poi il cambio, che può far guadagnare o perdere."
+    },
+    {
+      "id": "tobin-tax",
+      "termine": "Tobin tax",
+      "spiegazione": "Imposta sulle transazioni finanziarie: si paga quando si comprano azioni di società italiane che valgono in Borsa almeno 500 milioni di euro.",
+      "approfondimento": "La Tobin tax è una piccola tassa sugli scambi di Borsa. Prende il nome dall'economista James Tobin, che negli anni Settanta propose un prelievo sugli scambi di valute per scoraggiare la speculazione. In Italia si chiama imposta sulle transazioni finanziarie ed esiste dal 2013.\n\nFunziona come un pedaggio: lo paga chi compra, qualunque cosa succeda dopo al prezzo. Riguarda le [azioni](/glossario/azione/) di società italiane con una [capitalizzazione](/glossario/capitalizzazione/) di almeno 500 milioni di euro e, con regole proprie, alcuni [derivati](/glossario/derivato/). Nel 2026 l'aliquota per gli acquisti in Borsa è lo 0,2%: su 5.000 euro di azioni sono 10 euro. Sono esclusi, tra gli altri, [ETF](/glossario/etf/), fondi e titoli di Stato.\n\n**Da sapere.** Di solito la trattiene la banca o il [broker](/glossario/broker/) insieme alle [commissioni](/glossario/commissione-di-negoziazione/): la trovi nel dettaglio dell'ordine. Pesa poco su chi compra e tiene, molto di più su chi muove spesso il portafoglio. L'aliquota è raddoppiata nel 2026 e può cambiare ancora con le leggi di bilancio: prima di un acquisto, controlla quella in vigore."
+    },
+    {
+      "id": "pir",
+      "termine": "PIR",
+      "spiegazione": "Piano individuale di risparmio: contenitore di investimenti legati in buona parte ad aziende italiane, senza tasse sui guadagni se tenuto almeno 5 anni.",
+      "approfondimento": "PIR sta per piano individuale di risparmio. È un contenitore, non un investimento preciso: come una scatola che gode di uno sconto fiscale a patto di riempirla in un certo modo e di non aprirla per qualche anno. Esiste dal 2017 e serve a portare i risparmi verso le aziende italiane, anche piccole.\n\nSe rispetti i limiti di importo e tieni l'investimento almeno cinque anni, sui guadagni non paghi il 26%. Un esempio: con 1.000 euro di guadagno risparmi 260 euro di tasse. In cambio, una larga parte dei soldi deve andare in [azioni](/glossario/azione/) e obbligazioni di imprese italiane o con sede stabile in Italia. Spesso il PIR si sottoscrive tramite un [fondo comune](/glossario/fondo-comune/).\n\n**Da sapere.** Se vendi prima dei cinque anni, lo sconto salta e le tasse si pagano. L'esenzione poi aiuta solo se c'è un guadagno: il valore può scendere come per ogni investimento in Borsa, e puntare quasi tutto su un solo paese riduce la [diversificazione](/glossario/diversificazione/). Controlla anche i costi annui: un [TER](/glossario/ter/) alto può mangiarsi il vantaggio fiscale."
     }
   ]
 }
