@@ -1,57 +1,118 @@
 {
- "aggiornato": "2026-12-28T08:50:03.791450+00:00",
+ "aggiornato": "2026-12-28T09:56:44.146909+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 91,
+ "notizie_considerate": 114,
  "gruppi": [
   {
-   "id": "cf3f0cd2f3ae07e9",
+   "id": "1995c292a2b88598",
    "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
    "punteggio": 15.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 6,
+   "fonti_distinte": 17,
    "categorie": [],
-   "ultima_ora": "2026-12-28T08:45:00+00:00",
+   "ultima_ora": "2026-12-28T10:00:00+00:00",
    "link": [
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.coloradostar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "coloradostar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.irishsun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "irishsun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.argentinastar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "argentinastar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.bruneinews.net/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "bruneinews.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.sierraleonetimes.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "sierraleonetimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.zimbabwestar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "zimbabwestar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.neworleanssun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "neworleanssun.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.kenyastar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "kenyastar.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.nepalnational.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "nepalnational.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.utahindependent.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "utahindependent.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
+     "url": "http://www.srilankasource.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
+     "fonte": "srilankasource.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
      "url": "http://www.londonmercury.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
      "fonte": "londonmercury.com",
      "solo_verifica": false,
      "via": "GDELT"
-    },
+    }
+   ]
+  },
+  {
+   "id": "38a269b60860a2e1",
+   "titolo": "Gold drops 1% as Fed rate hike bets, firm dollar weigh",
+   "punteggio": 8.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T10:00:00+00:00",
+   "link": [
     {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.austinglobe.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "austinglobe.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.caribbeanherald.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "caribbeanherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.hongkongherald.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "hongkongherald.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.afghanistansun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "afghanistansun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.tucsonpost.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "tucsonpost.com",
+     "titolo": "Gold drops 1% as Fed rate hike bets, firm dollar weigh",
+     "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+     "fonte": "businessday.co.za",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -60,7 +121,7 @@
   {
    "id": "9006ae7d2bfce2ff",
    "titolo": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack",
-   "punteggio": 8.1,
+   "punteggio": 7.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -93,7 +154,7 @@
   {
    "id": "840adb486a1dbd5f",
    "titolo": "Trump calls Fed US' 'biggest and most dangerous enemy' over interest rates",
-   "punteggio": 5.9,
+   "punteggio": 5.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -112,7 +173,7 @@
   {
    "id": "ef676c8b59b1fcc5",
    "titolo": "Morto Alessandro Falciai, l'ex presidente Mps si è tolto la vita nella sua casa a Roma",
-   "punteggio": 5.9,
+   "punteggio": 5.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -145,9 +206,47 @@
    ]
   },
   {
+   "id": "59016c9bb6476174",
+   "titolo": "BCE: Novo presidente enfrentará aumento de dívida pública - 28/12/2026 - Economia",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "BCE: Novo presidente enfrentará aumento de dívida pública - 28/12/2026 - Economia",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-presidente-do-bce-tera-batismo-de-fogo-com-aumento-de-divida-publica-e-inflacao-persistente.shtml",
+     "fonte": "uol.com.br",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0cfbb47aa63518c5",
+   "titolo": "Bitcoin, Dogecoin, Ethereum: Aktuelle Kurse am Vormittag",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T09:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin, Dogecoin, Ethereum: Aktuelle Kurse am Vormittag",
+     "url": "https://www.finanzen.net/nachricht/devisen/kryptokurse-am-vormittag-16134553",
+     "fonte": "finanzen.net",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "38f60de0d51adc64",
    "titolo": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi - Ultima ora",
-   "punteggio": 5.0,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -175,7 +274,7 @@
   {
    "id": "926c1e4d573afd79",
    "titolo": "Piazza Affari tonica in un'Europa cauta",
-   "punteggio": 5.0,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -194,7 +293,7 @@
   {
    "id": "3ca71d84e51898ff",
    "titolo": "L'anno orribile di Donald Trump: dall'inflazione alle elezioni di Midterm, perché questa volta la tecnica del «pifferaio magico» non ha funzionato",
-   "punteggio": 4.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -213,7 +312,7 @@
   {
    "id": "8ee12c482656e42f",
    "titolo": "Trump Presses for Lower US Rates as Fed Plans January Meeting",
-   "punteggio": 4.5,
+   "punteggio": 4.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -232,7 +331,7 @@
   {
    "id": "afd3fe25b9dd77ac",
    "titolo": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "punteggio": 4.4,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -249,9 +348,56 @@
    ]
   },
   {
+   "id": "4a0aaec58b00ef5b",
+   "titolo": "Approved UPPCO rate hike will increase utility costs in the new year",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Approved UPPCO rate hike will increase utility costs in the new year",
+     "url": "https://www.ironmountaindailynews.com/news/local-news/2026/12/approved-uppco-rate-hike-will-increase-utility-costs-in-the-new-year/",
+     "fonte": "ironmountaindailynews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b4bb76a53ef906df",
+   "titolo": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba - Ultima ora",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-28T09:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_d48518e0-71d7-498d-9dce-df73945ce6ec.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_3b937d25-2a4a-4ad6-8db9-f31c227a40db.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0899416c570f2264",
    "titolo": "Ex Ilva, stipulato nuovo contratto per il gas con Eni",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -270,7 +416,7 @@
   {
    "id": "35cf5ccdb940ddfd",
    "titolo": "Ansaldo Energia conferma potenziale acquisizione di Franco Tosi Meccanica",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -289,7 +435,7 @@
   {
    "id": "9da975a7f4b548be",
    "titolo": "Trump and Federal Reserve set for confrontation in 2027",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -308,7 +454,7 @@
   {
    "id": "60e17b870723d351",
    "titolo": "Cuba, gli affari americani dietro la stretta di Trump: dal petrolio alle miniere, la riconquista economica dell'isola",
-   "punteggio": 3.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -327,7 +473,7 @@
   {
    "id": "c39d27f784f7ffe6",
    "titolo": "10 Stock Markets to Watch in 2027 as AI Jitters, Higher Interest Rates and Oil Shocks Rattle Global Investors",
-   "punteggio": 3.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -344,9 +490,37 @@
    ]
   },
   {
+   "id": "26880e020e55e223",
+   "titolo": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25% - Ultima ora",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-28T09:41:26+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_57c0815c-25a3-415d-a3e8-619a8b1b8a42.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    },
+    {
+     "titolo": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25% - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_bed0fb6b-3000-4ac2-8186-cc87d931a497.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "03728b9e77258642",
    "titolo": "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -365,7 +539,7 @@
   {
    "id": "3d6d37e065b00a06",
    "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 23/12/2026",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -384,7 +558,7 @@
   {
    "id": "f90abb27e50c74e8",
    "titolo": "GOLD del 27/12/2026 | Teleborsa.it",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -403,7 +577,7 @@
   {
    "id": "cf198eacf96822b3",
    "titolo": "Analisi Tecnica: Brent Crude Oil del 25/12/2026",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -429,7 +603,7 @@
   {
    "id": "16b0f5a2ba33ef5a",
    "titolo": "Borsa, le società quotate superano i 1.000 miliardi di capitalizzazione: +31% in un anno",
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -448,7 +622,7 @@
   {
    "id": "a3e22070177bc2af",
    "titolo": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba - Ultima ora",
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -476,7 +650,7 @@
   {
    "id": "a746cb99dc432abc",
    "titolo": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-   "punteggio": 2.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -493,9 +667,61 @@
    ]
   },
   {
+   "id": "6a478943cec7f711",
+   "titolo": "Morning note: economia e finanza dai giornali esteri",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Morning note: economia e finanza dai giornali esteri",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/morning-note-economia-e-finanza-dai-giornali-esteri-nRC_28122026_0948_138895643.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Morning note: economia e finanza dai giornali",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/morning-note-economia-e-finanza-dai-giornali-nRC_28122026_0801_55200982.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "64e2de8b0b6b4192",
+   "titolo": "Macroeconomia: agenda settimanale e rilevanza dei market movers -2-",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T09:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Macroeconomia: agenda settimanale e rilevanza dei market movers -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/macroeconomia-agenda-settimanale-e-rilevanza-dei-market-movers-2-nRC_28122026_0743_24710496.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Macroeconomia: agenda settimanale e rilevanza dei market movers",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/macroeconomia-agenda-settimanale-e-rilevanza-dei-market-movers-nRC_28122026_0743_23710496.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f0cc4d7a3b789a95",
    "titolo": "Appuntamenti macroeconomici: settimana del 28 dicembre 2026",
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -514,7 +740,7 @@
   {
    "id": "47d0b1ddd5a80e99",
    "titolo": "Snam cede Bioenerys Agri a F2i: accordo da 429 milioni di euro",
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -533,7 +759,7 @@
   {
    "id": "cfcd2e5c187576e4",
    "titolo": "Eventi e scadenze: settimana del 28 dicembre 2026",
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -552,7 +778,7 @@
   {
    "id": "62d2026b8f97311a",
    "titolo": "Giappone, produzione industriale in recupero a novembre ma sotto attese",
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -571,7 +797,7 @@
   {
    "id": "7044c53205fafde3",
    "titolo": "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -590,7 +816,7 @@
   {
    "id": "218dad2a22f2b901",
    "titolo": "Deepnude, chi c'è dietro la tecnologia che permette di spogliare le persone e che fine fanno i dati",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -609,7 +835,7 @@
   {
    "id": "8db9f441fa491f51",
    "titolo": "Frode fiscale da 6,7 milioni nel Bresciano, 4 arresti e 38 indagati - Notizie",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -628,7 +854,7 @@
   {
    "id": "c0e1251140207659",
    "titolo": "Le Borse di oggi, 28 dicembre. L'attacco a Cuba non scuote i mercati, Europa cauta",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -647,7 +873,7 @@
   {
    "id": "464df2f5cd98d9e9",
    "titolo": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
-   "punteggio": 1.7,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -666,7 +892,7 @@
   {
    "id": "98f7b0030f0bd367",
    "titolo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "punteggio": 1.6,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -685,7 +911,7 @@
   {
    "id": "c6f95bff88a346d1",
    "titolo": "Vanguard S&P 500 ETF: Value überholt 2026",
-   "punteggio": 0.7,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -704,7 +930,7 @@
   {
    "id": "40a5064e4b751d2b",
    "titolo": "Dazi, debito e impatto dei data center: l'anno che verrà di Trump e degli Usa",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -723,7 +949,7 @@
   {
    "id": "01aa43b7599cd8ea",
    "titolo": "Il Natale nero delle criptovalute: Bitcoin dimezzato, il furto a Coinbase e 8,5 miliardi bruciati nell'impero di Trump",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -742,7 +968,7 @@
   {
    "id": "20d84e85f4333af4",
    "titolo": "El BCE recorta su inversión en bonos de España por debajo de los 300.000 millones por primera vez en un lustro",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -761,7 +987,7 @@
   {
    "id": "b421a993dddf0648",
    "titolo": "Nvidia, Antrophic, Micron – Der Crash, der keiner ist",
-   "punteggio": 0.1,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -780,7 +1006,7 @@
   {
    "id": "69738bd9cf53a208",
    "titolo": "Dalla robotica all'intelligenza artificiale, gli Emirati costruiscono il dopo-petrolio. Con l'Italia",
-   "punteggio": -0.6,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -799,7 +1025,7 @@
   {
    "id": "41195ebedbeef973",
    "titolo": "Storia di Scompiglio, il fantino dei record: in un secolo, solo 9 come lui al Palio di Siena",
-   "punteggio": -0.6,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -818,7 +1044,7 @@
   {
    "id": "38809f63d93c5996",
    "titolo": "Emanuele Ferrari, food influencer: «Feci coming out con la bisnonna, lei sorrise e disse: \"So fare 2+2\". Aveva capito, ma mi stava aspettando: ecco cosa vuol dire amare»",
-   "punteggio": -0.6,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -837,7 +1063,7 @@
   {
    "id": "d8c1fc0d2ada919f",
    "titolo": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
-   "punteggio": -1.2,
+   "punteggio": -1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -865,7 +1091,7 @@
   {
    "id": "f64776b4d164e7e3",
    "titolo": "The $10B question: Where is crypto safe after 2026?",
-   "punteggio": -2.3,
+   "punteggio": -2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -884,7 +1110,7 @@
   {
    "id": "e902211df9d81755",
    "titolo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -903,7 +1129,7 @@
   {
    "id": "74dd6c1e171df199",
    "titolo": "Le migliori valigie per bambini: guida ai modelli più durevoli e divertenti",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -922,7 +1148,7 @@
   {
    "id": "7c823916effbf35f",
    "titolo": "Busta paga più trasparente, il progetto per rendere più chiare le voci sul cedolino: ecco come sarà",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -941,7 +1167,7 @@
   {
    "id": "6603db297bccd079",
    "titolo": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
-   "punteggio": -2.7,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -960,7 +1186,7 @@
   {
    "id": "8c2f2d6690daccea",
    "titolo": "'I remember it raining gold coins' - the boy who witnessed the Fishpool Hoard",
-   "punteggio": -3.6,
+   "punteggio": -3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -979,7 +1205,7 @@
   {
    "id": "2bab45c5745a6b35",
    "titolo": "Think our prisons are bad? They're worse than that. After six years as chief inspector, I need you to see what I've seen | Charlie Taylor",
-   "punteggio": -4.6,
+   "punteggio": -4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -998,7 +1224,7 @@
   {
    "id": "7e02152f56eedb82",
    "titolo": "'I made it look like a tree': pirate radio buffs want urgent action to save London's hidden transmitters | Radio",
-   "punteggio": -4.6,
+   "punteggio": -4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1017,7 +1243,7 @@
   {
    "id": "56e74d1db986cb7e",
    "titolo": "'Drained of all colour and magic': why do modern films and TV shows look so washed out? | Movies",
-   "punteggio": -4.8,
+   "punteggio": -5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
