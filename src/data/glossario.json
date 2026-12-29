@@ -1118,22 +1118,26 @@
     {
       "id": "hot-wallet",
       "termine": "Hot wallet",
-      "spiegazione": "Wallet collegato a internet, come un'app sul telefono o un'estensione del browser: comodo per l'uso quotidiano, ma più esposto agli attacchi."
+      "spiegazione": "Wallet collegato a internet, come un'app sul telefono o un'estensione del browser: comodo per l'uso quotidiano, ma più esposto agli attacchi.",
+      "approfondimento": "Un hot wallet è un [wallet](/glossario/wallet/) sempre collegato a internet: un'app sul telefono, un programma sul computer, un'estensione del browser. \"Hot\", caldo, vuol dire proprio questo: è acceso e pronto all'uso, come il portafoglio che tieni in tasca.\n\nÈ comodo per inviare e ricevere [criptovalute](/glossario/criptovaluta/) in pochi secondi. Le [chiavi private](/glossario/chiavi-private/) stanno però su un dispositivo che naviga, scarica app e riceve messaggi. Un virus o un sito falso possono arrivarci. Un paragone in euro: molti girano con 50 euro in tasca, pochi con 5.000. Con gli hot wallet chi li usa spesso ragiona allo stesso modo, e tiene lì solo la parte che muove di frequente.\n\n**Da sapere.** Il pericolo non è solo il furto tecnico, ma anche l'inganno: un finto servizio di assistenza che chiede la [frase di recupero](/glossario/frase-di-recupero/), un link di [phishing](/glossario/phishing/), una firma data senza leggere. Un'operazione sulla [blockchain](/glossario/blockchain/) non si annulla, e nessuna banca può restituire i fondi. L'alternativa scollegata dalla rete si chiama [cold wallet](/glossario/cold-wallet/)."
     },
     {
       "id": "cold-wallet",
       "termine": "Cold wallet",
-      "spiegazione": "Wallet che tiene le chiavi private lontano da internet, per esempio su un dispositivo dedicato o su carta: più scomodo, ma più protetto."
+      "spiegazione": "Wallet che tiene le chiavi private lontano da internet, per esempio su un dispositivo dedicato o su carta: più scomodo, ma più protetto.",
+      "approfondimento": "Un cold wallet tiene le [chiavi private](/glossario/chiavi-private/) lontano da internet. \"Cold\", freddo, vuol dire spento, scollegato. Se l'[hot wallet](/glossario/hot-wallet/) è il portafoglio in tasca, questo è la cassaforte in casa: più sicura, ma ci vuole tempo per aprirla.\n\nLa forma più usata è l'[hardware wallet](/glossario/hardware-wallet/), un piccolo dispositivo che firma le operazioni senza mai mostrare le chiavi al computer. Chi ha, per esempio, 3.000 euro in [criptovalute](/glossario/criptovaluta/) che non muove da anni può tenerle così e lasciare su un'app solo 100 euro per le prove. Le monete restano comunque sulla [blockchain](/glossario/blockchain/): nel dispositivo ci sono solo le chiavi per usarle.\n\n**Da sapere.** Freddo non vuol dire indistruttibile. Il dispositivo si può rompere, perdere o rubare, e allora si riparte dalla [frase di recupero](/glossario/frase-di-recupero/). Se si perde anche quella, i fondi non si recuperano più: non esiste un numero verde. Vale la pena pensare anche agli eredi, perché chi non sa che il wallet esiste non può trovarlo."
     },
     {
       "id": "hardware-wallet",
       "termine": "Hardware wallet",
-      "spiegazione": "Piccolo dispositivo, simile a una chiavetta USB, che conserva le chiavi private e fa confermare le operazioni sul dispositivo stesso."
+      "spiegazione": "Piccolo dispositivo, simile a una chiavetta USB, che conserva le chiavi private e fa confermare le operazioni sul dispositivo stesso.",
+      "approfondimento": "L'hardware wallet è un oggetto grande più o meno come una chiavetta USB, costruito per un solo lavoro: custodire le [chiavi private](/glossario/chiavi-private/) delle criptovalute e non farle uscire mai.\n\nQuando vuoi inviare dei fondi, il computer o il telefono prepara l'operazione, ma la firma avviene dentro il dispositivo. Tu controlli sullo schermo l'importo e l'[indirizzo](/glossario/indirizzo-cripto/), poi premi un tasto. Un esempio: stai per mandare 200 euro in [Bitcoin](/glossario/bitcoin/) e un virus ha cambiato l'indirizzo sul computer. Sul dispositivo vedi quello vero, diverso da quello che ti aspettavi, e puoi fermarti. È una forma di [cold wallet](/glossario/cold-wallet/).\n\n**Da sapere.** Protegge dai virus, non dalle disattenzioni. Al primo avvio genera una [frase di recupero](/glossario/frase-di-recupero/), da scrivere su carta e tenere separata dal dispositivo. Se arriva con una frase già scritta nella confezione è una truffa: chi l'ha preparata può svuotare il wallet. Per lo stesso motivo un dispositivo usato, o arrivato da un venditore sconosciuto, è un rischio in più. Ha un costo, da confrontare con la somma che deve proteggere."
     },
     {
       "id": "frase-di-recupero",
       "termine": "Frase di recupero",
-      "spiegazione": "Sequenza di parole, di solito 12 o 24, che permette di ricostruire un wallet. Chi la conosce controlla le cripto: non va mai data a nessuno."
+      "spiegazione": "Sequenza di parole, di solito 12 o 24, che permette di ricostruire un wallet. Chi la conosce controlla le cripto: non va mai data a nessuno.",
+      "approfondimento": "La frase di recupero è la chiave di riserva di un [wallet](/glossario/wallet/). È una lista di parole comuni, di solito 12 o 24, generate alla prima accensione. Con quelle parole, nell'ordine giusto, si ricostruiscono le [chiavi private](/glossario/chiavi-private/) su qualsiasi dispositivo compatibile. In inglese si chiama \"seed phrase\".\n\nUn esempio: perdi il telefono su cui avevi 500 euro in [criptovalute](/glossario/criptovaluta/). Ne prendi un altro, installi un'app compatibile, inserisci le parole e ritrovi tutto. I fondi non erano nel telefono, erano sulla [blockchain](/glossario/blockchain/). Ma vale anche il contrario: chiunque legga quelle parole può prendersi tutto, da qualunque parte del mondo, senza sapere altro di te.\n\n**Da sapere.** Nessun servizio serio la chiede, mai: né l'assistenza, né un sito che promette di \"verificare\" il wallet. È un trucco classico del [phishing](/glossario/phishing/) sulle cripto. Una foto sul telefono o una nota salvata online la espongono a chi entra nei tuoi account. Di solito si scrive su carta o su metallo, in un posto sicuro e lontano dal dispositivo. Se la perdi insieme al wallet, nessuno può rifarla."
     },
     {
       "id": "casp",
@@ -1258,7 +1262,8 @@
     {
       "id": "certificato",
       "termine": "Certificato",
-      "spiegazione": "Titolo emesso da una banca il cui valore dipende da un altro strumento, come un'azione o un indice, secondo regole fissate all'emissione."
+      "spiegazione": "Titolo emesso da una banca il cui valore dipende da un altro strumento, come un'azione o un indice, secondo regole fissate all'emissione.",
+      "approfondimento": "Un certificato è una scommessa scritta in un contratto. Lo emette una banca e il suo valore dipende da qualcos'altro, il [sottostante](/glossario/sottostante/): un'azione, un indice, a volte un gruppo di titoli. Le regole sono decise il primo giorno e non cambiano più.\n\nUn esempio ipotetico: paghi 1.000 euro per un certificato legato a un'azione che vale 10 euro. Il contratto dice che ricevi un premio di 15 euro ogni tre mesi se l'azione resta sopra 6 euro, e che alla fine riavrai i 1.000 euro. Se invece alla scadenza l'azione è a 5 euro, cioè la metà, riavrai circa 500 euro. Quel livello di 6 euro si chiama [barriera](/glossario/barriera/).\n\n**Da sapere.** Ci sono due rischi sovrapposti: quello del sottostante e quello della banca che lo ha emesso. Se la banca fallisce, il certificato non è coperto dal fondo che protegge i conti correnti. I premi non sono interessi garantiti, e i costi sono spesso dentro il prezzo iniziale: si leggono nel [KID](/glossario/kid/). I guadagni sono tassati al 26%."
     },
     {
       "id": "derivato",
@@ -1269,12 +1274,14 @@
     {
       "id": "sottostante",
       "termine": "Sottostante",
-      "spiegazione": "Lo strumento (azione, indice, materia prima) dal cui prezzo dipende il valore di un derivato o di un certificato."
+      "spiegazione": "Lo strumento (azione, indice, materia prima) dal cui prezzo dipende il valore di un derivato o di un certificato.",
+      "approfondimento": "Il sottostante è ciò che muove i fili. Un [derivato](/glossario/derivato/) o un [certificato](/glossario/certificato/) non ha un valore suo: lo prende da un altro strumento, che può essere un'azione, un [indice](/glossario/indice/), una materia prima, una valuta o un tasso.\n\nUn esempio: compri un certificato legato al [FTSE MIB](/glossario/ftse-mib/). Non possiedi le azioni delle società dell'indice. Hai un contratto con chi lo ha emesso, che ti paga secondo quello che fa l'indice. Se sale del 10%, il certificato può guadagnare il 10%, di più, di meno o niente: dipende dalle regole scritte, non solo dal mercato.\n\n**Perché ti riguarda.** Due prodotti con lo stesso sottostante possono comportarsi in modo opposto. E possedere un prodotto legato a un'azione non è come avere l'azione: di solito non incassi i [dividendi](/glossario/dividendo/) e non voti in assemblea. Quando ci sono più sottostanti, controlla quale conta: in molti certificati è quello che va peggio, non la media."
     },
     {
       "id": "barriera",
       "termine": "Barriera",
-      "spiegazione": "Livello di prezzo del sottostante, fissato all'emissione, sotto il quale un certificato perde la protezione del capitale o i premi."
+      "spiegazione": "Livello di prezzo del sottostante, fissato all'emissione, sotto il quale un certificato perde la protezione del capitale o i premi.",
+      "approfondimento": "La barriera è una linea tracciata sotto il prezzo di partenza. Finché il [sottostante](/glossario/sottostante/) resta sopra, il [certificato](/glossario/certificato/) mantiene le sue promesse: rimborsa il capitale, paga i premi. Se la linea viene superata al ribasso, la protezione sparisce.\n\nSi esprime in percentuale. Un esempio ipotetico: l'azione vale 20 euro all'emissione e la barriera è al 60%, cioè 12 euro. Alla scadenza l'azione è a 12,50 euro: ha perso il 37,5%, ma su 1.000 euro investiti ne riavrai 1.000. Se invece è a 11,50 euro ha perso il 42,5%, e riavrai circa 575 euro. Un euro di differenza sul prezzo cambia tutto.\n\n**Da sapere.** Conta quando viene controllata. Con la barriera \"europea\" si guarda solo il prezzo alla scadenza. Con quella \"americana\" basta che sia toccata una volta durante la vita del prodotto. Una barriera lontana dà più margine, ma non è una garanzia: nei crolli di mercato le azioni possono dimezzarsi in pochi mesi. È scritta nel [KID](/glossario/kid/) e nei documenti dell'emissione."
     },
     {
       "id": "leva-finanziaria",
@@ -1291,7 +1298,8 @@
     {
       "id": "autocallable",
       "termine": "Autocallable",
-      "spiegazione": "Certificato che si chiude in anticipo e rimborsa il capitale se in una data di controllo il sottostante è sopra un livello fissato."
+      "spiegazione": "Certificato che si chiude in anticipo e rimborsa il capitale se in una data di controllo il sottostante è sopra un livello fissato.",
+      "approfondimento": "Autocallable vuol dire \"che si richiama da solo\". È un [certificato](/glossario/certificato/) che può chiudersi prima della scadenza, senza che nessuno debba decidere: basta che in una data prefissata il [sottostante](/glossario/sottostante/) sia sopra un certo livello, spesso il prezzo di partenza.\n\nUn esempio ipotetico: un certificato da 1.000 euro dura quattro anni e ha un controllo ogni sei mesi. Dopo il primo semestre l'azione è salita. Il certificato si chiude, ricevi i 1.000 euro più il premio previsto, per esempio 30 euro, e il contratto finisce lì. Se l'azione fosse scesa, saresti rimasto dentro fino al controllo successivo.\n\n**Da sapere.** La chiusura anticipata arriva quando le cose vanno bene. Quando vanno male, invece, il certificato continua, e alla fine conta la [barriera](/glossario/barriera/). C'è poi il problema di dove rimettere i soldi: li riavrai in un momento che non scegli tu, magari con rendimenti più bassi in giro. Il premio alto in pubblicità spesso vale per pochi mesi, non per tutta la durata."
     },
     {
       "id": "effetto-memoria",
@@ -1410,7 +1418,7 @@
       "id": "deduzione",
       "termine": "Deduzione",
       "spiegazione": "Somma che si sottrae dal reddito prima di calcolare l'IRPEF: abbassa il reddito tassato, quindi il risparmio dipende dalla propria aliquota.",
-      "approfondimento": "Una deduzione è una spesa che puoi togliere dal tuo reddito prima che su di esso si calcoli l'[IRPEF](/glossario/irpef/). Non riduce direttamente le tasse: riduce la base su cui si calcolano. Per questo vale di più per chi ha un reddito alto, perché l'ultima parte del reddito è tassata con l'[aliquota](/glossario/aliquota/) più alta.\n\nEsempio: se hai un reddito di 40.000 euro e deduci 2.000 euro di versamenti a un [fondo pensione](/glossario/fondo-pensione/), le tasse si calcolano su 38.000 euro. Con un'aliquota marginale del 33%, il risparmio è di 660 euro. Chi ha un'aliquota del 23% risparmierebbe 460 euro.\n\n**Da sapere.** Non va confusa con la detrazione, che si toglie dall'imposta già calcolata e vale uguale per tutti (per esempio il 19% delle spese mediche). Tra le deduzioni più usate ci sono i fondi pensione, i [contributi volontari](/glossario/contributi-volontari/) e il [riscatto della laurea](/glossario/riscatto-laurea/). Serve però un reddito tassato su cui farle valere."
+      "approfondimento": "Una deduzione è una spesa che puoi togliere dal tuo reddito prima che su di esso si calcoli l'[IRPEF](/glossario/irpef/). Non riduce direttamente le tasse: riduce la base su cui si calcolano. Per questo vale di più per chi ha un reddito alto, perché l'ultima parte del reddito è tassata con l'[aliquota](/glossario/aliquota/) più alta.\n\nEsempio: se hai un reddito di 40.000 euro e deduci 2.000 euro di versamenti a un [fondo pensione](/glossario/fondo-pensione/), le tasse si calcolano su 38.000 euro. Con un'aliquota marginale del 33%, il risparmio è di 660 euro. Chi ha un'aliquota del 23% risparmierebbe 460 euro.\n\n**Da sapere.** Non va confusa con la [detrazione](/glossario/detrazione/), che si toglie dall'imposta già calcolata e vale uguale per tutti (per esempio il 19% delle spese mediche). Tra le deduzioni più usate ci sono i fondi pensione, i [contributi volontari](/glossario/contributi-volontari/) e il [riscatto della laurea](/glossario/riscatto-laurea/). Serve però un reddito tassato su cui farle valere."
     },
     {
       "id": "patrimoniale",
@@ -1669,6 +1677,42 @@
       "termine": "PIR",
       "spiegazione": "Piano individuale di risparmio: contenitore di investimenti legati in buona parte ad aziende italiane, senza tasse sui guadagni se tenuto almeno 5 anni.",
       "approfondimento": "PIR sta per piano individuale di risparmio. È un contenitore, non un investimento preciso: come una scatola che gode di uno sconto fiscale a patto di riempirla in un certo modo e di non aprirla per qualche anno. Esiste dal 2017 e serve a portare i risparmi verso le aziende italiane, anche piccole.\n\nSe rispetti i limiti di importo e tieni l'investimento almeno cinque anni, sui guadagni non paghi il 26%. Un esempio: con 1.000 euro di guadagno risparmi 260 euro di tasse. In cambio, una larga parte dei soldi deve andare in [azioni](/glossario/azione/) e obbligazioni di imprese italiane o con sede stabile in Italia. Spesso il PIR si sottoscrive tramite un [fondo comune](/glossario/fondo-comune/).\n\n**Da sapere.** Se vendi prima dei cinque anni, lo sconto salta e le tasse si pagano. L'esenzione poi aiuta solo se c'è un guadagno: il valore può scendere come per ogni investimento in Borsa, e puntare quasi tutto su un solo paese riduce la [diversificazione](/glossario/diversificazione/). Controlla anche i costi annui: un [TER](/glossario/ter/) alto può mangiarsi il vantaggio fiscale."
+    },
+    {
+      "id": "detrazione",
+      "termine": "Detrazione",
+      "spiegazione": "Somma che si toglie dall'imposta già calcolata: per molte spese, come quelle mediche, è il 19% di quanto hai pagato.",
+      "approfondimento": "La detrazione è uno sconto che arriva alla fine del conto. Prima si calcola l'[IRPEF](/glossario/irpef/) sul tuo reddito, poi dalla cifra ottenuta si toglie la detrazione. È come un buono presentato alla cassa: non cambia il prezzo dei prodotti, abbassa il totale.\n\nPer molte spese è il 19%. Un esempio: paghi 2.000 euro di interessi sul mutuo della casa in cui vivi. La detrazione è di 380 euro, ed è la stessa per chi guadagna 20.000 euro e per chi ne guadagna 45.000. Alcune spese hanno un tetto. Altre, come quelle mediche, hanno una [franchigia](/glossario/franchigia/): nel 2026 i primi 129,11 euro non contano. Esistono poi detrazioni che non nascono da una spesa, come quella per lavoro dipendente.\n\n**Da sapere.** Non va confusa con la [deduzione](/glossario/deduzione/), che si toglie prima, dal reddito. E può scendere solo fino a zero: se l'imposta è più bassa dello sconto, la parte che avanza di solito va persa. Si chiama [incapienza](/glossario/incapienza/). Per le spese al 19% serve quasi sempre un pagamento tracciabile, come carta o bonifico."
+    },
+    {
+      "id": "imposta-lorda",
+      "termine": "Imposta lorda",
+      "spiegazione": "Il risultato delle aliquote applicate al reddito, prima di togliere le detrazioni. Quello che resta dopo è l'imposta netta.",
+      "approfondimento": "L'imposta lorda è il totale provvisorio delle tasse. Si ottiene applicando le [aliquote](/glossario/aliquota/) al reddito, dopo aver tolto le [deduzioni](/glossario/deduzione/) e prima di togliere le [detrazioni](/glossario/detrazione/). Non è ancora quello che paghi.\n\nUn esempio con le aliquote del 2026. Con 30.000 euro di reddito tassato paghi il 23% sui primi 28.000 euro, cioè 6.440 euro, e il 33% sugli altri 2.000, cioè 660 euro. L'imposta lorda è di 7.100 euro. Se hai 2.000 euro di detrazioni, l'imposta netta scende a 5.100 euro: è questa la cifra che esce davvero dalle tue tasche.\n\n**Perché ti riguarda.** L'imposta lorda è anche il limite degli sconti. Le detrazioni possono portarla a zero, ma di regola non sotto zero: la parte che avanza non viene rimborsata. Per questo chi ha un reddito basso rischia l'[incapienza](/glossario/incapienza/). Trovi la cifra nella dichiarazione dei redditi, nel prospetto che riassume il calcolo."
+    },
+    {
+      "id": "incapienza",
+      "termine": "Incapienza",
+      "spiegazione": "Quando l'imposta è troppo bassa per usare tutte le detrazioni: la parte che avanza di solito va persa.",
+      "approfondimento": "Immagina un buono sconto da 100 euro e una spesa da 60. Alla cassa paghi zero, ma nessuno ti dà indietro gli altri 40. L'incapienza funziona così: hai diritto a una [detrazione](/glossario/detrazione/), ma la tua imposta è troppo piccola per usarla tutta.\n\nUn esempio: la tua [imposta lorda](/glossario/imposta-lorda/) è di 2.300 euro e la detrazione per lavoro dipendente la abbassa a 500. Se hai altri 700 euro di detrazioni per spese mediche e mutuo, ne usi 500. Gli altri 200 si perdono: non vengono rimborsati e non passano all'anno dopo.\n\n**Da sapere.** Capita soprattutto a chi ha redditi bassi, lavora part-time o è tassato con un'imposta sostitutiva al posto dell'[IRPEF](/glossario/irpef/). Conta molto per gli sconti divisi in più anni, come quelli sui lavori in casa: ogni rata deve trovare abbastanza imposta in quell'anno. Fa eccezione la detrazione per chi vive in affitto, che viene riconosciuta anche per la parte che non trova spazio."
+    },
+    {
+      "id": "reddito-complessivo",
+      "termine": "Reddito complessivo",
+      "spiegazione": "La somma dei redditi di una persona soggetti a IRPEF, come stipendio, pensione e affitti, prima di togliere le deduzioni.",
+      "approfondimento": "Il reddito complessivo è la somma di quello che hai guadagnato nell'anno e che il fisco tassa con l'[IRPEF](/glossario/irpef/): stipendio, pensione, lavoro autonomo, affitti a tassazione ordinaria. È il punto di partenza di tutto il calcolo delle tasse.\n\nUn esempio: 24.000 euro di pensione più 6.000 di affitto fanno 30.000 euro. Da qui si tolgono le [deduzioni](/glossario/deduzione/), per esempio 2.000 euro versati a un [fondo pensione](/glossario/fondo-pensione/). Restano 28.000 euro, e su questi si applicano le [aliquote](/glossario/aliquota/). Di solito non entrano nella somma gli interessi del conto, le [cedole](/glossario/cedola/) e i [dividendi](/glossario/dividendo/) già tassati dalla banca.\n\n**Perché ti riguarda.** Molte agevolazioni guardano questo numero: la detrazione per la badante, il tetto alle spese detraibili dei redditi alti, il limite per essere [familiare a carico](/glossario/familiare-a-carico/). Non è la stessa cosa dell'[ISEE](/glossario/isee/), che riguarda tutta la famiglia e conta anche i risparmi. Attenzione anche alle regole speciali: alcune soglie contano pure gli affitti con cedolare secca."
+    },
+    {
+      "id": "addizionali-irpef",
+      "termine": "Addizionali IRPEF",
+      "spiegazione": "Tasse in più sul reddito, decise da Regione e Comune di residenza: si calcolano sulla stessa base dell'IRPEF.",
+      "approfondimento": "Le addizionali sono la parte dell'[IRPEF](/glossario/irpef/) che va al territorio in cui vivi. Una è della Regione, l'altra del Comune. Ognuno sceglie la propria [aliquota](/glossario/aliquota/) entro i limiti fissati dalla legge, quindi due persone con lo stesso stipendio possono pagare cifre diverse in due città diverse.\n\nSi calcolano sul reddito, dopo aver tolto le [deduzioni](/glossario/deduzione/). Un esempio ipotetico: con 25.000 euro di reddito tassato, un'addizionale regionale dell'1,5% vale 375 euro e una comunale dello 0,6% ne vale 150. In tutto sono 525 euro l'anno. Alcuni Comuni prevedono una soglia sotto la quale non si paga nulla.\n\n**Da sapere.** Le [detrazioni](/glossario/detrazione/) per spese, come quelle mediche, abbassano l'IRPEF ma non le addizionali. Le deduzioni invece abbassano tutte e due. Se lavori o sei in pensione, le trattiene il [sostituto d'imposta](/glossario/sostituto-d-imposta/), di solito a rate: per questo il netto di gennaio può essere diverso da quello di dicembre."
+    },
+    {
+      "id": "gnl",
+      "termine": "GNL",
+      "spiegazione": "Gas naturale liquefatto: gas raffreddato fino a diventare liquido, così occupa molto meno spazio e può viaggiare in nave.",
+      "approfondimento": "Il GNL è gas naturale raffreddato a circa 160 gradi sotto zero, finché diventa liquido. In quello stato occupa circa 600 volte meno spazio. È il trucco che permette di metterlo su una nave e portarlo dove i gasdotti non arrivano.\n\nIl viaggio ha tre tappe. Un impianto lo rende liquido, una nave speciale lo trasporta, un terminale chiamato rigassificatore lo riporta allo stato di gas e lo immette nella rete. In Italia ce ne sono diversi, sulla costa o in mare. Ogni passaggio ha un costo, che si somma al prezzo della materia prima.\n\n**Perché ti riguarda.** Le navi possono cambiare rotta e andare dove il gas è pagato di più. Per questo il prezzo europeo risente anche di un inverno freddo in Asia o di una crisi lungo una rotta marittima. Quando il gas sale, possono salire le bollette e, a cascata, l'[inflazione](/glossario/inflazione/). Chi ha un contratto a prezzo variabile se ne accorge prima. Attenzione: qui si parla del gas per il riscaldamento, non del [gas](/glossario/gas/) di Ethereum, che è una commissione."
     }
   ]
 }
