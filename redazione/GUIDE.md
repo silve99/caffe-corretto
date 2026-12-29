@@ -129,6 +129,7 @@ Buoni fruttiferi postali indicizzati all'inflazione: come funzionano (24/12/2026
 Dichiarazione di successione: quando serve e come si presenta (25/12/2026) ·
 Quattordicesima della pensione: a chi spetta e quanto vale (26/12/2026) ·
 Pensione di reversibilità: a chi spetta, quote e limiti di reddito (27/12/2026) ·
+Detrazioni e deduzioni: la differenza con esempi (29/12/2026) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -144,17 +145,16 @@ Ogni guida di questi temi deve linkare almeno 2 guide dello stesso gruppo (per e
 `/guide/imposta-di-bollo-buoni-postali/`, `/guide/calcolo-pensione-inps-come-si-calcola/`) e il calcolatore
 giusto (sezione 9). Quando allunghi il piano, metà dei temi nuovi deve venire da questi gruppi.
 
-1. Detrazioni e deduzioni: la differenza con esempi (tasse)
-2. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
+1. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
    2027 è in Gazzetta Ufficiale (da gennaio 2027): prima i requisiti non sono definitivi.
-3. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
-4. Successione: cosa succede a titoli e conto titoli (risparmio)
-5. Come si legge il bilancio di un'azienda quotata (azioni)
-6. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
-7. Vendita allo scoperto: cos'è e come funziona (azioni)
-8. Opzioni call e put spiegate semplici (azioni)
-9. Staking cripto: come funziona e come si tassa (cripto)
-10. Asset allocation: cos'è e come si divide il portafoglio (basi)
+2. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
+3. Successione: cosa succede a titoli e conto titoli (risparmio)
+4. Come si legge il bilancio di un'azienda quotata (azioni)
+5. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
+6. Vendita allo scoperto: cos'è e come funziona (azioni)
+7. Opzioni call e put spiegate semplici (azioni)
+8. Staking cripto: come funziona e come si tassa (cripto)
+9. Asset allocation: cos'è e come si divide il portafoglio (basi)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
