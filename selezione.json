@@ -1,101 +1,40 @@
 {
- "aggiornato": "2026-12-29T10:45:12.662520+00:00",
+ "aggiornato": "2026-12-29T18:43:48.620476+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 188,
+ "notizie_considerate": 193,
  "gruppi": [
   {
-   "id": "1995c292a2b88598",
-   "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-   "punteggio": 10.0,
+   "id": "cdd2988814dff763",
+   "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+   "punteggio": 8.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 11,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T10:00:00+00:00",
+   "fonti_distinte": 2,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
    "link": [
     {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.coloradostar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "coloradostar.com",
+     "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+     "url": "https://www.larena.it/argomenti/economia/economia-nazionale/borsa-milano-tiene-con-l-europa-in-attesa-dei-verbali-della-fed-1.13224361",
+     "fonte": "larena.it",
      "solo_verifica": false,
      "via": "GDELT"
     },
     {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.irishsun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "irishsun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.argentinastar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "argentinastar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.bruneinews.net/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "bruneinews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.sierraleonetimes.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "sierraleonetimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.zimbabwestar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "zimbabwestar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.neworleanssun.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "neworleanssun.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.kenyastar.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "kenyastar.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.nepalnational.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "nepalnational.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.utahindependent.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "utahindependent.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027",
-     "url": "http://www.srilankasource.com/news/279529018/gold-record-rally-reshapes-indian-buying-trends-in-2026-experts-see-rs-2-lakh10gm-as-possible-but-not-base-case-in-2027",
-     "fonte": "srilankasource.com",
-     "solo_verifica": false,
-     "via": "GDELT"
+     "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
     }
    ]
   },
   {
    "id": "4b722813d0af8821",
    "titolo": "Spread Btp-Bund torna sopra 106 punti: cosa sta muovendo i rendimenti",
-   "punteggio": 7.7,
+   "punteggio": 6.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -112,9 +51,47 @@
    ]
   },
   {
+   "id": "dd5fa4b5ad5a2cc0",
+   "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
+     "url": "https://www.rismedia.com/2026/12/29/rates-slow-home-price-growth-elevated-inflation-lingers/",
+     "fonte": "rismedia.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b6d29abbcda16d16",
+   "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
+     "url": "https://econotimes.com/Yahoo-Finance-Host-Says-Fed-Rates-Could-Threaten-Stocks-in-2027-1790540",
+     "fonte": "econotimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6af9c66ee8caddc3",
    "titolo": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027",
-   "punteggio": 7.4,
+   "punteggio": 5.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -133,7 +110,7 @@
   {
    "id": "dcc23ae89264bc14",
    "titolo": "Generali, Valle: bond europei nel 2027: sotto la lente spread e curva dei rendimenti",
-   "punteggio": 6.9,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -150,9 +127,49 @@
    ]
   },
   {
+   "id": "334c231044cfc596",
+   "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
+     "url": "https://www.teleborsa.it/News/2026/12/29/piazza-affari-chiude-in-rialzo-in-un-europa-cauta-e-con-volumi-sottili-135.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5f905b05407bb248",
+   "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
+   "punteggio": 4.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T18:07:00+00:00",
+   "link": [
+    {
+     "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
+     "url": "https://www.prnewswire.com/news-releases/infrastructure-capital-announces-dividend-increases-for-the-infrastructure-capital---bond-income-etf-bnds-equity-income-etf-icap-small-cap-income-etf-scap-and-nasdaq-option-income-etf-qvol-302975975.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "2df95e4e47dd802d",
    "titolo": "Bitcoin crollo investimento: le 3 strategie con -60% dal picco",
-   "punteggio": 6.3,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -171,7 +188,7 @@
   {
    "id": "a711edc2a6aedde1",
    "titolo": "Gold rises on bargain-hunting; Fed minutes in focus - The HinduBusinessLine",
-   "punteggio": 6.0,
+   "punteggio": 4.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -195,9 +212,199 @@
    ]
   },
   {
+   "id": "65719299d33c5880",
+   "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
+     "url": "https://www.investorideas.com/news/2026/mining/12291-gold-and-silver-break-out-joining-copper-and-bitcoin.asp",
+     "fonte": "investorideas.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "534d83681ca6174c",
+   "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
+     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "37435b5ed0ab91c3",
+   "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
+     "url": "https://www.ansa.it/liguria/notizie/2026/12/29/musica-record-di-candidature-per-il-premio-paganini-2027_d7952aed-a44b-4522-bf5b-cb405ce1bd2a.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3f7cb27738d723a3",
+   "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
+     "url": "https://www.teleborsa.it/News/2026/12/29/ionq-vola-a-wall-street-ingresso-nell-s-p-midcap-400-dal-4-gennaio-133.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e89a899c743b15c6",
+   "titolo": "Via libera agli aiuti per Kiev per tutto il 2027. L'intesa Meloni-Salvini sui tempi – il Giornale",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Via libera agli aiuti per Kiev per tutto il 2027. L'intesa Meloni-Salvini sui tempi – il Giornale",
+     "url": "https://www.ilgiornale.it/news/interni/via-libera-agli-aiuti-per-kiev-per-tutto-il-2027-lintesa-meloni-salvini-sui-tempi/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a51345a2b06d1a40",
+   "titolo": "Wall Street fiacca, pesano i timori sull'AI e il rialzo dei rendimenti dei Treasury",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street fiacca, pesano i timori sull'AI e il rialzo dei rendimenti dei Treasury",
+     "url": "https://www.teleborsa.it/News/2026/12/29/wall-street-fiacca-pesano-i-timori-sull-ai-e-il-rialzo-dei-rendimenti-dei-treasury-151.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "487834f740e9fc5d",
+   "titolo": "Leonardo: perfezionata acquisizione 10% Polo Strategico Nazionale per 8,5 mln",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Leonardo: perfezionata acquisizione 10% Polo Strategico Nazionale per 8,5 mln",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/leonardo-perfezionata-acquisizione-10-polo-strategico-nazionale-per-85-mln-nRC_29122026_1814_475148217.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "094fe3abead3cede",
+   "titolo": "Borsa: verso un finale d'anno senza scosse, Milano strappa +0,4% con banche e oil",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: verso un finale d'anno senza scosse, Milano strappa +0,4% con banche e oil",
+     "url": "https://www.ilsole24ore.com/art/borsa-un-finale-d-anno-senza-scosse-milano-strappa-04percento-banche-e-oil-AJKdI4zC",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fe8488ba531b8902",
+   "titolo": "Poste: perfezionata acquisizione 20% Polo Strategico Nazionale da Cdp Equity",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Poste: perfezionata acquisizione 20% Polo Strategico Nazionale da Cdp Equity",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/poste-perfezionata-acquisizione-20-polo-strategico-nazionale-da-cdp-equity-nRC_29122026_1802_471172380.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7f4ad9e1c33935f3",
+   "titolo": "Banche Usa: commissioni record a 3,7 mld $ in 2026 grazie a maxi Ipo",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Banche Usa: commissioni record a 3,7 mld $ in 2026 grazie a maxi Ipo",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/banche-usa-commissioni-record-a-37-mld-in-2026-grazie-a-maxi-ipo-nRC_29122026_1705_417206823.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "dc4d438de0111a75",
    "titolo": "Elon Musk Pushes Back On $250B \"Red Carpet\" Rumors, Says SpaceX Pays Standard NVIDIA Rates Even While Co-Developing 'Starmind' Versions Of Vera Rubin Hardware",
-   "punteggio": 5.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -216,7 +423,7 @@
   {
    "id": "5078d6d1b7d70251",
    "titolo": "BlackRock chiếm 84% lượng vốn rút khỏi các quỹ ETF Bitcoin từ tháng 11",
-   "punteggio": 4.9,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -235,7 +442,7 @@
   {
    "id": "8f5a024d74798f17",
    "titolo": "Spread Btp-Bund fermo a 105,8 punti: cosa dice sui mercati",
-   "punteggio": 4.9,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -254,7 +461,7 @@
   {
    "id": "13cbdeb3c7b4a0fc",
    "titolo": "Piazza Affari in rialzo (+0,42%): cosa spinge Technoprobe e Fincantieri",
-   "punteggio": 4.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -273,7 +480,7 @@
   {
    "id": "00e85002735dc24c",
    "titolo": "Ftse Mib +0,2% in avvio: il balzo di Stm e Technoprobe",
-   "punteggio": 4.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -292,7 +499,7 @@
   {
    "id": "3c9ad3d6efa0a6d4",
    "titolo": "Letónia lidera juros do crédito à habitação após três subidas do BCE",
-   "punteggio": 4.7,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -311,7 +518,7 @@
   {
    "id": "f07d4900ee72b779",
    "titolo": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-   "punteggio": 4.7,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -330,7 +537,7 @@
   {
    "id": "9a951c4822cf2e01",
    "titolo": "Économie informelle, manzarakas, faible bancarisation: pourquoi les Mahorais n'ont pas attendu la BCE pour favoriser l'argent liquide",
-   "punteggio": 4.6,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -349,7 +556,7 @@
   {
    "id": "21fa0cbdeaf697f4",
    "titolo": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-   "punteggio": 4.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -375,7 +582,7 @@
   {
    "id": "c3528ebc2d1558e6",
    "titolo": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-   "punteggio": 4.0,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -401,7 +608,7 @@
   {
    "id": "28e6896402e43a2b",
    "titolo": "Borse in diretta, prezzo petrolio di oggi 29 dicembre | Europa in cauto rialzo: occhi puntati su Cuba e chip",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -420,7 +627,7 @@
   {
    "id": "f6964a692cc85b4f",
    "titolo": "Manifattura, persi 308 mila posti di lavoro. Le crisi di Ilva, Beko, Stellantis: «Se cade un albero secolare, soffre tutto il sottobosco dell'indotto»",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -439,7 +646,7 @@
   {
    "id": "a9a7d6d376b9afcb",
    "titolo": "Big Techs Börsenbilanz 2026: Apple triumphiert, NVIDIA fällt zurück – und zwei neue Rivalen mischen mit",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -458,7 +665,7 @@
   {
    "id": "d90a6238a1fb1920",
    "titolo": "El inquietante aviso de un ex de OpenAI: la IA hundirá el oro, los pisos y 400 empresas del S&P 500",
-   "punteggio": 3.9,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -475,9 +682,28 @@
    ]
   },
   {
+   "id": "05257b51eaa26a0a",
+   "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
+   "punteggio": 2.4,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-28T19:30:00+00:00",
+   "link": [
+    {
+     "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
+     "url": "https://wtop.com/business-money/2026/12/wtop-explains-fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
+     "fonte": "wtop.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "205df2c319d9f7bd",
    "titolo": "Consob: in 2026 oscurati 400 siti finanziari abusivi, numero record con cripto",
-   "punteggio": 3.9,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -496,7 +722,7 @@
   {
    "id": "0c356678ccce739c",
    "titolo": "Antitrust accerta intesa restrittiva della concorrenza e sanziona produttori cavi in rame",
-   "punteggio": 3.9,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -513,28 +739,30 @@
    ]
   },
   {
-   "id": "05257b51eaa26a0a",
-   "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
-   "punteggio": 3.9,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "4fa26682a98f5853",
+   "titolo": "Fundstrat Capital Announces December 2026 Monthly Distribution for the Fundstrat Granny Shots US Large Cap & Income ETF (NYSE: GRNI)",
+   "punteggio": 2.2,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T14:52:00+00:00",
    "link": [
     {
-     "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
-     "url": "https://wtop.com/business-money/2026/12/wtop-explains-fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
-     "fonte": "wtop.com",
+     "titolo": "Fundstrat Capital Announces December 2026 Monthly Distribution for the Fundstrat Granny Shots US Large Cap & Income ETF (NYSE: GRNI)",
+     "url": "https://www.prnewswire.com/news-releases/fundstrat-capital-announces-december-2026-monthly-distribution-for-the-fundstrat-granny-shots-us-large-cap--income-etf-nyse-grni-302975870.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
    "id": "8eb8c4968c430e84",
    "titolo": "Ethereum (ETH) Price Prediction: MACD Repeats Historical Bullish Setup That Triggered 65% ETH Rally",
-   "punteggio": 3.8,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -553,7 +781,7 @@
   {
    "id": "52cfea2514a26bce",
    "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
-   "punteggio": 3.7,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -570,9 +798,30 @@
    ]
   },
   {
+   "id": "899a05c4799aeb9f",
+   "titolo": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
+   "punteggio": 2.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T14:08:00+00:00",
+   "link": [
+    {
+     "titolo": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
+     "url": "https://www.prnewswire.com/news-releases/steward-partners-closes-a-record-setting-2026-with-more-than-8-billion-in-new-assets-302975629.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "0691c42b210d53da",
    "titolo": "SBC Medical completa l'acquisizione di Sakura Vision, un'azienda che fornisce assistenza gestionale a Sakura Eye Clinic – il Giornale",
-   "punteggio": 3.6,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -589,9 +838,66 @@
    ]
   },
   {
+   "id": "c95a012f26c61bd2",
+   "titolo": "Starbucks, il piano di rilancio prende slancio: obiettivo +4% per le vendite in Nord America nel 2027",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Starbucks, il piano di rilancio prende slancio: obiettivo +4% per le vendite in Nord America nel 2027",
+     "url": "https://www.teleborsa.it/News/2026/12/29/starbucks-il-piano-di-rilancio-prende-slancio-obiettivo-4percent-per-le-vendite-in-nord-america-nel-2027-139.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "01255dd621957316",
+   "titolo": "Lieve ribasso per il comparto utility in Italia (-0,66%), perde poco Hera",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Lieve ribasso per il comparto utility in Italia (-0,66%), perde poco Hera",
+     "url": "https://www.teleborsa.it/News/2026/12/29/lieve-ribasso-per-il-comparto-utility-in-italia-0-66percent-perde-poco-hera-157_TLB-AUTO.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "db1655c07c956ef7",
+   "titolo": "OPAS MPS, le adesioni salgono al 21,8%",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T18:30:00+00:00",
+   "link": [
+    {
+     "titolo": "OPAS MPS, le adesioni salgono al 21,8%",
+     "url": "https://www.teleborsa.it/News/2026/12/29/opas-mps-le-adesioni-salgono-al-21-8percent-153.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0da5730ed7942f02",
    "titolo": "Kripto Paralarda Düşüş: Bitcoin ve Ethereum Geriledi",
-   "punteggio": 3.5,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -610,7 +916,7 @@
   {
    "id": "06c3e917945fe003",
    "titolo": "'The Easy Money in AI Has Been Made,' Says 'Big Short' Investor Steve Eisman. Here's What the Dot-Com Crash He Points To Did to a 62-Year-Old Retiree Living Off $1 Million in a Nasdaq Index Fund",
-   "punteggio": 3.3,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -629,7 +935,7 @@
   {
    "id": "2c427fd1ccc1190f",
    "titolo": "Treasury yields rise as investors await Fed Minutes",
-   "punteggio": 3.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -648,7 +954,7 @@
   {
    "id": "30b41337ed1d6d0f",
    "titolo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares' Will Rhind",
-   "punteggio": 3.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -665,28 +971,9 @@
    ]
   },
   {
-   "id": "38a269b60860a2e1",
-   "titolo": "Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T10:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold drops 1% as Fed rate hike bets, firm dollar weigh",
-     "url": "https://www.businessday.co.za/markets/2026-12-28-gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
-     "fonte": "businessday.co.za",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "b39f19f354c775a5",
    "titolo": "Borsa: in cauto rialzo nonostante tensioni Usa-Cuba e stretta chip, Milano +0,4%",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -721,7 +1008,7 @@
   {
    "id": "9087c6f881a738c0",
    "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 28/12/2026",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -747,7 +1034,7 @@
   {
    "id": "1ce29833c87c0c66",
    "titolo": "GOLD del 28/12/2026 | Teleborsa.it",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -766,7 +1053,7 @@
   {
    "id": "d56368fbb3b10118",
    "titolo": "Borsa Tokyo: ignora Cuba e chiude a +1,3% grazie a titoli tecnologici",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -785,7 +1072,7 @@
   {
    "id": "a95944bac5b3dd61",
    "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 28/12/2026",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -804,7 +1091,7 @@
   {
    "id": "873dd9b7e07eb865",
    "titolo": "Owerri plane crash: Ukrainian pilot among four killed near Nigerian airport",
-   "punteggio": 2.7,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -821,47 +1108,9 @@
    ]
   },
   {
-   "id": "50369016fa1221a7",
-   "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-   "punteggio": 2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-     "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "88099343e64aec1b",
-   "titolo": "Should You Buy Tesla Stock Before Earnings?",
-   "punteggio": 2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Should You Buy Tesla Stock Before Earnings?",
-     "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "94df078bf043c9dc",
    "titolo": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri - Ultima ora",
-   "punteggio": 2.6,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -887,9 +1136,68 @@
    ]
   },
   {
+   "id": "50369016fa1221a7",
+   "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+   "punteggio": 1.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+     "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "88099343e64aec1b",
+   "titolo": "Should You Buy Tesla Stock Before Earnings?",
+   "punteggio": 1.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-29T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Should You Buy Tesla Stock Before Earnings?",
+     "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "58d7ff802e22a056",
+   "titolo": "Earnest Names Accredited Debt Relief a Top Debt Relief Company",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T18:10:00+00:00",
+   "link": [
+    {
+     "titolo": "Earnest Names Accredited Debt Relief a Top Debt Relief Company",
+     "url": "https://www.prnewswire.com/news-releases/earnest-names-accredited-debt-relief-a-top-debt-relief-company-302975976.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "ba705efc071dc20f",
    "titolo": "Gold inches higher as investors await Fed minutes for rate clues",
-   "punteggio": 2.4,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -900,367 +1208,6 @@
      "titolo": "Gold inches higher as investors await Fed minutes for rate clues",
      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues/articleshow/137125640.cms",
      "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3431a56e190d611c",
-   "titolo": "Truckstop, FTR: Dry van spot rates jump to a record as expected",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Truckstop, FTR: Dry van spot rates jump to a record as expected",
-     "url": "https://www.thetrucker.com/trucking-news/business/truckstop-ftr-dry-van-spot-rates-jump-to-a-record-as-expected",
-     "fonte": "thetrucker.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "12b1ce1a95209419",
-   "titolo": "Meloni: \"Bonus salute da 300 euro per gli over 75. Nel 2027 aiuti per 5,5 milioni di anziani\"",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Meloni: \"Bonus salute da 300 euro per gli over 75. Nel 2027 aiuti per 5,5 milioni di anziani\"",
-     "url": "https://www.ilgiornale.it/news/governo/manovra-meloni-contributo-anziani-e-un-piccolo-aiuto-concreto/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "816f0138fa35b1b2",
-   "titolo": "«Per amore abbiamo reso i nostri figli fragili»: Alberto Pellai spiega perché educare alla fatica aiuta a crescere",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "«Per amore abbiamo reso i nostri figli fragili»: Alberto Pellai spiega perché educare alla fatica aiuta a crescere",
-     "url": "https://www.corriere.it/cronache/notizie-piu-importanti/2026/26_dicembre_29/alberto-pellai-intervista-2026-16862687-53ae-403f-a464-a18d0eb90xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c7694102292aede5",
-   "titolo": "Le Borse di oggi, 29 dicembre. I mercati non temono Cuba, dollaro cauto dopo il balzo",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Le Borse di oggi, 29 dicembre. I mercati non temono Cuba, dollaro cauto dopo il balzo",
-     "url": "https://www.repubblica.it/economia/2026/12/29/diretta/le_borse_di_oggi_29_dicembre-425832402/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d55b20fe5a5306db",
-   "titolo": "Perché a parità di reddito si pagano tasse diverse? A 75 mila euro il regime forfettario le dimezza, ecco cosa succede",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Perché a parità di reddito si pagano tasse diverse? A 75 mila euro il regime forfettario le dimezza, ecco cosa succede",
-     "url": "https://www.corriere.it/economia/tasse/26_dicembre_29/perche-a-parita-di-reddito-si-pagano-tasse-diverse-a-75-mila-euro-il-regime-forfettario-le-dimezza-ecco-cosa-succede-4241ad49-003e-4ef9-9ddd-b68e8a945xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "024db97dc314cc10",
-   "titolo": "Auto ferma per molto tempo? Ecco come mantenere carica la batteria",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Auto ferma per molto tempo? Ecco come mantenere carica la batteria",
-     "url": "https://www.corriere.it/offerte-recensioni/26_dicembre_28/auto-ferma-per-molto-tempo-ecco-come-mantenere-carica-la-batteria-aa10f936-cd57-4177-a399-6c43c0dabxlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d568aaabb345b3af",
-   "titolo": "Marelli, ok del tribunale fallimentare Usa al piano di riorganizzazione",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Marelli, ok del tribunale fallimentare Usa al piano di riorganizzazione",
-     "url": "https://www.repubblica.it/economia/2026/12/29/news/marelli_ok_del_tribunale_fallimentare_usa_piano-425832502/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "504dca0f34b6d01f",
-   "titolo": "Marelli, via libera Usa al piano Chapter 11: debito giù di oltre 4 miliardi, Svp al 58%",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Marelli, via libera Usa al piano Chapter 11: debito giù di oltre 4 miliardi, Svp al 58%",
-     "url": "https://www.teleborsa.it/News/2026/12/29/marelli-via-libera-usa-al-piano-chapter-11-debito-giu-di-oltre-4-miliardi-svp-al-58percent-13.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c427b91dcd306b7f",
-   "titolo": "Modesti guadagni in Europa, si smorzano i timori su Cuba e chip",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Modesti guadagni in Europa, si smorzano i timori su Cuba e chip",
-     "url": "https://www.teleborsa.it/News/2026/12/29/modesti-guadagni-in-europa-si-smorzano-i-timori-su-cuba-e-chip-17.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "06e6ed5bc80a523c",
-   "titolo": "KME, azioni e obbligazioni riammesse questa mattina",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "KME, azioni e obbligazioni riammesse questa mattina",
-     "url": "https://www.teleborsa.it/News/2026/12/29/kme-azioni-e-obbligazioni-riammesse-questa-mattina-9.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5be51ea509e62564",
-   "titolo": "Tajani: attacco Usa a Cuba non paragonabile con l'invasione russa dell'Ucraina",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Tajani: attacco Usa a Cuba non paragonabile con l'invasione russa dell'Ucraina",
-     "url": "https://www.ilsole24ore.com/art/tajani-attacco-usa-cuba-non-paragonabile-l-invasione-russa-dell-ucraina-AJ9LPdzC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "084a1678939528ef",
-   "titolo": "Manovra, l'annuncio di Meloni: \"In arrivo 300 euro per la salute degli anziani. Aiuto concreto\"",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Manovra, l'annuncio di Meloni: \"In arrivo 300 euro per la salute degli anziani. Aiuto concreto\"",
-     "url": "https://www.adnkronos.com/salute/sanita/manovra-lannuncio-di-meloni-in-arrivo-300-euro-per-la-salute-degli-anziani-aiuto-concreto_3y5ToZvFLq0xK6jXF5wmrm",
-     "fonte": "Adnkronos",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "723fabcdcc88ae36",
-   "titolo": "Mef: l'inflazione resta il rischio chiave. Perché il caro energia pesa sui consumi",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Mef: l'inflazione resta il rischio chiave. Perché il caro energia pesa sui consumi",
-     "url": "https://www.soldionline.it/notizie/macroeconomia/mef-linflazione-resta-il-rischio-chiave-perche-il-caro-energia-pesa-sui-consumi",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8fdc2a888947a4cc",
-   "titolo": "Asia corre e il tech torna protagonista: Tokyo +1,35%, semiconduttori in spolvero",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Asia corre e il tech torna protagonista: Tokyo +1,35%, semiconduttori in spolvero",
-     "url": "https://www.soldionline.it/notizie/mercati-esteri/asia-corre-e-il-tech-torna-protagonista-tokyo-135-semiconduttori-in-spolvero",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "2750f122410679c2",
-   "titolo": "Euro quasi fermo a 1,0665 dollari (-0,04%): cosa sta segnalando il Forex",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Euro quasi fermo a 1,0665 dollari (-0,04%): cosa sta segnalando il Forex",
-     "url": "https://www.soldionline.it/notizie/forex-commodities/euro-quasi-fermo-a-10665-dollari-004-cosa-sta-segnalando-il-forex",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8718f98d429ae988",
-   "titolo": "Borse europee caute in avvio: Londra +0,29%, Parigi resta al palo",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Borse europee caute in avvio: Londra +0,29%, Parigi resta al palo",
-     "url": "https://www.soldionline.it/notizie/mercati-esteri/borse-europee-caute-in-avvio-londra-029-parigi-resta-al-palo",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "63c93d79615c8c0f",
-   "titolo": "Siccità, inondazioni e incendi: i 10 peggiori disastri del 2026, danni per oltre 136 miliardi di dollari﻿",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Siccità, inondazioni e incendi: i 10 peggiori disastri del 2026, danni per oltre 136 miliardi di dollari﻿",
-     "url": "https://www.adnkronos.com/economia/disastri-naturali-costati-136-miliardi-di-dollari_7a27dIJlon2NtDj8zMUx28",
-     "fonte": "Adnkronos",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b9c016306cb7eca5",
-   "titolo": "Bonus mamme, ultime ore per chiedere i 720 euro: come fare domanda entro il 31 dicembre 2026 e cosa cambia dal 1° gennaio",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bonus mamme, ultime ore per chiedere i 720 euro: come fare domanda entro il 31 dicembre 2026 e cosa cambia dal 1° gennaio",
-     "url": "https://www.ilgiornale.it/news/cittadini/bonus-mamme-ultime-ore-per-chiedere-i-720-euro-come-fare-domanda-entro-il-31-dicembre-2026-e-cosa-cambia-dal-1-gennaio/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4ea11f9b7a235ba5",
-   "titolo": "Scuola, stipendio docenti: da gennaio 2027 arriva l'ultima tranche degli aumenti",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Scuola, stipendio docenti: da gennaio 2027 arriva l'ultima tranche degli aumenti",
-     "url": "https://www.adnkronos.com/economia/scuola-stipendio-docenti-gennaio-2027-aumenti_1BQtQkcwi5x0xF2GkdRt0C",
-     "fonte": "Adnkronos",
      "solo_verifica": false,
      "via": "GDELT"
     }
