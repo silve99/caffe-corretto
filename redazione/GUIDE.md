@@ -221,26 +221,30 @@ tutte, anche se è recente.
 
 **Coda, in ordine:**
 
-1. `tfr-in-azienda-o-fondo-pensione`
-2. `fondo-garanzia-depositi-100000-euro`
-3. `rivalutazione-pensioni-2027` (dal 7/1/2027)
-4. `giacenza-media-isee-2027` (dal 7/1/2027)
-5. `conto-titoli-cos-e-quanto-costa`
-6. `cos-e-un-etf`
-7. `minusvalenze-come-recuperarle`
-8. `regime-amministrato-o-dichiarativo`
-9. `fondo-di-emergenza-quanto-tenere`
-10. `pac-piano-di-accumulo`
-11. `interesse-composto-spiegato-semplice`
-12. `etf-accumulazione-o-distribuzione`
-13. `tassi-bce-mutuo-conto`
-14. `inflazione-cos-e-come-funziona`
-15. `cos-e-lo-spread-btp-bund`
-16. `dividendi-come-funzionano`
-17. `bitcoin-spiegato-semplice`
+1. `fondo-garanzia-depositi-100000-euro`
+2. `rivalutazione-pensioni-2027` (dal 7/1/2027)
+3. `giacenza-media-isee-2027` (dal 7/1/2027)
+4. `conto-titoli-cos-e-quanto-costa`
+5. `cos-e-un-etf`
+6. `minusvalenze-come-recuperarle`
+7. `regime-amministrato-o-dichiarativo`
+8. `fondo-di-emergenza-quanto-tenere`
+9. `pac-piano-di-accumulo`
+10. `interesse-composto-spiegato-semplice`
+11. `etf-accumulazione-o-distribuzione`
+12. `tassi-bce-mutuo-conto`
+13. `inflazione-cos-e-come-funziona`
+14. `cos-e-lo-spread-btp-bund`
+15. `dividendi-come-funzionano`
+16. `bitcoin-spiegato-semplice`
 
 Già migliorate: `tasse-sugli-investimenti-italia` (28/12/2026; se la manovra 2027 è legge, aggiornare la frase
-sulla Tobin tax).
+sulla Tobin tax) ·
+`tfr-in-azienda-o-fondo-pensione` (30/12/2026; quando esce la relazione COVIP di giugno 2027, aggiornare la tabella
+dei rendimenti di dieci anni).
+
+Da ricontrollare appena possibile (eccezione dei tassi, sezione 2): `buoni-fruttiferi-postali-come-funzionano`, perché
+l'offerta del Buono Premium 4 anni finiva il 29/12/2026 ed è ancora nella tabella e nell'esempio.
 
 **Cosa fare, in quest'ordine:**
 1. **Fatti.** Ricontrolla sulle fonti ufficiali ogni regola, aliquota, soglia e data. Correggi ciò che è
