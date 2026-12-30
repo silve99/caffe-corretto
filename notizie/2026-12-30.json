@@ -1,5 +1,37 @@
 [
  {
+  "titolo": "Tata and TVS disputes expose power struggles in corporate India",
+  "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+  "pubblicato": "2026-12-30T04:30:00+00:00",
+  "fonte": "gdelt:bbc.co.uk",
+  "fonte_nome": "BBC",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": true,
+  "id": "6ce74c8e5ebf5760",
+  "raccolto": "2026-12-30T04:26:19.122963+00:00"
+ },
+ {
+  "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+  "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-30-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590551878.html",
+  "pubblicato": "2026-12-30T04:30:00+00:00",
+  "fonte": "gdelt:livemint.com",
+  "fonte_nome": "livemint.com",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "en",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": false,
+  "id": "f8f55345df7304c6",
+  "raccolto": "2026-12-30T04:26:19.122963+00:00"
+ },
+ {
   "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
   "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?source=iedfolrf0000001",
   "pubblicato": "2026-12-30T04:15:00+00:00",
@@ -30,6 +62,22 @@
   "in_elenco": true,
   "id": "7f7a5e475ca833f1",
   "raccolto": "2026-12-30T04:18:02.139743+00:00"
+ },
+ {
+  "titolo": "Cuba dopo l'attacco Usa: prezzi stabili e dollaro fermo, ma cresce la paura di restare senza carburante",
+  "url": "https://www.soldionline.it/notizie/economia-politica/cuba-dopo-lattacco-usa-prezzi-stabili-e-dollaro-fermo-ma-cresce-la-paura-di-rest",
+  "pubblicato": "2026-12-30T04:15:00+00:00",
+  "fonte": "gdelt:soldionline.it",
+  "fonte_nome": "SoldiOnline",
+  "ufficiale": false,
+  "istituzionale": false,
+  "solo_verifica": false,
+  "lingua": "it",
+  "categoria": null,
+  "via": "GDELT",
+  "in_elenco": true,
+  "id": "f7d4316eb25fec99",
+  "raccolto": "2026-12-30T04:26:19.122963+00:00"
  },
  {
   "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
