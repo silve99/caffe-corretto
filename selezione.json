@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-30T04:26:19.122963+00:00",
+ "aggiornato": "2026-12-30T07:08:18.382092+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 192,
+ "notizie_considerate": 189,
  "gruppi": [
   {
    "id": "cdd2988814dff763",
    "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
-   "punteggio": 6.0,
+   "punteggio": 5.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -32,9 +32,47 @@
    ]
   },
   {
+   "id": "70677d58c90e6b30",
+   "titolo": "Naver-Dunamu merger blocked over stablecoin monopoly fears",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T07:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Naver-Dunamu merger blocked over stablecoin monopoly fears",
+     "url": "https://www.koreaherald.com/article/10984366",
+     "fonte": "koreaherald.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bb5502460a63e556",
+   "titolo": "Kobo Resources, Strategy und Deutsche Bank - Gold, Bitcoin und Zinsen: Wer gewinnt 2027?",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T06:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Kobo Resources, Strategy und Deutsche Bank - Gold, Bitcoin und Zinsen: Wer gewinnt 2027?",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70487340-kobo-resources-strategy-und-deutsche-bank-gold-bitcoin-und-zinsen-wer-gewinnt-2027-673.htm",
+     "fonte": "finanznachrichten.de",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4b722813d0af8821",
    "titolo": "Spread Btp-Bund torna sopra 106 punti: cosa sta muovendo i rendimenti",
-   "punteggio": 4.2,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -53,7 +91,7 @@
   {
    "id": "46ee7707d2592dde",
    "titolo": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-   "punteggio": 4.1,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -72,7 +110,7 @@
   {
    "id": "e58dbf765c31e2f0",
    "titolo": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "punteggio": 4.1,
+   "punteggio": 3.6,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -91,9 +129,28 @@
    ]
   },
   {
+   "id": "f8f55345df7304c6",
+   "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+   "punteggio": 3.5,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-30-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590551878.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "dd5fa4b5ad5a2cc0",
    "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
-   "punteggio": 4.1,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -112,7 +169,7 @@
   {
    "id": "b6d29abbcda16d16",
    "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
-   "punteggio": 4.1,
+   "punteggio": 3.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -129,28 +186,9 @@
    ]
   },
   {
-   "id": "f8f55345df7304c6",
-   "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-30-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590551878.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "e8cfd920b64d0647",
    "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-   "punteggio": 4.0,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -174,19 +212,38 @@
    ]
   },
   {
-   "id": "6af9c66ee8caddc3",
-   "titolo": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027",
-   "punteggio": 3.9,
+   "id": "5c9bc1bd1c9e2b8f",
+   "titolo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-29T02:45:00+00:00",
+   "ultima_ora": "2026-12-30T07:00:00+00:00",
    "link": [
     {
-     "titolo": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027",
-     "url": "https://www.moneycontrol.com/technology/fed-rate-hike-trump-impeachment-amazon-layoffs-openai-ipo-what-claude-opus-5-6-predicted-for-2027-article-14112719.html",
-     "fonte": "moneycontrol.com",
+     "titolo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+     "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a9fdaf09870e909c",
+   "titolo": "\"Nuova meta del turismo sessuale\". L'insospettabile Paese dove cresce la prostituzione – il Giornale",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T06:45:00+00:00",
+   "link": [
+    {
+     "titolo": "\"Nuova meta del turismo sessuale\". L'insospettabile Paese dove cresce la prostituzione – il Giornale",
+     "url": "https://www.ilgiornale.it/news/cultura-e-societa/nuova-meta-del-turismo-sessuale-linsospettabile-paese-dove-cresce-la-prostituzione/",
+     "fonte": "il Giornale",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -195,7 +252,7 @@
   {
    "id": "dcc23ae89264bc14",
    "titolo": "Generali, Valle: bond europei nel 2027: sotto la lente spread e curva dei rendimenti",
-   "punteggio": 3.4,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -214,7 +271,7 @@
   {
    "id": "f3270829353d800f",
    "titolo": "Fresh SEC guidance 'recalibrates' long-standing concerns over JPAs, other special districts",
-   "punteggio": 3.2,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -233,7 +290,7 @@
   {
    "id": "62a4e2c8c7329b5a",
    "titolo": "Apple's record $136 billion cash engine sets up a high-stakes capital return era",
-   "punteggio": 3.2,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,7 +309,7 @@
   {
    "id": "c0bfc0a892f8dd97",
    "titolo": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
-   "punteggio": 3.2,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -271,7 +328,7 @@
   {
    "id": "64c1423561bddc08",
    "titolo": "Small savings outlook 2027: Why PPF may have a stronger case for a rate hike than NSC, SCSS",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -290,7 +347,7 @@
   {
    "id": "087243fdfec14cf0",
    "titolo": "Alphabet zakt op Wall Street na gestolen code Gemini-modellen",
-   "punteggio": 3.1,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +366,7 @@
   {
    "id": "334c231044cfc596",
    "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
-   "punteggio": 3.0,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -328,7 +385,7 @@
   {
    "id": "5f905b05407bb248",
    "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
-   "punteggio": 2.9,
+   "punteggio": 2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -347,19 +404,19 @@
    ]
   },
   {
-   "id": "2df95e4e47dd802d",
-   "titolo": "Bitcoin crollo investimento: le 3 strategie con -60% dal picco",
-   "punteggio": 2.8,
+   "id": "558e719a88805c17",
+   "titolo": "Bonus Manovra 2027: casa, veterinario e scuola",
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-29T02:30:00+00:00",
+   "ultima_ora": "2026-12-30T06:30:00+00:00",
    "link": [
     {
-     "titolo": "Bitcoin crollo investimento: le 3 strategie con -60% dal picco",
-     "url": "https://www.finanza.com/finanza-personale/criptovalute/bitcoin-crollo-investimento-strategie",
-     "fonte": "finanza.com",
+     "titolo": "Bonus Manovra 2027: casa, veterinario e scuola",
+     "url": "https://www.adnkronos.com/economia/bonus-manovra-sconti-2027_26VQAYvAof0WBHndLqe8n0",
+     "fonte": "Adnkronos",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -368,7 +425,7 @@
   {
    "id": "a711edc2a6aedde1",
    "titolo": "Gold rises on bargain-hunting; Fed minutes in focus - The HinduBusinessLine",
-   "punteggio": 2.5,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -392,47 +449,9 @@
    ]
   },
   {
-   "id": "7f7a5e475ca833f1",
-   "titolo": "Trump won't sign the AI chip bill. Beijing's actual record shows why we need it",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump won't sign the AI chip bill. Beijing's actual record shows why we need it",
-     "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f7d4316eb25fec99",
-   "titolo": "Cuba dopo l'attacco Usa: prezzi stabili e dollaro fermo, ma cresce la paura di restare senza carburante",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Cuba dopo l'attacco Usa: prezzi stabili e dollaro fermo, ma cresce la paura di restare senza carburante",
-     "url": "https://www.soldionline.it/notizie/economia-politica/cuba-dopo-lattacco-usa-prezzi-stabili-e-dollaro-fermo-ma-cresce-la-paura-di-rest",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "65719299d33c5880",
    "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -451,7 +470,7 @@
   {
    "id": "534d83681ca6174c",
    "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -470,7 +489,7 @@
   {
    "id": "37435b5ed0ab91c3",
    "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -489,7 +508,7 @@
   {
    "id": "3f7cb27738d723a3",
    "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -508,7 +527,7 @@
   {
    "id": "e89a899c743b15c6",
    "titolo": "Via libera agli aiuti per Kiev per tutto il 2027. L'intesa Meloni-Salvini sui tempi – il Giornale",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -527,7 +546,7 @@
   {
    "id": "a51345a2b06d1a40",
    "titolo": "Wall Street fiacca, pesano i timori sull'AI e il rialzo dei rendimenti dei Treasury",
-   "punteggio": 2.0,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -544,9 +563,47 @@
    ]
   },
   {
+   "id": "7f7a5e475ca833f1",
+   "titolo": "Trump won't sign the AI chip bill. Beijing's actual record shows why we need it",
+   "punteggio": 1.4,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump won't sign the AI chip bill. Beijing's actual record shows why we need it",
+     "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f7d4316eb25fec99",
+   "titolo": "Cuba dopo l'attacco Usa: prezzi stabili e dollaro fermo, ma cresce la paura di restare senza carburante",
+   "punteggio": 1.4,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T04:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Cuba dopo l'attacco Usa: prezzi stabili e dollaro fermo, ma cresce la paura di restare senza carburante",
+     "url": "https://www.soldionline.it/notizie/economia-politica/cuba-dopo-lattacco-usa-prezzi-stabili-e-dollaro-fermo-ma-cresce-la-paura-di-rest",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "487834f740e9fc5d",
    "titolo": "Leonardo: perfezionata acquisizione 10% Polo Strategico Nazionale per 8,5 mln",
-   "punteggio": 1.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -565,7 +622,7 @@
   {
    "id": "094fe3abead3cede",
    "titolo": "Borsa: verso un finale d'anno senza scosse, Milano strappa +0,4% con banche e oil",
-   "punteggio": 1.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -584,7 +641,7 @@
   {
    "id": "fe8488ba531b8902",
    "titolo": "Poste: perfezionata acquisizione 20% Polo Strategico Nazionale da Cdp Equity",
-   "punteggio": 1.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -603,7 +660,7 @@
   {
    "id": "7f4ad9e1c33935f3",
    "titolo": "Banche Usa: commissioni record a 3,7 mld $ in 2026 grazie a maxi Ipo",
-   "punteggio": 1.9,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -622,7 +679,7 @@
   {
    "id": "65a70b6e9eaf6e59",
    "titolo": "ALLIANCEBERNSTEIN NATIONAL MUNICIPAL INCOME FUND, INC. REPORTS FOURTH QUARTER EARNINGS",
-   "punteggio": 1.5,
+   "punteggio": 1.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -643,7 +700,7 @@
   {
    "id": "dc4d438de0111a75",
    "titolo": "Elon Musk Pushes Back On $250B \"Red Carpet\" Rumors, Says SpaceX Pays Standard NVIDIA Rates Even While Co-Developing 'Starmind' Versions Of Vera Rubin Hardware",
-   "punteggio": 1.5,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -662,7 +719,7 @@
   {
    "id": "5078d6d1b7d70251",
    "titolo": "BlackRock chiếm 84% lượng vốn rút khỏi các quỹ ETF Bitcoin từ tháng 11",
-   "punteggio": 1.4,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -681,7 +738,7 @@
   {
    "id": "13cbdeb3c7b4a0fc",
    "titolo": "Piazza Affari in rialzo (+0,42%): cosa spinge Technoprobe e Fincantieri",
-   "punteggio": 1.2,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -700,7 +757,7 @@
   {
    "id": "00e85002735dc24c",
    "titolo": "Ftse Mib +0,2% in avvio: il balzo di Stm e Technoprobe",
-   "punteggio": 1.2,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -719,7 +776,7 @@
   {
    "id": "3c9ad3d6efa0a6d4",
    "titolo": "Letónia lidera juros do crédito à habitação após três subidas do BCE",
-   "punteggio": 1.2,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -738,7 +795,7 @@
   {
    "id": "f07d4900ee72b779",
    "titolo": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-   "punteggio": 1.2,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -757,7 +814,7 @@
   {
    "id": "9a951c4822cf2e01",
    "titolo": "Économie informelle, manzarakas, faible bancarisation: pourquoi les Mahorais n'ont pas attendu la BCE pour favoriser l'argent liquide",
-   "punteggio": 1.1,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -776,7 +833,7 @@
   {
    "id": "5bd9a6b1ef485d5c",
    "titolo": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
-   "punteggio": 0.6,
+   "punteggio": 0.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -795,9 +852,28 @@
    ]
   },
   {
+   "id": "7d42b8514393e493",
+   "titolo": "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+   "punteggio": -0.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T07:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "21fa0cbdeaf697f4",
    "titolo": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-   "punteggio": 0.5,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -823,7 +899,7 @@
   {
    "id": "c3528ebc2d1558e6",
    "titolo": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-   "punteggio": 0.5,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -849,7 +925,7 @@
   {
    "id": "28e6896402e43a2b",
    "titolo": "Borse in diretta, prezzo petrolio di oggi 29 dicembre | Europa in cauto rialzo: occhi puntati su Cuba e chip",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -868,7 +944,7 @@
   {
    "id": "f6964a692cc85b4f",
    "titolo": "Manifattura, persi 308 mila posti di lavoro. Le crisi di Ilva, Beko, Stellantis: «Se cade un albero secolare, soffre tutto il sottobosco dell'indotto»",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -887,7 +963,7 @@
   {
    "id": "a9a7d6d376b9afcb",
    "titolo": "Big Techs Börsenbilanz 2026: Apple triumphiert, NVIDIA fällt zurück – und zwei neue Rivalen mischen mit",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -906,7 +982,7 @@
   {
    "id": "d90a6238a1fb1920",
    "titolo": "El inquietante aviso de un ex de OpenAI: la IA hundirá el oro, los pisos y 400 empresas del S&P 500",
-   "punteggio": 0.4,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -925,7 +1001,7 @@
   {
    "id": "205df2c319d9f7bd",
    "titolo": "Consob: in 2026 oscurati 400 siti finanziari abusivi, numero record con cripto",
-   "punteggio": 0.4,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -944,7 +1020,7 @@
   {
    "id": "0c356678ccce739c",
    "titolo": "Antitrust accerta intesa restrittiva della concorrenza e sanziona produttori cavi in rame",
-   "punteggio": 0.4,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -961,9 +1037,30 @@
    ]
   },
   {
+   "id": "0da9bcd58696e3e2",
+   "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
+   "punteggio": -0.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T00:25:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-117-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-1-miljard-dollar-bedraagt-302976150.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "4fa26682a98f5853",
    "titolo": "Fundstrat Capital Announces December 2026 Monthly Distribution for the Fundstrat Granny Shots US Large Cap & Income ETF (NYSE: GRNI)",
-   "punteggio": 0.3,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -984,7 +1081,7 @@
   {
    "id": "8eb8c4968c430e84",
    "titolo": "Ethereum (ETH) Price Prediction: MACD Repeats Historical Bullish Setup That Triggered 65% ETH Rally",
-   "punteggio": 0.3,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1001,30 +1098,28 @@
    ]
   },
   {
-   "id": "0da9bcd58696e3e2",
-   "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
-   "punteggio": 0.2,
-   "verificata": true,
-   "ufficiale": true,
+   "id": "52cfea2514a26bce",
+   "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
+   "punteggio": -0.3,
+   "verificata": false,
+   "ufficiale": false,
    "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-30T00:25:00+00:00",
+   "categorie": [],
+   "ultima_ora": "2026-12-29T09:30:00+00:00",
    "link": [
     {
-     "titolo": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
-     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-117-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-1-miljard-dollar-bedraagt-302976150.html",
-     "fonte": "PR Newswire",
+     "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
+     "url": "https://www.ansa.it/liguria/notizie/2026/12/29/grifo-doro-alla-carriera-per-gian-piero-reverberi-una-folla_ebaacc27-a3d6-4ec9-8e62-4afaf3427873.html",
+     "fonte": "ANSA",
      "solo_verifica": false,
-     "via": null
+     "via": "GDELT"
     }
    ]
   },
   {
    "id": "de14a48d42230e27",
    "titolo": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
-   "punteggio": 0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1045,7 +1140,7 @@
   {
    "id": "d29fba92d210fc5f",
    "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.117.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 10,1 miliardi di dollari",
-   "punteggio": 0.2,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1064,28 +1159,9 @@
    ]
   },
   {
-   "id": "52cfea2514a26bce",
-   "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
-     "url": "https://www.ansa.it/liguria/notizie/2026/12/29/grifo-doro-alla-carriera-per-gian-piero-reverberi-una-folla_ebaacc27-a3d6-4ec9-8e62-4afaf3427873.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "f7c7269ace00e935",
    "titolo": "De grote herwaardering van Physical AI: Waarde verschuift naar hardware nu kasstromen doorslaggevend worden",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1104,30 +1180,9 @@
    ]
   },
   {
-   "id": "fffe077316cf8d76",
-   "titolo": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
-   "punteggio": 0.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-29T23:43:00+00:00",
-   "link": [
-    {
-     "titolo": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
-     "url": "https://www.prnewswire.com/news-releases/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer-302976132.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "899a05c4799aeb9f",
    "titolo": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
-   "punteggio": 0.1,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1139,65 +1194,6 @@
     {
      "titolo": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
      "url": "https://www.prnewswire.com/news-releases/steward-partners-closes-a-record-setting-2026-with-more-than-8-billion-in-new-assets-302975629.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "0691c42b210d53da",
-   "titolo": "SBC Medical completa l'acquisizione di Sakura Vision, un'azienda che fornisce assistenza gestionale a Sakura Eye Clinic – il Giornale",
-   "punteggio": 0.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "SBC Medical completa l'acquisizione di Sakura Vision, un'azienda che fornisce assistenza gestionale a Sakura Eye Clinic – il Giornale",
-     "url": "https://www.ilgiornale.it/news/business-wire/sbc-medical-completa-lacquisizione-di-sakura-vision-unazienda-che-fornisce-assistenza-gestionale-a-sakura-eye-clinic/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6ce74c8e5ebf5760",
-   "titolo": "Tata and TVS disputes expose power struggles in corporate India",
-   "punteggio": 0.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Tata and TVS disputes expose power struggles in corporate India",
-     "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a9bae297a8df8182",
-   "titolo": "TriStar Bank Marks 2026 With Award-Winning Volunteerism, Veteran and First Responder Support, and Investment in Education",
-   "punteggio": 0.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-29T23:31:00+00:00",
-   "link": [
-    {
-     "titolo": "TriStar Bank Marks 2026 With Award-Winning Volunteerism, Veteran and First Responder Support, and Investment in Education",
-     "url": "https://www.prnewswire.com/news-releases/tristar-bank-marks-2026-with-award-winning-volunteerism-veteran-and-first-responder-support-and-investment-in-education-302976128.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
