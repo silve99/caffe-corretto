@@ -466,7 +466,7 @@
       "id": "tfr",
       "termine": "TFR",
       "spiegazione": "Trattamento di fine rapporto: la liquidazione. Ogni anno si accantona circa una mensilità di stipendio, che si riceve a fine lavoro o va in un fondo pensione.",
-      "approfondimento": "Il TFR, trattamento di fine rapporto, è una parte dello stipendio che il datore di lavoro privato mette da parte per te ogni anno e ti consegna quando il rapporto finisce. È la vecchia \"liquidazione\".\n\nOgni anno si accantona una somma pari alla retribuzione annua divisa per 13,5: circa una mensilità. Se resta in azienda, il TFR si rivaluta ogni anno dell'1,5% più il 75% dell'[inflazione](/glossario/inflazione/) misurata dall'Istat. In alternativa puoi destinarlo a un [fondo pensione](/glossario/fondo-pensione/), dove viene investito e, al momento della prestazione, tassato in modo agevolato.\n\n**Da sapere.** Per chi è assunto dal 1° luglio 2026 l'adesione al fondo pensione è automatica, salvo rinuncia entro 60 giorni. Chi lascia il TFR in azienda può cambiare idea in seguito; chi lo destina al fondo pensione, di norma, non può tornare indietro. Puoi chiedere un anticipo per spese sanitarie, acquisto della prima casa o altre esigenze previste dalla legge."
+      "approfondimento": "Il TFR, trattamento di fine rapporto, è una parte dello stipendio che il datore di lavoro privato mette da parte per te ogni anno e ti consegna quando il rapporto finisce. È la vecchia \"liquidazione\".\n\nOgni anno si accantona una somma pari alla retribuzione annua divisa per 13,5, meno un piccolo contributo all'INPS: circa il 6,9% dello stipendio lordo. Con 27.000 euro l'anno sono 1.865 euro. Se resta in azienda, il TFR si rivaluta ogni anno dell'1,5% più il 75% dell'[inflazione](/glossario/inflazione/) misurata dall'Istat. In alternativa puoi destinarlo a un [fondo pensione](/glossario/fondo-pensione/), dove viene investito e, al momento della prestazione, tassato in modo agevolato.\n\n**Da sapere.** Chi è al primo impiego nel settore privato, assunto dal 1° luglio 2026, ha 60 giorni per scegliere: se non dice nulla, aderisce al fondo pensione. Chi lascia il TFR in azienda può cambiare idea in seguito; chi lo destina al fondo pensione, di norma, non può tornare indietro. In azienda si può chiedere un anticipo dopo 8 anni, per spese sanitarie straordinarie o per la prima casa. Alla fine il TFR paga la [tassazione separata](/glossario/tassazione-separata/), non l'IRPEF ordinaria."
     },
     {
       "id": "redditi-diversi",
@@ -1165,7 +1165,8 @@
     {
       "id": "monitoraggio-fiscale",
       "termine": "Monitoraggio fiscale",
-      "spiegazione": "Obbligo di segnalare ogni anno al fisco italiano i soldi e i beni posseduti all'estero, anche se non hanno prodotto guadagni."
+      "spiegazione": "Obbligo di segnalare ogni anno al fisco italiano i soldi e i beni posseduti all'estero, anche se non hanno prodotto guadagni.",
+      "approfondimento": "Il monitoraggio fiscale è un obbligo di trasparenza, non una tassa. Chi vive in Italia deve dire ogni anno al fisco quali soldi e beni possiede all'estero: conti, titoli, immobili, [criptovalute](/glossario/criptovaluta/). Lo prevede una legge del 1990, nata per seguire i capitali che escono dal Paese.\n\nSi fa compilando il [quadro RW](/glossario/quadro-rw/) della dichiarazione dei redditi. Per i conti correnti e i depositi c'è una soglia: niente obbligo se durante l'anno non hai mai superato i 15.000 euro. Conta il valore massimo, non la media. Se per un solo giorno il conto arriva a 16.000 euro, l'obbligo scatta anche se il resto dell'anno ne avevi 3.000.\n\n**Da sapere.** Se i tuoi investimenti esteri passano da una banca italiana che fa da [sostituto d'imposta](/glossario/sostituto-d-imposta/), di solito non devi segnalare nulla: ci pensa lei. Il caso tipico in cui tocca a te è il [broker](/glossario/broker/) con sede all'estero. Le sanzioni si calcolano sulle somme non dichiarate, anche quando non hai guadagnato un euro. E con lo [scambio automatico di informazioni](/glossario/scambio-automatico-informazioni/) il fisco quei conti li vede."
     },
     {
       "id": "residenza-fiscale",
@@ -1182,7 +1183,8 @@
     {
       "id": "paradiso-fiscale",
       "termine": "Paradiso fiscale",
-      "spiegazione": "Stato o territorio con tasse molto basse e scarsa trasparenza, inserito dal fisco italiano in una lista di Paesi a fiscalità privilegiata."
+      "spiegazione": "Stato o territorio con tasse molto basse e scarsa trasparenza, inserito dal fisco italiano in una lista di Paesi a fiscalità privilegiata.",
+      "approfondimento": "Un paradiso fiscale è uno Stato, o un territorio, dove si pagano pochissime tasse e dove è difficile sapere chi possiede cosa. Le due cose insieme attirano capitali da tutto il mondo. Il fisco italiano parla di \"Paesi a fiscalità privilegiata\" e li elenca in una lista che viene aggiornata nel tempo.\n\nAvere un conto o dei titoli in uno di questi Paesi non è vietato. È vietato non dirlo. Vanno indicati nel [quadro RW](/glossario/quadro-rw/) come ogni altro investimento estero, e l'[IVAFE](/glossario/ivafe/) sui prodotti finanziari è doppia: lo 0,4% invece dello 0,2%. Su 10.000 euro sono 40 euro l'anno invece di 20.\n\n**Perché ti riguarda.** Capita anche senza volerlo, per esempio aprendo un conto con un [broker](/glossario/broker/) che ha sede in un'isola lontana. Prima di versare controlla dove si trova la società e chi la vigila. Se quei soldi non vengono dichiarati, il fisco presume che siano redditi nascosti e tocca a te dimostrare il contrario. Una sede esotica è anche uno dei segnali tipici delle truffe."
     },
     {
       "id": "credito-d-imposta",
@@ -1247,17 +1249,20 @@
     {
       "id": "lock-up",
       "termine": "Lock-up",
-      "spiegazione": "Impegno dei soci di una società a non vendere le proprie azioni per un periodo stabilito dopo la quotazione."
+      "spiegazione": "Impegno dei soci di una società a non vendere le proprie azioni per un periodo stabilito dopo la quotazione.",
+      "approfondimento": "Il lock-up è una promessa di non vendere. Quando una società arriva in Borsa con una [IPO](/glossario/ipo/), i vecchi soci e i manager si impegnano a tenere le loro azioni per un certo periodo, di solito da qualche mese a un anno o più. In inglese vuol dire \"chiudere a chiave\".\n\nServe a non inondare il mercato. Un esempio inventato: una società ha 10 milioni di azioni, ne vende 3 milioni in Borsa e 7 restano ai fondatori. Se i fondatori potessero vendere dal giorno dopo, l'offerta triplicherebbe e il prezzo ne risentirebbe. Con il lock-up, per quel periodo si scambiano solo i 3 milioni del [flottante](/glossario/flottante/).\n\n**Da sapere.** Non è un obbligo di legge uguale per tutti: è un accordo con le banche del collocamento, e durata ed eccezioni sono scritte nel [prospetto informativo](/glossario/prospetto-informativo/). La data in cui scade è pubblica, e in quei giorni il titolo può diventare più nervoso, perché tutti sanno che una grossa quantità di azioni torna libera. Non è detto che i soci vendano davvero."
     },
     {
       "id": "investitori-istituzionali",
       "termine": "Investitori istituzionali",
-      "spiegazione": "Fondi, assicurazioni, banche e casse previdenziali che investono grandi somme per conto dei loro clienti o iscritti."
+      "spiegazione": "Fondi, assicurazioni, banche e casse previdenziali che investono grandi somme per conto dei loro clienti o iscritti.",
+      "approfondimento": "Gli investitori istituzionali sono i grandi clienti dei mercati: [fondi comuni](/glossario/fondo-comune/), [fondi pensione](/glossario/fondo-pensione/), assicurazioni, banche. Investono per mestiere, con squadre di analisti, e quasi sempre con i soldi degli altri. Anche i tuoi, se hai un fondo o una polizza.\n\nMuovono cifre enormi, e questo cambia le regole. Quando un'azienda si quota in Borsa, spesso offre le azioni solo a loro. Certe obbligazioni hanno un [taglio minimo](/glossario/taglio-minimo/) di 100.000 euro proprio perché pensate per questo pubblico. Un esempio: se un fondo da 2 miliardi di euro sposta appena l'1% del portafoglio, compra o vende per 20 milioni. Su un titolo poco scambiato basta a muovere il prezzo.\n\n**Perché ti riguarda.** Quando leggi che \"gli istituzionali comprano\", non è un segnale da copiare: hanno obiettivi, tempi e costi diversi dai tuoi, e quando la notizia arriva a te di solito hanno già finito. Le tutele, poi, sono più forti per i piccoli risparmiatori: a te spettano documenti semplici come il [KID](/glossario/kid/), a loro no."
     },
     {
       "id": "riparto",
       "termine": "Riparto",
-      "spiegazione": "Quando le richieste superano i titoli offerti, ognuno ne riceve solo una parte secondo criteri fissati in anticipo."
+      "spiegazione": "Quando le richieste superano i titoli offerti, ognuno ne riceve solo una parte secondo criteri fissati in anticipo.",
+      "approfondimento": "Il riparto è quello che succede quando la torta è più piccola della fame. Se in un'offerta di azioni o obbligazioni arrivano più richieste dei titoli disponibili, non tutti ricevono quanto hanno chiesto: ognuno ne ottiene una parte.\n\nIl modo più semplice è in proporzione. Un esempio: una società offre un milione di azioni e ne vengono chieste 2,5 milioni. Si può accontentare il 40% delle richieste, quindi chi ne aveva chieste 500 ne riceve 200. Altre volte si assegna prima un [taglio minimo](/glossario/taglio-minimo/) a tutti, o si estrae a sorte. I criteri sono scritti prima, nel [prospetto informativo](/glossario/prospetto-informativo/).\n\n**Da sapere.** I soldi per i titoli non assegnati tornano disponibili sul conto. C'è chi chiede più titoli del voluto, contando sul riparto: è rischioso, perché se la domanda è bassa li riceve tutti e deve pagarli. Nel [collocamento](/glossario/collocamento/) dei titoli di Stato pensati per i risparmiatori, come il BTP Valore, il Tesoro di norma soddisfa per intero le richieste arrivate prima della chiusura."
     },
     {
       "id": "certificato",
@@ -1390,7 +1395,8 @@
     {
       "id": "obbligazione-convertibile",
       "termine": "Obbligazione convertibile",
-      "spiegazione": "Obbligazione che, a condizioni fissate all'emissione, può essere trasformata in azioni della società che l'ha emessa."
+      "spiegazione": "Obbligazione che, a condizioni fissate all'emissione, può essere trasformata in azioni della società che l'ha emessa.",
+      "approfondimento": "Un'obbligazione convertibile è un prestito con una porta laterale. Come ogni [obbligazione](/glossario/obbligazione/) paga interessi e a scadenza restituisce il capitale. In più ti lascia scegliere se trasformarla in [azioni](/glossario/azione/) della società, a condizioni scritte fin dall'inizio.\n\nLa regola sta nel numero di azioni che ricevi. Un esempio inventato: un titolo da 1.000 euro si può convertire in 50 azioni, quindi a 20 euro l'una. Se l'azione sale a 25 euro, le 50 azioni valgono 1.250 euro e la conversione ha senso. Se scende a 12 euro, ne varrebbero 600: resti obbligazionista e aspetti il rimborso dei 1.000 euro.\n\n**Da sapere.** Questa possibilità si paga: la [cedola](/glossario/cedola/) di solito è più bassa di quella di un'obbligazione normale della stessa azienda. Il rischio dell'[emittente](/glossario/emittente/) resta tutto: se la società fallisce, puoi perdere il capitale. E non va confusa con i titoli bancari che diventano azioni in automatico quando la banca è in difficoltà: lì non scegli tu."
     },
     {
       "id": "default",
@@ -1401,12 +1407,14 @@
     {
       "id": "responsabilita-genitoriale",
       "termine": "Responsabilità genitoriale",
-      "spiegazione": "L'insieme di diritti e doveri dei genitori verso il figlio minorenne, tra cui rappresentarlo e amministrarne i beni fino ai 18 anni."
+      "spiegazione": "L'insieme di diritti e doveri dei genitori verso il figlio minorenne, tra cui rappresentarlo e amministrarne i beni fino ai 18 anni.",
+      "approfondimento": "La responsabilità genitoriale è l'insieme dei doveri e dei poteri che i genitori hanno verso i figli fino ai 18 anni: crescerli, istruirli, rappresentarli e amministrare i loro beni. Dal 2014 ha preso il posto della vecchia \"potestà\", e il cambio di nome dice tutto: prima vengono i doveri.\n\nSui soldi la regola è semplice. Per le operazioni di tutti i giorni, come versare 50 euro sul libretto del figlio, basta di norma un genitore. Per quelle straordinarie, come vendere titoli intestati a lui o accettare un'eredità, servono l'accordo di entrambi e l'autorizzazione del [giudice tutelare](/glossario/giudice-tutelare/), che controlla se l'operazione è davvero nell'interesse del minore.\n\n**Da sapere.** Amministrare non vuol dire possedere. Se hai messo 5.000 euro a nome di tuo figlio, sono suoi: a 18 anni ne dispone liberamente, senza chiederti il permesso. Per questo c'è chi preferisce tenere i risparmi a nome proprio e destinarli al figlio più avanti. Sono scelte diverse, anche per le tasse e per l'[ISEE](/glossario/isee/), dove contano i beni di tutta la famiglia."
     },
     {
       "id": "giudice-tutelare",
       "termine": "Giudice tutelare",
-      "spiegazione": "Giudice del tribunale che vigila sugli interessi di minori e persone fragili e autorizza le operazioni sui loro beni che vanno oltre l'ordinaria amministrazione."
+      "spiegazione": "Giudice del tribunale che vigila sugli interessi di minori e persone fragili e autorizza le operazioni sui loro beni che vanno oltre l'ordinaria amministrazione.",
+      "approfondimento": "Il giudice tutelare è il magistrato che protegge chi non può decidere da solo sui propri beni: i minorenni e le persone fragili seguite da un tutore o da un amministratore di sostegno. C'è in ogni tribunale.\n\nEntra in gioco quando un'operazione va oltre la normale gestione. Un esempio: un bambino eredita 30.000 euro dal nonno. I genitori, che hanno la [responsabilità genitoriale](/glossario/responsabilita-genitoriale/), non possono incassarli e spenderli come se fossero propri. Chiedono l'autorizzazione, spiegano perché l'operazione è utile al figlio, e il giudice decide anche come vanno impiegati i soldi. Dal 2023, per gli atti che si firmano davanti a un notaio, come la vendita di una casa, l'autorizzazione può darla in molti casi anche il notaio.\n\n**Perché ti riguarda.** Se intesti un conto, un [buono fruttifero](/glossario/buono-fruttifero-postale/) o dei titoli a tuo figlio, quei soldi diventano suoi. Riprenderli prima dei 18 anni può richiedere questo passaggio, con documenti e tempi di attesa. Chiedi alla banca o alle Poste quali operazioni lo richiedono, prima di intestare."
     },
     {
       "id": "familiare-a-carico",
@@ -1713,6 +1721,30 @@
       "termine": "GNL",
       "spiegazione": "Gas naturale liquefatto: gas raffreddato fino a diventare liquido, così occupa molto meno spazio e può viaggiare in nave.",
       "approfondimento": "Il GNL è gas naturale raffreddato a circa 160 gradi sotto zero, finché diventa liquido. In quello stato occupa circa 600 volte meno spazio. È il trucco che permette di metterlo su una nave e portarlo dove i gasdotti non arrivano.\n\nIl viaggio ha tre tappe. Un impianto lo rende liquido, una nave speciale lo trasporta, un terminale chiamato rigassificatore lo riporta allo stato di gas e lo immette nella rete. In Italia ce ne sono diversi, sulla costa o in mare. Ogni passaggio ha un costo, che si somma al prezzo della materia prima.\n\n**Perché ti riguarda.** Le navi possono cambiare rotta e andare dove il gas è pagato di più. Per questo il prezzo europeo risente anche di un inverno freddo in Asia o di una crisi lungo una rotta marittima. Quando il gas sale, possono salire le bollette e, a cascata, l'[inflazione](/glossario/inflazione/). Chi ha un contratto a prezzo variabile se ne accorge prima. Attenzione: qui si parla del gas per il riscaldamento, non del [gas](/glossario/gas/) di Ethereum, che è una commissione."
+    },
+    {
+      "id": "tassazione-separata",
+      "termine": "Tassazione separata",
+      "spiegazione": "Modo di tassare somme maturate in più anni, come TFR e arretrati, senza sommarle al reddito dell'anno: hanno un'aliquota calcolata a parte.",
+      "approfondimento": "La tassazione separata serve a evitare un'ingiustizia. Il [TFR](/glossario/tfr/) si accumula in decenni ma arriva in un giorno solo: se si sommasse allo stipendio di quell'anno, finirebbe negli scaglioni più alti dell'[IRPEF](/glossario/irpef/). Così il fisco lo tiene in disparte e gli dà un'aliquota sua. Lo stesso vale per altre somme nate in anni diversi, come gli arretrati di stipendio.\n\nPer il TFR il conto si fa in due mosse. Si divide la somma per gli anni di lavoro e si moltiplica per dodici. Con 60.000 euro maturati in 30 anni viene 24.000 euro. Su questa cifra si applicano gli scaglioni: fino a 28.000 euro l'aliquota è il 23%, quindi l'imposta sui 60.000 euro è di 13.800 euro. Se le aliquote in vigore nel 2006 sono più favorevoli, si usano quelle.\n\n**Da sapere.** Il conto dell'azienda è provvisorio. Anni dopo l'Agenzia delle Entrate lo rifà con la tua aliquota media dei cinque anni precedenti: può arrivare una richiesta di pagamento, oppure un rimborso. Tieni da parte i documenti della liquidazione. Il TFR versato in un [fondo pensione](/glossario/fondo-pensione/) segue regole diverse, con un'aliquota tra il 15% e il 9%."
+    },
+    {
+      "id": "comparto",
+      "termine": "Comparto",
+      "spiegazione": "Linea di investimento di un fondo pensione: garantito, obbligazionario, bilanciato o azionario. Decide quanto rischi e quanto puoi guadagnare.",
+      "approfondimento": "Un [fondo pensione](/glossario/fondo-pensione/) è come un bar con più miscele: il locale è lo stesso, ma il gusto lo scegli tu. Ogni miscela è un comparto, cioè un modo diverso di investire i soldi degli iscritti. I più comuni sono garantito, obbligazionario, bilanciato e azionario.\n\nLa differenza la fa la quota di [azioni](/glossario/azione/). Un esempio di pura matematica: hai 10.000 euro in un comparto con il 60% di azioni e le Borse perdono il 20%. Se il resto non si muove, la tua posizione scende di 1.200 euro. Con il 10% di azioni ne avresti persi 200. Nel lungo periodo vale anche il contrario: chi rischia di più può crescere di più, senza certezze.\n\n**Da sapere.** \"Garantito\" non vuol dire \"rende di più\": protegge il capitale, a certe condizioni, e in cambio di solito cresce poco. Il comparto si può cambiare, spesso dopo una permanenza minima indicata nei documenti del fondo. Molti fondi offrono percorsi legati all'età, che riducono da soli il rischio quando la pensione si avvicina: è una questione di [orizzonte temporale](/glossario/orizzonte-temporale/)."
+    },
+    {
+      "id": "rendita-vitalizia",
+      "termine": "Rendita vitalizia",
+      "spiegazione": "Assegno periodico pagato per tutta la vita in cambio di un capitale. È il modo classico in cui un fondo pensione restituisce una parte dei risparmi.",
+      "approfondimento": "La rendita vitalizia è uno scambio: consegni un capitale e ricevi un assegno periodico finché vivi. Chi la paga, di solito un'assicurazione, si prende il rischio che tu viva molto a lungo. Tu rinunci ad avere i soldi tutti insieme.\n\nQuanto ricevi dipende dall'età e da un coefficiente di conversione. Un esempio inventato: con 50.000 euro e un coefficiente del 5% l'assegno è di 2.500 euro lordi l'anno, circa 208 al mese. Più sei avanti con gli anni quando parte, più alto è il coefficiente, perché l'assegno durerà in media di meno. Esistono versioni che proteggono la famiglia: quella reversibile, che passa a un'altra persona, e quella certa per un numero minimo di anni. In cambio la rata è più bassa.\n\n**Perché ti riguarda.** Con un [fondo pensione](/glossario/fondo-pensione/), di regola, alla pensione puoi avere subito al massimo metà del [montante](/glossario/montante/). Il resto arriva come rendita o con le forme a tempo introdotte nel 2026. Puoi incassare tutto solo in casi particolari, per esempio se la rendita sarebbe molto piccola. Non confonderla con la [pensione di reversibilità](/glossario/pensione-di-reversibilita/) dell'INPS, che ha regole sue."
+    },
+    {
+      "id": "fondo-di-tesoreria",
+      "termine": "Fondo di Tesoreria",
+      "spiegazione": "Fondo gestito dall'INPS che riceve il TFR dei dipendenti delle aziende più grandi, quando il lavoratore non lo destina a un fondo pensione.",
+      "approfondimento": "Molti pensano che il [TFR](/glossario/tfr/) \"lasciato in azienda\" resti davvero in cassa. Nelle aziende più grandi non è così: ogni mese il datore di lavoro lo versa al Fondo di Tesoreria, gestito dall'INPS. Esiste dal 2007 e vale solo per chi non ha scelto un [fondo pensione](/glossario/fondo-pensione/).\n\nConta il numero di dipendenti. La soglia di base è di 50; per le aziende che crescono è di 60 nel 2026 e nel 2027. La legge di bilancio 2027, approvata dal Parlamento a dicembre 2026, prevede di scendere a 40 dal 2029 e a 30 dal 2032. Un esempio: con uno stipendio di 27.000 euro lordi l'anno, l'azienda versa al Fondo circa 155 euro al mese.\n\n**Da sapere.** Per te cambia poco. Il TFR si rivaluta allo stesso modo, con l'1,5% più il 75% dell'[inflazione](/glossario/inflazione/), ed è tassato allo stesso modo. Anche l'anticipo segue le stesse regole e si chiede all'azienda, non all'INPS. Non confonderlo con il Fondo di garanzia, sempre dell'INPS, che paga il TFR quando il datore di lavoro è fallito o insolvente."
     }
   ]
 }
