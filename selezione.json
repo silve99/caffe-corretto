@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-30T09:31:04.437747+00:00",
+ "aggiornato": "2026-12-30T15:30:19.514957+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 246,
+ "notizie_considerate": 250,
  "gruppi": [
   {
    "id": "30901d9e7d51f08c",
    "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-   "punteggio": 11.9,
+   "punteggio": 10.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -48,7 +48,7 @@
   {
    "id": "3e9becfa80c1e754",
    "titolo": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
-   "punteggio": 9.0,
+   "punteggio": 7.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -65,9 +65,92 @@
    ]
   },
   {
+   "id": "0f5438de498f864e",
+   "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
+     "url": "https://cyprusnews.eu/newmoney/wall-street-oriakes-diakymanseis-stous-deiktes-exasthenei-to-santa-claus-rally-sto-epikentro-ta-praktika-tis-fed/",
+     "fonte": "cyprusnews.eu",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e01ef457b77a7963",
+   "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
+     "url": "https://www.bankingnews.gr/diethni/articles/920018/meikta-prosema-ste-wall-me-epikentro-ta-praktika-tes-fed-o-s-p-0-1-o-nasdaq-0-1%20title=",
+     "fonte": "bankingnews.gr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
+     "url": "https://www.bankingnews.gr/diethni/articles/920018/meikta-prosema-ste-wall-me-epikentro-ta-praktika-tes-fed-o-s-p-0-1-o-nasdaq-0-1",
+     "fonte": "bankingnews.gr",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f83c9ee6e55e76b1",
+   "titolo": "Kocher (BCE), ridurre i deficit di bilancio per placare le tensioni sui bond",
+   "punteggio": 6.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Kocher (BCE), ridurre i deficit di bilancio per placare le tensioni sui bond",
+     "url": "https://www.teleborsa.it/News/2026/12/30/kocher-bce-ridurre-i-deficit-di-bilancio-per-placare-le-tensioni-sui-bond-107.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4250002eff7940a3",
+   "titolo": "Borsa Italiana, ETF da record negli scambi. Certificati a 40.522 strumenti quotati",
+   "punteggio": 6.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa Italiana, ETF da record negli scambi. Certificati a 40.522 strumenti quotati",
+     "url": "https://www.teleborsa.it/News/2026/12/30/borsa-italiana-etf-da-record-negli-scambi-certificati-a-40-522-strumenti-quotati-125.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a0fef3eb00a46cf5",
    "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "punteggio": 8.0,
+   "punteggio": 6.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -86,7 +169,7 @@
   {
    "id": "abbcfb2f237afeff",
    "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-   "punteggio": 7.9,
+   "punteggio": 6.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -103,9 +186,180 @@
    ]
   },
   {
+   "id": "a39cbcb57d8d3d64",
+   "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
+   "punteggio": 6.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
+     "url": "https://www.fool.com/investing/2026/12/30/will-the-fed-hike-rates-again-in-january-what-investors-should-watch-in-the-jan-13-data/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "6928b1c7df41cb52",
+   "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
+   "punteggio": 5.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-amazon-meta-spacex/",
+     "fonte": "investors.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2bdecdb6616a8a45",
+   "titolo": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
+   "punteggio": 5.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
+     "url": "https://www.teleborsa.it/News/2026/12/30/borsa-italiana-2026-da-14-8percent-sul-ftse-mib-opa-per-16-miliardi-ipo-per-215-milioni-117.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fca44db067186a95",
+   "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
+     "url": "https://www.ibtimes.com.au/dow-flat-investors-await-fed-minutes-death-cross-1882399",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e80d2bca31bce7fa",
+   "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
+     "url": "https://www.fool.com/investing/2026/12/30/prediction-trump-s-attacks-on-cuba-won-t-crash-the-s-and-p-500-but-they-could-give-rise-to-this-1-big-risk/",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "cd0dc4a4fa428a63",
+   "titolo": "RATE WATCH: Federal Reserve Minutes Expected To Shed Light On Further Interest Rate Increases",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "RATE WATCH: Federal Reserve Minutes Expected To Shed Light On Further Interest Rate Increases",
+     "url": "https://www.theyeshivaworld.com/news/general/2643100/rate-watch-federal-reserve-minutes-expected-to-shed-light-on-further-interest-rate-increases.html",
+     "fonte": "theyeshivaworld.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8f9be806f0fd928e",
+   "titolo": "Dry van spot rates hit record high as reefer nears peak",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Dry van spot rates hit record high as reefer nears peak",
+     "url": "https://www.fleetowner.com:443/news/rates/news/55427491/dry-van-spot-rates-hit-record-high-as-reefer-nears-peak",
+     "fonte": "fleetowner.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4a9c35b7dc49428e",
+   "titolo": "BCE: Taxa de empréstimos ao setor privado manteve-se inalterada em novembro",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "BCE: Taxa de empréstimos ao setor privado manteve-se inalterada em novembro",
+     "url": "https://jornaleconomico.sapo.pt/noticias/bce-taxa-de-emprestimos-ao-setor-privado-manteve-se-inalterada-em-novembro/",
+     "fonte": "jornaleconomico.sapo.pt",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "bcab7a28c5a586d8",
+   "titolo": "Bond, tornano in Italia programmi per 300 miliardi di euro. Sul MOT boom dei BTP retail",
+   "punteggio": 4.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bond, tornano in Italia programmi per 300 miliardi di euro. Sul MOT boom dei BTP retail",
+     "url": "https://www.teleborsa.it/News/2026/12/30/bond-tornano-in-italia-programmi-per-300-miliardi-di-euro-sul-mot-boom-dei-btp-retail-123.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "628379d05d430f04",
    "titolo": "Klaus Schwab accusa il WEF di aver abbandonato la missione, ma elogia Lagarde presidente",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -124,7 +378,7 @@
   {
    "id": "aa6182bd8ae939da",
    "titolo": "Petrolio in calo: Wti a 78,01 dollari (-1,17%) e Brent giù",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -152,7 +406,7 @@
   {
    "id": "799dba87643d7a64",
    "titolo": "Oro in rialzo: perché lo spot è salito a 3.563,66 dollari l'oncia",
-   "punteggio": 5.9,
+   "punteggio": 4.7,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -178,9 +432,189 @@
    ]
   },
   {
+   "id": "b52e3f542212281d",
+   "titolo": "Strict Financial Screening Surfaces Three Tech Giants: Microsoft (MSFT), Alphabet (GOOGL) and Broadcom (AVGO)",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Strict Financial Screening Surfaces Three Tech Giants: Microsoft (MSFT), Alphabet (GOOGL) and Broadcom (AVGO)",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/30/strict-financial-screening-surfaces-three-tech-giants-microsoft-msft-alphabet-googl-and-broadcom-avgo/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a89eb74243906c7d",
+   "titolo": "Amazon Stock Pauses Near $274 After Beating Nasdaq in 2026 as $12.6 Billion Price-Fixing Trial Approaches",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Amazon Stock Pauses Near $274 After Beating Nasdaq in 2026 as $12.6 Billion Price-Fixing Trial Approaches",
+     "url": "https://www.ibtimes.com.au/amazon-shares-aws-growth-ai-spending-court-cases-1882419",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "17b755be1696624f",
+   "titolo": "S&P 500 Today: Index Barely Moves Near 7,397 as Investors Weigh Death Cross, 5% Yields and Year-End Rally",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "S&P 500 Today: Index Barely Moves Near 7,397 as Investors Weigh Death Cross, 5% Yields and Year-End Rally",
+     "url": "https://www.ibtimes.com.au/sp-500-year-end-rally-key-trend-line-1882397",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "0d638abe0dff021b",
+   "titolo": "Russell 2000 Today: Small-Cap Stocks Slip to 2,686 but Still Beat S&P 500, Nasdaq and Dow in a Volatile 2026",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Russell 2000 Today: Small-Cap Stocks Slip to 2,686 but Still Beat S&P 500, Nasdaq and Dow in a Volatile 2026",
+     "url": "https://www.ibtimes.com.au/russell-2000-small-cap-stocks-2026-performance-rate-risks-1882393",
+     "fonte": "ibtimes.com.au",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "48159e369170bd1c",
+   "titolo": "SBI Holdings to enable public Ethereum transfers for JPYSC stablecoin",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "SBI Holdings to enable public Ethereum transfers for JPYSC stablecoin",
+     "url": "https://jp.ibtimes.com/sbi-holdings-enable-public-ethereum-transfers-jpysc-stablecoin-105621",
+     "fonte": "ibtimes.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "a55d2a19702d9e4b",
+   "titolo": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+     "url": "https://www.aol.com/articles/stock-market-today-dow-p-145040000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "2bfd1b992ce6db12",
+   "titolo": "'Colpita petroliera presso raffineria di petrolio saudita a Jazan' - Cronaca",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "'Colpita petroliera presso raffineria di petrolio saudita a Jazan' - Cronaca",
+     "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/cronaca/2026/12/30/colpita-petroliera-presso-raffineria-di-petrolio-saudita-a-jazan_7c380010-1266-4167-9794-8c823aeac3ca.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "5a8a418ad98020ad",
+   "titolo": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per i vulnerabili in Maggior Tutela",
+   "punteggio": 3.8,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per i vulnerabili in Maggior Tutela",
+     "url": "https://www.teleborsa.it/News/2026/12/30/bolletta-luce-arera-7-6percent-nel-primo-trimestre-2027-per-i-vulnerabili-in-maggior-tutela-141.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Cala la bolletta della luce, -7,6% nel primo trimestre 2027 per vulnerabili",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html",
+     "fonte": "ANSA Economia",
+     "solo_verifica": true,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5a47c588bbb020d6",
+   "titolo": "Hawaii, record di eruzioni per il vulcano Kilauea - Notizie",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Hawaii, record di eruzioni per il vulcano Kilauea - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/hawaii-record-di-eruzioni-per-il-vulcano-kilauea_527c3ee0-3910-4d99-bd89-238649fcd482.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "44ab94a22b47958c",
    "titolo": "Forex Today 30/12: FOMC Minutes Expected to Support Hike",
-   "punteggio": 5.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -199,7 +633,7 @@
   {
    "id": "0a53ea815fba0f9b",
    "titolo": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
-   "punteggio": 5.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -218,7 +652,7 @@
   {
    "id": "cdd2988814dff763",
    "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
-   "punteggio": 5.0,
+   "punteggio": 3.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -246,7 +680,7 @@
   {
    "id": "40aaa7d6edc32bc4",
    "titolo": "Amundi US Inflation Expectations 10Y UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -265,7 +699,7 @@
   {
    "id": "e48f776c1bb46e36",
    "titolo": "Asia divisa e chip sotto pressione: perché il mercato aspetta la Fed",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -284,7 +718,7 @@
   {
    "id": "f46bffc29bb32d43",
    "titolo": "Piazza Affari parte in rialzo: Saipem corre dopo il contratto da 3 miliardi",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -303,7 +737,7 @@
   {
    "id": "f8a83c3ee4f1038c",
    "titolo": "Spagna, l'inflazione frena ancora a dicembre",
-   "punteggio": 4.8,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -322,7 +756,7 @@
   {
    "id": "e9ba477ee5842fae",
    "titolo": "Fed, oggi i verbali: occhi su un rialzo a gennaio, scontato all'85%",
-   "punteggio": 4.8,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -341,7 +775,7 @@
   {
    "id": "da4ed1fd91ab4dc6",
    "titolo": "Borse europee positive senza spunti e volumi, attesa per i verbali Fed",
-   "punteggio": 4.8,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -360,7 +794,7 @@
   {
    "id": "764027095607e3c4",
    "titolo": "Borsa: Milano in avvio a +0,1%, bene Saipem e Stellantis - Ultima ora",
-   "punteggio": 4.8,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -386,9 +820,85 @@
    ]
   },
   {
+   "id": "6017299d32b1a15c",
+   "titolo": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+     "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "de5dbf4723f8de37",
+   "titolo": "Coinbase Exec Links Another $1B in Bitcoin to Satoshi",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Coinbase Exec Links Another $1B in Bitcoin to Satoshi",
+     "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "40a79aeff81fa974",
+   "titolo": "Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says",
+     "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b60ab0aa1e699189",
+   "titolo": "A Meta una sanzione di 25 milioni di euro, gruppo rinuncia a causa con garante privacy - Cybersecurity",
+   "punteggio": 2.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "link": [
+    {
+     "titolo": "A Meta una sanzione di 25 milioni di euro, gruppo rinuncia a causa con garante privacy - Cybersecurity",
+     "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "fd137f5e0f6ba728",
    "titolo": "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -407,7 +917,7 @@
   {
    "id": "f83463b602668578",
    "titolo": "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -426,7 +936,7 @@
   {
    "id": "e7d578271ceb94a3",
    "titolo": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -445,7 +955,7 @@
   {
    "id": "605b2a607afc55fe",
    "titolo": "Stellantis esce da StarPlus Energy: Samsung SDI rileva il 49% per 812 milioni di dollari",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -464,7 +974,7 @@
   {
    "id": "8ccf81d405eb9e7f",
    "titolo": "Wall Street sottotono in un clima di incertezza",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -483,7 +993,7 @@
   {
    "id": "add2d940f472fbfe",
    "titolo": "Alphabet, Google conferma furto hacker di codici Gemini",
-   "punteggio": 3.8,
+   "punteggio": 2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -502,7 +1012,7 @@
   {
    "id": "70677d58c90e6b30",
    "titolo": "Naver-Dunamu merger blocked over stablecoin monopoly fears",
-   "punteggio": 3.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -521,7 +1031,7 @@
   {
    "id": "bb5502460a63e556",
    "titolo": "Kobo Resources, Strategy und Deutsche Bank - Gold, Bitcoin und Zinsen: Wer gewinnt 2027?",
-   "punteggio": 3.4,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -538,19 +1048,76 @@
    ]
   },
   {
-   "id": "4b722813d0af8821",
-   "titolo": "Spread Btp-Bund torna sopra 106 punti: cosa sta muovendo i rendimenti",
-   "punteggio": 3.2,
+   "id": "98a186b6c44f4585",
+   "titolo": "Changer+ stablecoin wallet launches industry-first Wallet Score for all users after 1.5M+ global installations",
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
    "link": [
     {
-     "titolo": "Spread Btp-Bund torna sopra 106 punti: cosa sta muovendo i rendimenti",
-     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-torna-sopra-106-punti-cosa-sta-muovendo-i-rendimenti",
-     "fonte": "SoldiOnline",
+     "titolo": "Changer+ stablecoin wallet launches industry-first Wallet Score for all users after 1.5M+ global installations",
+     "url": "https://cointelegraph.com/press-releases/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-15m-global-installations",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f63fecf88034699d",
+   "titolo": "Three Ways Crypto May Deepen Its Ties With Wall Street In 2027",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Three Ways Crypto May Deepen Its Ties With Wall Street In 2027",
+     "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+     "fonte": "Cointelegraph",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "71c8b4014ce5e4e9",
+   "titolo": "Fisco e riscossione, tutte le novità in arrivo nel 2027: tempistiche, rateizzazioni e nuove cartelle, ecco cosa cambia",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Fisco e riscossione, tutte le novità in arrivo nel 2027: tempistiche, rateizzazioni e nuove cartelle, ecco cosa cambia",
+     "url": "https://www.ilgiornale.it/news/cittadini/fisco-e-riscossione-tutte-le-novita-in-arrivo-nel-2027-tempistiche-rateizzazioni-e-nuove-cartelle-ecco-cosa-cambia/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "4150d78ec2e6f12f",
+   "titolo": "Capodanno visto dallo spazio, il conto alla rovescia della Nasa",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Capodanno visto dallo spazio, il conto alla rovescia della Nasa",
+     "url": "https://www.infodata.ilsole24ore.com/2026/12/30/capodanno-visto-dallo-spazio-il-conto-alla-rovescia-della-nasa/",
+     "fonte": "Il Sole 24 Ore",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -559,7 +1126,7 @@
   {
    "id": "46ee7707d2592dde",
    "titolo": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-   "punteggio": 3.1,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -578,7 +1145,7 @@
   {
    "id": "e58dbf765c31e2f0",
    "titolo": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "punteggio": 3.1,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -597,449 +1164,18 @@
    ]
   },
   {
-   "id": "f8f55345df7304c6",
-   "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-30-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590551878.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dd5fa4b5ad5a2cc0",
-   "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
-     "url": "https://www.rismedia.com/2026/12/29/rates-slow-home-price-growth-elevated-inflation-lingers/",
-     "fonte": "rismedia.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b6d29abbcda16d16",
-   "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
-     "url": "https://econotimes.com/Yahoo-Finance-Host-Says-Fed-Rates-Could-Threaten-Stocks-in-2027-1790540",
-     "fonte": "econotimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1b71e1c58f8a5d9c",
-   "titolo": "Home equity loan and HELOC rates: Dec. 30, 2026",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Home equity loan and HELOC rates: Dec. 30, 2026",
-     "url": "https://fortune.com/article/home-equity-rates-12-30-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "aa2cf6e866a2c048",
-   "titolo": "Current ARM mortgage rates report for Dec. 30, 2026",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Current ARM mortgage rates report for Dec. 30, 2026",
-     "url": "https://fortune.com/article/current-arm-mortgage-rates-12-30-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Mortgage rates today, Dec. 30, 2026",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-30-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Current refi mortgage rates on Dec. 30, 2026",
-     "url": "https://fortune.com/article/current-refi-mortgage-rates-12-30-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e8cfd920b64d0647",
-   "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-     "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-     "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "18c49597ccf18020",
-   "titolo": "Borsa Italiana, in crescita il controvalore degli scambi del 29/12/2026",
-   "punteggio": 2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa Italiana, in crescita il controvalore degli scambi del 29/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/30/borsa-italiana-in-crescita-il-controvalore-degli-scambi-del-29-12-2026-85_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/borsa-italiana-netta-diminuzione-per-il-controvalore-degli-scambi-del-28-12-2026-75_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "180c58d4d1210b77",
-   "titolo": "Analisi Tecnica: Brent Crude Oil del 29/12/2026",
-   "punteggio": 2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Analisi Tecnica: Brent Crude Oil del 29/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/30/analisi-tecnica-brent-crude-oil-del-29-12-2026-71_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 29/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/30/analisi-tecnica-light-sweet-crude-oil-del-29-12-2026-73_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/analisi-tecnica-light-sweet-crude-oil-del-28-12-2026-63_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Analisi Tecnica: Brent Crude Oil del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/analisi-tecnica-brent-crude-oil-del-28-12-2026-61_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5c9bc1bd1c9e2b8f",
-   "titolo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-   "punteggio": 2.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T07:00:00+00:00",
-   "link": [
-    {
-     "titolo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-     "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a9fdaf09870e909c",
-   "titolo": "\"Nuova meta del turismo sessuale\". L'insospettabile Paese dove cresce la prostituzione – il Giornale",
-   "punteggio": 2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T06:45:00+00:00",
-   "link": [
-    {
-     "titolo": "\"Nuova meta del turismo sessuale\". L'insospettabile Paese dove cresce la prostituzione – il Giornale",
-     "url": "https://www.ilgiornale.it/news/cultura-e-societa/nuova-meta-del-turismo-sessuale-linsospettabile-paese-dove-cresce-la-prostituzione/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dcc23ae89264bc14",
-   "titolo": "Generali, Valle: bond europei nel 2027: sotto la lente spread e curva dei rendimenti",
-   "punteggio": 2.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Generali, Valle: bond europei nel 2027: sotto la lente spread e curva dei rendimenti",
-     "url": "https://www.teleborsa.it/News/2026/12/29/generali-valle-bond-europei-nel-2027-sotto-la-lente-spread-e-curva-dei-rendimenti-23.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f3270829353d800f",
-   "titolo": "Fresh SEC guidance 'recalibrates' long-standing concerns over JPAs, other special districts",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T00:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Fresh SEC guidance 'recalibrates' long-standing concerns over JPAs, other special districts",
-     "url": "https://www.bondbuyer.com/news/fresh-sec-guidance-recalibrates-long-standing-concerns-over-jpas-other-special-districts",
-     "fonte": "bondbuyer.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "62a4e2c8c7329b5a",
-   "titolo": "Apple's record $136 billion cash engine sets up a high-stakes capital return era",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T00:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Apple's record $136 billion cash engine sets up a high-stakes capital return era",
-     "url": "https://macdailynews.com/2026/12/29/apples-record-136-billion-cash-engine-sets-up-a-high-stakes-capital-return-era/",
-     "fonte": "macdailynews.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c0bfc0a892f8dd97",
-   "titolo": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T00:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
-     "url": "http://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "64c1423561bddc08",
-   "titolo": "Small savings outlook 2027: Why PPF may have a stronger case for a rate hike than NSC, SCSS",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Small savings outlook 2027: Why PPF may have a stronger case for a rate hike than NSC, SCSS",
-     "url": "https://www.businesstoday.in/personal-finance/investment/story/small-savings-outlook-2027-why-ppf-may-have-a-stronger-case-for-a-rate-hike-than-nsc-scss-576261-2026-12-29",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "087243fdfec14cf0",
-   "titolo": "Alphabet zakt op Wall Street na gestolen code Gemini-modellen",
-   "punteggio": 2.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T00:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet zakt op Wall Street na gestolen code Gemini-modellen",
-     "url": "https://drimble.nl/politiek/109040726/alphabet-zakt-op-wall-street-na-gestolen-code-gemini-modellen.html",
-     "fonte": "drimble.nl",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "334c231044cfc596",
-   "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
-   "punteggio": 2.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
-     "url": "https://www.teleborsa.it/News/2026/12/29/piazza-affari-chiude-in-rialzo-in-un-europa-cauta-e-con-volumi-sottili-135.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6bdff636316d2796",
-   "titolo": "Singapore hits Megaspeed—the company at the center of Nvidia's China scandal—with criminal charges",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Singapore hits Megaspeed—the company at the center of Nvidia's China scandal—with criminal charges",
-     "url": "https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "00683429deb495fe",
-   "titolo": "Borse europee in rialzo in avvio: Londra +0,36%, Dax +0,18%",
-   "punteggio": 1.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borse europee in rialzo in avvio: Londra +0,36%, Dax +0,18%",
-     "url": "https://www.soldionline.it/notizie/mercati-esteri/borse-europee-in-rialzo-in-avvio-londra-036-dax-018",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5f905b05407bb248",
-   "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
-   "punteggio": 1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-29T18:07:00+00:00",
-   "link": [
-    {
-     "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
-     "url": "https://www.prnewswire.com/news-releases/infrastructure-capital-announces-dividend-increases-for-the-infrastructure-capital---bond-income-etf-bnds-equity-income-etf-icap-small-cap-income-etf-scap-and-nasdaq-option-income-etf-qvol-302975975.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "b70d7a72580f2b30",
-   "titolo": "Smart Capital, la partecipata Testbusters acquista il 65% di Formazione Giuridica",
+   "id": "aae1f3788c59bd36",
+   "titolo": "Fesenius incolore dopo conferma \"overweight\" di Morgan Stanley",
    "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
    "link": [
     {
-     "titolo": "Smart Capital, la partecipata Testbusters acquista il 65% di Formazione Giuridica",
-     "url": "https://www.teleborsa.it/News/2026/12/30/smart-capital-la-partecipata-testbusters-acquista-il-65percent-di-formazione-giuridica-19.html",
+     "titolo": "Fesenius incolore dopo conferma \"overweight\" di Morgan Stanley",
+     "url": "https://www.teleborsa.it/News/2026/12/30/fesenius-incolore-dopo-conferma-overweight-di-morgan-stanley-131.html",
      "fonte": "Teleborsa",
      "solo_verifica": false,
      "via": "GDELT"
@@ -1047,18 +1183,18 @@
    ]
   },
   {
-   "id": "2ff05a2054c8dad2",
-   "titolo": "Lottomatica, Angelozzi: con Cirsa fino a 4 miliardi ai soci in tre anni",
+   "id": "445f1424cc11703a",
+   "titolo": "Manovra, Anpa Confagricoltura plaude a norma su previdenza agricola familiari coltivatori diretti non attivi",
    "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
    "link": [
     {
-     "titolo": "Lottomatica, Angelozzi: con Cirsa fino a 4 miliardi ai soci in tre anni",
-     "url": "https://www.teleborsa.it/News/2026/12/30/lottomatica-angelozzi-con-cirsa-fino-a-4-miliardi-ai-soci-in-tre-anni-23.html",
+     "titolo": "Manovra, Anpa Confagricoltura plaude a norma su previdenza agricola familiari coltivatori diretti non attivi",
+     "url": "https://www.teleborsa.it/News/2026/12/30/manovra-anpa-confagricoltura-plaude-a-norma-su-previdenza-agricola-familiari-coltivatori-diretti-non-attivi-127.html",
      "fonte": "Teleborsa",
      "solo_verifica": false,
      "via": "GDELT"
@@ -1066,198 +1202,18 @@
    ]
   },
   {
-   "id": "8c0d6fb18bf3d7b8",
-   "titolo": "Gucci, Bellettini fa mea culpa sul \"consumatore fregato\": \"me ne rammarico\"",
+   "id": "0a2b76254172663a",
+   "titolo": "ELITE, nel 2026 entrano 142 nuove società. Rete a oltre 2.100 imprese",
    "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
+   "ultima_ora": "2026-12-30T14:45:00+00:00",
    "link": [
     {
-     "titolo": "Gucci, Bellettini fa mea culpa sul \"consumatore fregato\": \"me ne rammarico\"",
-     "url": "https://www.teleborsa.it/News/2026/12/30/gucci-bellettini-fa-mea-culpa-sul-consumatore-fregato-me-ne-rammarico-11.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "931ffea1b0c1af72",
-   "titolo": "Asia contrastata tra i dubbi sul settore tech",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Asia contrastata tra i dubbi sul settore tech",
-     "url": "https://www.teleborsa.it/News/2026/12/30/asia-contrastata-tra-i-dubbi-sul-settore-tech-3_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ce4aa676c301a25d",
-   "titolo": "Appuntamenti macroeconomici del 30 dicembre 2026",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T08:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Appuntamenti macroeconomici del 30 dicembre 2026",
-     "url": "https://www.teleborsa.it/News/2026/12/30/appuntamenti-macroeconomici-del-30-dicembre-2026-17.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "558e719a88805c17",
-   "titolo": "Bonus Manovra 2027: casa, veterinario e scuola",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T06:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Bonus Manovra 2027: casa, veterinario e scuola",
-     "url": "https://www.adnkronos.com/economia/bonus-manovra-sconti-2027_26VQAYvAof0WBHndLqe8n0",
-     "fonte": "Adnkronos",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a711edc2a6aedde1",
-   "titolo": "Gold rises on bargain-hunting; Fed minutes in focus - The HinduBusinessLine",
-   "punteggio": 1.4,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold rises on bargain-hunting; Fed minutes in focus - The HinduBusinessLine",
-     "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-on-bargain-hunting-fed-minutes-in-focus/article71867619.ece",
-     "fonte": "thehindubusinessline.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Gold rises on bargain-hunting, Fed minutes in focus",
-     "url": "https://www.businessday.co.za/markets/2026-12-29-gold-rises-on-bargain-hunting-fed-minutes-in-focus/",
-     "fonte": "businessday.co.za",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "dd07e0bf24d1c25d",
-   "titolo": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
-   "punteggio": 1.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-30T09:17:00+00:00",
-   "link": [
-    {
-     "titolo": "HashKey Exchange Completes First Phase of Cold Wallet Migration to Prepare for Post-Quantum Threats",
-     "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats-302976297.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "65719299d33c5880",
-   "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
-     "url": "https://www.investorideas.com/news/2026/mining/12291-gold-and-silver-break-out-joining-copper-and-bitcoin.asp",
-     "fonte": "investorideas.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "534d83681ca6174c",
-   "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "37435b5ed0ab91c3",
-   "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
-     "url": "https://www.ansa.it/liguria/notizie/2026/12/29/musica-record-di-candidature-per-il-premio-paganini-2027_d7952aed-a44b-4522-bf5b-cb405ce1bd2a.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "3f7cb27738d723a3",
-   "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
-   "punteggio": 1.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T18:30:00+00:00",
-   "link": [
-    {
-     "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
-     "url": "https://www.teleborsa.it/News/2026/12/29/ionq-vola-a-wall-street-ingresso-nell-s-p-midcap-400-dal-4-gennaio-133.html",
+     "titolo": "ELITE, nel 2026 entrano 142 nuove società. Rete a oltre 2.100 imprese",
+     "url": "https://www.teleborsa.it/News/2026/12/30/elite-nel-2026-entrano-142-nuove-societa-rete-a-oltre-2-100-imprese-129.html",
      "fonte": "Teleborsa",
      "solo_verifica": false,
      "via": "GDELT"
