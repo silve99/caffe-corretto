@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-29T18:43:48.620476+00:00",
+ "aggiornato": "2026-12-30T00:24:25.084850+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 193,
+ "notizie_considerate": 185,
  "gruppi": [
   {
    "id": "cdd2988814dff763",
    "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
-   "punteggio": 8.0,
+   "punteggio": 6.8,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -34,7 +34,7 @@
   {
    "id": "4b722813d0af8821",
    "titolo": "Spread Btp-Bund torna sopra 106 punti: cosa sta muovendo i rendimenti",
-   "punteggio": 6.2,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -51,9 +51,49 @@
    ]
   },
   {
+   "id": "46ee7707d2592dde",
+   "titolo": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "e58dbf765c31e2f0",
+   "titolo": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "punteggio": 4.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-29T19:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "dd5fa4b5ad5a2cc0",
    "titolo": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
-   "punteggio": 6.0,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -72,7 +112,7 @@
   {
    "id": "b6d29abbcda16d16",
    "titolo": "Yahoo Finance Host Says Fed Rates Could Threaten Stocks in 2027",
-   "punteggio": 6.0,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -91,7 +131,7 @@
   {
    "id": "6af9c66ee8caddc3",
    "titolo": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027",
-   "punteggio": 5.8,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -110,7 +150,7 @@
   {
    "id": "dcc23ae89264bc14",
    "titolo": "Generali, Valle: bond europei nel 2027: sotto la lente spread e curva dei rendimenti",
-   "punteggio": 5.3,
+   "punteggio": 4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -127,9 +167,104 @@
    ]
   },
   {
+   "id": "f3270829353d800f",
+   "titolo": "Fresh SEC guidance 'recalibrates' long-standing concerns over JPAs, other special districts",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Fresh SEC guidance 'recalibrates' long-standing concerns over JPAs, other special districts",
+     "url": "https://www.bondbuyer.com/news/fresh-sec-guidance-recalibrates-long-standing-concerns-over-jpas-other-special-districts",
+     "fonte": "bondbuyer.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "62a4e2c8c7329b5a",
+   "titolo": "Apple's record $136 billion cash engine sets up a high-stakes capital return era",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Apple's record $136 billion cash engine sets up a high-stakes capital return era",
+     "url": "https://macdailynews.com/2026/12/29/apples-record-136-billion-cash-engine-sets-up-a-high-stakes-capital-return-era/",
+     "fonte": "macdailynews.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c0bfc0a892f8dd97",
+   "titolo": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
+     "url": "http://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "64c1423561bddc08",
+   "titolo": "Small savings outlook 2027: Why PPF may have a stronger case for a rate hike than NSC, SCSS",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Small savings outlook 2027: Why PPF may have a stronger case for a rate hike than NSC, SCSS",
+     "url": "https://www.businesstoday.in/personal-finance/investment/story/small-savings-outlook-2027-why-ppf-may-have-a-stronger-case-for-a-rate-hike-than-nsc-scss-576261-2026-12-29",
+     "fonte": "businesstoday.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "087243fdfec14cf0",
+   "titolo": "Alphabet zakt op Wall Street na gestolen code Gemini-modellen",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T00:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Alphabet zakt op Wall Street na gestolen code Gemini-modellen",
+     "url": "https://drimble.nl/politiek/109040726/alphabet-zakt-op-wall-street-na-gestolen-code-gemini-modellen.html",
+     "fonte": "drimble.nl",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "334c231044cfc596",
    "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
-   "punteggio": 5.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -148,7 +283,7 @@
   {
    "id": "5f905b05407bb248",
    "titolo": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
-   "punteggio": 4.9,
+   "punteggio": 3.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -169,7 +304,7 @@
   {
    "id": "2df95e4e47dd802d",
    "titolo": "Bitcoin crollo investimento: le 3 strategie con -60% dal picco",
-   "punteggio": 4.8,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -188,7 +323,7 @@
   {
    "id": "a711edc2a6aedde1",
    "titolo": "Gold rises on bargain-hunting; Fed minutes in focus - The HinduBusinessLine",
-   "punteggio": 4.4,
+   "punteggio": 3.3,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -214,7 +349,7 @@
   {
    "id": "65719299d33c5880",
    "titolo": "Gold and Silver Break Out, Joining Copper and Bitcoin",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -233,7 +368,7 @@
   {
    "id": "534d83681ca6174c",
    "titolo": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,7 +387,7 @@
   {
    "id": "37435b5ed0ab91c3",
    "titolo": "Musica, record di candidature per il Premio Paganini 2027 - Notizie",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -271,7 +406,7 @@
   {
    "id": "3f7cb27738d723a3",
    "titolo": "IonQ vola a Wall Street, ingresso nell'S&P MidCap 400 dal 4 gennaio",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -290,7 +425,7 @@
   {
    "id": "e89a899c743b15c6",
    "titolo": "Via libera agli aiuti per Kiev per tutto il 2027. L'intesa Meloni-Salvini sui tempi – il Giornale",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -309,7 +444,7 @@
   {
    "id": "a51345a2b06d1a40",
    "titolo": "Wall Street fiacca, pesano i timori sull'AI e il rialzo dei rendimenti dei Treasury",
-   "punteggio": 4.0,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -328,7 +463,7 @@
   {
    "id": "487834f740e9fc5d",
    "titolo": "Leonardo: perfezionata acquisizione 10% Polo Strategico Nazionale per 8,5 mln",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -347,7 +482,7 @@
   {
    "id": "094fe3abead3cede",
    "titolo": "Borsa: verso un finale d'anno senza scosse, Milano strappa +0,4% con banche e oil",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -366,7 +501,7 @@
   {
    "id": "fe8488ba531b8902",
    "titolo": "Poste: perfezionata acquisizione 20% Polo Strategico Nazionale da Cdp Equity",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -385,7 +520,7 @@
   {
    "id": "7f4ad9e1c33935f3",
    "titolo": "Banche Usa: commissioni record a 3,7 mld $ in 2026 grazie a maxi Ipo",
-   "punteggio": 3.9,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -402,9 +537,30 @@
    ]
   },
   {
+   "id": "65a70b6e9eaf6e59",
+   "titolo": "ALLIANCEBERNSTEIN NATIONAL MUNICIPAL INCOME FUND, INC. REPORTS FOURTH QUARTER EARNINGS",
+   "punteggio": 2.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T21:06:00+00:00",
+   "link": [
+    {
+     "titolo": "ALLIANCEBERNSTEIN NATIONAL MUNICIPAL INCOME FUND, INC. REPORTS FOURTH QUARTER EARNINGS",
+     "url": "https://www.prnewswire.com/news-releases/alliancebernstein-national-municipal-income-fund-inc-reports-fourth-quarter-earnings-302975897.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "dc4d438de0111a75",
    "titolo": "Elon Musk Pushes Back On $250B \"Red Carpet\" Rumors, Says SpaceX Pays Standard NVIDIA Rates Even While Co-Developing 'Starmind' Versions Of Vera Rubin Hardware",
-   "punteggio": 3.4,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -423,7 +579,7 @@
   {
    "id": "5078d6d1b7d70251",
    "titolo": "BlackRock chiếm 84% lượng vốn rút khỏi các quỹ ETF Bitcoin từ tháng 11",
-   "punteggio": 3.4,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -440,28 +596,9 @@
    ]
   },
   {
-   "id": "8f5a024d74798f17",
-   "titolo": "Spread Btp-Bund fermo a 105,8 punti: cosa dice sui mercati",
-   "punteggio": 3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Spread Btp-Bund fermo a 105,8 punti: cosa dice sui mercati",
-     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-1058-punti-cosa-dice-sui-mercati",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "13cbdeb3c7b4a0fc",
    "titolo": "Piazza Affari in rialzo (+0,42%): cosa spinge Technoprobe e Fincantieri",
-   "punteggio": 3.2,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -480,7 +617,7 @@
   {
    "id": "00e85002735dc24c",
    "titolo": "Ftse Mib +0,2% in avvio: il balzo di Stm e Technoprobe",
-   "punteggio": 3.2,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -499,7 +636,7 @@
   {
    "id": "3c9ad3d6efa0a6d4",
    "titolo": "Letónia lidera juros do crédito à habitação após três subidas do BCE",
-   "punteggio": 3.2,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -518,7 +655,7 @@
   {
    "id": "f07d4900ee72b779",
    "titolo": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-   "punteggio": 3.1,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -537,7 +674,7 @@
   {
    "id": "9a951c4822cf2e01",
    "titolo": "Économie informelle, manzarakas, faible bancarisation: pourquoi les Mahorais n'ont pas attendu la BCE pour favoriser l'argent liquide",
-   "punteggio": 3.1,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -556,7 +693,7 @@
   {
    "id": "21fa0cbdeaf697f4",
    "titolo": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -582,7 +719,7 @@
   {
    "id": "c3528ebc2d1558e6",
    "titolo": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -608,7 +745,7 @@
   {
    "id": "28e6896402e43a2b",
    "titolo": "Borse in diretta, prezzo petrolio di oggi 29 dicembre | Europa in cauto rialzo: occhi puntati su Cuba e chip",
-   "punteggio": 2.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -627,7 +764,7 @@
   {
    "id": "f6964a692cc85b4f",
    "titolo": "Manifattura, persi 308 mila posti di lavoro. Le crisi di Ilva, Beko, Stellantis: «Se cade un albero secolare, soffre tutto il sottobosco dell'indotto»",
-   "punteggio": 2.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -646,7 +783,7 @@
   {
    "id": "a9a7d6d376b9afcb",
    "titolo": "Big Techs Börsenbilanz 2026: Apple triumphiert, NVIDIA fällt zurück – und zwei neue Rivalen mischen mit",
-   "punteggio": 2.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -665,7 +802,7 @@
   {
    "id": "d90a6238a1fb1920",
    "titolo": "El inquietante aviso de un ex de OpenAI: la IA hundirá el oro, los pisos y 400 empresas del S&P 500",
-   "punteggio": 2.4,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -682,28 +819,9 @@
    ]
   },
   {
-   "id": "05257b51eaa26a0a",
-   "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
-   "punteggio": 2.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:30:00+00:00",
-   "link": [
-    {
-     "titolo": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
-     "url": "https://wtop.com/business-money/2026/12/wtop-explains-fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
-     "fonte": "wtop.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "205df2c319d9f7bd",
    "titolo": "Consob: in 2026 oscurati 400 siti finanziari abusivi, numero record con cripto",
-   "punteggio": 2.3,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -722,7 +840,7 @@
   {
    "id": "0c356678ccce739c",
    "titolo": "Antitrust accerta intesa restrittiva della concorrenza e sanziona produttori cavi in rame",
-   "punteggio": 2.3,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -741,7 +859,7 @@
   {
    "id": "4fa26682a98f5853",
    "titolo": "Fundstrat Capital Announces December 2026 Monthly Distribution for the Fundstrat Granny Shots US Large Cap & Income ETF (NYSE: GRNI)",
-   "punteggio": 2.2,
+   "punteggio": 1.1,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -762,7 +880,7 @@
   {
    "id": "8eb8c4968c430e84",
    "titolo": "Ethereum (ETH) Price Prediction: MACD Repeats Historical Bullish Setup That Triggered 65% ETH Rally",
-   "punteggio": 2.2,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -779,9 +897,51 @@
    ]
   },
   {
+   "id": "de14a48d42230e27",
+   "titolo": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T00:20:00+00:00",
+   "link": [
+    {
+     "titolo": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
+     "url": "https://www.prnewswire.com/news-releases/city-of-atlanta-and-operation-hope-set-100-point-credit-score-goal-in-neighborhood-reinvestment-push-302976104.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d29fba92d210fc5f",
+   "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.117.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 10,1 miliardi di dollari",
+   "punteggio": 1.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T00:12:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.117.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 10,1 miliardi di dollari",
+     "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-117-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-10-1-miliardi-di-302976144.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "52cfea2514a26bce",
    "titolo": "Grifo d'oro alla carriera per Gian Piero Reverberi, una folla alla sua festa - Notizie",
-   "punteggio": 2.2,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -798,9 +958,51 @@
    ]
   },
   {
+   "id": "f7c7269ace00e935",
+   "titolo": "De grote herwaardering van Physical AI: Waarde verschuift naar hardware nu kasstromen doorslaggevend worden",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T00:02:00+00:00",
+   "link": [
+    {
+     "titolo": "De grote herwaardering van Physical AI: Waarde verschuift naar hardware nu kasstromen doorslaggevend worden",
+     "url": "https://www.prnewswire.com/news-releases/de-grote-herwaardering-van-physical-ai-waarde-verschuift-naar-hardware-nu-kasstromen-doorslaggevend-worden-302976139.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "fffe077316cf8d76",
+   "titolo": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
+   "punteggio": 0.9,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T23:43:00+00:00",
+   "link": [
+    {
+     "titolo": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
+     "url": "https://www.prnewswire.com/news-releases/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer-302976132.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "899a05c4799aeb9f",
    "titolo": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
-   "punteggio": 2.1,
+   "punteggio": 0.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -821,7 +1023,7 @@
   {
    "id": "0691c42b210d53da",
    "titolo": "SBC Medical completa l'acquisizione di Sakura Vision, un'azienda che fornisce assistenza gestionale a Sakura Eye Clinic – il Giornale",
-   "punteggio": 2.1,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -838,9 +1040,30 @@
    ]
   },
   {
+   "id": "a9bae297a8df8182",
+   "titolo": "TriStar Bank Marks 2026 With Award-Winning Volunteerism, Veteran and First Responder Support, and Investment in Education",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T23:31:00+00:00",
+   "link": [
+    {
+     "titolo": "TriStar Bank Marks 2026 With Award-Winning Volunteerism, Veteran and First Responder Support, and Investment in Education",
+     "url": "https://www.prnewswire.com/news-releases/tristar-bank-marks-2026-with-award-winning-volunteerism-veteran-and-first-responder-support-and-investment-in-education-302976128.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "c95a012f26c61bd2",
    "titolo": "Starbucks, il piano di rilancio prende slancio: obiettivo +4% per le vendite in Nord America nel 2027",
-   "punteggio": 2.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -859,7 +1082,7 @@
   {
    "id": "01255dd621957316",
    "titolo": "Lieve ribasso per il comparto utility in Italia (-0,66%), perde poco Hera",
-   "punteggio": 2.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -878,7 +1101,7 @@
   {
    "id": "db1655c07c956ef7",
    "titolo": "OPAS MPS, le adesioni salgono al 21,8%",
-   "punteggio": 2.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -897,7 +1120,7 @@
   {
    "id": "0da5730ed7942f02",
    "titolo": "Kripto Paralarda Düşüş: Bitcoin ve Ethereum Geriledi",
-   "punteggio": 2.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -914,9 +1137,30 @@
    ]
   },
   {
+   "id": "1f3b6fdd6f9cc837",
+   "titolo": "Kettering Health reaches new agreement with Anthem, ensuring patients can maintain in-network access to care",
+   "punteggio": 0.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-29T22:14:00+00:00",
+   "link": [
+    {
+     "titolo": "Kettering Health reaches new agreement with Anthem, ensuring patients can maintain in-network access to care",
+     "url": "https://www.prnewswire.com/news-releases/kettering-health-reaches-new-agreement-with-anthem-ensuring-patients-can-maintain-in-network-access-to-care-302976113.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "06c3e917945fe003",
    "titolo": "'The Easy Money in AI Has Been Made,' Says 'Big Short' Investor Steve Eisman. Here's What the Dot-Com Crash He Points To Did to a 62-Year-Old Retiree Living Off $1 Million in a Nasdaq Index Fund",
-   "punteggio": 1.8,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -933,283 +1177,23 @@
    ]
   },
   {
-   "id": "2c427fd1ccc1190f",
-   "titolo": "Treasury yields rise as investors await Fed Minutes",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Treasury yields rise as investors await Fed Minutes",
-     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "30b41337ed1d6d0f",
-   "titolo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares' Will Rhind",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-28T19:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares' Will Rhind",
-     "url": "http://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b39f19f354c775a5",
-   "titolo": "Borsa: in cauto rialzo nonostante tensioni Usa-Cuba e stretta chip, Milano +0,4%",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: in cauto rialzo nonostante tensioni Usa-Cuba e stretta chip, Milano +0,4%",
-     "url": "https://www.ilsole24ore.com/art/borsa-cauto-rialzo-nonostante-tensioni-usa-cuba-e-stretta-chip-milano-04percento-AJphwczC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: verso avvio in cauto rialzo con occhi su Usa-Cuba e chip",
-     "url": "https://www.ilsole24ore.com/art/borsa-avvio-cauto-rialzo-occhi-usa-cuba-e-chip-AJhgBbzC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa in cauto rialzo con occhi su Usa-Cuba e chip. A Milano corre Fincantieri",
-     "url": "https://www.ilsole24ore.com/art/positive-borse-asiatiche-legate-semiconduttori-seul-19percento-e-taiwan-24percento-AJqi6YzC",
-     "fonte": "Il Sole 24 Ore Finanza",
-     "solo_verifica": true,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "9087c6f881a738c0",
-   "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 28/12/2026",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Analisi Tecnica: Light Sweet Crude Oil del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/analisi-tecnica-light-sweet-crude-oil-del-28-12-2026-63_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Analisi Tecnica: Brent Crude Oil del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/analisi-tecnica-brent-crude-oil-del-28-12-2026-61_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1ce29833c87c0c66",
-   "titolo": "GOLD del 28/12/2026 | Teleborsa.it",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "GOLD del 28/12/2026 | Teleborsa.it",
-     "url": "https://www.teleborsa.it/News/2026/12/29/gold-del-28-12-2026-65_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d56368fbb3b10118",
-   "titolo": "Borsa Tokyo: ignora Cuba e chiude a +1,3% grazie a titoli tecnologici",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa Tokyo: ignora Cuba e chiude a +1,3% grazie a titoli tecnologici",
-     "url": "https://www.ilsole24ore.com/art/borsa-tokyo-ignora-cuba-e-chiude-13percento-grazie-titoli-tecnologici-AJCAlazC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a95944bac5b3dd61",
-   "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 28/12/2026",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T10:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa Italiana, netta diminuzione per il controvalore degli scambi del 28/12/2026",
-     "url": "https://www.teleborsa.it/News/2026/12/29/borsa-italiana-netta-diminuzione-per-il-controvalore-degli-scambi-del-28-12-2026-75_TLB-AUTO.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "873dd9b7e07eb865",
-   "titolo": "Owerri plane crash: Ukrainian pilot among four killed near Nigerian airport",
-   "punteggio": 1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Owerri plane crash: Ukrainian pilot among four killed near Nigerian airport",
-     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-     "fonte": "BBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "94df078bf043c9dc",
-   "titolo": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri - Ultima ora",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-29T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri - Ultima ora",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-milano-consolida-il-rialzo-04-con-technoprobe-e-fincantieri_8355b87b-0212-4b21-ad66-fe8217492361.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-consolida-il-rialzo-04-con-technoprobe-e-fincantieri_81d42fa4-ef88-4b76-817a-9478567b1369.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "50369016fa1221a7",
-   "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-     "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "88099343e64aec1b",
-   "titolo": "Should You Buy Tesla Stock Before Earnings?",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T04:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Should You Buy Tesla Stock Before Earnings?",
-     "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "58d7ff802e22a056",
-   "titolo": "Earnest Names Accredited Debt Relief a Top Debt Relief Company",
-   "punteggio": 0.9,
+   "id": "becbe725a2471400",
+   "titolo": "S&P Cotality Case-Shiller Index Reports Annual Gain in October 2026",
+   "punteggio": 0.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
    "categorie": [
     "azioni"
    ],
-   "ultima_ora": "2026-12-29T18:10:00+00:00",
+   "ultima_ora": "2026-12-29T22:07:00+00:00",
    "link": [
     {
-     "titolo": "Earnest Names Accredited Debt Relief a Top Debt Relief Company",
-     "url": "https://www.prnewswire.com/news-releases/earnest-names-accredited-debt-relief-a-top-debt-relief-company-302975976.html",
+     "titolo": "S&P Cotality Case-Shiller Index Reports Annual Gain in October 2026",
+     "url": "https://www.prnewswire.com/news-releases/sp-cotality-case-shiller-index-reports-annual-gain-in-october-2026-302976109.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
-    }
-   ]
-  },
-  {
-   "id": "ba705efc071dc20f",
-   "titolo": "Gold inches higher as investors await Fed minutes for rate clues",
-   "punteggio": 0.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-29T03:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold inches higher as investors await Fed minutes for rate clues",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues/articleshow/137125640.cms",
-     "fonte": "indiatimes.com",
-     "solo_verifica": false,
-     "via": "GDELT"
     }
    ]
   }
