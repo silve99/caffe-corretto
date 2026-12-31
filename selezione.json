@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T04:18:00.376837+00:00",
+ "aggiornato": "2026-12-31T04:27:22.920524+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 242,
+ "notizie_considerate": 245,
  "gruppi": [
   {
    "id": "61549ae1f35c442c",
@@ -658,6 +658,44 @@
    ]
   },
   {
+   "id": "3ff4d67ae60724db",
+   "titolo": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
+     "url": "http://www.kitco.com/news/article/2026-12-30/gold-could-gain-20-2027-fed-risks-breaking-economy-thorsten-polleit",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "fdb2c087f1bb3ca1",
+   "titolo": "Gold price falls again as the Fed signals more rate hikes",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T04:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Gold price falls again as the Fed signals more rate hikes",
+     "url": "http://www.kitco.com/opinion/2026-12-30/gold-price-falls-again-fed-signals-more-rate-hikes",
+     "fonte": "kitco.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "2b61c9f53f3c5eac",
    "titolo": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
    "punteggio": 4.0,
@@ -1081,7 +1119,7 @@
   {
    "id": "9d07fac3815144df",
    "titolo": "PEOPLES BANCORP INC. TO ANNOUNCE 4TH QUARTER 2026 EARNINGS AND CONDUCT CONFERENCE CALL ON JANUARY 26, 2027",
-   "punteggio": 1.6,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1284,44 +1322,6 @@
      "titolo": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
      "url": "https://www.livemint.com/market/stock-market-news/quick-heal-shares-hit-5-lower-circuit-after-131-rally-whats-triggering-the-latest-sell-off-in-cybersecurity-stock-11798616646597.html",
      "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "40aaa7d6edc32bc4",
-   "titolo": "Amundi US Inflation Expectations 10Y UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Amundi US Inflation Expectations 10Y UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
-     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70488478-amundi-us-inflation-expectations-10y-ucits-etf-gbp-hedged-dist-net-asset-value-s-015.htm",
-     "fonte": "finanznachrichten.de",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e48f776c1bb46e36",
-   "titolo": "Asia divisa e chip sotto pressione: perché il mercato aspetta la Fed",
-   "punteggio": 1.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Asia divisa e chip sotto pressione: perché il mercato aspetta la Fed",
-     "url": "https://www.soldionline.it/notizie/mercati-esteri/asia-divisa-e-chip-sotto-pressione-perche-il-mercato-aspetta-la-fed",
-     "fonte": "SoldiOnline",
      "solo_verifica": false,
      "via": "GDELT"
     }
