@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-31T09:48:02.988484+00:00",
+ "aggiornato": "2026-12-31T17:49:13.358865+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 261,
+ "notizie_considerate": 171,
  "gruppi": [
   {
    "id": "fd7e7c9e32b5615b",
    "titolo": "Fed officials see further rate hikes, warn larger increases possible if inflation persists",
-   "punteggio": 16.0,
+   "punteggio": 14.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -74,7 +74,7 @@
   {
    "id": "61549ae1f35c442c",
    "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
-   "punteggio": 14.5,
+   "punteggio": 12.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 9,
@@ -149,7 +149,7 @@
   {
    "id": "42a83c0b06c04051",
    "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
-   "punteggio": 14.5,
+   "punteggio": 12.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 7,
@@ -210,7 +210,7 @@
   {
    "id": "9e0e7c51f2905c52",
    "titolo": "Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti",
-   "punteggio": 11.4,
+   "punteggio": 9.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -229,7 +229,7 @@
   {
    "id": "f85e8f1c4a0143c7",
    "titolo": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
-   "punteggio": 8.9,
+   "punteggio": 7.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -246,9 +246,28 @@
    ]
   },
   {
+   "id": "7fe40cf3439eddaf",
+   "titolo": "Dollaro: ai massimi degli ultimi 22 mesi, grazie a spinta petrolio e probabile rialzo tassi Usa",
+   "punteggio": 6.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dollaro: ai massimi degli ultimi 22 mesi, grazie a spinta petrolio e probabile rialzo tassi Usa",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/dollaro-ai-massimi-degli-ultimi-22-mesi-grazie-a-spinta-petrolio-e-probabile-rialzo-tassi-usa-nRC_31122026_1604_260274016.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "1266e9c2824ea787",
    "titolo": "When Is the Next Fed Rate Hike? What to Watch in 2027",
-   "punteggio": 7.0,
+   "punteggio": 5.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -267,7 +286,7 @@
   {
    "id": "15bc9f5675e7e75a",
    "titolo": "Borsa: per Piazza Affari un 2026 nel segno di oil e tech, Saipem regina (+130%)",
-   "punteggio": 6.8,
+   "punteggio": 5.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -284,9 +303,66 @@
    ]
   },
   {
+   "id": "4b5db1e5d96e686f",
+   "titolo": "FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:45:00+00:00",
+   "link": [
+    {
+     "titolo": "FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy",
+     "url": "https://seekingalpha.com/article/4981315-fomc-minutes-reveal-much-about-where-one-should-invest-in-the-2027-ai-economy",
+     "fonte": "seekingalpha.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "16fdd823b5e02a24",
+   "titolo": "Could Ripple's Banking License Give XRP Access to the Federal Reserve?",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Could Ripple's Banking License Give XRP Access to the Federal Reserve?",
+     "url": "https://www.aol.com/articles/could-ripple-banking-license-xrp-164239000.html",
+     "fonte": "aol.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "242e927252822a2e",
+   "titolo": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:45:00+00:00",
+   "link": [
+    {
+     "titolo": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+     "url": "https://www.fool.com/investing/2026/12/31/2-things-nvidia-has-to-do-in-2027-to-hit-wall-street-s-usd217-price-target/?source=iedfolrf0000001",
+     "fonte": "fool.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6700d471a9a9fc1d",
    "titolo": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 2027, details here",
-   "punteggio": 5.6,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -303,9 +379,28 @@
    ]
   },
   {
+   "id": "54169087d63129ec",
+   "titolo": "Usa, le richieste di sussidio alla disoccupazione accelerano a 188mila unità",
+   "punteggio": 3.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Usa, le richieste di sussidio alla disoccupazione accelerano a 188mila unità",
+     "url": "https://www.teleborsa.it/News/2026/12/31/usa-le-richieste-di-sussidio-alla-disoccupazione-accelerano-a-188mila-unita-63.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "4f5fb6a876e7fe53",
    "titolo": "10-Year Treasuries Crossed 5% Ahead of Fed Minutes: What Higher 2027 Rates Mean for Your Portfolio",
-   "punteggio": 5.5,
+   "punteggio": 3.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -329,42 +424,9 @@
    ]
   },
   {
-   "id": "30901d9e7d51f08c",
-   "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-   "punteggio": 5.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 3,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.larena.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "larena.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "ilgiornaledivicenza.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.bresciaoggi.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "bresciaoggi.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "9ec36a7386d1f65d",
    "titolo": "Bitcoin: torna sopra quota 51mila dollari su progressi crittografia",
-   "punteggio": 4.8,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -383,7 +445,7 @@
   {
    "id": "a77e080111ed6478",
    "titolo": "Borsa: Europa a mezzo servizio verso avvio debole, Wall Street regolare",
-   "punteggio": 4.8,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -402,7 +464,7 @@
   {
    "id": "502d01364f9e5675",
    "titolo": "Jahresend-Rally: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-   "punteggio": 4.8,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -421,7 +483,7 @@
   {
    "id": "56f127610a73759b",
    "titolo": "Fed Minutes Reveal Growing Inflation Entrenchment Fears, but Gradual Rate Hikes Remain Favored",
-   "punteggio": 4.8,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -440,7 +502,7 @@
   {
    "id": "e82ef946c601d35b",
    "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-   "punteggio": 4.6,
+   "punteggio": 3.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -459,9 +521,85 @@
    ]
   },
   {
+   "id": "9dbf876fc1e607df",
+   "titolo": "Borsa elettrica: quotazioni e scambi MGP",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa elettrica: quotazioni e scambi MGP",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/borsa-elettrica-quotazioni-e-scambi-mgp-nRC_31122026_1425_209308840.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7db2c4ea022f3562",
+   "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/borsa-elettrica-prezzi-orari-di-mercato-mgp-nRC_31122026_1634_268118785.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b4c08cf7d9bdde71",
+   "titolo": "Worried About Hackers, Data Centers, and AI? so Is the Fed.",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Worried About Hackers, Data Centers, and AI? so Is the Fed.",
+     "url": "https://www.businessinsider.com/hacking-data-centers-ai-jobs-inflation-fears-fed-meeting-minutes-2026-12",
+     "fonte": "Business Insider",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "22108a75c4d00b7a",
+   "titolo": "Burnham's 'growth in every postcode' goal will fail unless less is spent in London, says thinktank | Economic growth (GDP)",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Burnham's 'growth in every postcode' goal will fail unless less is spent in London, says thinktank | Economic growth (GDP)",
+     "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "074d6b51c99d9fde",
    "titolo": "World shares stay down after hawkish Fed minutes, oil drops",
-   "punteggio": 4.5,
+   "punteggio": 2.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -487,7 +625,7 @@
   {
    "id": "150ac84c9d8a604d",
    "titolo": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
-   "punteggio": 4.5,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -504,28 +642,9 @@
    ]
   },
   {
-   "id": "3e9becfa80c1e754",
-   "titolo": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
-   "punteggio": 4.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
-     "url": "https://www.actionforex.com/action-insight/market-overview/665373-dollar-index-breaks-out-ahead-of-fomc-minutes-march-rate-hike-bets-hold-the-key-to-107/",
-     "fonte": "actionforex.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "de22d38b157970a7",
    "titolo": "Petrolio: prezzi rimbalzano su timori escalation Usa-Iran, Brent +4,3%",
-   "punteggio": 3.8,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -544,7 +663,7 @@
   {
    "id": "bad82d034d92fa83",
    "titolo": "Fed minutes point to more rate hikes as inflation refuses to cool",
-   "punteggio": 3.6,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -563,7 +682,7 @@
   {
    "id": "19e63ec0eed10a78",
    "titolo": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
-   "punteggio": 3.6,
+   "punteggio": 2.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -594,9 +713,85 @@
    ]
   },
   {
+   "id": "113656b3eef50d5b",
+   "titolo": "Usa: anno peggiore per l'immobiliare dal 1995, anche 2027 si prospetta difficile -2-",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Usa: anno peggiore per l'immobiliare dal 1995, anche 2027 si prospetta difficile -2-",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/usa-anno-peggiore-per-l-immobiliare-dal-1995-anche-2027-si-prospetta-difficile-2-nRC_31122026_1706_276385218.html",
+     "fonte": "Borsa Italiana",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f09a4c27984ae5e4",
+   "titolo": "Salis, nel 2026 messe al sicuro le fondamenta, 2027 sia l'anno dello slancio - Notizie",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Salis, nel 2026 messe al sicuro le fondamenta, 2027 sia l'anno dello slancio - Notizie",
+     "url": "https://www.ansa.it/liguria/notizie/2026/12/31/salis-nel-2026-messe-al-sicuro-le-fondamenta-2027-sia-lanno-dello_28d7c72d-ded2-441d-948d-e47f5bafb84a.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "27c1eede1c3e60f4",
+   "titolo": "Un 2026 in forte crescita per le borse europee ma con forti spaccature. Vince il tech olandese",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Un 2026 in forte crescita per le borse europee ma con forti spaccature. Vince il tech olandese",
+     "url": "https://www.teleborsa.it/News/2026/12/31/un-2026-in-forte-crescita-per-le-borse-europee-ma-con-forti-spaccature-vince-il-tech-olandese-57.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "1e926d7a2a6ca688",
+   "titolo": "Borse UE chiudono ultima seduta del 2026 in frazionale ribasso",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Borse UE chiudono ultima seduta del 2026 in frazionale ribasso",
+     "url": "https://www.teleborsa.it/News/2026/12/31/borse-ue-chiudono-ultima-seduta-del-2026-in-frazionale-ribasso-71.html",
+     "fonte": "Teleborsa",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f44935c7a1a8579c",
    "titolo": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-   "punteggio": 3.5,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -615,7 +810,7 @@
   {
    "id": "a196317a5705faac",
    "titolo": "Fed Expects More Rate Hikes as Inflation Concerns Persist",
-   "punteggio": 3.5,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -634,7 +829,7 @@
   {
    "id": "bc03026d2fd1650c",
    "titolo": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show",
-   "punteggio": 3.5,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -653,7 +848,7 @@
   {
    "id": "6428d61603b6dedb",
    "titolo": "Primary school children in England being suspended at record rates",
-   "punteggio": 3.4,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -672,7 +867,7 @@
   {
    "id": "69f31b12d94c56cc",
    "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
-   "punteggio": 3.4,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -689,111 +884,9 @@
    ]
   },
   {
-   "id": "0f5438de498f864e",
-   "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
-   "punteggio": 3.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
-     "url": "https://cyprusnews.eu/newmoney/wall-street-oriakes-diakymanseis-stous-deiktes-exasthenei-to-santa-claus-rally-sto-epikentro-ta-praktika-tis-fed/",
-     "fonte": "cyprusnews.eu",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e01ef457b77a7963",
-   "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
-     "url": "https://www.bankingnews.gr/diethni/articles/920018/meikta-prosema-ste-wall-me-epikentro-ta-praktika-tes-fed-o-s-p-0-1-o-nasdaq-0-1%20title=",
-     "fonte": "bankingnews.gr",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
-     "url": "https://www.bankingnews.gr/diethni/articles/920018/meikta-prosema-ste-wall-me-epikentro-ta-praktika-tes-fed-o-s-p-0-1-o-nasdaq-0-1",
-     "fonte": "bankingnews.gr",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f83c9ee6e55e76b1",
-   "titolo": "Kocher (BCE), ridurre i deficit di bilancio per placare le tensioni sui bond",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Kocher (BCE), ridurre i deficit di bilancio per placare le tensioni sui bond",
-     "url": "https://www.teleborsa.it/News/2026/12/30/kocher-bce-ridurre-i-deficit-di-bilancio-per-placare-le-tensioni-sui-bond-107.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4250002eff7940a3",
-   "titolo": "Borsa Italiana, ETF da record negli scambi. Certificati a 40.522 strumenti quotati",
-   "punteggio": 3.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa Italiana, ETF da record negli scambi. Certificati a 40.522 strumenti quotati",
-     "url": "https://www.teleborsa.it/News/2026/12/30/borsa-italiana-etf-da-record-negli-scambi-certificati-a-40-522-strumenti-quotati-125.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a0fef3eb00a46cf5",
-   "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-     "url": "https://www.fool.com/investing/2026/12/30/buckle-up-heres-how-many-fed-rate-hikes-fomc-investors-polymarket-forecast-in-2027/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "d3e0d62797a710f7",
    "titolo": "Bitcoin ETFs Draw $53M on Penultimate Trading Day of 2026",
-   "punteggio": 3.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -812,7 +905,7 @@
   {
    "id": "f415098fecd056db",
    "titolo": "Bitcoin Dev Defends Waystone After NSA Warning",
-   "punteggio": 3.0,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -831,7 +924,7 @@
   {
    "id": "52425f7e7b29876c",
    "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "punteggio": 3.0,
+   "punteggio": 1.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -850,28 +943,9 @@
    ]
   },
   {
-   "id": "abbcfb2f237afeff",
-   "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-   "punteggio": 3.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-107-punti-perche-il-rendimento-sale-al-437",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "3ff4d67ae60724db",
    "titolo": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -890,7 +964,7 @@
   {
    "id": "fdb2c087f1bb3ca1",
    "titolo": "Gold price falls again as the Fed signals more rate hikes",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -909,7 +983,7 @@
   {
    "id": "2b61c9f53f3c5eac",
    "titolo": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
-   "punteggio": 2.9,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -928,7 +1002,7 @@
   {
    "id": "6e200374ad25b25a",
    "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -949,7 +1023,7 @@
   {
    "id": "d5947d1a44a52fd8",
    "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -968,7 +1042,7 @@
   {
    "id": "8315c93ce5d21e43",
    "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -987,7 +1061,7 @@
   {
    "id": "0dbf9225250a5e96",
    "titolo": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1006,7 +1080,7 @@
   {
    "id": "1f920aa121b32c5f",
    "titolo": "Office of the People's Counsel pushes back on BGE's rate hike request",
-   "punteggio": 2.8,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1023,9 +1097,66 @@
    ]
   },
   {
+   "id": "e79d3577a3b7b433",
+   "titolo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b48c5f4a2c2b16d3",
+   "titolo": "Current price of gold: December 31, 2026",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Current price of gold: December 31, 2026",
+     "url": "https://fortune.com/article/current-price-of-gold-12-31-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "7cf595917f4a4925",
+   "titolo": "Current price of oil as of Dec. 31, 2026",
+   "punteggio": 0.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T17:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Current price of oil as of Dec. 31, 2026",
+     "url": "https://fortune.com/article/price-of-oil-12-31-2026/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0206b32dad20b679",
    "titolo": "Wall Street sluit in het rood na rentesignaal Fed",
-   "punteggio": 2.5,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1042,66 +1173,233 @@
    ]
   },
   {
-   "id": "a39cbcb57d8d3d64",
-   "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
-   "punteggio": 2.3,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "172706f8c06de25a",
+   "titolo": "HOMES HISTORICALLY UNAFFORDABLE NATIONWIDE",
+   "punteggio": 0.8,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:30:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T17:00:00+00:00",
    "link": [
     {
-     "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
-     "url": "https://www.fool.com/investing/2026/12/30/will-the-fed-hike-rates-again-in-january-what-investors-should-watch-in-the-jan-13-data/",
-     "fonte": "fool.com",
+     "titolo": "HOMES HISTORICALLY UNAFFORDABLE NATIONWIDE",
+     "url": "https://www.prnewswire.com/news-releases/homes-historically-unaffordable-nationwide-302976541.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
     }
    ]
   },
   {
-   "id": "6928b1c7df41cb52",
-   "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "8095cee6297c7629",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Intel Corporation of Class Action Lawsuit and Upcoming Deadlines - INTC",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:00:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
    "link": [
     {
-     "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-amazon-meta-spacex/",
-     "fonte": "investors.com",
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Intel Corporation of Class Action Lawsuit and Upcoming Deadlines - INTC",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-intel-corporation-of-class-action-lawsuit-and-upcoming-deadlines--intc-302976582.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in MNTN, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTN",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-mntn-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntn-302976589.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Innodata Inc. of Class Action Lawsuit and Upcoming Deadlines - INOD",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-innodata-inc-of-class-action-lawsuit-and-upcoming-deadlines--inod-302976597.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Corteva, Inc. of Class Action Lawsuit and Upcoming Deadlines - CTVA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-corteva-inc-of-class-action-lawsuit-and-upcoming-deadlines--ctva-302976611.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in PureCycle Technologies, Inc. of Class Action Lawsuit and Upcoming Deadlines - PCT",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-purecycle-technologies-inc-of-class-action-lawsuit-and-upcoming-deadlines--pct-302976610.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in CVRx, Inc. of Class Action Lawsuit and Upcoming Deadlines - CVRX",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-cvrx-inc-of-class-action-lawsuit-and-upcoming-deadlines--cvrx-302976579.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
-   "id": "2bdecdb6616a8a45",
-   "titolo": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
-   "punteggio": 2.2,
-   "verificata": false,
-   "ufficiale": false,
+   "id": "59ab71b72099e4ed",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
    "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T14:45:00+00:00",
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
    "link": [
     {
-     "titolo": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
-     "url": "https://www.teleborsa.it/News/2026/12/30/borsa-italiana-2026-da-14-8percent-sul-ftse-mib-opa-per-16-miliardi-ipo-per-215-milioni-117.html",
-     "fonte": "Teleborsa",
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302976680.html",
+     "fonte": "PR Newswire",
      "solo_verifica": false,
-     "via": "GDELT"
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of C3.ai, Inc. - AI",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-c3ai-inc---ai-302976709.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Canadian Solar Inc. - CSIQ",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-canadian-solar-inc---csiq-302976711.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302976626.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Macy's, Inc. - M",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-macys-inc---m-302976708.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "9f8d9a2c58e899be",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Freedom Holdings Corp. - FRHC",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Freedom Holdings Corp. - FRHC",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-freedom-holdings-corp---frhc-302976707.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Vanda Pharmaceuticals Inc. - VNDA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-vanda-pharmaceuticals-inc---vnda-302976686.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Annexon, Inc. - ANNX",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-annexon-inc---annx-302976679.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "5f80dd064a599c8e",
+   "titolo": "Pomerantz Law Firm Announces the Filing of a Class Action Against Arbor Realty Trust, Inc. and Certain Officers - ABR",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Pomerantz Law Firm Announces the Filing of a Class Action Against Arbor Realty Trust, Inc. and Certain Officers - ABR",
+     "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-arbor-realty-trust-inc-and-certain-officers--abr-302976564.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "Pomerantz Law Firm Announces the Filing of a Class Action Against Guggenheim Strategic Opportunities Fund and Certain Officers - GOF",
+     "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-guggenheim-strategic-opportunities-fund-and-certain-officers--gof-302976570.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "33c1fa29c1286fdb",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-sk-hynix-inc-of-class-action-lawsuit--skhy-302976604.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Portillo's Inc. of Class Action Lawsuit and Upcoming Deadlines - PTLO",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-portillos-inc-of-class-action-lawsuit-and-upcoming-deadlines--ptlo-302976586.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in ServiceNow, Inc. of Class Action Lawsuit and Upcoming Deadlines - NOW",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-servicenow-inc-of-class-action-lawsuit-and-upcoming-deadlines--now-302976606.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
     }
    ]
   },
   {
    "id": "b4e95fcc290ea506",
    "titolo": "Guardia di Finanza, nel Potentino individuati 12 lavoratori 'in nero' - Notizie",
-   "punteggio": 1.9,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1120,7 +1418,7 @@
   {
    "id": "9772ecc4ff9667f1",
    "titolo": "Lagonegro, il sindaco alla consigliera: \"Si copra\". Dopo la bufera arrivano le scuse  – il Giornale",
-   "punteggio": 1.9,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1131,217 +1429,6 @@
      "titolo": "Lagonegro, il sindaco alla consigliera: \"Si copra\". Dopo la bufera arrivano le scuse  – il Giornale",
      "url": "https://www.ilgiornale.it/news/politica/lagonegro-il-sindaco-alla-consigliera-si-copra-dopo-la-bufera-arrivano-le-scuse/",
      "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d4211b8749c161f1",
-   "titolo": "Morning note: economia e finanza dai giornali",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Morning note: economia e finanza dai giornali",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/morning-note-economia-e-finanza-dai-giornali-nRC_31122026_0813_73196324.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "ee277d9e341fb56b",
-   "titolo": "Borse Cina: Shanghai e Hong Kong chiudono oggi in lieve rialzo, 2026 in netto calo",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borse Cina: Shanghai e Hong Kong chiudono oggi in lieve rialzo, 2026 in netto calo",
-     "url": "https://www.ilsole24ore.com/art/borse-cina-shanghai-e-hong-kong-chiudono-oggi-lieve-rialzo-2026-netto-calo-AJdR6a1C",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c02df00f623599d6",
-   "titolo": "Mercati: dodici mesi di caro energia, Brent +40% e gas +130% nel 2026",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Mercati: dodici mesi di caro energia, Brent +40% e gas +130% nel 2026",
-     "url": "https://www.ilsole24ore.com/art/mercati-dodici-mesi-caro-energia-brent-40percento-e-gas-130percento-2026-AJlBO60C",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "333a7fff5a3c0249",
-   "titolo": "Voto fuorisede, c'è tempo fino a oggi per fare domanda",
-   "punteggio": 1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Voto fuorisede, c'è tempo fino a oggi per fare domanda",
-     "url": "https://www.ilsole24ore.com/art/voto-fuorisede-c-e-tempo-fino-oggi-fare-domanda-AJb1w60C",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a5c824ce39ab151e",
-   "titolo": "Caitong Fund: Making Sense of the Tech Correction--From Valuation Expansion to 2027 Earnings Delivery",
-   "punteggio": 1.5,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T02:29:00+00:00",
-   "link": [
-    {
-     "titolo": "Caitong Fund: Making Sense of the Tech Correction--From Valuation Expansion to 2027 Earnings Delivery",
-     "url": "https://www.prnewswire.com/news-releases/caitong-fund-making-sense-of-the-tech-correctionfrom-valuation-expansion-to-2027-earnings-delivery-302976747.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "38436dbfd28c234d",
-   "titolo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-   "punteggio": 1.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-     "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d9bcb44a7de7a9a8",
-   "titolo": "Netflix, Amazon Prime e Apple TV terão de pagar contribuição de até 3% do faturamento no Brasil",
-   "punteggio": 1.4,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T21:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Netflix, Amazon Prime e Apple TV terão de pagar contribuição de até 3% do faturamento no Brasil",
-     "url": "https://telesintese.com.br/netflix-amazon-prime-e-apple-tv-terao-de-pagar-contribuicao-de-ate-3-do-faturamento-no-brasil/",
-     "fonte": "telesintese.com.br",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fca44db067186a95",
-   "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
-     "url": "https://www.ibtimes.com.au/dow-flat-investors-await-fed-minutes-death-cross-1882399",
-     "fonte": "ibtimes.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e80d2bca31bce7fa",
-   "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
-     "url": "https://www.fool.com/investing/2026/12/30/prediction-trump-s-attacks-on-cuba-won-t-crash-the-s-and-p-500-but-they-could-give-rise-to-this-1-big-risk/",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "cd0dc4a4fa428a63",
-   "titolo": "RATE WATCH: Federal Reserve Minutes Expected To Shed Light On Further Interest Rate Increases",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "RATE WATCH: Federal Reserve Minutes Expected To Shed Light On Further Interest Rate Increases",
-     "url": "https://www.theyeshivaworld.com/news/general/2643100/rate-watch-federal-reserve-minutes-expected-to-shed-light-on-further-interest-rate-increases.html",
-     "fonte": "theyeshivaworld.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8f9be806f0fd928e",
-   "titolo": "Dry van spot rates hit record high as reefer nears peak",
-   "punteggio": 1.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Dry van spot rates hit record high as reefer nears peak",
-     "url": "https://www.fleetowner.com:443/news/rates/news/55427491/dry-van-spot-rates-hit-record-high-as-reefer-nears-peak",
-     "fonte": "fleetowner.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
