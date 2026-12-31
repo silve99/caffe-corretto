@@ -1,18 +1,121 @@
 {
- "aggiornato": "2026-12-30T21:37:58.957893+00:00",
+ "aggiornato": "2026-12-31T02:28:07.895343+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 235,
+ "notizie_considerate": 241,
  "gruppi": [
   {
-   "id": "7188dfea92bfe243",
-   "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
-   "punteggio": 10.0,
+   "id": "61549ae1f35c442c",
+   "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+   "punteggio": 16.0,
    "verificata": true,
    "ufficiale": false,
-   "fonti_distinte": 3,
+   "fonti_distinte": 9,
    "categorie": [],
-   "ultima_ora": "2026-12-30T21:45:00+00:00",
+   "ultima_ora": "2026-12-31T02:30:00+00:00",
    "link": [
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://wchstv.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "wchstv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://nebraska.tv/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "nebraska.tv",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://fox4beaumont.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "fox4beaumont.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://wjla.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "wjla.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://katv.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "katv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://foxrochester.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "foxrochester.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://kcby.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "kcby.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://okcfox.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "okcfox.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
+     "url": "https://cbs2iowa.com/news/nation-world/data-center-buildout-fuels-feds-inflation-worries-minutes-show-federal-reserve-kevin-warsh",
+     "fonte": "cbs2iowa.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "42a83c0b06c04051",
+   "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+   "punteggio": 16.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 7,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+     "url": "https://kcby.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
+     "fonte": "kcby.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+     "url": "https://katv.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
+     "fonte": "katv.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+     "url": "https://okcfox.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
+     "fonte": "okcfox.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+     "url": "https://cbs2iowa.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
+     "fonte": "cbs2iowa.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
     {
      "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
      "url": "https://fox4beaumont.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation",
@@ -37,9 +140,28 @@
    ]
   },
   {
+   "id": "9e0e7c51f2905c52",
+   "titolo": "Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti",
+   "punteggio": 12.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti",
+     "url": "https://online-news.it/federal-reserve-nuovi-aumenti-dei-tassi-allorizzonte-inflazione-ancora-alta-negli-stati-uniti/",
+     "fonte": "online-news.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "30901d9e7d51f08c",
    "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-   "punteggio": 9.5,
+   "punteggio": 8.6,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -81,7 +203,7 @@
   {
    "id": "6700d471a9a9fc1d",
    "titolo": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 2027, details here",
-   "punteggio": 8.0,
+   "punteggio": 7.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -100,7 +222,7 @@
   {
    "id": "4f5fb6a876e7fe53",
    "titolo": "10-Year Treasuries Crossed 5% Ahead of Fed Minutes: What Higher 2027 Rates Mean for Your Portfolio",
-   "punteggio": 7.9,
+   "punteggio": 7.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -124,9 +246,56 @@
    ]
   },
   {
+   "id": "e82ef946c601d35b",
+   "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+   "punteggio": 6.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T21:45:00+00:00",
+   "link": [
+    {
+     "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+     "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "074d6b51c99d9fde",
+   "titolo": "World shares stay down after hawkish Fed minutes, oil drops",
+   "punteggio": 6.0,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 2,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:30:00+00:00",
+   "link": [
+    {
+     "titolo": "World shares stay down after hawkish Fed minutes, oil drops",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops",
+     "fonte": "freemalaysiatoday.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "150ac84c9d8a604d",
    "titolo": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
-   "punteggio": 7.0,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -145,7 +314,7 @@
   {
    "id": "3e9becfa80c1e754",
    "titolo": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
-   "punteggio": 6.6,
+   "punteggio": 5.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -164,7 +333,7 @@
   {
    "id": "bad82d034d92fa83",
    "titolo": "Fed minutes point to more rate hikes as inflation refuses to cool",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -183,7 +352,7 @@
   {
    "id": "19e63ec0eed10a78",
    "titolo": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
-   "punteggio": 6.0,
+   "punteggio": 5.1,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -214,9 +383,28 @@
    ]
   },
   {
+   "id": "f44935c7a1a8579c",
+   "titolo": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:15:00+00:00",
+   "link": [
+    {
+     "titolo": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+     "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a196317a5705faac",
    "titolo": "Fed Expects More Rate Hikes as Inflation Concerns Persist",
-   "punteggio": 5.9,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -235,7 +423,7 @@
   {
    "id": "bc03026d2fd1650c",
    "titolo": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show",
-   "punteggio": 5.9,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -252,9 +440,47 @@
    ]
   },
   {
+   "id": "6428d61603b6dedb",
+   "titolo": "Primary school children in England being suspended at record rates",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Primary school children in England being suspended at record rates",
+     "url": "https://www.dailymail.com/news/article-16351313/Primary-school-children-England-suspended-record-rates-shock-figures-reveal.html",
+     "fonte": "dailymail.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "69f31b12d94c56cc",
+   "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
+     "url": "https://www.el-balad.com/17081568",
+     "fonte": "el-balad.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0f5438de498f864e",
    "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
-   "punteggio": 5.7,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -273,7 +499,7 @@
   {
    "id": "e01ef457b77a7963",
    "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
-   "punteggio": 5.7,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -299,7 +525,7 @@
   {
    "id": "f83c9ee6e55e76b1",
    "titolo": "Kocher (BCE), ridurre i deficit di bilancio per placare le tensioni sui bond",
-   "punteggio": 5.6,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -318,7 +544,7 @@
   {
    "id": "4250002eff7940a3",
    "titolo": "Borsa Italiana, ETF da record negli scambi. Certificati a 40.522 strumenti quotati",
-   "punteggio": 5.6,
+   "punteggio": 4.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -337,7 +563,7 @@
   {
    "id": "a0fef3eb00a46cf5",
    "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "punteggio": 5.6,
+   "punteggio": 4.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -356,7 +582,7 @@
   {
    "id": "52425f7e7b29876c",
    "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "punteggio": 5.5,
+   "punteggio": 4.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -377,7 +603,7 @@
   {
    "id": "abbcfb2f237afeff",
    "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-   "punteggio": 5.5,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -396,7 +622,7 @@
   {
    "id": "0206b32dad20b679",
    "titolo": "Wall Street sluit in het rood na rentesignaal Fed",
-   "punteggio": 5.0,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -415,7 +641,7 @@
   {
    "id": "a39cbcb57d8d3d64",
    "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
-   "punteggio": 4.8,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -434,7 +660,7 @@
   {
    "id": "6928b1c7df41cb52",
    "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
-   "punteggio": 4.7,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -453,7 +679,7 @@
   {
    "id": "2bdecdb6616a8a45",
    "titolo": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
-   "punteggio": 4.6,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -470,28 +696,9 @@
    ]
   },
   {
-   "id": "ef2dadcc395cb56f",
-   "titolo": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-   "punteggio": 4.0,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-     "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "38436dbfd28c234d",
    "titolo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-   "punteggio": 4.0,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -510,7 +717,7 @@
   {
    "id": "d9bcb44a7de7a9a8",
    "titolo": "Netflix, Amazon Prime e Apple TV terão de pagar contribuição de até 3% do faturamento no Brasil",
-   "punteggio": 3.9,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -529,7 +736,7 @@
   {
    "id": "fca44db067186a95",
    "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
-   "punteggio": 3.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -548,7 +755,7 @@
   {
    "id": "e80d2bca31bce7fa",
    "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
-   "punteggio": 3.8,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -567,7 +774,7 @@
   {
    "id": "cd0dc4a4fa428a63",
    "titolo": "RATE WATCH: Federal Reserve Minutes Expected To Shed Light On Further Interest Rate Increases",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -586,7 +793,7 @@
   {
    "id": "8f9be806f0fd928e",
    "titolo": "Dry van spot rates hit record high as reefer nears peak",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -605,7 +812,7 @@
   {
    "id": "4a9c35b7dc49428e",
    "titolo": "BCE: Taxa de empréstimos ao setor privado manteve-se inalterada em novembro",
-   "punteggio": 3.7,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -624,7 +831,7 @@
   {
    "id": "bcab7a28c5a586d8",
    "titolo": "Bond, tornano in Italia programmi per 300 miliardi di euro. Sul MOT boom dei BTP retail",
-   "punteggio": 3.6,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -643,7 +850,7 @@
   {
    "id": "628379d05d430f04",
    "titolo": "Klaus Schwab accusa il WEF di aver abbandonato la missione, ma elogia Lagarde presidente",
-   "punteggio": 3.5,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -662,7 +869,7 @@
   {
    "id": "aa6182bd8ae939da",
    "titolo": "Petrolio in calo: Wti a 78,01 dollari (-1,17%) e Brent giù",
-   "punteggio": 3.5,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -690,7 +897,7 @@
   {
    "id": "799dba87643d7a64",
    "titolo": "Oro in rialzo: perché lo spot è salito a 3.563,66 dollari l'oncia",
-   "punteggio": 3.5,
+   "punteggio": 2.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -716,9 +923,30 @@
    ]
   },
   {
+   "id": "420cd02c51d6e7ba",
+   "titolo": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+   "punteggio": 2.3,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T23:01:00+00:00",
+   "link": [
+    {
+     "titolo": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+     "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "9d07fac3815144df",
    "titolo": "PEOPLES BANCORP INC. TO ANNOUNCE 4TH QUARTER 2026 EARNINGS AND CONDUCT CONFERENCE CALL ON JANUARY 26, 2027",
-   "punteggio": 2.9,
+   "punteggio": 1.9,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -739,7 +967,7 @@
   {
    "id": "b52e3f542212281d",
    "titolo": "Strict Financial Screening Surfaces Three Tech Giants: Microsoft (MSFT), Alphabet (GOOGL) and Broadcom (AVGO)",
-   "punteggio": 2.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -758,7 +986,7 @@
   {
    "id": "a89eb74243906c7d",
    "titolo": "Amazon Stock Pauses Near $274 After Beating Nasdaq in 2026 as $12.6 Billion Price-Fixing Trial Approaches",
-   "punteggio": 2.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -777,7 +1005,7 @@
   {
    "id": "17b755be1696624f",
    "titolo": "S&P 500 Today: Index Barely Moves Near 7,397 as Investors Weigh Death Cross, 5% Yields and Year-End Rally",
-   "punteggio": 2.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -796,7 +1024,7 @@
   {
    "id": "0d638abe0dff021b",
    "titolo": "Russell 2000 Today: Small-Cap Stocks Slip to 2,686 but Still Beat S&P 500, Nasdaq and Dow in a Volatile 2026",
-   "punteggio": 2.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -815,7 +1043,7 @@
   {
    "id": "48159e369170bd1c",
    "titolo": "SBI Holdings to enable public Ethereum transfers for JPYSC stablecoin",
-   "punteggio": 2.8,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -834,7 +1062,7 @@
   {
    "id": "a55d2a19702d9e4b",
    "titolo": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-   "punteggio": 2.7,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -853,7 +1081,7 @@
   {
    "id": "2bfd1b992ce6db12",
    "titolo": "'Colpita petroliera presso raffineria di petrolio saudita a Jazan' - Cronaca",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -870,37 +1098,9 @@
    ]
   },
   {
-   "id": "5a8a418ad98020ad",
-   "titolo": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per i vulnerabili in Maggior Tutela",
-   "punteggio": 2.6,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 2,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-30T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Bolletta luce, Arera: -7,6% nel primo trimestre 2027 per i vulnerabili in Maggior Tutela",
-     "url": "https://www.teleborsa.it/News/2026/12/30/bolletta-luce-arera-7-6percent-nel-primo-trimestre-2027-per-i-vulnerabili-in-maggior-tutela-141.html",
-     "fonte": "Teleborsa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Cala la bolletta della luce, -7,6% nel primo trimestre 2027 per vulnerabili",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cala-la-bolletta-della-luce-76-nel-primo-trimestre-2027-per-vulnerabili_9ffac15e-ea34-4ddd-832f-f0c16bee5e4c.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "5a47c588bbb020d6",
    "titolo": "Hawaii, record di eruzioni per il vulcano Kilauea - Notizie",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -919,7 +1119,7 @@
   {
    "id": "44ab94a22b47958c",
    "titolo": "Forex Today 30/12: FOMC Minutes Expected to Support Hike",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -938,7 +1138,7 @@
   {
    "id": "0a53ea815fba0f9b",
    "titolo": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
-   "punteggio": 2.6,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -957,7 +1157,7 @@
   {
    "id": "40aaa7d6edc32bc4",
    "titolo": "Amundi US Inflation Expectations 10Y UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -976,7 +1176,7 @@
   {
    "id": "e48f776c1bb46e36",
    "titolo": "Asia divisa e chip sotto pressione: perché il mercato aspetta la Fed",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -995,7 +1195,7 @@
   {
    "id": "f46bffc29bb32d43",
    "titolo": "Piazza Affari parte in rialzo: Saipem corre dopo il contratto da 3 miliardi",
-   "punteggio": 2.5,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1014,7 +1214,7 @@
   {
    "id": "f8a83c3ee4f1038c",
    "titolo": "Spagna, l'inflazione frena ancora a dicembre",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1033,7 +1233,7 @@
   {
    "id": "e9ba477ee5842fae",
    "titolo": "Fed, oggi i verbali: occhi su un rialzo a gennaio, scontato all'85%",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1052,7 +1252,7 @@
   {
    "id": "da4ed1fd91ab4dc6",
    "titolo": "Borse europee positive senza spunti e volumi, attesa per i verbali Fed",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1071,7 +1271,7 @@
   {
    "id": "764027095607e3c4",
    "titolo": "Borsa: Milano in avvio a +0,1%, bene Saipem e Stellantis - Ultima ora",
-   "punteggio": 2.4,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1099,7 +1299,7 @@
   {
    "id": "68aef25f58550a38",
    "titolo": "Patti Smith compie 80 anni, la ragazza del rock che non ha mai smesso di cercare la libertà",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1118,7 +1318,7 @@
   {
    "id": "6017299d32b1a15c",
    "titolo": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "punteggio": 1.7,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1129,120 +1329,6 @@
      "titolo": "Would Bitcoin survive a zombie apocalypse? Big Questions",
      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
      "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "de5dbf4723f8de37",
-   "titolo": "Coinbase Exec Links Another $1B in Bitcoin to Satoshi",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Coinbase Exec Links Another $1B in Bitcoin to Satoshi",
-     "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "40a79aeff81fa974",
-   "titolo": "Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says",
-   "punteggio": 1.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T15:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says",
-     "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
-     "fonte": "Cointelegraph",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b60ab0aa1e699189",
-   "titolo": "A Meta una sanzione di 25 milioni di euro, gruppo rinuncia a causa con garante privacy - Cybersecurity",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T14:45:00+00:00",
-   "link": [
-    {
-     "titolo": "A Meta una sanzione di 25 milioni di euro, gruppo rinuncia a causa con garante privacy - Cybersecurity",
-     "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "fd137f5e0f6ba728",
-   "titolo": "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-     "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-ujin-pharma-hits-new-record-high-amid-market-rally-is-it-time-to-book-profits-expert-views-11798618820746.html",
-     "fonte": "livemint.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "f83463b602668578",
-   "titolo": "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
-     "url": "https://www.businesstoday.in/latest/economy/story/gold-in-2027-can-asias-buying-power-challenge-the-us-feds-grip-on-global-gold-prices-576388-2026-12-30",
-     "fonte": "businesstoday.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e7d578271ceb94a3",
-   "titolo": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
-   "punteggio": 1.6,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
-     "url": "https://seekingalpha.com/article/4980993-alphabet-the-december-rally-does-not-fix-the-per-share-math-downgrade-to-hold",
-     "fonte": "seekingalpha.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
