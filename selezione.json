@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T09:34:37.328341+00:00",
+ "aggiornato": "2026-12-31T09:48:02.988484+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 264,
+ "notizie_considerate": 261,
  "gruppi": [
   {
    "id": "fd7e7c9e32b5615b",
@@ -74,7 +74,7 @@
   {
    "id": "61549ae1f35c442c",
    "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
-   "punteggio": 14.6,
+   "punteggio": 14.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 9,
@@ -210,7 +210,7 @@
   {
    "id": "9e0e7c51f2905c52",
    "titolo": "Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti",
-   "punteggio": 11.5,
+   "punteggio": 11.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -246,48 +246,6 @@
    ]
   },
   {
-   "id": "30901d9e7d51f08c",
-   "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-   "punteggio": 7.1,
-   "verificata": true,
-   "ufficiale": false,
-   "fonti_distinte": 4,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-30T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.larena.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "larena.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "ilgiornaledivicenza.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.bresciaoggi.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
-     "fonte": "bresciaoggi.it",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed_3670f525-b810-474e-8b48-c5f2893753ca.html",
-     "fonte": "ANSA Economia",
-     "solo_verifica": true,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "1266e9c2824ea787",
    "titolo": "When Is the Next Fed Rate Hike? What to Watch in 2027",
    "punteggio": 7.0,
@@ -309,7 +267,7 @@
   {
    "id": "15bc9f5675e7e75a",
    "titolo": "Borsa: per Piazza Affari un 2026 nel segno di oil e tech, Saipem regina (+130%)",
-   "punteggio": 6.9,
+   "punteggio": 6.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -371,9 +329,42 @@
    ]
   },
   {
+   "id": "30901d9e7d51f08c",
+   "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+   "punteggio": 5.1,
+   "verificata": true,
+   "ufficiale": false,
+   "fonti_distinte": 3,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T09:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+     "url": "https://www.larena.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
+     "fonte": "larena.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+     "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
+     "fonte": "ilgiornaledivicenza.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    },
+    {
+     "titolo": "Borsa: Asia contrastata con i tecnologici, lente sui verbali della Fed",
+     "url": "https://www.bresciaoggi.it/argomenti/economia/economia-nazionale/borsa-asia-contrastata-con-i-tecnologici-lente-sui-verbali-della-fed-1.13224562",
+     "fonte": "bresciaoggi.it",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "9ec36a7386d1f65d",
    "titolo": "Bitcoin: torna sopra quota 51mila dollari su progressi crittografia",
-   "punteggio": 4.9,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -392,7 +383,7 @@
   {
    "id": "a77e080111ed6478",
    "titolo": "Borsa: Europa a mezzo servizio verso avvio debole, Wall Street regolare",
-   "punteggio": 4.9,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -411,7 +402,7 @@
   {
    "id": "502d01364f9e5675",
    "titolo": "Jahresend-Rally: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-   "punteggio": 4.9,
+   "punteggio": 4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -447,9 +438,30 @@
    ]
   },
   {
+   "id": "e82ef946c601d35b",
+   "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+   "punteggio": 4.6,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-30T21:45:00+00:00",
+   "link": [
+    {
+     "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+     "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "074d6b51c99d9fde",
    "titolo": "World shares stay down after hawkish Fed minutes, oil drops",
-   "punteggio": 4.6,
+   "punteggio": 4.5,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 2,
@@ -473,30 +485,9 @@
    ]
   },
   {
-   "id": "e82ef946c601d35b",
-   "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-   "punteggio": 4.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-30T21:45:00+00:00",
-   "link": [
-    {
-     "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-     "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "150ac84c9d8a604d",
    "titolo": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
-   "punteggio": 4.6,
+   "punteggio": 4.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -515,7 +506,7 @@
   {
    "id": "3e9becfa80c1e754",
    "titolo": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
-   "punteggio": 4.2,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -534,7 +525,7 @@
   {
    "id": "de22d38b157970a7",
    "titolo": "Petrolio: prezzi rimbalzano su timori escalation Usa-Iran, Brent +4,3%",
-   "punteggio": 3.9,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -622,44 +613,6 @@
    ]
   },
   {
-   "id": "6428d61603b6dedb",
-   "titolo": "Primary school children in England being suspended at record rates",
-   "punteggio": 3.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Primary school children in England being suspended at record rates",
-     "url": "https://www.dailymail.com/news/article-16351313/Primary-school-children-England-suspended-record-rates-shock-figures-reveal.html",
-     "fonte": "dailymail.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "69f31b12d94c56cc",
-   "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
-   "punteggio": 3.5,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T02:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
-     "url": "https://www.el-balad.com/17081568",
-     "fonte": "el-balad.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a196317a5705faac",
    "titolo": "Fed Expects More Rate Hikes as Inflation Concerns Persist",
    "punteggio": 3.5,
@@ -698,6 +651,44 @@
    ]
   },
   {
+   "id": "6428d61603b6dedb",
+   "titolo": "Primary school children in England being suspended at record rates",
+   "punteggio": 3.4,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Primary school children in England being suspended at record rates",
+     "url": "https://www.dailymail.com/news/article-16351313/Primary-school-children-England-suspended-record-rates-shock-figures-reveal.html",
+     "fonte": "dailymail.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "69f31b12d94c56cc",
+   "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
+   "punteggio": 3.4,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T02:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
+     "url": "https://www.el-balad.com/17081568",
+     "fonte": "el-balad.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0f5438de498f864e",
    "titolo": "Wall Street: Οριακές διακυμάνσεις στους δείκτες – Εξασθενεί το Santa Claus rally, στο επίκεντρο τα πρακτικά της Fed",
    "punteggio": 3.3,
@@ -719,7 +710,7 @@
   {
    "id": "e01ef457b77a7963",
    "titolo": "Μεικτά πρόσημα στη Wall με επίκεντρο τα πρακτικά της Fed – Ο S&P 500 +0,1%, ο Nasdaq -0,1%",
-   "punteggio": 3.3,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -783,7 +774,7 @@
   {
    "id": "a0fef3eb00a46cf5",
    "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-   "punteggio": 3.2,
+   "punteggio": 3.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -794,46 +785,6 @@
      "titolo": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
      "url": "https://www.fool.com/investing/2026/12/30/buckle-up-heres-how-many-fed-rate-hikes-fomc-investors-polymarket-forecast-in-2027/?source=iedfolrf0000001",
      "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "52425f7e7b29876c",
-   "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "punteggio": 3.1,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "macro"
-   ],
-   "ultima_ora": "2026-12-30T19:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "fonte": "Federal Reserve",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "abbcfb2f237afeff",
-   "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-   "punteggio": 3.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-30T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
-     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-107-punti-perche-il-rendimento-sale-al-437",
-     "fonte": "SoldiOnline",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -878,9 +829,49 @@
    ]
   },
   {
+   "id": "52425f7e7b29876c",
+   "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "punteggio": 3.0,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "macro"
+   ],
+   "ultima_ora": "2026-12-30T19:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+     "fonte": "Federal Reserve",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "abbcfb2f237afeff",
+   "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
+   "punteggio": 3.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-30T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Spread Btp-Bund fermo a 107 punti: perché il rendimento sale al 4,37%",
+     "url": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-fermo-a-107-punti-perche-il-rendimento-sale-al-437",
+     "fonte": "SoldiOnline",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "3ff4d67ae60724db",
    "titolo": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
-   "punteggio": 3.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -899,7 +890,7 @@
   {
    "id": "fdb2c087f1bb3ca1",
    "titolo": "Gold price falls again as the Fed signals more rate hikes",
-   "punteggio": 3.0,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -910,65 +901,6 @@
      "titolo": "Gold price falls again as the Fed signals more rate hikes",
      "url": "http://www.kitco.com/opinion/2026-12-30/gold-price-falls-again-fed-signals-more-rate-hikes",
      "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "6e200374ad25b25a",
-   "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
-   "punteggio": 2.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
-     "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "d5947d1a44a52fd8",
-   "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
-     "url": "https://www.ilsole24ore.com/art/borsa-milano-sfiora-15percento-2026-amsterdam-maglia-rosa-20percento-AJajG20C",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8315c93ce5d21e43",
-   "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
-   "punteggio": 2.9,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T09:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
-     "url": "https://www.ilsole24ore.com/art/borsa-europa-mezzo-servizio-parte-fiacca-parigi-e-amsterdam-calo-AJ1pWb1C",
-     "fonte": "Il Sole 24 Ore",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -994,9 +926,68 @@
    ]
   },
   {
+   "id": "6e200374ad25b25a",
+   "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+   "punteggio": 2.8,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+     "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "d5947d1a44a52fd8",
+   "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
+   "punteggio": 2.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
+     "url": "https://www.ilsole24ore.com/art/borsa-milano-sfiora-15percento-2026-amsterdam-maglia-rosa-20percento-AJajG20C",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "8315c93ce5d21e43",
+   "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
+   "punteggio": 2.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2026-12-31T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
+     "url": "https://www.ilsole24ore.com/art/borsa-europa-mezzo-servizio-parte-fiacca-parigi-e-amsterdam-calo-AJ1pWb1C",
+     "fonte": "Il Sole 24 Ore",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "0dbf9225250a5e96",
    "titolo": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-   "punteggio": 2.9,
+   "punteggio": 2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1034,7 +1025,7 @@
   {
    "id": "0206b32dad20b679",
    "titolo": "Wall Street sluit in het rood na rentesignaal Fed",
-   "punteggio": 2.6,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1053,7 +1044,7 @@
   {
    "id": "a39cbcb57d8d3d64",
    "titolo": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
-   "punteggio": 2.4,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1072,7 +1063,7 @@
   {
    "id": "6928b1c7df41cb52",
    "titolo": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
-   "punteggio": 2.3,
+   "punteggio": 2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1110,7 +1101,7 @@
   {
    "id": "b4e95fcc290ea506",
    "titolo": "Guardia di Finanza, nel Potentino individuati 12 lavoratori 'in nero' - Notizie",
-   "punteggio": 2.0,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1148,7 +1139,7 @@
   {
    "id": "d4211b8749c161f1",
    "titolo": "Morning note: economia e finanza dai giornali",
-   "punteggio": 1.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1167,7 +1158,7 @@
   {
    "id": "ee277d9e341fb56b",
    "titolo": "Borse Cina: Shanghai e Hong Kong chiudono oggi in lieve rialzo, 2026 in netto calo",
-   "punteggio": 1.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1186,7 +1177,7 @@
   {
    "id": "c02df00f623599d6",
    "titolo": "Mercati: dodici mesi di caro energia, Brent +40% e gas +130% nel 2026",
-   "punteggio": 1.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1205,7 +1196,7 @@
   {
    "id": "333a7fff5a3c0249",
    "titolo": "Voto fuorisede, c'è tempo fino a oggi per fare domanda",
-   "punteggio": 1.9,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1224,7 +1215,7 @@
   {
    "id": "a5c824ce39ab151e",
    "titolo": "Caitong Fund: Making Sense of the Tech Correction--From Valuation Expansion to 2027 Earnings Delivery",
-   "punteggio": 1.6,
+   "punteggio": 1.5,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1245,7 +1236,7 @@
   {
    "id": "38436dbfd28c234d",
    "titolo": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-   "punteggio": 1.6,
+   "punteggio": 1.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1264,7 +1255,7 @@
   {
    "id": "d9bcb44a7de7a9a8",
    "titolo": "Netflix, Amazon Prime e Apple TV terão de pagar contribuição de até 3% do faturamento no Brasil",
-   "punteggio": 1.5,
+   "punteggio": 1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1283,7 +1274,7 @@
   {
    "id": "fca44db067186a95",
    "titolo": "Dow Jones Today: Index Holds Near 50,450 After Rare Death Cross as Wall Street Waits for Key Fed Minutes",
-   "punteggio": 1.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1302,7 +1293,7 @@
   {
    "id": "e80d2bca31bce7fa",
    "titolo": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
-   "punteggio": 1.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
