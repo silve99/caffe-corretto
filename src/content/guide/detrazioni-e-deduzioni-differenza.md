@@ -2,12 +2,15 @@
 titolo: "Detrazioni e deduzioni: la differenza spiegata con esempi"
 descrizione: "Detrazioni e deduzioni: qual è la differenza, quanto si risparmia con esempi in euro, le spese detraibili e deducibili del 2026 e quando lo sconto si perde."
 data: 2026-12-29T10:00:00+01:00
+aggiornato: 2026-12-31T10:00:00+01:00
 tema: tasse
 livello: principiante
 argomenti: ["detrazion", "deduzion", "detraibil", "deducibil", "dichiarazione dei redditi", "irpef"]
 fonti:
   - nome: "Decreto legislativo 19 giugno 2026, n. 117 – Testo unico delle imposte sui redditi, articoli 10-18 (Gazzetta Ufficiale n. 152 del 3 luglio 2026, testo riprodotto da Fisco e Tasse)"
     url: "https://www.fiscoetasse.com/files/18035/dlgs-del-19062026-117.pdf"
+  - nome: "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, commi 19 e 29 (testo riprodotto da Dottrina Per il Lavoro)"
+    url: "https://www.dottrinalavoro.it/wp-content/uploads/2026/12/242-2026_Legge_Bilancio_2027.pdf"
   - nome: "Agenzia delle Entrate – Tutte le agevolazioni della dichiarazione, aspetti generali (edizione 2025, testo riprodotto da Diritto Bancario)"
     url: "https://www.dirittobancario.it/wp-content/uploads/2025/06/01-Aspetti_Generali.pdf"
   - nome: "Agenzia delle Entrate – Tutte le agevolazioni della dichiarazione 2026, altre detrazioni e deduzioni (testo riprodotto da Fenalca)"
@@ -125,7 +128,9 @@ In tutto fa 861 euro. Chi si ferma alla prima voce ne lascia per strada più di 
 
 Dal 1° gennaio 2027 si applica un nuovo testo unico delle imposte sui redditi. Raccoglie le regole che già c'erano, ma cambia alcuni numeri: le spese al 19%, per esempio, passano dall'articolo 15 all'articolo 14. Se leggi una vecchia citazione, è per questo.
 
-La legge di bilancio 2027, al voto finale del Senato il 29 dicembre 2026, prevede poi di allargare la fascia del 33% fino a 55.000 euro, solo per il 2027. Per chi sta tra 50.000 e 55.000 euro, una deduzione varrebbe quindi il 33% invece del 43%. Prima di fare i conti, controlla il testo definitivo.
+La legge di bilancio 2027, in vigore dal 1° gennaio, allarga poi la fascia del 33% fino a 55.000 euro. Vale **solo per i redditi del 2027**. Con un reddito di 54.000 euro, 1.000 euro dedotti nel 2027 fanno risparmiare 330 euro. Con le fasce del 2026 erano 430. Per le spese del 2026, che dichiari nel 2027, contano ancora le fasce di prima.
+
+Non cambiano invece le percentuali per i lavori in casa: anche per le spese del 2027 sono il 36%, e il 50% per l'abitazione principale del proprietario.
 
 **Cosa significa per te:** prendi le ricevute dell'anno e dividile in due mucchi, detraibili e deducibili. Poi guarda quanta IRPEF ti hanno trattenuto: è scritta nella Certificazione Unica. Se è zero o quasi, sai già che una parte degli sconti non ti arriverà.
 

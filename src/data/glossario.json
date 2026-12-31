@@ -460,7 +460,7 @@
       "id": "irpef",
       "termine": "IRPEF",
       "spiegazione": "Imposta sul reddito delle persone fisiche: la principale tassa su stipendi, pensioni e redditi da lavoro, con aliquote che crescono per scaglioni.",
-      "approfondimento": "L'IRPEF (Imposta sul Reddito delle Persone Fisiche) è la principale tassa italiana: colpisce stipendi, pensioni, redditi da lavoro autonomo, affitti (se non si sceglie la cedolare secca) e altri redditi. È progressiva: chi guadagna di più paga una percentuale più alta, ma solo sulla parte di reddito che supera ogni soglia.\n\nFunziona a scaglioni. Nel 2026 l'aliquota è del 23% fino a 28.000 euro, del 33% da 28.000 a 50.000 euro e del 43% oltre. Chi guadagna 35.000 euro non paga il 33% su tutto: paga il 23% sui primi 28.000 e il 33% solo sui 7.000 successivi. A questo si aggiungono le addizionali regionali e comunali, e si sottraggono detrazioni e deduzioni.\n\n**Cosa c'entra con gli investimenti.** La maggior parte dei redditi finanziari non paga l'IRPEF ma un'imposta separata a parte, al 26% o al 12,5% per i titoli di Stato. Però alcune scelte riducono l'IRPEF: per esempio i versamenti in un [fondo pensione](/glossario/fondo-pensione/) sono deducibili, cioè abbassano il reddito su cui si calcola."
+      "approfondimento": "L'IRPEF (Imposta sul Reddito delle Persone Fisiche) è la principale tassa italiana: colpisce stipendi, pensioni, redditi da lavoro autonomo, affitti (se non si sceglie la cedolare secca) e altri redditi. È progressiva: chi guadagna di più paga una percentuale più alta, ma solo sulla parte di reddito che supera ogni soglia.\n\nFunziona a scaglioni. Nel 2026 l'aliquota è del 23% fino a 28.000 euro, del 33% da 28.000 a 50.000 euro e del 43% oltre. Solo per i redditi del 2027 la fascia del 33% arriva fino a 55.000 euro. Chi guadagna 35.000 euro non paga il 33% su tutto: paga il 23% sui primi 28.000 e il 33% solo sui 7.000 successivi. A questo si aggiungono le addizionali regionali e comunali, e si sottraggono detrazioni e deduzioni.\n\n**Cosa c'entra con gli investimenti.** La maggior parte dei redditi finanziari non paga l'IRPEF ma un'imposta separata a parte, al 26% o al 12,5% per i titoli di Stato. Però alcune scelte riducono l'IRPEF: per esempio i versamenti in un [fondo pensione](/glossario/fondo-pensione/) sono deducibili, cioè abbassano il reddito su cui si calcola."
     },
     {
       "id": "tfr",
@@ -1113,7 +1113,8 @@
     {
       "id": "indirizzo-cripto",
       "termine": "Indirizzo cripto",
-      "spiegazione": "La sequenza di lettere e numeri a cui si inviano le criptovalute, un po' come un IBAN. Un errore di un carattere può far perdere i fondi."
+      "spiegazione": "La sequenza di lettere e numeri a cui si inviano le criptovalute, un po' come un IBAN. Un errore di un carattere può far perdere i fondi.",
+      "approfondimento": "Un indirizzo cripto è la \"buca delle lettere\" su cui ricevi le [criptovalute](/glossario/criptovaluta/). È una lunga fila di lettere e numeri, spesso mostrata anche come codice QR. Puoi darlo a chi deve mandarti qualcosa: serve per ricevere, non per spendere.\n\nSi ottiene dalla [chiave pubblica](/glossario/chiave-pubblica/) del tuo [wallet](/glossario/wallet/), e ogni rete ha il suo formato. Un esempio: vuoi inviare 100 euro in Bitcoin a un amico. Copi il suo indirizzo, controlli i primi e gli ultimi caratteri e, se la cifra è alta, provi prima con 5 euro. Per muovere quello che arriva servono invece le [chiavi private](/glossario/chiavi-private/), che non si danno a nessuno.\n\n**Da sapere.** Un invio sbagliato non si annulla: non c'è una banca che possa richiamare il bonifico. Attenzione anche a un trucco diffuso: i truffatori ti mandano pochi centesimi da un indirizzo quasi uguale a uno che usi, sperando che tu lo copi dalla cronologia. Molte reti sono pubbliche, quindi chi conosce il tuo indirizzo può vederne saldo e movimenti."
     },
     {
       "id": "hot-wallet",
@@ -1142,7 +1143,8 @@
     {
       "id": "casp",
       "termine": "CASP",
-      "spiegazione": "Prestatore di servizi per le cripto-attività: l'operatore autorizzato secondo il regolamento europeo MiCA a custodire, scambiare o vendere cripto."
+      "spiegazione": "Prestatore di servizi per le cripto-attività: l'operatore autorizzato secondo il regolamento europeo MiCA a custodire, scambiare o vendere cripto.",
+      "approfondimento": "CASP è la sigla inglese di \"prestatore di servizi per le cripto-attività\". In pratica è l'azienda a cui ti affidi per comprare, vendere, scambiare o custodire [criptovalute](/glossario/criptovaluta/): un [exchange](/glossario/exchange/), per esempio, o un'app che tiene il tuo wallet.\n\nNell'Unione europea un CASP deve essere autorizzato secondo il regolamento [MiCA](/glossario/mica/). Il periodo di passaggio per chi lavorava con le vecchie regole è finito il 1° luglio 2026. L'autorizzazione vale in tutti i Paesi dell'Unione. In Italia se ne occupano la [Consob](/glossario/consob/) e la Banca d'Italia, e l'elenco europeo è pubblicato dall'[ESMA](/glossario/esma/).\n\n**Perché ti riguarda.** Autorizzato non vuol dire garantito. Il CASP deve tenere separate le tue cripto dalle sue e spiegarti i rischi, ma se il prezzo crolla la perdita resta tua. E 1.000 euro in cripto non sono coperti dal fondo che protegge i conti correnti fino a 100.000 euro. Prima di versare, cerca il nome esatto della società nell'elenco: i siti truffa spesso ne copiano uno vero."
     },
     {
       "id": "phishing",
@@ -1195,12 +1197,14 @@
     {
       "id": "scambio-automatico-informazioni",
       "termine": "Scambio automatico di informazioni",
-      "spiegazione": "Accordo tra Stati (standard OCSE chiamato CRS) per cui le banche comunicano ogni anno al fisco i conti dei clienti residenti in altri Paesi."
+      "spiegazione": "Accordo tra Stati (standard OCSE chiamato CRS) per cui le banche comunicano ogni anno al fisco i conti dei clienti residenti in altri Paesi.",
+      "approfondimento": "Per molti anni un conto all'estero è stato un segreto tra il cliente e la banca. Con lo scambio automatico di informazioni non lo è più: ogni anno la banca comunica i dati al fisco del suo Paese, che li gira a quello del Paese in cui vivi.\n\nLo standard più usato è il CRS, scritto dall'OCSE e partito nel 2017 tra un primo gruppo di Stati, Italia compresa. Viaggiano nome, codice fiscale, saldo di fine anno, interessi, dividendi e incassi. Se vivi a Torino e hai 20.000 euro in una banca tedesca, l'Agenzia delle Entrate riceve quel saldo senza doverlo chiedere. Gli Stati Uniti usano un accordo a parte, il FATCA. Dal 2026 le regole europee coprono anche le piattaforme di [criptovalute](/glossario/criptovaluta/).\n\n**Perché ti riguarda.** Lo scambio non sostituisce la tua dichiarazione. Chi ha la [residenza fiscale](/glossario/residenza-fiscale/) in Italia deve comunque compilare il [quadro RW](/glossario/quadro-rw/) quando è previsto e pagare l'[IVAFE](/glossario/ivafe/). Se i dati non coincidono, può arrivare una lettera del fisco."
     },
     {
       "id": "matricola",
       "termine": "Matricola",
-      "spiegazione": "Nel gergo di Borsa, una società appena quotata: ha da poco fatto la sua IPO e ha ancora una breve storia di prezzi."
+      "spiegazione": "Nel gergo di Borsa, una società appena quotata: ha da poco fatto la sua IPO e ha ancora una breve storia di prezzi.",
+      "approfondimento": "Come a scuola o in caserma, la matricola è l'ultima arrivata. In Borsa si chiama così una società che ha appena fatto la sua [IPO](/glossario/ipo/), cioè la prima vendita di [azioni](/glossario/azione/) al pubblico.\n\nI primi giorni sono spesso i più mossi. Il prezzo di partenza lo hanno fissato la società e le banche. Da quel momento lo decide il mercato. Un esempio: se le azioni sono state vendute a 10 euro e il primo giorno chiudono a 12, si legge che \"la matricola ha guadagnato il 20% al debutto\". Quel 20% però è di chi aveva ricevuto le azioni a 10 euro, non di chi le ha comprate dopo a 12.\n\n**Da sapere.** Di una matricola si sa meno che di una società quotata da vent'anni: pochi bilanci pubblici, pochi analisti, nessuna storia di prezzi. Spesso i vecchi soci si impegnano a non vendere per alcuni mesi, e quando il divieto finisce possono arrivare molte azioni tutte insieme. Il documento da leggere è il prospetto. Conta anche il [flottante](/glossario/flottante/): se è piccolo, la [volatilità](/glossario/volatilita/) può essere forte."
     },
     {
       "id": "aumento-di-capitale",
@@ -1211,12 +1215,14 @@
     {
       "id": "euronext-growth-milan",
       "termine": "Euronext Growth Milan",
-      "spiegazione": "Mercato di Borsa Italiana dedicato alle piccole e medie imprese in crescita, con requisiti di ingresso più leggeri del listino principale."
+      "spiegazione": "Mercato di Borsa Italiana dedicato alle piccole e medie imprese in crescita, con requisiti di ingresso più leggeri del listino principale.",
+      "approfondimento": "Euronext Growth Milan è il listino di Borsa Italiana pensato per le piccole e medie imprese che vogliono crescere. Fino al 2021 si chiamava AIM Italia. Se il mercato principale è il campionato maggiore, questo è il vivaio.\n\nEntrare è più semplice. Alla società basta mettere sul mercato almeno il 10% delle [azioni](/glossario/azione/), il cosiddetto [flottante](/glossario/flottante/). In più deve avere sempre al fianco un consulente riconosciuto dalla Borsa, l'Euronext Growth Advisor. Molte [IPO](/glossario/ipo/) italiane passano da qui, e si rivolgono soprattutto a investitori professionali.\n\n**Da sapere.** Le società sono piccole e gli scambi pochi: la [liquidità](/glossario/liquidita/) è bassa. Se vuoi vendere 5.000 euro di azioni in un giorno con pochi compratori, potresti dover accettare un prezzo più basso di quello che vedi sullo schermo. Anche le informazioni sono meno abbondanti, perché gli obblighi sono più leggeri di quelli del listino principale. Alcune società, una volta cresciute, si spostano su Euronext Milan."
     },
     {
       "id": "global-coordinator",
       "termine": "Global coordinator",
-      "spiegazione": "La banca, o il gruppo di banche, che organizza e guida il collocamento delle azioni in una quotazione."
+      "spiegazione": "La banca, o il gruppo di banche, che organizza e guida il collocamento delle azioni in una quotazione.",
+      "approfondimento": "Quando una società va in Borsa, qualcuno deve dirigere i lavori. È il global coordinator: una banca, o un piccolo gruppo di banche, che organizza la vendita delle azioni e coordina tutti gli altri. È il capocantiere della [IPO](/glossario/ipo/).\n\nAiuta a scegliere i tempi, prepara la documentazione con i consulenti, presenta la società ai grandi investitori e raccoglie gli ordini con il [bookbuilding](/glossario/bookbuilding/). Alla fine propone il prezzo. Viene pagato con una commissione sul collocamento: se la società raccoglie 100 milioni di euro e la commissione è del 3%, sono 3 milioni. È un esempio, le percentuali cambiano da un'operazione all'altra.\n\n**Perché ti riguarda.** Il global coordinator è pagato dalla società che vende, quindi il suo interesse è che la vendita riesca. Non è un giudice neutrale del prezzo. Il suo nome si trova nel prospetto, insieme ai possibili conflitti di interesse. Spesso è la stessa banca a gestire anche la [greenshoe](/glossario/greenshoe/) nelle prime settimane di scambi."
     },
     {
       "id": "flottante",
@@ -1239,12 +1245,14 @@
     {
       "id": "bookbuilding",
       "termine": "Bookbuilding",
-      "spiegazione": "La raccolta degli ordini dei grandi investitori durante una quotazione: serve a misurare la domanda e a fissare il prezzo finale."
+      "spiegazione": "La raccolta degli ordini dei grandi investitori durante una quotazione: serve a misurare la domanda e a fissare il prezzo finale.",
+      "approfondimento": "Bookbuilding vuol dire \"costruire il libro\", cioè il registro degli ordini. È il modo più usato per decidere a che prezzo una società entra in Borsa: invece di fissarlo a tavolino, si chiede ai grandi investitori quanto sono disposti a pagare.\n\nSi parte da una forchetta, per esempio tra 8 e 10 euro ad [azione](/glossario/azione/). Per qualche giorno fondi e assicurazioni dicono quante azioni vogliono e a quale prezzo. Il [global coordinator](/glossario/global-coordinator/) mette in fila gli ordini. Se a 10 euro ci sono richieste per il doppio delle azioni in vendita, il prezzo finale sarà vicino al massimo. Se gli ordini sono pochi si scende, oppure l'operazione viene rinviata.\n\n**Da sapere.** Leggere che \"gli ordini sono stati cinque volte l'offerta\" non garantisce che il titolo salirà. Chi teme di ricevere poche azioni ne chiede spesso più di quante ne voglia davvero. Nelle [IPO](/glossario/ipo/) aperte anche ai piccoli risparmiatori, di solito si accetta il prezzo finale senza poterlo discutere. Lo stesso metodo si usa per molte [obbligazioni](/glossario/obbligazione/)."
     },
     {
       "id": "greenshoe",
       "termine": "Greenshoe",
-      "spiegazione": "Opzione che permette alle banche di un collocamento di assegnare una quota di azioni in più rispetto all'offerta iniziale se la domanda è alta."
+      "spiegazione": "Opzione che permette alle banche di un collocamento di assegnare una quota di azioni in più rispetto all'offerta iniziale se la domanda è alta.",
+      "approfondimento": "La greenshoe è una riserva di azioni da usare nelle prime settimane di Borsa. Il nome viene dalla Green Shoe Manufacturing Company, l'azienda di scarpe americana che la usò per prima. Serve a rendere meno brusco il debutto dopo una [IPO](/glossario/ipo/).\n\nFunziona così. La società vende 10 milioni di [azioni](/glossario/azione/). Le banche ne assegnano di più, per esempio 11,5 milioni, facendosi prestare quelle in eccesso dai vecchi soci. Se il prezzo sale, esercitano l'opzione e comprano le azioni mancanti al prezzo di partenza. Se scende, le ricomprano sul mercato, e quegli acquisti frenano il calo. Le regole europee fissano dei limiti: la greenshoe non può superare il 15% dell'offerta, e per le azioni questi interventi durano al massimo 30 giorni.\n\n**Da sapere.** Il sostegno al prezzo è temporaneo e non è una promessa. Finito il periodo, il titolo cammina da solo. Per questo il prezzo delle prime settimane dice poco sul valore vero della [matricola](/glossario/matricola/). Se la greenshoe viene usata per intero, si legge nei comunicati che il [global coordinator](/glossario/global-coordinator/) pubblica alla fine."
     },
     {
       "id": "lock-up",
@@ -1678,7 +1686,7 @@
       "id": "tobin-tax",
       "termine": "Tobin tax",
       "spiegazione": "Imposta sulle transazioni finanziarie: si paga quando si comprano azioni di società italiane che valgono in Borsa almeno 500 milioni di euro.",
-      "approfondimento": "La Tobin tax è una piccola tassa sugli scambi di Borsa. Prende il nome dall'economista James Tobin, che negli anni Settanta propose un prelievo sugli scambi di valute per scoraggiare la speculazione. In Italia si chiama imposta sulle transazioni finanziarie ed esiste dal 2013.\n\nFunziona come un pedaggio: lo paga chi compra, qualunque cosa succeda dopo al prezzo. Riguarda le [azioni](/glossario/azione/) di società italiane con una [capitalizzazione](/glossario/capitalizzazione/) di almeno 500 milioni di euro e, con regole proprie, alcuni [derivati](/glossario/derivato/). Nel 2026 l'aliquota per gli acquisti in Borsa è lo 0,2%: su 5.000 euro di azioni sono 10 euro. Sono esclusi, tra gli altri, [ETF](/glossario/etf/), fondi e titoli di Stato.\n\n**Da sapere.** Di solito la trattiene la banca o il [broker](/glossario/broker/) insieme alle [commissioni](/glossario/commissione-di-negoziazione/): la trovi nel dettaglio dell'ordine. Pesa poco su chi compra e tiene, molto di più su chi muove spesso il portafoglio. L'aliquota è raddoppiata nel 2026 e può cambiare ancora con le leggi di bilancio: prima di un acquisto, controlla quella in vigore."
+      "approfondimento": "La Tobin tax è una piccola tassa sugli scambi di Borsa. Prende il nome dall'economista James Tobin, che negli anni Settanta propose un prelievo sugli scambi di valute per scoraggiare la speculazione. In Italia si chiama imposta sulle transazioni finanziarie ed esiste dal 2013.\n\nFunziona come un pedaggio: lo paga chi compra, qualunque cosa succeda dopo al prezzo. Riguarda le [azioni](/glossario/azione/) di società italiane con una [capitalizzazione](/glossario/capitalizzazione/) di almeno 500 milioni di euro e, con regole proprie, alcuni [derivati](/glossario/derivato/). Dal 1° gennaio 2027 l'aliquota per gli acquisti in Borsa è lo 0,4%: su 5.000 euro di azioni sono 20 euro. Nel 2026 era lo 0,2%. Sono esclusi, tra gli altri, [ETF](/glossario/etf/), fondi e titoli di Stato.\n\n**Da sapere.** Di solito la trattiene la banca o il [broker](/glossario/broker/) insieme alle [commissioni](/glossario/commissione-di-negoziazione/): la trovi nel dettaglio dell'ordine. Pesa poco su chi compra e tiene, molto di più su chi muove spesso il portafoglio. L'aliquota è raddoppiata nel 2026 e di nuovo nel 2027, sempre con la legge di bilancio: prima di un acquisto, controlla quella in vigore."
     },
     {
       "id": "pir",
@@ -1745,6 +1753,12 @@
       "termine": "Fondo di Tesoreria",
       "spiegazione": "Fondo gestito dall'INPS che riceve il TFR dei dipendenti delle aziende più grandi, quando il lavoratore non lo destina a un fondo pensione.",
       "approfondimento": "Molti pensano che il [TFR](/glossario/tfr/) \"lasciato in azienda\" resti davvero in cassa. Nelle aziende più grandi non è così: ogni mese il datore di lavoro lo versa al Fondo di Tesoreria, gestito dall'INPS. Esiste dal 2007 e vale solo per chi non ha scelto un [fondo pensione](/glossario/fondo-pensione/).\n\nConta il numero di dipendenti. La soglia di base è di 50; per le aziende che crescono è di 60 nel 2026 e nel 2027. La legge di bilancio 2027, approvata dal Parlamento a dicembre 2026, prevede di scendere a 40 dal 2029 e a 30 dal 2032. Un esempio: con uno stipendio di 27.000 euro lordi l'anno, l'azienda versa al Fondo circa 155 euro al mese.\n\n**Da sapere.** Per te cambia poco. Il TFR si rivaluta allo stesso modo, con l'1,5% più il 75% dell'[inflazione](/glossario/inflazione/), ed è tassato allo stesso modo. Anche l'anticipo segue le stesse regole e si chiede all'azienda, non all'INPS. Non confonderlo con il Fondo di garanzia, sempre dell'INPS, che paga il TFR quando il datore di lavoro è fallito o insolvente."
+    },
+    {
+      "id": "maggior-tutela",
+      "termine": "Maggior Tutela",
+      "spiegazione": "Servizio di fornitura della luce con prezzo fissato da Arera, l'autorità per l'energia. È riservato ai clienti vulnerabili, per esempio chi ha più di 75 anni.",
+      "approfondimento": "La Maggior Tutela è la fornitura di elettricità a prezzo regolato. Non lo decide il venditore ma Arera, l'autorità pubblica per l'energia, che lo aggiorna ogni tre mesi. Un tempo era il contratto di quasi tutte le famiglie. Da luglio 2024, per la luce, resta solo per i clienti vulnerabili.\n\nSei vulnerabile se hai compiuto 75 anni, se ricevi il bonus sociale in base all'[ISEE](/glossario/isee/), se hai una disabilità riconosciuta dalla legge 104 o se in casa servono apparecchi salvavita. Vale anche per chi vive in alloggi di emergenza o su isole non collegate alla rete. Chi ha il requisito e si trova nel mercato libero può chiedere di rientrare. Un esempio di calcolo: con 2.000 kWh l'anno, ogni centesimo in più o in meno a kWh sposta la spesa di 20 euro.\n\n**Perché ti riguarda.** Prezzo regolato non vuol dire prezzo bloccato: sale e scende con il mercato dell'energia, e può pesare sull'[inflazione](/glossario/inflazione/). Non è nemmeno sempre il più basso. Per capire quale contratto hai, cerca in bolletta la scritta \"Maggior tutela\" o \"mercato libero\"."
     }
   ]
 }
