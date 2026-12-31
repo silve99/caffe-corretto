@@ -35,7 +35,10 @@ Questo calendario sostituisce quello di dicembre (una guida nuova al giorno).
    Eccezione (26/12/2026): le guide su libretto, Supersmart e buoni postali hanno una **tabella dei tassi con la
    data di lettura**, perché è quello che la gente cerca. Si ricontrolla almeno una volta al mese su
    `buonielibretti.poste.it` (pagine `depositi-supersmart` e `buoni-fruttiferi-postali`): si aggiornano tassi, esempi,
-   data scritta nel testo, mese nella descrizione e `aggiornato`. Se Poste non è leggibile, si lasciano tassi e data com'erano.
+   data scritta nel testo, mese nella descrizione e `aggiornato`. Se Poste non è leggibile, si usano i **fogli informativi** ufficiali
+   su `media.poste.it` e `cdp.it` (si aprono anche quando il sito di Poste non risponde; gli indirizzi sono in `fonti` della guida
+   sui buoni) e l'avviso di Cassa Depositi e Prestiti in Gazzetta, che dice quali serie aprono e quali chiudono. Se non si legge
+   nemmeno quello, si lasciano tassi e data com'erano.
 4. Gli esempi numerici sono ipotetici e lo dicono ("un esempio di pura matematica, non una previsione").
 5. Nessun consiglio di investimento: mai "compra", "vendi", "conviene", "il migliore ETF".
    Si spiega come funziona, non cosa fare.
@@ -238,13 +241,16 @@ tutte, anche se è recente.
 15. `dividendi-come-funzionano`
 16. `bitcoin-spiegato-semplice`
 
-Già migliorate: `tasse-sugli-investimenti-italia` (28/12/2026; se la manovra 2027 è legge, aggiornare la frase
-sulla Tobin tax) ·
+Già migliorate: `tasse-sugli-investimenti-italia` (28/12/2026; Tobin tax al 2027 aggiornata il 31/12) ·
 `tfr-in-azienda-o-fondo-pensione` (30/12/2026; quando esce la relazione COVIP di giugno 2027, aggiornare la tabella
-dei rendimenti di dieci anni).
+dei rendimenti di dieci anni) ·
+`buoni-fruttiferi-postali-come-funzionano` (31/12/2026, fuori coda perché dal 29/12 sono cambiati i tassi; la tabella del
+buono per i minori vale per la serie del 29/12/2026: a ogni nuova serie va rifatta).
 
-Da ricontrollare appena possibile (eccezione dei tassi, sezione 2): `buoni-fruttiferi-postali-come-funzionano`, perché
-l'offerta del Buono Premium 4 anni finiva il 29/12/2026 ed è ancora nella tabella e nell'esempio.
+Da ricontrollare appena possibile, perché la legge di bilancio 2027 (legge 30 dicembre 2026, n. 242) è in Gazzetta:
+- `rivalutazione-pensioni-2027`, **prima di tutte le altre**: il comma 234 cambia le percentuali sopra 4 volte il minimo
+  (secondo la stampa 90, 60, 47, 37 e 32%), quindi vanno rifatti tabella ed esempi. Non aspettare il 7/1.
+- `quattordicesima-pensione-a-chi-spetta`: togliere la frase sul voto finale del Senato ancora da fare.
 
 **Cosa fare, in quest'ordine:**
 1. **Fatti.** Ricontrolla sulle fonti ufficiali ogni regola, aliquota, soglia e data. Correggi ciò che è

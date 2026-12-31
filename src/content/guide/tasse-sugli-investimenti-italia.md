@@ -2,7 +2,7 @@
 titolo: "Tasse sugli investimenti in Italia: 12,5%, 26% e bollo"
 descrizione: "Quanto si paga di tasse sugli investimenti in Italia: 26% su azioni, ETF e conti deposito, 12,5% sui titoli di Stato, 33% sulle cripto, bollo e successione."
 data: 2026-11-25T08:00:00+01:00
-aggiornato: 2026-12-28T10:00:00+01:00
+aggiornato: 2026-12-31T10:00:00+01:00
 tema: tasse
 argomenti: ["tasse", "tassazion", "aliquot", "bollo", "manovra", "legge di bilancio"]
 livello: principiante
@@ -13,6 +13,8 @@ fonti:
     url: "https://www.borsaitaliana.it/notizie/sotto-la-lente/capitalgain.htm"
   - nome: "Legge 30 dicembre 2025, n. 199 (legge di bilancio 2026): cripto-attività e imposta sulle transazioni"
     url: "https://www.normattiva.it/eli/stato/LEGGE/2025/12/30/199/ORIGINAL"
+  - nome: "Legge 30 dicembre 2026, n. 242 (legge di bilancio 2027), art. 1, comma 68: imposta sulle transazioni (testo riprodotto da Dottrina Per il Lavoro)"
+    url: "https://www.dottrinalavoro.it/wp-content/uploads/2026/12/242-2026_Legge_Bilancio_2027.pdf"
   - nome: "Ministero dell'Economia – Decreto 21 febbraio 2013 (imposta sulle transazioni finanziarie)"
     url: "https://www.dirittobancario.it/wp-content/uploads/sites/default/files/allegati/decreto_ministero_delleconomia_e_delle_finanze_21_febbraio_2013.pdf"
   - nome: "Agenzia delle Entrate – Circolare 48/E del 2012 (imposta di bollo)"
@@ -102,9 +104,9 @@ Vale anche per i titoli di Stato: l'aliquota agevolata riguarda i guadagni, non 
 
 C'è una terza tassa, che molti scoprono leggendo l'eseguito di un ordine. È l'imposta sulle transazioni finanziarie, detta [Tobin tax](/glossario/tobin-tax/). Si paga quando **compri azioni di società italiane** che valgono in Borsa almeno 500 milioni di euro.
 
-Nel 2026 è lo **0,2%** per gli acquisti in Borsa e lo 0,4% fuori. Su 5.000 euro di azioni sono 10 euro. ETF, fondi e titoli di Stato non la pagano.
+La legge di bilancio 2027 l'ha raddoppiata. **Dal 1° gennaio 2027** è lo **0,4%** per gli acquisti in Borsa e lo 0,8% fuori. Nel 2026 era la metà. Su 5.000 euro di azioni comprate in Borsa si passa da 10 a 20 euro.
 
-La manovra per il 2027 prevede di raddoppiarla: 0,4% in Borsa, cioè 20 euro sugli stessi 5.000. Al 28 dicembre 2026 la Camera ha già approvato il testo e manca il voto finale del Senato. Prima di un acquisto, controlla l'aliquota in vigore.
+ETF, fondi e titoli di Stato non la pagano. L'aliquota è salita due volte in due anni: prima di un acquisto, controlla quella in vigore.
 
 ## Titoli di Stato e successione
 

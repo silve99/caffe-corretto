@@ -67,7 +67,7 @@ Il limite è il rendimento: il tasso base è molto basso e, con l'[inflazione](/
 
 Per sottoscriverlo serve il genitore o il tutore che gestisce il libretto del minore. Il buono è pensato per restare fermo fino ai 18 anni: si può chiedere il rimborso prima, ma con un minorenne serve l'autorizzazione del giudice tutelare, e prima di 18 mesi non si incassa nessun interesse.
 
-C'è anche un vantaggio per l'[ISEE](/glossario/isee/): buoni, libretti postali e titoli di Stato sono esclusi dal calcolo fino a 50.000 euro complessivi per famiglia. Il tasso cambia a ogni nuova serie e si legge sulla scheda del buono. Per il quadro completo c'è la guida ai [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/).
+C'è anche un vantaggio per l'[ISEE](/glossario/isee/): buoni, libretti postali e titoli di Stato sono esclusi dal calcolo fino a 50.000 euro complessivi per famiglia. Il tasso cambia a ogni nuova serie e, dal 29 dicembre 2026, dipende dalla data di nascita del bambino: la tabella è nella guida ai [buoni fruttiferi postali](/guide/buoni-fruttiferi-postali-come-funzionano/).
 
 ## Un PAC: poco al mese, per tanti anni
 
