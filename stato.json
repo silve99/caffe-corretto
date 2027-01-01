@@ -1,9 +1,9 @@
 {
- "eseguito": "2027-01-01T12:36:09.206349+00:00",
+ "eseguito": "2027-01-01T20:27:29.594979+00:00",
  "fonti": {
   "fed": {
-   "ok": false,
-   "errore": "HTTP Error 404: Not Found"
+   "ok": true,
+   "voci": 20
   },
   "bce": {
    "ok": true,
@@ -27,13 +27,13 @@
   },
   "gdelt": {
    "ok": true,
-   "voci": 4
+   "voci": 1
   },
   "gdelt-traduzioni": {
    "ok": true,
-   "voci": 9
+   "voci": 0
   }
  },
- "nuove_notizie": 16,
+ "nuove_notizie": 6,
  "errori_mercati": []
 }
