@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-31T23:25:59.797099+00:00",
+ "aggiornato": "2027-01-01T03:58:22.493696+00:00",
  "finestra_ore": 26,
  "notizie_considerate": 153,
  "gruppi": [
   {
    "id": "fd7e7c9e32b5615b",
    "titolo": "Fed officials see further rate hikes, warn larger increases possible if inflation persists",
-   "punteggio": 13.3,
+   "punteggio": 12.4,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 8,
@@ -74,7 +74,7 @@
   {
    "id": "61549ae1f35c442c",
    "titolo": "Data center buildout fuels Fed's inflation worries, minutes show",
-   "punteggio": 11.8,
+   "punteggio": 10.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 9,
@@ -149,7 +149,7 @@
   {
    "id": "31a94d06255a73de",
    "titolo": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-   "punteggio": 10.0,
+   "punteggio": 9.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -168,7 +168,7 @@
   {
    "id": "1c8e3fce67419a1f",
    "titolo": "Donald Trump's Cuba decision and his Federal Reserve broadside | The Examiner",
-   "punteggio": 8.9,
+   "punteggio": 8.0,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 3,
@@ -201,7 +201,7 @@
   {
    "id": "9e0e7c51f2905c52",
    "titolo": "Federal Reserve, nuovi aumenti dei tassi all'orizzonte: inflazione ancora alta negli Stati Uniti",
-   "punteggio": 8.7,
+   "punteggio": 7.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -220,7 +220,7 @@
   {
    "id": "42a83c0b06c04051",
    "titolo": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
-   "punteggio": 7.8,
+   "punteggio": 6.9,
    "verificata": true,
    "ufficiale": false,
    "fonti_distinte": 4,
@@ -260,7 +260,7 @@
   {
    "id": "f0776ebe8bf7273a",
    "titolo": "Bitcoin, 7,34 miliardi di dollari in uscita dagli ETF Usa: i rischi per chi investe dall'Italia",
-   "punteggio": 7.0,
+   "punteggio": 6.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -279,7 +279,7 @@
   {
    "id": "27d50c904d77c00a",
    "titolo": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027",
-   "punteggio": 6.9,
+   "punteggio": 6.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -298,7 +298,7 @@
   {
    "id": "f85e8f1c4a0143c7",
    "titolo": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
-   "punteggio": 6.2,
+   "punteggio": 5.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -317,7 +317,7 @@
   {
    "id": "9d3a2404206f614c",
    "titolo": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds' Eric Strand",
-   "punteggio": 5.9,
+   "punteggio": 5.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -336,7 +336,7 @@
   {
    "id": "7fe40cf3439eddaf",
    "titolo": "Dollaro: ai massimi degli ultimi 22 mesi, grazie a spinta petrolio e probabile rialzo tassi Usa",
-   "punteggio": 5.8,
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -355,7 +355,7 @@
   {
    "id": "c665ecbd2d3c80dd",
    "titolo": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -374,7 +374,7 @@
   {
    "id": "684963af25ce1271",
    "titolo": "Trump, Capodanno con i dazi: 35% sull'import di auto dal Canada dopo lo stop ai veicoli «made in China»",
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -393,7 +393,7 @@
   {
    "id": "587edd7fadcb9d18",
    "titolo": "Wall Street: «Βαριά» αυλαία στο 2026 με sell off – Πετρέλαιο και χαλκός «ανάβουν φωτιές» στον πληθωρισμό",
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -412,7 +412,7 @@
   {
    "id": "689b409430471382",
    "titolo": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
-   "punteggio": 4.9,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -431,7 +431,7 @@
   {
    "id": "1266e9c2824ea787",
    "titolo": "When Is the Next Fed Rate Hike? What to Watch in 2027",
-   "punteggio": 4.3,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -450,7 +450,7 @@
   {
    "id": "15bc9f5675e7e75a",
    "titolo": "Borsa: per Piazza Affari un 2026 nel segno di oil e tech, Saipem regina (+130%)",
-   "punteggio": 4.1,
+   "punteggio": 3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -469,7 +469,7 @@
   {
    "id": "e0ead0c05cee3e94",
    "titolo": "Így búcsúzott a Wall Street 2026-tól - 1941 óta nem csinált ilyet az S&P 500",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -488,7 +488,7 @@
   {
    "id": "81154dd226c33d67",
    "titolo": "Wall Street e mbyll vitin 2026 me rënie: S&P 500 fiton vetëm 6,1% në vit, rritja më e dobët që nga 2022-a",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -507,7 +507,7 @@
   {
    "id": "4b5db1e5d96e686f",
    "titolo": "FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy",
-   "punteggio": 3.9,
+   "punteggio": 3.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -526,7 +526,7 @@
   {
    "id": "16fdd823b5e02a24",
    "titolo": "Could Ripple's Banking License Give XRP Access to the Federal Reserve?",
-   "punteggio": 3.8,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -545,7 +545,7 @@
   {
    "id": "b8293b24f7a3bb73",
    "titolo": "Trump hikes Canada auto tariffs to 35%",
-   "punteggio": 3.0,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -564,7 +564,7 @@
   {
    "id": "242e927252822a2e",
    "titolo": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
-   "punteggio": 2.9,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -583,7 +583,7 @@
   {
    "id": "54169087d63129ec",
    "titolo": "Usa, le richieste di sussidio alla disoccupazione accelerano a 188mila unità",
-   "punteggio": 2.8,
+   "punteggio": 1.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -602,7 +602,7 @@
   {
    "id": "0a6901f47128e090",
    "titolo": "Associated Banc-Corp to Announce Fourth Quarter 2026 Earnings and Hold Conference Call on January 21, 2027",
-   "punteggio": 2.6,
+   "punteggio": 1.7,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -623,7 +623,7 @@
   {
    "id": "9ec36a7386d1f65d",
    "titolo": "Bitcoin: torna sopra quota 51mila dollari su progressi crittografia",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -642,7 +642,7 @@
   {
    "id": "a77e080111ed6478",
    "titolo": "Borsa: Europa a mezzo servizio verso avvio debole, Wall Street regolare",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -661,7 +661,7 @@
   {
    "id": "502d01364f9e5675",
    "titolo": "Jahresend-Rally: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -680,7 +680,7 @@
   {
    "id": "56f127610a73759b",
    "titolo": "Fed Minutes Reveal Growing Inflation Entrenchment Fears, but Gradual Rate Hikes Remain Favored",
-   "punteggio": 2.1,
+   "punteggio": 1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -699,7 +699,7 @@
   {
    "id": "c23d53acc14f53c1",
    "titolo": "Prima casa, non si decade dall'agevolazione fiscale se si risolve la donazione",
-   "punteggio": 2.0,
+   "punteggio": 1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -716,30 +716,9 @@
    ]
   },
   {
-   "id": "e82ef946c601d35b",
-   "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-   "punteggio": 1.9,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-30T21:45:00+00:00",
-   "link": [
-    {
-     "titolo": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-     "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "9dbf876fc1e607df",
    "titolo": "Borsa elettrica: quotazioni e scambi MGP",
-   "punteggio": 1.8,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -758,7 +737,7 @@
   {
    "id": "7db2c4ea022f3562",
    "titolo": "Borsa elettrica: prezzi orari di mercato - MGP",
-   "punteggio": 1.8,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -777,7 +756,7 @@
   {
    "id": "b4c08cf7d9bdde71",
    "titolo": "Worried About Hackers, Data Centers, and AI? so Is the Fed.",
-   "punteggio": 1.8,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -796,7 +775,7 @@
   {
    "id": "22108a75c4d00b7a",
    "titolo": "Burnham's 'growth in every postcode' goal will fail unless less is spent in London, says thinktank | Economic growth (GDP)",
-   "punteggio": 1.8,
+   "punteggio": 0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -813,9 +792,51 @@
    ]
   },
   {
+   "id": "33c1fa29c1286fdb",
+   "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
+   "punteggio": 0.4,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T15:00:00+00:00",
+   "link": [
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of Class Action Lawsuit - SKHY",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-sk-hynix-inc-of-class-action-lawsuit--skhy-302976604.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Portillo's Inc. of Class Action Lawsuit and Upcoming Deadlines - PTLO",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-portillos-inc-of-class-action-lawsuit-and-upcoming-deadlines--ptlo-302976586.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in ServiceNow, Inc. of Class Action Lawsuit and Upcoming Deadlines - NOW",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-servicenow-inc-of-class-action-lawsuit-and-upcoming-deadlines--now-302976606.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    },
+    {
+     "titolo": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in NVIDIA Corporation of Class Action Lawsuit and Upcoming Deadlines - NVDA",
+     "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-nvidia-corporation-of-class-action-lawsuit-and-upcoming-deadlines--nvda-302976584.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "de22d38b157970a7",
    "titolo": "Petrolio: prezzi rimbalzano su timori escalation Usa-Iran, Brent +4,3%",
-   "punteggio": 1.1,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -832,9 +853,30 @@
    ]
   },
   {
+   "id": "926ba9dc83d4e33d",
+   "titolo": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
+   "punteggio": 0.1,
+   "verificata": true,
+   "ufficiale": true,
+   "fonti_distinte": 1,
+   "categorie": [
+    "azioni"
+   ],
+   "ultima_ora": "2026-12-31T23:43:00+00:00",
+   "link": [
+    {
+     "titolo": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
+     "url": "https://www.prnewswire.com/news-releases/in-parting-gift-to-state-farm-lara-lets-insurer-review-its-own-wildfire-claims-handling-says-consumer-watchdog-302977162.html",
+     "fonte": "PR Newswire",
+     "solo_verifica": false,
+     "via": null
+    }
+   ]
+  },
+  {
    "id": "113656b3eef50d5b",
    "titolo": "Usa: anno peggiore per l'immobiliare dal 1995, anche 2027 si prospetta difficile -2-",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -853,7 +895,7 @@
   {
    "id": "f09a4c27984ae5e4",
    "titolo": "Salis, nel 2026 messe al sicuro le fondamenta, 2027 sia l'anno dello slancio - Notizie",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -872,7 +914,7 @@
   {
    "id": "27c1eede1c3e60f4",
    "titolo": "Un 2026 in forte crescita per le borse europee ma con forti spaccature. Vince il tech olandese",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -891,7 +933,7 @@
   {
    "id": "1e926d7a2a6ca688",
    "titolo": "Borse UE chiudono ultima seduta del 2026 in frazionale ribasso",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -910,7 +952,7 @@
   {
    "id": "f44935c7a1a8579c",
    "titolo": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-   "punteggio": 0.8,
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -929,7 +971,7 @@
   {
    "id": "6428d61603b6dedb",
    "titolo": "Primary school children in England being suspended at record rates",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -948,7 +990,7 @@
   {
    "id": "69f31b12d94c56cc",
    "titolo": "Bitcoin: tests $51K ceiling as ETF inflows return",
-   "punteggio": 0.7,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -967,7 +1009,7 @@
   {
    "id": "e081f15299e053de",
    "titolo": "NEUBERGER REAL ESTATE SECURITIES INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -995,7 +1037,7 @@
   {
    "id": "a81dbf4bab1ae283",
    "titolo": "NEUBERGER HIGH YIELD STRATEGIES FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1016,7 +1058,7 @@
   {
    "id": "f157698170dfce79",
    "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": 0.6,
+   "punteggio": -0.3,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1044,7 +1086,7 @@
   {
    "id": "2dd01e50dfb72bb1",
    "titolo": "John Hancock Financial Opportunities Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-   "punteggio": 0.5,
+   "punteggio": -0.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1072,7 +1114,7 @@
   {
    "id": "d3e0d62797a710f7",
    "titolo": "Bitcoin ETFs Draw $53M on Penultimate Trading Day of 2026",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1091,7 +1133,7 @@
   {
    "id": "f415098fecd056db",
    "titolo": "Bitcoin Dev Defends Waystone After NSA Warning",
-   "punteggio": 0.3,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1110,7 +1152,7 @@
   {
    "id": "3ff4d67ae60724db",
    "titolo": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
-   "punteggio": 0.2,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1129,7 +1171,7 @@
   {
    "id": "fdb2c087f1bb3ca1",
    "titolo": "Gold price falls again as the Fed signals more rate hikes",
-   "punteggio": 0.2,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1148,7 +1190,7 @@
   {
    "id": "2b61c9f53f3c5eac",
    "titolo": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
-   "punteggio": 0.2,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1167,7 +1209,7 @@
   {
    "id": "6e200374ad25b25a",
    "titolo": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
-   "punteggio": 0.1,
+   "punteggio": -0.8,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -1188,7 +1230,7 @@
   {
    "id": "d5947d1a44a52fd8",
    "titolo": "Borsa: Milano sfiora +15% in 2026, Amsterdam maglia rosa a +20%",
-   "punteggio": 0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1207,7 +1249,7 @@
   {
    "id": "8315c93ce5d21e43",
    "titolo": "Borsa: Europa a mezzo servizio parte fiacca, Parigi e Amsterdam in calo",
-   "punteggio": 0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1226,7 +1268,7 @@
   {
    "id": "0dbf9225250a5e96",
    "titolo": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-   "punteggio": 0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1245,7 +1287,7 @@
   {
    "id": "1f920aa121b32c5f",
    "titolo": "Office of the People's Counsel pushes back on BGE's rate hike request",
-   "punteggio": 0.1,
+   "punteggio": -0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1264,7 +1306,7 @@
   {
    "id": "e79d3577a3b7b433",
    "titolo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "punteggio": -0.2,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1283,7 +1325,7 @@
   {
    "id": "b48c5f4a2c2b16d3",
    "titolo": "Current price of gold: December 31, 2026",
-   "punteggio": -0.2,
+   "punteggio": -1.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -1293,25 +1335,6 @@
     {
      "titolo": "Current price of gold: December 31, 2026",
      "url": "https://fortune.com/article/current-price-of-gold-12-31-2026/",
-     "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "7cf595917f4a4925",
-   "titolo": "Current price of oil as of Dec. 31, 2026",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T17:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Current price of oil as of Dec. 31, 2026",
-     "url": "https://fortune.com/article/price-of-oil-12-31-2026/",
      "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
