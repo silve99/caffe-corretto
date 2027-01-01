@@ -64,7 +64,7 @@ Un esempio di pura matematica, non una previsione. Laura va in pensione nel 2027
 
 Se fosse andata in pensione nel 2026, con il coefficiente 5,608%, avrebbe avuto 16.824 euro l'anno: circa 22 euro lordi al mese in più. È l'effetto della vita che si allunga.
 
-Ora il netto. Sulla pensione si paga l'[IRPEF](/glossario/irpef/): 23% fino a 28.000 euro di reddito, 33% da 28.000 a 50.000, 43% oltre. Per i pensionati c'è una detrazione che riduce l'imposta, più alta per le pensioni basse.
+Ora il netto. Sulla pensione si paga l'[IRPEF](/glossario/irpef/): 23% fino a 28.000 euro di reddito, 33% da 28.000 a 55.000 nel 2027 (erano 50.000 nel 2026), 43% oltre. Per i pensionati c'è una detrazione che riduce l'imposta, più alta per le pensioni basse.
 
 | Voce | Importo annuo |
 |---|---|
@@ -88,7 +88,7 @@ Due consigli pratici:
 ## I limiti e i rischi del calcolo
 
 - **È una stima.** Crescita dell'economia, carriera, regole e coefficienti futuri non si conoscono. Più sei giovane, più il risultato è incerto.
-- **I requisiti si spostano.** Dal 2027 la pensione di vecchiaia si raggiunge a 67 anni e 1 mese, con almeno 20 anni di contributi; nel 2028 si sale a 67 anni e 3 mesi.
+- **I requisiti si spostano.** Dal 2027 la pensione di vecchiaia si raggiunge a 67 anni e 1 mese, con almeno 20 anni di contributi; nel 2028 si sale a 67 anni e 3 mesi. Per uscire prima ci sono le regole della [pensione anticipata](/guide/pensione-anticipata-requisiti-come-funziona/).
 - **Il netto dipende dal Fisco.** Una modifica delle aliquote IRPEF cambia quanto arriva sul conto.
 - **Il tasso di sostituzione scende.** Con il contributivo la pensione vale in genere una parte più piccola dell'ultimo stipendio rispetto al passato. È per colmare questa distanza che esistono i [fondi pensione](/guide/fondo-pensione-come-funziona/).
 

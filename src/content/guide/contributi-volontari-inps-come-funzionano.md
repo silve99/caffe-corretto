@@ -71,6 +71,7 @@ Conserva le ricevute di pagamento: in dichiarazione vanno tra gli oneri deducibi
 
 - **È una spesa alta, anno dopo anno**: prima di partire, calcola quanti anni ti mancano davvero e quanto ti costeranno in tutto.
 - **Le regole della pensione possono cambiare**: i requisiti di domani non sono garantiti oggi.
+- **Non aprono tutte le porte**: se il tuo primo contributo è dal 1996 in poi, i versamenti volontari non contano per raggiungere gli anni della [pensione anticipata](/guide/pensione-anticipata-requisiti-come-funziona/) ordinaria.
 - **Una scadenza saltata non si recupera**: metti un promemoria per ogni trimestre.
 - **Non sempre conviene**: se ti mancano pochi contributi per una pensione già vicina, il conto è chiaro; se l'obiettivo è solo un assegno un po' più alto, confronta con altre strade come il [fondo pensione](/guide/fondo-pensione-come-funziona/), che ha regole fiscali diverse.
 

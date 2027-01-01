@@ -133,6 +133,7 @@ Dichiarazione di successione: quando serve e come si presenta (25/12/2026) ·
 Quattordicesima della pensione: a chi spetta e quanto vale (26/12/2026) ·
 Pensione di reversibilità: a chi spetta, quote e limiti di reddito (27/12/2026) ·
 Detrazioni e deduzioni: la differenza con esempi (29/12/2026) ·
+Pensione anticipata: requisiti 2027, finestre e Quota 64 (01/01/2027) ·
 Lotto "ricerche più fatte su Google" (richiesta di Daniele, 08/12/2026, da Google Trends Italia):
 BTP Valore · Oro usato al grammo · Rivalutazione pensioni 2027 · S&P 500 · Giacenza media ISEE 2027 ·
 Calcolo pensione INPS · Imposta di bollo conto corrente · MSCI World · Rendimento BTP netto.
@@ -148,16 +149,14 @@ Ogni guida di questi temi deve linkare almeno 2 guide dello stesso gruppo (per e
 `/guide/imposta-di-bollo-buoni-postali/`, `/guide/calcolo-pensione-inps-come-si-calcola/`) e il calcolatore
 giusto (sezione 9). Quando allunghi il piano, metà dei temi nuovi deve venire da questi gruppi.
 
-1. Pensione anticipata: requisiti e come funziona (risparmio). Scrivila solo dopo che la legge di bilancio
-   2027 è in Gazzetta Ufficiale (da gennaio 2027): prima i requisiti non sono definitivi.
-2. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
-3. Successione: cosa succede a titoli e conto titoli (risparmio)
-4. Come si legge il bilancio di un'azienda quotata (azioni)
-5. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
-6. Vendita allo scoperto: cos'è e come funziona (azioni)
-7. Opzioni call e put spiegate semplici (azioni)
-8. Staking cripto: come funziona e come si tassa (cripto)
-9. Asset allocation: cos'è e come si divide il portafoglio (basi)
+1. CCT: cosa sono i Certificati di credito del Tesoro (obbligazioni)
+2. Successione: cosa succede a titoli e conto titoli (risparmio)
+3. Come si legge il bilancio di un'azienda quotata (azioni)
+4. Dow Jones: cos'è e perché è diverso dall'S&P 500 (azioni)
+5. Vendita allo scoperto: cos'è e come funziona (azioni)
+6. Opzioni call e put spiegate semplici (azioni)
+7. Staking cripto: come funziona e come si tassa (cripto)
+8. Asset allocation: cos'è e come si divide il portafoglio (basi)
 
 Quando pubblichi una guida, spostala da questo elenco alla riga "Già pubblicate". Quando il lotto
 straordinario è uscito, sposta anche quei titoli in "Già pubblicate".
@@ -249,8 +248,12 @@ buono per i minori vale per la serie del 29/12/2026: a ogni nuova serie va rifat
 
 Da ricontrollare appena possibile, perché la legge di bilancio 2027 (legge 30 dicembre 2026, n. 242) è in Gazzetta:
 - `rivalutazione-pensioni-2027`, **prima di tutte le altre**: il comma 234 cambia le percentuali sopra 4 volte il minimo
-  (secondo la stampa 90, 60, 47, 37 e 32%), quindi vanno rifatti tabella ed esempi. Non aspettare il 7/1.
+  (secondo la stampa 90, 60, 47, 37 e 32%), quindi vanno rifatti tabella ed esempi. Non aspettare il 7/1. Attenzione: la
+  circolare INPS 134 del 30/12/2026 ha applicato a gennaio percentuali diverse (85% e 53% nelle prime due fasce sopra 4 volte
+  il minimo); secondo la stampa le differenze arrivano a marzo e aprile.
 - `quattordicesima-pensione-a-chi-spetta`: togliere la frase sul voto finale del Senato ancora da fare.
+- `pensione-anticipata-requisiti-come-funziona`: quando l'INPS pubblica le istruzioni per Quota 64, togliere la frase che le dà
+  per non ancora uscite; dopo il 30/4/2027 (termine per le domande) riscrivere titolo, riassunto e sezione su Quota 64.
 
 **Cosa fare, in quest'ordine:**
 1. **Fatti.** Ricontrolla sulle fonti ufficiali ogni regola, aliquota, soglia e data. Correggi ciò che è
