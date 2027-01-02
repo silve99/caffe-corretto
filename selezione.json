@@ -1,12 +1,12 @@
 {
- "aggiornato": "2027-01-02T09:18:39.480693+00:00",
+ "aggiornato": "2027-01-02T15:44:49.447802+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 55,
+ "notizie_considerate": 50,
  "gruppi": [
   {
    "id": "c1f7d7556ac0b176",
    "titolo": "I primi 25 anni dell'Euro: la scommessa vinta e le prossime sfide tra Bce, bazooka e conti da rimettere in ordine · Quotidiano Nazionale",
-   "punteggio": 6.8,
+   "punteggio": 5.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +23,85 @@
    ]
   },
   {
+   "id": "a06ec9685c5640fc",
+   "titolo": "A New Inflation Report Signals Trouble for President Donald Trump's Economy and the AI-Driven Rally in 2027",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "A New Inflation Report Signals Trouble for President Donald Trump's Economy and the AI-Driven Rally in 2027",
+     "url": "https://www.ibtimes.co.uk/us-technology-import-prices-trump-economic-outlook-2027-1842423",
+     "fonte": "ibtimes.co.uk",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "c3962c3cb06fda80",
+   "titolo": "Editorial: Don't believe politicians who pretend they can outlaw inflation – Lake County Record-Bee",
+   "punteggio": 5.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Editorial: Don't believe politicians who pretend they can outlaw inflation – Lake County Record-Bee",
+     "url": "https://www.record-bee.com/2027/01/02/editorial-dont-believe-politicians-who-pretend-they-can-outlaw-inflation/",
+     "fonte": "record-bee.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "b12f13c650d319fe",
+   "titolo": "Vanguard Information Technology ETF (NYSEARCA: VGT) Nearly Doubles The S&P 500 In 2026, But The Real Story Is What's Driving It",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Vanguard Information Technology ETF (NYSEARCA: VGT) Nearly Doubles The S&P 500 In 2026, But The Real Story Is What's Driving It",
+     "url": "https://www.foreignpolicyjournal.com/2027/01/02/vanguard-information-technology-etf-nysearca-vgt-nearly-doubles-the-sp-500-in-2026-but-the-real-story-is-whats-driving-it/",
+     "fonte": "foreignpolicyjournal.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f21508fe48024992",
+   "titolo": "Trump escalates US-Iran war with fresh strikes: How it could impact India's crude oil, LPG, LNG, rupee, inflation and stock market",
+   "punteggio": 4.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump escalates US-Iran war with fresh strikes: How it could impact India's crude oil, LPG, LNG, rupee, inflation and stock market",
+     "url": "https://www.ibtimes.co.in/trump-escalates-us-iran-war-fresh-strikes-how-it-could-impact-indias-crude-oil-lpg-lng-rupee-909706",
+     "fonte": "ibtimes.co.in",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "f41545851ab789ea",
    "titolo": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
-   "punteggio": 4.9,
+   "punteggio": 3.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +120,7 @@
   {
    "id": "5b29d1b9fbb9c272",
    "titolo": "How Naples' 1973 Proletarian Canteen Fed a Revolution - la Repubblica Europe",
-   "punteggio": 4.0,
+   "punteggio": 2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +139,7 @@
   {
    "id": "fe50ecd2a1d569e1",
    "titolo": "Wall Street završio najslabiju godinu od 2022., S&P 500 porastao 6,1 posto",
-   "punteggio": 3.8,
+   "punteggio": 2.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +158,7 @@
   {
    "id": "0a70a4eaa03c60b5",
    "titolo": "Gold Silver Prices January 2: नए साल के दूसरे दिन सोने-चांदी के दाम में क्या हुआ बदलाव? यहां चेक करें लेटेस्ट रेट | Gold And Silver Prices January 2 How Did The Prices Of Gold And Silver Change On The Second Day Of The New Year Check The Latest Rates Here",
-   "punteggio": 3.7,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,7 +177,7 @@
   {
    "id": "0cc0837eafe8d9a6",
    "titolo": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -118,9 +194,66 @@
    ]
   },
   {
+   "id": "62424becafc5343a",
+   "titolo": "Tesla (TSLA) Q4 2026 vehicle deliveries",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Tesla (TSLA) Q4 2026 vehicle deliveries",
+     "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+     "fonte": "CNBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "d029503d2da4782b",
+   "titolo": "Dopo Capodanno la dieta per ripartire, verdure 'amare' e cereali: i consigli del medico",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Dopo Capodanno la dieta per ripartire, verdure 'amare' e cereali: i consigli del medico",
+     "url": "https://www.adnkronos.com/cronaca/dieta-capodanno-verdure-cereali_6Otzq1QDdmxHfWCsk4m44n",
+     "fonte": "Adnkronos",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "3ea30977e91d3d3e",
+   "titolo": "Media, '60 caccia hanno colpito Natanz, sito crollato, dentro uranio arricchito' - Ultima ora",
+   "punteggio": 2.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Media, '60 caccia hanno colpito Natanz, sito crollato, dentro uranio arricchito' - Ultima ora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-60-caccia-hanno-colpito-natanz-sito-crollato-dentro-uranio-arricchito_69ede17c-2e4d-4a49-9785-903f01b60338.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "a66ff289d52ec3e0",
    "titolo": "Scontro America Cina sull'auto e la minaccia al Canada di dazi al 35%",
-   "punteggio": 3.3,
+   "punteggio": 2.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -137,9 +270,28 @@
    ]
   },
   {
+   "id": "ea44f364008c6ae7",
+   "titolo": "In Umbria una società di capitali su 25 è una cooperativa - Pianeta Camere",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "In Umbria una società di capitali su 25 è una cooperativa - Pianeta Camere",
+     "url": "https://www.ansa.it/sito/notizie/economia/unioncamere/2027/01/02/in-umbria-una-societa-di-capitali-su-25-e-una-cooperativa_787ebc79-1e50-4b32-b556-0eefc2461515.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "ef1ac3a8c293378e",
    "titolo": "County Monaghan: Woman in critical condition after road crash",
-   "punteggio": 2.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -158,7 +310,7 @@
   {
    "id": "6ed2aaceeca361a6",
    "titolo": "Gold, silver prices today, 2 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 2.9,
+   "punteggio": 1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -175,9 +327,28 @@
    ]
   },
   {
+   "id": "483ec93babcca8e7",
+   "titolo": "Surge in Northern Ireland heating oil prices after strikes on Iran",
+   "punteggio": 1.0,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:30:00+00:00",
+   "link": [
+    {
+     "titolo": "Surge in Northern Ireland heating oil prices after strikes on Iran",
+     "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "96096a796790d5cb",
    "titolo": "Πως έκλεισε η Wall Street την Πέμπτη 31 Δεκεμβρίου 2026 – Οι μετοχές του S&P 500 με τη μεγαλύτερη άνοδο και πτώση",
-   "punteggio": 2.3,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -196,7 +367,7 @@
   {
    "id": "bb7896ccb055a1b3",
    "titolo": "I dem Usa all'attacco: ''Useremo ogni strumento per la fine della guerra' - Notizie",
-   "punteggio": 1.9,
+   "punteggio": 0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -215,7 +386,7 @@
   {
    "id": "e1f4ea239bea6d40",
    "titolo": "Tavoli di crisi, solo la metà si chiude con cessione o rilancio",
-   "punteggio": 1.8,
+   "punteggio": 0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -234,7 +405,7 @@
   {
    "id": "3649703005a0ca14",
    "titolo": "Saldi al via, affari fino a 6 miliardi",
-   "punteggio": 1.7,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -253,7 +424,7 @@
   {
    "id": "51b7166a343f997a",
    "titolo": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti",
-   "punteggio": 1.7,
+   "punteggio": 0.5,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -272,7 +443,7 @@
   {
    "id": "507ffce3ce069b16",
    "titolo": "Dentista all'estero, stop alla detrazione fuori dallo Spazio economico europeo: i Paesi coinvolti",
-   "punteggio": 1.7,
+   "punteggio": 0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -289,9 +460,28 @@
    ]
   },
   {
+   "id": "3efe7e187dea62f1",
+   "titolo": "What Democrats can do to fix US education under Trump in 2027",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T15:15:00+00:00",
+   "link": [
+    {
+     "titolo": "What Democrats can do to fix US education under Trump in 2027",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/democrats-congress-department-of-education-trump",
+     "fonte": "The Guardian",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "be894e3f461fbb32",
    "titolo": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
-   "punteggio": 0.8,
+   "punteggio": -0.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -308,28 +498,9 @@
    ]
   },
   {
-   "id": "4bc83b8a373cc9b6",
-   "titolo": "Gold Rate Cut: Happy New Year | ಆಭರಣ ಪ್ರಿಯರಿಗೆ ಸಿಹಿ ಸುದ್ದಿ: ಚಿನ್ನದ ದರ ಕುಸಿತ",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold Rate Cut: Happy New Year | ಆಭರಣ ಪ್ರಿಯರಿಗೆ ಸಿಹಿ ಸುದ್ದಿ: ಚಿನ್ನದ ದರ ಕುಸಿತ",
-     "url": "https://www.prajavani.net/business/commerce-news/gold-and-silver-price-drop-in-india-4501724",
-     "fonte": "prajavani.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "32bb25e2df4f7617",
    "titolo": "Trump riapre la guerra all'Iran: attacco con Israele, Teheran risponde – il Giornale",
-   "punteggio": 0.3,
+   "punteggio": -0.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -348,7 +519,7 @@
   {
    "id": "f755a597d07abed8",
    "titolo": "Opinioni | Se le Big Tech cominciassero a pagare le tasse",
-   "punteggio": 0.3,
+   "punteggio": -1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -365,28 +536,9 @@
    ]
   },
   {
-   "id": "782de1b47726ee82",
-   "titolo": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
-   "punteggio": 0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
-     "url": "https://www.finanzen.ch/nachrichten/devisen/so-bewegen-sich-die-kurse-von-bitcoin-ripple-bitcoin-cash-und-ethereum-am-vormittag-1036857969",
-     "fonte": "finanzen.ch",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "06e9393aa4d24be5",
    "titolo": "March woman opens goose-themed shop",
-   "punteggio": -0.1,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -405,7 +557,7 @@
   {
    "id": "bd5a2c791de74fa8",
    "titolo": "Get financially resilient: eight ways to protect your money in 2027",
-   "punteggio": -0.2,
+   "punteggio": -1.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -422,85 +574,9 @@
    ]
   },
   {
-   "id": "8ee68bd630c2cc9f",
-   "titolo": "Gold, Silver Rates Today, January 1: Prices Open Flat In India After Heavy 2026 Losses; Check Latest Rates",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Gold, Silver Rates Today, January 1: Prices Open Flat In India After Heavy 2026 Losses; Check Latest Rates",
-     "url": "https://www.ibtimes.co.in/gold-silver-rates-today-january-1-prices-open-flat-india-after-heavy-2026-losses-check-latest-909681",
-     "fonte": "ibtimes.co.in",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "41881c9329db16a4",
-   "titolo": "A Savona la prima nata del 2027 in Liguria, a Sanremo record con 5 parti il 31 - Notizie",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "A Savona la prima nata del 2027 in Liguria, a Sanremo record con 5 parti il 31 - Notizie",
-     "url": "https://www.ansa.it/liguria/notizie/2027/01/01/a-savona-la-prima-nata-del-2027-in-liguria-a-sanremo-record-con-5-parti_042da2de-3a20-47b0-823d-23ff4d2a9dbe.html",
-     "fonte": "ANSA",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "37700aa5427c5568",
-   "titolo": "Megatrend Folger: Nvidia, Microsoft und Co. – warum 2027 ein Jahr der Megatrend-Aktien werden könnte",
-   "punteggio": -0.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Megatrend Folger: Nvidia, Microsoft und Co. – warum 2027 ein Jahr der Megatrend-Aktien werden könnte",
-     "url": "https://www.deraktionaer.de/artikel/aktien/megatrend-folger-nvidia-microsoft-und-co-warum-2027-ein-jahr-der-megatrend-aktien-werden-koennte-20481542.html",
-     "fonte": "deraktionaer.de",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "c8b8a288c6f10f30",
-   "titolo": "Save: per Aeroporto Venezia record 13 mln di passeggeri nel 2026",
-   "punteggio": -0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Save: per Aeroporto Venezia record 13 mln di passeggeri nel 2026",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/save-per-aeroporto-venezia-record-13-mln-di-passeggeri-nel-2026-nRC_01012027_1226_154109855.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a354a29ce57a751d",
    "titolo": "Nigel Farage marries long-term partner Laure Ferrari",
-   "punteggio": -0.6,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -519,7 +595,7 @@
   {
    "id": "430461d0fadf577a",
    "titolo": "US and Israel renew widespread bombing in Iran and target senior leaders—including supreme leader",
-   "punteggio": -1.6,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -538,7 +614,7 @@
   {
    "id": "dc01bf606fff6629",
    "titolo": "Supply chain resilience is a myth: How big companies make small suppliers take the risk",
-   "punteggio": -1.6,
+   "punteggio": -2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -549,255 +625,6 @@
      "titolo": "Supply chain resilience is a myth: How big companies make small suppliers take the risk",
      "url": "https://fortune.com/2027/01/01/supply-chain-resilience-myth-small-suppliers-risk/",
      "fonte": "Fortune",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "e79b0e9c987ae27b",
-   "titolo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "punteggio": -1.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "a7caa54412a1ec44",
-   "titolo": "Euro, la moneta unica compie 25 anni",
-   "punteggio": -2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Euro, la moneta unica compie 25 anni",
-     "url": "https://www.tgcom24.mediaset.it/tgcomlab/focus/euro-moneta-unica-anniversario-25-anni_120746187-202702k.shtml",
-     "fonte": "TGCom24",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "9ee16e646e400e85",
-   "titolo": "Dalle sigarette ai pedaggi autostradali: tutti i rincari del 2027",
-   "punteggio": -2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Dalle sigarette ai pedaggi autostradali: tutti i rincari del 2027",
-     "url": "https://www.tgcom24.mediaset.it/tgcomlab/focus/dalle-sigarette-ai-pedaggi-autostradali-tutti-i-rincari-del-2027_120742979-202702k.shtml",
-     "fonte": "TGCom24",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "44d145544b6e32ee",
-   "titolo": "Irina, la donna che ha restituito a Giulia la voglia di vivere raccontandole la magia degli animali",
-   "punteggio": -2.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Irina, la donna che ha restituito a Giulia la voglia di vivere raccontandole la magia degli animali",
-     "url": "https://www.lastampa.it/la-zampa/dossier/asini-cavalli-storie-notizie/2027/01/01/news/amore_animali_fattoria-425838628/",
-     "fonte": "La Stampa",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "8fffb943dd3b16ad",
-   "titolo": "Mit: al via da oggi adeguamento pedaggi autostradali, rincari del 2,1%",
-   "punteggio": -2.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Mit: al via da oggi adeguamento pedaggi autostradali, rincari del 2,1%",
-     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/mit-al-via-da-oggi-adeguamento-pedaggi-autostradali-rincari-del-21-nRC_01012027_1216_151158584.html",
-     "fonte": "Borsa Italiana",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "11864699eae6fdbd",
-   "titolo": "Riparte la guerra commerciale tra Usa e Cina",
-   "punteggio": -2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:45:00+00:00",
-   "link": [
-    {
-     "titolo": "Riparte la guerra commerciale tra Usa e Cina",
-     "url": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/",
-     "fonte": "la Repubblica",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "d858b1a3fc2b8f6e",
-   "titolo": "Pedaggi, sigarette, bollette. Così nel 2027 cambiano le tariffe",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Pedaggi, sigarette, bollette. Così nel 2027 cambiano le tariffe",
-     "url": "https://www.ilgiornale.it/news/cittadini/pedaggi-sigarette-bollette-cosi-nel-2027-cambiano-le-tariffe/",
-     "fonte": "il Giornale",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5b20baa06db07529",
-   "titolo": "Saldi invernali al via: 16,1 milioni di famiglie e 4,9 miliardi in gioco",
-   "punteggio": -2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Saldi invernali al via: 16,1 milioni di famiglie e 4,9 miliardi in gioco",
-     "url": "https://www.soldionline.it/notizie/economia-politica/saldi-invernali-al-via-161-milioni-di-famiglie-e-49-miliardi-in-gioco",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "1f4e5fa149adde4a",
-   "titolo": "Introducing Sykka: Borderless Spending for a Digital World",
-   "punteggio": -4.0,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2027-01-01T08:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Introducing Sykka: Borderless Spending for a Digital World",
-     "url": "https://www.prnewswire.com/news-releases/introducing-sykka-borderless-spending-for-a-digital-world-302976840.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "90398e77f46329e7",
-   "titolo": "'It's history repeating': Donald Trump is not the first US president to want to control Cuba | Cuba",
-   "punteggio": -4.1,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:45:00+00:00",
-   "link": [
-    {
-     "titolo": "'It's history repeating': Donald Trump is not the first US president to want to control Cuba | Cuba",
-     "url": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "4456048ee5937f93",
-   "titolo": "US school group that educates children using AI prepares to open London branch",
-   "punteggio": -4.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:30:00+00:00",
-   "link": [
-    {
-     "titolo": "US school group that educates children using AI prepares to open London branch",
-     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "5a46041a1837b4ca",
-   "titolo": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-   "punteggio": -4.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T12:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-     "fonte": "The Guardian",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "efe038b2c88b62b6",
-   "titolo": "Subsidiary of veterinary group 'unlawfully' collected direct debits from pet owners, legal filings set out | Business",
-   "punteggio": -4.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2027-01-01T09:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Subsidiary of veterinary group 'unlawfully' collected direct debits from pet owners, legal filings set out | Business",
-     "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
-     "fonte": "The Guardian",
      "solo_verifica": false,
      "via": "GDELT"
     }
