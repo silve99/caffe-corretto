@@ -1,12 +1,12 @@
 {
- "aggiornato": "2027-01-02T08:24:48.340895+00:00",
+ "aggiornato": "2027-01-02T09:18:39.480693+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 50,
+ "notizie_considerate": 55,
  "gruppi": [
   {
    "id": "c1f7d7556ac0b176",
    "titolo": "I primi 25 anni dell'Euro: la scommessa vinta e le prossime sfide tra Bce, bazooka e conti da rimettere in ordine · Quotidiano Nazionale",
-   "punteggio": 7.0,
+   "punteggio": 6.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -23,9 +23,28 @@
    ]
   },
   {
+   "id": "f41545851ab789ea",
+   "titolo": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+   "punteggio": 4.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-gold-oil-rupee-ai-spending-interest-rates-and-more-key-factors-to-watch-for-your-money-in-2027-11798871614897.html",
+     "fonte": "livemint.com",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "5b29d1b9fbb9c272",
    "titolo": "How Naples' 1973 Proletarian Canteen Fed a Revolution - la Repubblica Europe",
-   "punteggio": 4.2,
+   "punteggio": 4.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -44,7 +63,7 @@
   {
    "id": "fe50ecd2a1d569e1",
    "titolo": "Wall Street završio najslabiju godinu od 2022., S&P 500 porastao 6,1 posto",
-   "punteggio": 4.0,
+   "punteggio": 3.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -63,7 +82,7 @@
   {
    "id": "0a70a4eaa03c60b5",
    "titolo": "Gold Silver Prices January 2: नए साल के दूसरे दिन सोने-चांदी के दाम में क्या हुआ बदलाव? यहां चेक करें लेटेस्ट रेट | Gold And Silver Prices January 2 How Did The Prices Of Gold And Silver Change On The Second Day Of The New Year Check The Latest Rates Here",
-   "punteggio": 3.9,
+   "punteggio": 3.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -82,7 +101,7 @@
   {
    "id": "0cc0837eafe8d9a6",
    "titolo": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
-   "punteggio": 3.6,
+   "punteggio": 3.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -101,7 +120,7 @@
   {
    "id": "a66ff289d52ec3e0",
    "titolo": "Scontro America Cina sull'auto e la minaccia al Canada di dazi al 35%",
-   "punteggio": 3.5,
+   "punteggio": 3.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -118,9 +137,28 @@
    ]
   },
   {
+   "id": "ef1ac3a8c293378e",
+   "titolo": "County Monaghan: Woman in critical condition after road crash",
+   "punteggio": 2.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "County Monaghan: Woman in critical condition after road crash",
+     "url": "https://www.bbc.co.uk/news/articles/crp33q2v7nj8o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "6ed2aaceeca361a6",
    "titolo": "Gold, silver prices today, 2 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "punteggio": 3.1,
+   "punteggio": 2.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -139,7 +177,7 @@
   {
    "id": "96096a796790d5cb",
    "titolo": "Πως έκλεισε η Wall Street την Πέμπτη 31 Δεκεμβρίου 2026 – Οι μετοχές του S&P 500 με τη μεγαλύτερη άνοδο και πτώση",
-   "punteggio": 2.5,
+   "punteggio": 2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -156,9 +194,28 @@
    ]
   },
   {
+   "id": "bb7896ccb055a1b3",
+   "titolo": "I dem Usa all'attacco: ''Useremo ogni strumento per la fine della guerra' - Notizie",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T09:00:00+00:00",
+   "link": [
+    {
+     "titolo": "I dem Usa all'attacco: ''Useremo ogni strumento per la fine della guerra' - Notizie",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/i-dem-usa-allattacco-useremo-ogni-strumento-per-la-fine-della-guerra_dbe5ce4a-bbc7-4ec7-8897-799a2da7b6e4.html",
+     "fonte": "ANSA",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "e1f4ea239bea6d40",
    "titolo": "Tavoli di crisi, solo la metà si chiude con cessione o rilancio",
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -177,7 +234,7 @@
   {
    "id": "3649703005a0ca14",
    "titolo": "Saldi al via, affari fino a 6 miliardi",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -196,7 +253,7 @@
   {
    "id": "51b7166a343f997a",
    "titolo": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -215,7 +272,7 @@
   {
    "id": "507ffce3ce069b16",
    "titolo": "Dentista all'estero, stop alla detrazione fuori dallo Spazio economico europeo: i Paesi coinvolti",
-   "punteggio": 1.9,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -234,7 +291,7 @@
   {
    "id": "be894e3f461fbb32",
    "titolo": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -253,7 +310,7 @@
   {
    "id": "4bc83b8a373cc9b6",
    "titolo": "Gold Rate Cut: Happy New Year | ಆಭರಣ ಪ್ರಿಯರಿಗೆ ಸಿಹಿ ಸುದ್ದಿ: ಚಿನ್ನದ ದರ ಕುಸಿತ",
-   "punteggio": 1.0,
+   "punteggio": 0.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -272,7 +329,7 @@
   {
    "id": "32bb25e2df4f7617",
    "titolo": "Trump riapre la guerra all'Iran: attacco con Israele, Teheran risponde – il Giornale",
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -291,7 +348,7 @@
   {
    "id": "f755a597d07abed8",
    "titolo": "Opinioni | Se le Big Tech cominciassero a pagare le tasse",
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -310,7 +367,7 @@
   {
    "id": "782de1b47726ee82",
    "titolo": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
-   "punteggio": 0.4,
+   "punteggio": 0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -327,9 +384,28 @@
    ]
   },
   {
+   "id": "06e9393aa4d24be5",
+   "titolo": "March woman opens goose-themed shop",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T08:45:00+00:00",
+   "link": [
+    {
+     "titolo": "March woman opens goose-themed shop",
+     "url": "https://www.bbc.co.uk/news/articles/cxdd1vqv8320o",
+     "fonte": "BBC",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "bd5a2c791de74fa8",
    "titolo": "Get financially resilient: eight ways to protect your money in 2027",
-   "punteggio": 0.0,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -348,7 +424,7 @@
   {
    "id": "8ee68bd630c2cc9f",
    "titolo": "Gold, Silver Rates Today, January 1: Prices Open Flat In India After Heavy 2026 Losses; Check Latest Rates",
-   "punteggio": -0.0,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -367,7 +443,7 @@
   {
    "id": "41881c9329db16a4",
    "titolo": "A Savona la prima nata del 2027 in Liguria, a Sanremo record con 5 parti il 31 - Notizie",
-   "punteggio": -0.0,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -386,7 +462,7 @@
   {
    "id": "37700aa5427c5568",
    "titolo": "Megatrend Folger: Nvidia, Microsoft und Co. – warum 2027 ein Jahr der Megatrend-Aktien werden könnte",
-   "punteggio": -0.0,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -405,7 +481,7 @@
   {
    "id": "c8b8a288c6f10f30",
    "titolo": "Save: per Aeroporto Venezia record 13 mln di passeggeri nel 2026",
-   "punteggio": -0.1,
+   "punteggio": -0.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -424,7 +500,7 @@
   {
    "id": "a354a29ce57a751d",
    "titolo": "Nigel Farage marries long-term partner Laure Ferrari",
-   "punteggio": -0.4,
+   "punteggio": -0.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -443,7 +519,7 @@
   {
    "id": "430461d0fadf577a",
    "titolo": "US and Israel renew widespread bombing in Iran and target senior leaders—including supreme leader",
-   "punteggio": -1.4,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -462,7 +538,7 @@
   {
    "id": "dc01bf606fff6629",
    "titolo": "Supply chain resilience is a myth: How big companies make small suppliers take the risk",
-   "punteggio": -1.4,
+   "punteggio": -1.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -481,7 +557,7 @@
   {
    "id": "e79b0e9c987ae27b",
    "titolo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "punteggio": -1.6,
+   "punteggio": -1.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -500,7 +576,7 @@
   {
    "id": "a7caa54412a1ec44",
    "titolo": "Euro, la moneta unica compie 25 anni",
-   "punteggio": -2.0,
+   "punteggio": -2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -519,7 +595,7 @@
   {
    "id": "9ee16e646e400e85",
    "titolo": "Dalle sigarette ai pedaggi autostradali: tutti i rincari del 2027",
-   "punteggio": -2.0,
+   "punteggio": -2.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -538,7 +614,7 @@
   {
    "id": "44d145544b6e32ee",
    "titolo": "Irina, la donna che ha restituito a Giulia la voglia di vivere raccontandole la magia degli animali",
-   "punteggio": -2.1,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -557,7 +633,7 @@
   {
    "id": "8fffb943dd3b16ad",
    "titolo": "Mit: al via da oggi adeguamento pedaggi autostradali, rincari del 2,1%",
-   "punteggio": -2.1,
+   "punteggio": -2.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -576,7 +652,7 @@
   {
    "id": "11864699eae6fdbd",
    "titolo": "Riparte la guerra commerciale tra Usa e Cina",
-   "punteggio": -2.5,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -595,7 +671,7 @@
   {
    "id": "d858b1a3fc2b8f6e",
    "titolo": "Pedaggi, sigarette, bollette. Così nel 2027 cambiano le tariffe",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -614,7 +690,7 @@
   {
    "id": "5b20baa06db07529",
    "titolo": "Saldi invernali al via: 16,1 milioni di famiglie e 4,9 miliardi in gioco",
-   "punteggio": -2.6,
+   "punteggio": -2.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -633,7 +709,7 @@
   {
    "id": "1f4e5fa149adde4a",
    "titolo": "Introducing Sykka: Borderless Spending for a Digital World",
-   "punteggio": -3.8,
+   "punteggio": -4.0,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -654,7 +730,7 @@
   {
    "id": "90398e77f46329e7",
    "titolo": "'It's history repeating': Donald Trump is not the first US president to want to control Cuba | Cuba",
-   "punteggio": -3.9,
+   "punteggio": -4.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -673,7 +749,7 @@
   {
    "id": "4456048ee5937f93",
    "titolo": "US school group that educates children using AI prepares to open London branch",
-   "punteggio": -4.0,
+   "punteggio": -4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -692,7 +768,7 @@
   {
    "id": "5a46041a1837b4ca",
    "titolo": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-   "punteggio": -4.0,
+   "punteggio": -4.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -711,7 +787,7 @@
   {
    "id": "efe038b2c88b62b6",
    "titolo": "Subsidiary of veterinary group 'unlawfully' collected direct debits from pet owners, legal filings set out | Business",
-   "punteggio": -4.6,
+   "punteggio": -4.8,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
