@@ -1,55 +1,60 @@
 {
- "aggiornato": "2027-01-01T20:27:29.594979+00:00",
+ "aggiornato": "2027-01-02T01:33:16.080268+00:00",
  "finestra_ore": 26,
- "notizie_considerate": 56,
+ "notizie_considerate": 40,
  "gruppi": [
   {
-   "id": "31a94d06255a73de",
-   "titolo": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-   "punteggio": 5.8,
+   "id": "0cc0837eafe8d9a6",
+   "titolo": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
+   "punteggio": 4.9,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
+   "ultima_ora": "2027-01-02T01:15:00+00:00",
    "link": [
     {
-     "titolo": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/?source=iedfolrf0000001",
-     "fonte": "fool.com",
+     "titolo": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-israel-launch-iran-attacks-meta-spacex-amazon-tesla-buy-points-2027/",
+     "fonte": "investors.com",
      "solo_verifica": false,
      "via": "GDELT"
     }
    ]
   },
   {
-   "id": "1c8e3fce67419a1f",
-   "titolo": "Donald Trump's Cuba decision and his Federal Reserve broadside | The Examiner",
-   "punteggio": 4.7,
-   "verificata": true,
+   "id": "a66ff289d52ec3e0",
+   "titolo": "Scontro America Cina sull'auto e la minaccia al Canada di dazi al 35%",
+   "punteggio": 4.8,
+   "verificata": false,
    "ufficiale": false,
-   "fonti_distinte": 3,
+   "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
+   "ultima_ora": "2027-01-02T00:45:00+00:00",
    "link": [
     {
-     "titolo": "Donald Trump's Cuba decision and his Federal Reserve broadside | The Examiner",
-     "url": "https://www.examiner.com.au/story/9415546/donald-trumps-cuba-decision-and-his-federal-reserve-broadside/",
-     "fonte": "examiner.com.au",
+     "titolo": "Scontro America Cina sull'auto e la minaccia al Canada di dazi al 35%",
+     "url": "https://www.corriere.it/economia/finanza/27_gennaio_01/trump-scontro-america-cina-auto-minaccia-dazi-5882498d-557d-4f5c-ac3f-c5f0a469exlk.shtml",
+     "fonte": "Corriere della Sera",
      "solo_verifica": false,
      "via": "GDELT"
-    },
+    }
+   ]
+  },
+  {
+   "id": "96096a796790d5cb",
+   "titolo": "Πως έκλεισε η Wall Street την Πέμπτη 31 Δεκεμβρίου 2026 – Οι μετοχές του S&P 500 με τη μεγαλύτερη άνοδο και πτώση",
+   "punteggio": 3.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T00:45:00+00:00",
+   "link": [
     {
-     "titolo": "Donald Trump's Cuba decision and his Federal Reserve broadside | Gloucester Advocate",
-     "url": "https://www.gloucesteradvocate.com.au/story/9415546/donald-trumps-cuba-decision-and-his-federal-reserve-broadside/",
-     "fonte": "gloucesteradvocate.com.au",
-     "solo_verifica": false,
-     "via": "GDELT"
-    },
-    {
-     "titolo": "Donald Trump's Cuba decision and his Federal Reserve broadside | Katherine Times",
-     "url": "https://www.katherinetimes.com.au/story/9415546/donald-trumps-cuba-decision-and-his-federal-reserve-broadside/",
-     "fonte": "katherinetimes.com.au",
+     "titolo": "Πως έκλεισε η Wall Street την Πέμπτη 31 Δεκεμβρίου 2026 – Οι μετοχές του S&P 500 με τη μεγαλύτερη άνοδο και πτώση",
+     "url": "https://bankwars.gr/pos-ekleise-i-wall-street-tin-pebti-31-dekemvriou-2026-oi-metoches-tou-sp-500-me-ti/",
+     "fonte": "bankwars.gr",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -58,7 +63,7 @@
   {
    "id": "4bc83b8a373cc9b6",
    "titolo": "Gold Rate Cut: Happy New Year | ಆಭರಣ ಪ್ರಿಯರಿಗೆ ಸಿಹಿ ಸುದ್ದಿ: ಚಿನ್ನದ ದರ ಕುಸಿತ",
-   "punteggio": 3.4,
+   "punteggio": 2.4,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -75,9 +80,47 @@
    ]
   },
   {
+   "id": "32bb25e2df4f7617",
+   "titolo": "Trump riapre la guerra all'Iran: attacco con Israele, Teheran risponde – il Giornale",
+   "punteggio": 1.9,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T01:00:00+00:00",
+   "link": [
+    {
+     "titolo": "Trump riapre la guerra all'Iran: attacco con Israele, Teheran risponde – il Giornale",
+     "url": "https://www.ilgiornale.it/news/guerra/trump-riapre-la-guerra-alliran-attacco-con-israele-teheran-risponde/",
+     "fonte": "il Giornale",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "f755a597d07abed8",
+   "titolo": "Opinioni | Se le Big Tech cominciassero a pagare le tasse",
+   "punteggio": 1.8,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T00:45:00+00:00",
+   "link": [
+    {
+     "titolo": "Opinioni | Se le Big Tech cominciassero a pagare le tasse",
+     "url": "https://www.corriere.it/opinioni/27_gennaio_01/se-le-big-tech-cominciassero-a-pagare-le-tasse-5fc59b1d-ee1b-4e96-93fa-5f581b899xlk.shtml",
+     "fonte": "Corriere della Sera",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
    "id": "782de1b47726ee82",
    "titolo": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
-   "punteggio": 2.8,
+   "punteggio": 1.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -94,47 +137,9 @@
    ]
   },
   {
-   "id": "f0776ebe8bf7273a",
-   "titolo": "Bitcoin, 7,34 miliardi di dollari in uscita dagli ETF Usa: i rischi per chi investe dall'Italia",
-   "punteggio": 2.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Bitcoin, 7,34 miliardi di dollari in uscita dagli ETF Usa: i rischi per chi investe dall'Italia",
-     "url": "https://www.soldionline.it/notizie/forex-commodities/bitcoin-734-miliardi-di-dollari-in-uscita-dagli-etf-usa-i-rischi-per-chi-investe",
-     "fonte": "SoldiOnline",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "27d50c904d77c00a",
-   "titolo": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027",
-   "punteggio": 2.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027",
-     "url": "http://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "8ee68bd630c2cc9f",
    "titolo": "Gold, Silver Rates Today, January 1: Prices Open Flat In India After Heavy 2026 Losses; Check Latest Rates",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -153,7 +158,7 @@
   {
    "id": "41881c9329db16a4",
    "titolo": "A Savona la prima nata del 2027 in Liguria, a Sanremo record con 5 parti il 31 - Notizie",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -172,7 +177,7 @@
   {
    "id": "37700aa5427c5568",
    "titolo": "Megatrend Folger: Nvidia, Microsoft und Co. – warum 2027 ein Jahr der Megatrend-Aktien werden könnte",
-   "punteggio": 2.4,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -191,7 +196,7 @@
   {
    "id": "c8b8a288c6f10f30",
    "titolo": "Save: per Aeroporto Venezia record 13 mln di passeggeri nel 2026",
-   "punteggio": 2.3,
+   "punteggio": 1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -210,7 +215,7 @@
   {
    "id": "a354a29ce57a751d",
    "titolo": "Nigel Farage marries long-term partner Laure Ferrari",
-   "punteggio": 2.0,
+   "punteggio": 1.0,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -227,19 +232,38 @@
    ]
   },
   {
-   "id": "9d3a2404206f614c",
-   "titolo": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds' Eric Strand",
-   "punteggio": 1.7,
+   "id": "430461d0fadf577a",
+   "titolo": "US and Israel renew widespread bombing in Iran and target senior leaders—including supreme leader",
+   "punteggio": -0.1,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
    "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
+   "ultima_ora": "2027-01-02T01:15:00+00:00",
    "link": [
     {
-     "titolo": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds' Eric Strand",
-     "url": "http://www.kitco.com/news/article/2026-12-31/gold-could-return-record-highs-2027-once-fed-blinks-auag-funds-eric-strand",
-     "fonte": "kitco.com",
+     "titolo": "US and Israel renew widespread bombing in Iran and target senior leaders—including supreme leader",
+     "url": "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/",
+     "fonte": "Fortune",
+     "solo_verifica": false,
+     "via": "GDELT"
+    }
+   ]
+  },
+  {
+   "id": "dc01bf606fff6629",
+   "titolo": "Supply chain resilience is a myth: How big companies make small suppliers take the risk",
+   "punteggio": -0.1,
+   "verificata": false,
+   "ufficiale": false,
+   "fonti_distinte": 1,
+   "categorie": [],
+   "ultima_ora": "2027-01-02T01:15:00+00:00",
+   "link": [
+    {
+     "titolo": "Supply chain resilience is a myth: How big companies make small suppliers take the risk",
+     "url": "https://fortune.com/2027/01/01/supply-chain-resilience-myth-small-suppliers-risk/",
+     "fonte": "Fortune",
      "solo_verifica": false,
      "via": "GDELT"
     }
@@ -248,7 +272,7 @@
   {
    "id": "e79b0e9c987ae27b",
    "titolo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "punteggio": 0.8,
+   "punteggio": -0.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -265,85 +289,9 @@
    ]
   },
   {
-   "id": "c665ecbd2d3c80dd",
-   "titolo": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?source=iedfolrf0000001",
-     "fonte": "fool.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "684963af25ce1271",
-   "titolo": "Trump, Capodanno con i dazi: 35% sull'import di auto dal Canada dopo lo stop ai veicoli «made in China»",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump, Capodanno con i dazi: 35% sull'import di auto dal Canada dopo lo stop ai veicoli «made in China»",
-     "url": "https://www.corriere.it/esteri/26_dicembre_31/trump-capodanno-con-i-dazi-35-sull-import-di-auto-dal-canada-dopo-lo-stop-ai-veicoli-made-in-china-731bb152-6565-4daf-bae2-8d33f1242xlk.shtml",
-     "fonte": "Corriere della Sera",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "587edd7fadcb9d18",
-   "titolo": "Wall Street: «Βαριά» αυλαία στο 2026 με sell off – Πετρέλαιο και χαλκός «ανάβουν φωτιές» στον πληθωρισμό",
-   "punteggio": 0.8,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street: «Βαριά» αυλαία στο 2026 με sell off – Πετρέλαιο και χαλκός «ανάβουν φωτιές» στον πληθωρισμό",
-     "url": "https://www.newsit.gr/oikonomia/agores/wall-street-varia-aylaia-sto-2026-me-sell-off-petrelaio-kai-xalkos-anavoun-foties-ston-plithorismo/4860379/",
-     "fonte": "newsit.gr",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "689b409430471382",
-   "titolo": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
-   "punteggio": 0.7,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
-     "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
-     "fonte": "kitco.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "a7caa54412a1ec44",
    "titolo": "Euro, la moneta unica compie 25 anni",
-   "punteggio": 0.4,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -362,7 +310,7 @@
   {
    "id": "9ee16e646e400e85",
    "titolo": "Dalle sigarette ai pedaggi autostradali: tutti i rincari del 2027",
-   "punteggio": 0.4,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -381,7 +329,7 @@
   {
    "id": "44d145544b6e32ee",
    "titolo": "Irina, la donna che ha restituito a Giulia la voglia di vivere raccontandole la magia degli animali",
-   "punteggio": 0.3,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -400,7 +348,7 @@
   {
    "id": "8fffb943dd3b16ad",
    "titolo": "Mit: al via da oggi adeguamento pedaggi autostradali, rincari del 2,1%",
-   "punteggio": 0.3,
+   "punteggio": -0.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -419,7 +367,7 @@
   {
    "id": "11864699eae6fdbd",
    "titolo": "Riparte la guerra commerciale tra Usa e Cina",
-   "punteggio": -0.1,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -438,7 +386,7 @@
   {
    "id": "d858b1a3fc2b8f6e",
    "titolo": "Pedaggi, sigarette, bollette. Così nel 2027 cambiano le tariffe",
-   "punteggio": -0.2,
+   "punteggio": -1.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -457,7 +405,7 @@
   {
    "id": "5b20baa06db07529",
    "titolo": "Saldi invernali al via: 16,1 milioni di famiglie e 4,9 miliardi in gioco",
-   "punteggio": -0.2,
+   "punteggio": -1.3,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -474,66 +422,9 @@
    ]
   },
   {
-   "id": "e0ead0c05cee3e94",
-   "titolo": "Így búcsúzott a Wall Street 2026-tól - 1941 óta nem csinált ilyet az S&P 500",
-   "punteggio": -0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Így búcsúzott a Wall Street 2026-tól - 1941 óta nem csinált ilyet az S&P 500",
-     "url": "https://cedarnews.net/magyar-hirek/1384000/igy-bucsuzott-wall-street-2026-tol-1941/",
-     "fonte": "cedarnews.net",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "81154dd226c33d67",
-   "titolo": "Wall Street e mbyll vitin 2026 me rënie: S&P 500 fiton vetëm 6,1% në vit, rritja më e dobët që nga 2022-a",
-   "punteggio": -0.3,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:00:00+00:00",
-   "link": [
-    {
-     "titolo": "Wall Street e mbyll vitin 2026 me rënie: S&P 500 fiton vetëm 6,1% në vit, rritja më e dobët që nga 2022-a",
-     "url": "https://24-ore.com/wall-street-e-mbyll-vitin-2026-me-renie-sp-500-fiton-vetem-61-ne-vit-rritja-me-e-dobet-qe-nga-2022-a/",
-     "fonte": "24-ore.com",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
-   "id": "b8293b24f7a3bb73",
-   "titolo": "Trump hikes Canada auto tariffs to 35%",
-   "punteggio": -1.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:30:00+00:00",
-   "link": [
-    {
-     "titolo": "Trump hikes Canada auto tariffs to 35%",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "fonte": "CNBC",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "1f4e5fa149adde4a",
    "titolo": "Introducing Sykka: Borderless Spending for a Digital World",
-   "punteggio": -1.4,
+   "punteggio": -2.4,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -554,7 +445,7 @@
   {
    "id": "90398e77f46329e7",
    "titolo": "'It's history repeating': Donald Trump is not the first US president to want to control Cuba | Cuba",
-   "punteggio": -1.5,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -573,7 +464,7 @@
   {
    "id": "4456048ee5937f93",
    "titolo": "US school group that educates children using AI prepares to open London branch",
-   "punteggio": -1.6,
+   "punteggio": -2.6,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -592,7 +483,7 @@
   {
    "id": "5a46041a1837b4ca",
    "titolo": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-   "punteggio": -1.6,
+   "punteggio": -2.7,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -609,30 +500,9 @@
    ]
   },
   {
-   "id": "0a6901f47128e090",
-   "titolo": "Associated Banc-Corp to Announce Fourth Quarter 2026 Earnings and Hold Conference Call on January 21, 2027",
-   "punteggio": -1.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T21:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Associated Banc-Corp to Announce Fourth Quarter 2026 Earnings and Hold Conference Call on January 21, 2027",
-     "url": "https://www.prnewswire.com/news-releases/associated-banc-corp-to-announce-fourth-quarter-2026-earnings-and-hold-conference-call-on-january-21-2027-302977142.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
    "id": "efe038b2c88b62b6",
    "titolo": "Subsidiary of veterinary group 'unlawfully' collected direct debits from pet owners, legal filings set out | Business",
-   "punteggio": -2.2,
+   "punteggio": -3.2,
    "verificata": false,
    "ufficiale": false,
    "fonti_distinte": 1,
@@ -649,28 +519,9 @@
    ]
   },
   {
-   "id": "c23d53acc14f53c1",
-   "titolo": "Prima casa, non si decade dall'agevolazione fiscale se si risolve la donazione",
-   "punteggio": -2.2,
-   "verificata": false,
-   "ufficiale": false,
-   "fonti_distinte": 1,
-   "categorie": [],
-   "ultima_ora": "2026-12-31T23:15:00+00:00",
-   "link": [
-    {
-     "titolo": "Prima casa, non si decade dall'agevolazione fiscale se si risolve la donazione",
-     "url": "https://ntplusfisco.ilsole24ore.com/art/prima-casa-non-si-decade-dall-agevolazione-fiscale-se-si-risolve-donazione-AJVAGIbC",
-     "fonte": "Il Sole 24 Ore",
-     "solo_verifica": false,
-     "via": "GDELT"
-    }
-   ]
-  },
-  {
    "id": "926ba9dc83d4e33d",
    "titolo": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
-   "punteggio": -3.1,
+   "punteggio": -4.2,
    "verificata": true,
    "ufficiale": true,
    "fonti_distinte": 1,
@@ -682,111 +533,6 @@
     {
      "titolo": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
      "url": "https://www.prnewswire.com/news-releases/in-parting-gift-to-state-farm-lara-lets-insurer-review-its-own-wildfire-claims-handling-says-consumer-watchdog-302977162.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "e081f15299e053de",
-   "titolo": "NEUBERGER REAL ESTATE SECURITIES INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "NEUBERGER REAL ESTATE SECURITIES INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-real-estate-securities-income-fund-announces-monthly-distribution-302975464.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "NEUBERGER ENERGY INFRASTRUCTURE AND INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-energy-infrastructure-and-income-fund-announces-monthly-distribution-302975425.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "a81dbf4bab1ae283",
-   "titolo": "NEUBERGER HIGH YIELD STRATEGIES FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "NEUBERGER HIGH YIELD STRATEGIES FUND ANNOUNCES MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-high-yield-strategies-fund-announces-monthly-distribution-302975417.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "f157698170dfce79",
-   "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES MONTHLY DISTRIBUTION",
-   "punteggio": -3.6,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T21:30:00+00:00",
-   "link": [
-    {
-     "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES MONTHLY DISTRIBUTION",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-announces-monthly-distribution-302975411.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND INC.",
-     "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-inc-302975400.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    }
-   ]
-  },
-  {
-   "id": "2dd01e50dfb72bb1",
-   "titolo": "John Hancock Financial Opportunities Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-   "punteggio": -3.7,
-   "verificata": true,
-   "ufficiale": true,
-   "fonti_distinte": 1,
-   "categorie": [
-    "azioni"
-   ],
-   "ultima_ora": "2026-12-31T21:10:00+00:00",
-   "link": [
-    {
-     "titolo": "John Hancock Financial Opportunities Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-     "url": "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976534.html",
-     "fonte": "PR Newswire",
-     "solo_verifica": false,
-     "via": null
-    },
-    {
-     "titolo": "John Hancock Diversified Income Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-     "url": "https://www.prnewswire.com/news-releases/john-hancock-diversified-income-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976535.html",
      "fonte": "PR Newswire",
      "solo_verifica": false,
      "via": null
