@@ -14,6 +14,8 @@ fonti:
     url: "https://www.wikilabour.it/wp-content/uploads/2024/01/14554_Circolare-numero-108-del-22-12-2023.pdf"
   - nome: "INPS – Circolare n. 153 del 19 dicembre 2025 (trattamento minimo 2026, testo riprodotto da Wikilabour)"
     url: "https://www.wikilabour.it/wp-content/uploads/2026/01/16484_Circolare-numero-153-del-19-12-2025.pdf"
+  - nome: "INPS – Allegato 2 alla circolare n. 134 del 30 dicembre 2026 (tabella F: limiti di reddito 2027)"
+    url: "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf"
   - nome: "Corte costituzionale – Sentenza n. 162 del 2022"
     url: "https://www.cortecostituzionale.it/scheda-pronuncia/2022/162"
   - nome: "Corte costituzionale – Sentenza n. 91 del 2026 (coppie e convivenza, testo riprodotto da EIUS)"
@@ -145,6 +147,6 @@ No. Senza matrimonio o unione civile la legge non la prevede, nemmeno dopo decen
 La pensione finisce, ma ricevi la [doppia annualità](/glossario/doppia-annualita/): due anni della tua quota, tredicesima compresa. Con 900 euro al mese sono 23.400 euro lordi. Se ci sono figli con diritto, la loro quota viene ricalcolata.
 
 **Quali saranno i limiti di reddito nel 2027?**
-Con l'aumento provvisorio del 3,2% il trattamento minimo sale a circa 631,43 euro al mese. Le soglie diventano quindi circa 24.626, 32.834 e 41.043 euro. È un calcolo nostro: per i valori ufficiali e per eventuali novità di legge controlla il sito dell'INPS.
+Con l'aumento provvisorio del 3,2% il trattamento minimo sale a 631,43 euro al mese. Le soglie diventano 24.625,77, 32.834,36 e 41.042,95 euro l'anno, come indicano le tabelle dell'INPS allegate alla circolare n. 134 del 30 dicembre 2026.
 
 Chi vive con la sola reversibilità e ha almeno 64 anni può avere diritto anche a una somma in più a luglio: requisiti e importi sono nella guida alla [quattordicesima della pensione](/guide/quattordicesima-pensione-a-chi-spetta/).
