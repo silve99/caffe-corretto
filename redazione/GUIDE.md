@@ -224,34 +224,32 @@ tutte, anche se è recente.
 **Coda, in ordine:**
 
 1. `fondo-garanzia-depositi-100000-euro`
-2. `rivalutazione-pensioni-2027` (dal 7/1/2027)
-3. `giacenza-media-isee-2027` (dal 7/1/2027)
-4. `conto-titoli-cos-e-quanto-costa`
-5. `cos-e-un-etf`
-6. `minusvalenze-come-recuperarle`
-7. `regime-amministrato-o-dichiarativo`
-8. `fondo-di-emergenza-quanto-tenere`
-9. `pac-piano-di-accumulo`
-10. `interesse-composto-spiegato-semplice`
-11. `etf-accumulazione-o-distribuzione`
-12. `tassi-bce-mutuo-conto`
-13. `inflazione-cos-e-come-funziona`
-14. `cos-e-lo-spread-btp-bund`
-15. `dividendi-come-funzionano`
-16. `bitcoin-spiegato-semplice`
+2. `giacenza-media-isee-2027` (dal 7/1/2027)
+3. `conto-titoli-cos-e-quanto-costa`
+4. `cos-e-un-etf`
+5. `minusvalenze-come-recuperarle`
+6. `regime-amministrato-o-dichiarativo`
+7. `fondo-di-emergenza-quanto-tenere`
+8. `pac-piano-di-accumulo`
+9. `interesse-composto-spiegato-semplice`
+10. `etf-accumulazione-o-distribuzione`
+11. `tassi-bce-mutuo-conto`
+12. `inflazione-cos-e-come-funziona`
+13. `cos-e-lo-spread-btp-bund`
+14. `dividendi-come-funzionano`
+15. `bitcoin-spiegato-semplice`
 
 Già migliorate: `tasse-sugli-investimenti-italia` (28/12/2026; Tobin tax al 2027 aggiornata il 31/12) ·
 `tfr-in-azienda-o-fondo-pensione` (30/12/2026; quando esce la relazione COVIP di giugno 2027, aggiornare la tabella
 dei rendimenti di dieci anni) ·
 `buoni-fruttiferi-postali-come-funzionano` (31/12/2026, fuori coda perché dal 29/12 sono cambiati i tassi; la tabella del
-buono per i minori vale per la serie del 29/12/2026: a ogni nuova serie va rifatta).
+buono per i minori vale per la serie del 29/12/2026: a ogni nuova serie va rifatta) ·
+`rivalutazione-pensioni-2027` (02/01/2027, percentuali della legge di bilancio; da riprendere quando l'INPS paga il conguaglio,
+atteso a marzo o aprile: togliere la colonna "Aumento di gennaio" e correggere riassunto e sezione sul conguaglio).
 
 Da ricontrollare appena possibile, perché la legge di bilancio 2027 (legge 30 dicembre 2026, n. 242) è in Gazzetta:
-- `rivalutazione-pensioni-2027`, **prima di tutte le altre**: il comma 234 cambia le percentuali sopra 4 volte il minimo
-  (secondo la stampa 90, 60, 47, 37 e 32%), quindi vanno rifatti tabella ed esempi. Non aspettare il 7/1. Attenzione: la
-  circolare INPS 134 del 30/12/2026 ha applicato a gennaio percentuali diverse (85% e 53% nelle prime due fasce sopra 4 volte
-  il minimo); secondo la stampa le differenze arrivano a marzo e aprile.
-- `quattordicesima-pensione-a-chi-spetta`: togliere la frase sul voto finale del Senato ancora da fare.
+- `pensione-di-reversibilita-a-chi-spetta`: tabella ed esempi usano ancora i limiti di reddito 2026. Passarli a quelli 2027
+  (24.625,77, 32.834,36 e 41.042,95 euro: tabella F dell'allegato 2 alla circolare INPS 134/2026), oggi solo nelle domande frequenti.
 - `pensione-anticipata-requisiti-come-funziona`: quando l'INPS pubblica le istruzioni per Quota 64, togliere la frase che le dà
   per non ancora uscite; dopo il 30/4/2027 (termine per le domande) riscrivere titolo, riassunto e sezione su Quota 64.
 

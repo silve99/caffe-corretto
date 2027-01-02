@@ -102,9 +102,9 @@ Se non hai dimestichezza con il computer, un patronato può inviarla al posto tu
 
 Gli importi della tabella sono cifre fisse: non crescono con l'inflazione. I limiti di reddito invece sì, perché seguono il trattamento minimo.
 
-Con la [rivalutazione del 3,2%](/guide/rivalutazione-pensioni-2027/) il minimo provvisorio sale a circa 631,43 euro al mese. Facendo il conto, le soglie 2027 diventano circa **12.312 euro** per la prima fascia e **16.417 euro** per la seconda. È un calcolo nostro: i valori ufficiali li comunica l'INPS, di solito a giugno.
+Con la [rivalutazione del 3,2%](/guide/rivalutazione-pensioni-2027/) il minimo provvisorio sale a 631,43 euro al mese. Facendo il conto, le soglie 2027 diventano circa **12.312 euro** per la prima fascia e **16.417 euro** per la seconda. È un calcolo nostro: i valori ufficiali li comunica l'INPS, di solito a giugno.
 
-A fine dicembre 2026 la legge di bilancio deve ancora avere il voto finale del Senato. Prima di fare affidamento su una cifra, controlla le regole aggiornate sul sito dell'INPS.
+Prima di fare affidamento su una cifra, controlla le regole aggiornate sul sito dell'INPS.
 
 ## I rischi e gli errori comuni
 
